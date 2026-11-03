@@ -1,11 +1,1 @@
-plugins{ id 'com.android.application' }
-android{
-  namespace 'br.mori.app'
-  compileSdk 34
-  defaultConfig{ applicationId "br.mori.app"; minSdk 24; targetSdk 34; versionCode 7; versionName "6.1" }
-  signingConfigs{
-    fixa{ storeFile file('mori.keystore'); storePassword 'MoriEstudo2026'; keyAlias 'mori'; keyPassword 'MoriEstudo2026' }
-  }
-  buildTypes{ release{ minifyEnabled false; signingConfig signingConfigs.fixa } }
-  compileOptions{ sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
-}
+plugins{ id 'com.android.application' version '8.5.2' apply false }
