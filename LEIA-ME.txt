@@ -1,4 +1,4 @@
-COMO GERAR O APK DO MORI
-Opção A (GitHub): crie um repositório, envie TODO o conteúdo desta pasta (inclusive .github),
-abra a aba Actions, aguarde "Gerar APK" ficar verde e baixe o artefato Mori-apk.
-Opção B: abra a pasta no Android Studio > Build > Build APK(s).
+MORI v6 — gerar o APK
+1. Envie TODO o conteúdo desta pasta (inclusive .github) ao repositório do GitHub, substituindo os arquivos antigos.
+2. Aba Actions > "Gerar APK" > baixe o artefato Mori-apk.
+3. Instale por cima da versão anterior. Os dados são mantidos.
