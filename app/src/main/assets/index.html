@@ -199,7 +199,66 @@ mark{background:rgba(232,176,74,.35);color:inherit;border-radius:3px;padding:0 1
 #loader{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(20,20,20,.88);z-index:50;color:var(--mu)}
 #loader img{width:84px;animation:spin 2.4s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media (max-width:360px){.brand span{display:none}nav button{padding:0 10px}}
+/* vídeos curtos */
+.imap.vid{background:#000;cursor:pointer;position:relative;min-height:220px}
+.imap.vid .ld{color:#aaa}
+.imap.vid video{width:100%;max-height:calc(100vh - var(--top) - 200px);max-height:calc(100dvh - var(--top) - 200px);display:block;object-fit:contain;background:#000}
+.vplay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:64px;color:#fff;opacity:0;pointer-events:none;text-shadow:0 4px 18px rgba(0,0,0,.7);transition:opacity .2s}
+.vid.paused .vplay{opacity:.9}
+.vmute{position:absolute;right:8px;bottom:12px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:16px}
+.vbar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.2)}
+.vbar i{display:block;height:100%;width:0;background:var(--ac)}
+/* trilhas */
+.trwrap{max-width:720px;margin:0 auto}
+.trtop{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.trtop h3{margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trtop .sc{font-weight:800;font-size:14px;color:var(--ac2);white-space:nowrap}
+.tritem{display:flex;align-items:center;gap:10px;background:var(--card2);border-radius:14px;padding:12px;margin-bottom:8px;cursor:pointer}
+.tritem .nm{flex:1;min-width:0}
+.tritem b{display:block;font-size:15px;margin-bottom:2px}
+.tritem .nm span{font-size:12px;color:var(--mu)}
+.trpath{display:flex;flex-direction:column;align-items:center;gap:10px;padding:14px 0 40px}
+.trnode{display:flex;flex-direction:column;align-items:center;gap:3px;transform:translateX(var(--x));width:160px;text-align:center}
+.trnode button{width:72px;height:72px;border-radius:50%;border:0;font-size:30px;line-height:1;background:var(--card2);color:var(--tx);box-shadow:0 6px 0 #0c0c0c;margin-bottom:6px}
+.trnode button:active{transform:translateY(4px);box-shadow:0 2px 0 #0c0c0c}
+.trnode.done button{background:var(--ac);box-shadow:0 6px 0 #8a6420}
+.trnode.cur button{background:var(--ok);box-shadow:0 6px 0 #1f6b3c;animation:trpulse 1.6s ease-in-out infinite}
+.trnode.boss:not(.lock) button{background:#7a3fb0;box-shadow:0 6px 0 #45206a}
+.trnode.boss.done button{background:var(--ac);box-shadow:0 6px 0 #8a6420}
+.trnode.lock button{opacity:.45;font-size:22px}
+@keyframes trpulse{50%{transform:scale(1.08)}}
+.trnode .st i{font-style:normal;color:#444;font-size:15px}
+.trnode .st i.on{color:#f9d423}
+.trnode .lb{font-size:12px;color:var(--mu);font-weight:600;line-height:1.25}
+.trend{font-size:15px;font-weight:800;color:var(--ac2);margin-top:8px;text-align:center}
+.trplay{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.trplay .pbar{flex:1;height:10px;margin:0}
+.trplay .pbar i{transition:width .3s}
+.trplay .sd{font-size:14px;font-weight:800;white-space:nowrap}
+.trq .stem{white-space:pre-line;line-height:1.5;font-size:17px;margin-bottom:12px}
+.trmid{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:24px 4px}
+.trmid .big{font-size:56px;line-height:1}
+.trmid p{color:var(--mu);line-height:1.5;max-width:440px}
+.trstars{font-size:44px;letter-spacing:6px;color:#444}
+.trstars i{font-style:normal}
+.trstars i.on{color:#f9d423;display:inline-block;animation:bump .5s ease backwards}
+.trstars i.on:nth-child(2){animation-delay:.2s}.trstars i.on:nth-child(3){animation-delay:.4s}
+.prs{width:100%;max-width:520px;text-align:left}
+.prs div{background:var(--card2);border-radius:12px;padding:9px 12px;margin-bottom:6px;font-size:14px;line-height:1.35}
+.prs b{display:block;color:var(--ac2);margin-bottom:2px}
+.memgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+@media (min-width:560px){.memgrid{grid-template-columns:repeat(4,1fr)}}
+.memc{min-height:112px;border-radius:12px;border:1px solid var(--line);background:linear-gradient(150deg,#2a2213,#1d1d1d);color:var(--tx);padding:6px;font-size:12px;line-height:1.25;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;overflow-wrap:anywhere}
+.memc .bk{font-family:Georgia,"Times New Roman",serif;font-size:34px;color:var(--ac)}
+.memc .ft{display:none}
+.memc.up{background:var(--card2);animation:memflip .25s ease}
+.memc.up .bk{display:none}.memc.up .ft{display:block}
+.memc.up.a .ft{font-weight:800;color:var(--ac2);font-size:14px}
+.memc.ok{background:#173d27;border-color:var(--ok)}
+.memc.no{border-color:var(--bad)}
+@keyframes memflip{0%{transform:rotateY(90deg)}100%{transform:none}}
+@media (max-width:430px){.brand span{display:none}}
+@media (max-width:360px){nav button{padding:0 10px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -208,6 +267,7 @@ mark{background:rgba(232,176,74,.35);color:inherit;border-radius:3px;padding:0 1
   <div class="brand"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAA0CAYAAAAjfRLqAAAPkElEQVR42u1da2wc13U+d2ZJik9RIiXKEi2rsiPUCtPUtlq0fqSygTZt47SRI6dwDaTtjz6CIomN+AnVZvujSFrVgdE0aWo7CIygRrp2UDgGhBaqTbV1lCB2WkdizYq1RHJnZue5c+88d7m7M6c/doYarnaXQ4qUZXEOQK04e++Z2b3f/e53zn0QILM1GSKSFGU4AACqCa9STXg1ee1yfWfW2nLZV7A2I4QgIhJCCHbCZvTPh5qvdQLzCj4zywC9UZhOBWoghFTTsn7ki6wE/MxaG5d9BauXGao6PeCYxXOGfOELEaj5lcAf/XTyzRNC0JAvfMExi+dUdXogkx8ZoK+EzOB0Haohot83OPxl2y7uaOAOucvoKBwAoF0s7ugbHP5yEIZlXYcqInKZ/MgAveG4npiYqAYk/L3e3v6+Wrn6FUJIuBIDp5AvYY2vfqW3t78v5PCzExMT1cv0mVlmqRmVBwAoqfPfwnARKRVvSV5vlihUF9+huvhOKwkR16GaeAsGi2iq899q5SuzjKE3GNOTXFfQ/UTF910eydfbZDAa4CXYAwR7ll1rynrwHPl6peK7uaD7CcRJLgsKM7uiNjU1lQMAMJQLX0REZCXxM83MOjk5yQEA2KZ0p21KdyavJcuykvgZRERDWfhi0ndmma1bNgMRuU7DfqJMzjaVC0wXafQ7STnpQmIfTBepbSoXEDEX++gkd1Yqk0mOzC7JZhBCQkJIEIOuVZnotR7UK0cxDB5OXFsmF/L5PJ/P5/k29RFDeDioV44SQuqt6seZkChPHUTPlkmSzFZkTQ4AwDELH1msWG9Qo3hfEzO2YsWV8ssxk6dhVdKm/lJnoEbxvsWK9YZjFj6SfObMMoN2LGgY8wddSxURET1LfZ3pC4eatXNzveT1Bgincq0A3Oq9qampXCtgJn0yfeE2z1JfR0R0LVUyjPmD7UaPzDJbBjgAgBMnTvTYJfkx31ariBV0mPycUTi3J0X9ZdLCcZQx2y4etG3joOMoY53KtjJ9YWG3S9VvIpbRt9Say+THZ2dP9CSfNbPMUoEaAMAonNvjWfJziBUsO/oi04XHsVDojcqQVpJF0+av823tmEuVHzu0yKyShFZJQocWmUuVH/u2cUzT5q9rIxmiYLHQS/XCY2VHryBW0GPy84YwO97qGTPLLF2mY/mQf8iz1FNh1UbDKN7cDMY46KMl6Q/Lrq5h4GHVL6FDZWSGiMwQ0aEyVv0SYuBh2dU1pgt/lKyb9GkYxZvDqo1lRz2lFwu/0CRPMjCnDUIya8nWHCEkAAAoU3lf77ZdCwAXswzRwqLA1IS/2TY68iXPtqFardUJAa6RtCAkKoeNFwi7u7ty/UNDQI3SM9t3Xv9I7CNxZ1Kmyg29266bT8iTLLuRAXr9AkaO48IGJpfrYEJIQPXCI8OjO49bJaMWXeNW8BcSQoKtI6NdpqY8NjK27/iloAYghEAYhly0XiSzDNDrD+wYXPEqOdMsHNyS2/JOEAQkCAIuZuQUvpDn+ZDneaz4lZ/fvmvvuxGjh833yiydZSmf1TLAcoARQgjmkH+yr78vFwQBpgVzXDkIAuzr78/luvgnE4v7W90rs4yhN1ZbE0LQEsUR7IHzuRw/VKvXYTWAjlm6K5eDer1uu4vkxvHx8VK2DStj6Pftu+N68KN9/b1ba/U6rhbMMUvX6nXs6+/b2t+DH03TLtGsZS6bVMkAvY52ikAj7bC3q6sbAS5HHpCwq6sbgZC9Sd8dOkFACKkTQsLEzGPWlrDJN8kmJ0dWr1cPQwToHJB1kG4ECJAwl/TdTuZQo3hfb++W6xfrwb8QQs4BQD0RpBLYxOm9TQ3oqNHX2vCNIwpC1MJ6AABI1h6SIAnrAWDIaUnf7eOe8K96+rbdBK4BLlNOE8Llq2HwfULI3JLHqakcHD4cbDZgb5phKrm+OV6LbGnigbJfepXqwkuRJiWrBTSp1886nlvjOI5fY+dAjuN4x3Vri/X62ZUAjYhQR7h30Ss9Xa3V/qu/r+/2vqEdz/IA77lMecW1tHunp6e7yd131+Md6ZtJjmyKLAcCEJIACSLmCCF1VhL+eOv28W+ykvTW8MieOwGglmDuVJ2EEBJSXfjPwcGBOxzHDQkh/Co7WjA4OMi5jvPm8I7rP7ba3LPrardgLfg0IfBA/9ax/QAheJYxgwReAA7+cXBwlxoHkgCA13oq8JrvuYhICAAyZWG/axV/M2rYAABAlK1v+5ZxaHhEuSM+DGaVQ3RjShvC4zyfI2sBCyEk5HmeECDH05JMvFMGAGBgYOd/D2677s/6t+76sEO1T3mW/v2urtzNA0Njz5AA/tdhynHG1JvijQGbjbGvCQAntjJxAACMFW7ymIKIiFSTbgUAwKYdJCn98s1brOKFRaZWeBmxjFQXFuPFSCv9UF1YRCyjqRVeTvpKyqIOGwsugrtpjbbjyBMulZ/1LMWK1nRXXUv9e9soHkzU4zGxvzGzD04WAyxLHHHM4j8zQ3wKsbH0E2N2zef5lbRzqr2Fuj7oUPmHEahrVBfqzBDDFkAOqS7UqS7UEMvoUPmHqOuDafYSpuxwSyD1dH23y5RjnqUUERFdpoSepf6DHa0WBMhW71314NX1hd0V337aKom3J1JZlxNIchF7drtUfrTs6md8s3hD4/0Gw8X3np2dHfIs5Z+wZmOtTGMWrkcAj0GOtTJFrNnoMiVvzM4OJX3EPn2zeEPZ1c+4VH50ejrf3fw8aQNgAABWKGx3aPFLrqUKEbDrvqX9LaXyz2TAvrpAzCM2htulIwEM8XVERGoI34gDwAR78Wk7R7KsTaVPebb2HiKibUqnHUcZa5Yeyf/bVP102dH/3aFyNazaiIGLGLgYVm10qFz1HPU/bFo82qpu7NdxlDHbLP4AEdG3tfdsQzqy/HOn3FmeXNO9sLDNpfKjvqXIiIierbkOlf/SkeWdaUeCzK5gWg4AwNQXfqvi08dM8/zWtEcKtDNNmr/VteSTjcZXF+KzN+LMSTv5Ef9eqWgHPFs9ahnSQ5YhPeTZ6tFKRTvQxKQdN96ykni/Z6nzkRb+N11fuG1NcUUC2MXi7A6XKZOerbLIr+JQ5WFJervv4ufIZ8C+woEfV9IKD1gl4S9wbm5LO5CtwS+xJWnUMorPIZbRs9S6bUpPFgqF3mSZTkBOEcgtGwFaATt5n9OnT/fapvSEb2s1xDJaRvF5W5JGV9thm4FtSuf3ukx+1mVKEEmRGYcpD7SSXJltXOYiPlfudkTEcNFC35T2xg2QbwR5a9KDsW/blO5aLLPQs5QXDEEYX+twHO8Gj54n1253d9qA1BCEcY8pLyyWWWib0l1rlQjNwHZK8oddKr+ENQcRA/Qs5ZRD5XtWK3Eyu4zgzzx/fmvFNY8lGnZdv3DG2Pale051OpIAiaqqA1Se29fuOdox6dJhjvLcPlVVBzqVW3akQeLZ1oEoLsYKdvFXXKa8gVhHDFx0LeW7ptI4/6PT95DZKsFr29Ko77Jjplb42OVmLlZjDbZvn6tdOjlUX3iN6oIWP1fagA0aO7w5qgsa1RdeWzlFOMnl8+uvbS/JipTE3/EsdTrS14HL1K96ur47CxzXnLnAZZkLqgmvNg5ElL7dlLnIYX5jgpe0uWmqC/cgIjJDON7c2EupOMMYQsMYapHRaGRmNOE4IiLVhXvSAGajWDKZky8UCr0OVR7ymKpGQbHhUvXRmZmZwQzYl5u50MR7Ky57ihUK2xGBvN/DHiKSSKvzlinPeLahyLLc3yKV15ip1KWTTJdONo8ucXlZlvs921AcKs8gIp9PMdmz0aSypK8VZcxhxb/2LLXaOLVJ+T/XUn8/lkDNsiWzpsY1lLkjtll8WpKkvo1ko/VocEO+8HlERF2Zf7AVYy3pfU1419SEd1t9nriOqcz9LiKiIc9//mpgv2bdbtvSzzpMeTGoMIyOI3vLo8qRdnp8U7JvPFW7dEiLJt2KiIi4iJYmHkimjtaaudioUcOyxJGyS21mSj+Kh+u2QV+HE/yTdVlJ+lHZpbZliSNXMlZYTeBolcRf9mz1NcQyItbQZcopl6m/ngG7RcMjqgM+U54y1IVfu5rZGREJ08XnMawiiyY6WjViAtA/pbr40w5ZkAag9YXbMKwiM8TnrzZgXBI4MunjnqWeQqwhYgVdSz3pMunjrb6ra5WNSZJ1bFO6q14tv0KVwpE4o/BB6XiGYQz5topUm3+xkzxIC+jlAfD8i76totEiiLyK2nJp5GgsC1B+gFhHxAp6lvqGZ8mfXBZLTF1Dex5baMZGoGSIP0FENLXC03HmIkpj5T4AQxahmnRrp9zxaiRHMoZQVXUgWuJKrvJ25ZevXyne5zLlTcRqQ4pQ5S3XUj+rqupAUxblg8Pa7RbsUHlun+M0FsBcPFRc+DmXSVettFjPzkx18QzVxTPX4mdtJh/X0j7hWcq/YuAiIqLDlAWXKU8xpt6YLDc1NZV7v7M5q2XixhCqFv4AsY5MF89e7mKhq1VGrRRAMl1429SFt9MEeh/UQ8wvYWxTvdNl6nccKgeIiA6VA9dSvluxtE9gtC4mCe73lbnjXGnz9fz9918yKWLqhQdrtcoZZop/ujwA7PxHea4lhmZM2c+Ysv9aHo3aAbvM1Js8S/1zlylziCEiBuiYylwjt238UotUZ5zRWl+Ax1H25ArbdGKmKqnzd1QrbI7p4rQsv9O/GRovs/YWTzzFv0uS1GdT5YjD5O85VK410rM+2mbxnG1KX3WY8quMsW0dOkkOLzI5l9iitnzUT6w/4NIBPc87VL6bGYVfTARzYOrSbwdB2WK6+Aoi9iSYmACQTT1NupmXYbba8+ib0l6PKX/iMvmkbRbDBrgDtE3Jsk3phMvkxx0qH27+Ex5p7tWWQefm5raMjY0c8n1rfnT0ehERuwghNaaLn9s6uucbrCT6wyPcDkL2+PGJPqo6PTA2NuFm/JRZG/nFQdNRCr5v7g1rtcNhGPwGABweHN62C2ALAIRgleSQAMwQjpsOw/Bd4Mh7HICAAWpckGMDY+jCT6Qqd+hQbWmrPjPE7wSB/z8lrfAAAMDs7GwPAAA1hL+LFt282XigRi8ryYWJIKh8jZXE+5N03/yaWWZtwT05Ga0TXy5nEbHX8/TbPKZ+zqHyizYtnrVK0iKGPl60Mi56BjJDrFJDLDFdKDBDOOdb6gzVhZcI1YWzw6PjE8yQHtm2Y/wZxOluQiaqpi5+cnB454OerX1veGT85TRHvGbHwGa2FkmSYO6g+X3P03cHi9UbOcJ9KEA8AID7EXEvIIwB4nYgpJ/neX5goB8Ys2b+H1fQtA+xFUC6AAAAAElFTkSuQmCC" alt=""><span>Mori</span></div>
   <nav>
     <button type="button" id="tFeed" class="on">Feed</button>
+    <button type="button" id="tTrail" aria-label="Trilhas">🗺</button>
     <button type="button" id="tFav" aria-label="Favoritos">♥</button>
     <button type="button" id="bOpenAdd" class="add" aria-label="Adicionar">＋</button>
     <button type="button" id="bOpenLib" aria-label="Menu">≡<span class="badge" id="bdMenu"></span></button>
@@ -224,7 +284,7 @@ mark{background:rgba(232,176,74,.35);color:inherit;border-radius:3px;padding:0 1
 
 <div class="modal" id="mAdd"><div class="box">
   <h3>Novo conteúdo</h3>
-  <div class="row" style="margin-bottom:14px"><button type="button" class="btn" id="bToQ">Adicionar questões</button><button type="button" class="btn" id="bToPdf">Adicionar mapas mentais (PDF)</button></div>
+  <div class="row" style="margin-bottom:14px"><button type="button" class="btn" id="bToQ">Adicionar questões</button><button type="button" class="btn" id="bToPdf">Adicionar mapas mentais (PDF)</button><button type="button" class="btn" id="bToVid">Adicionar vídeos curtos</button><button type="button" class="btn" id="bToTrail">Criar trilha gamificada</button></div>
   <label for="iFile">Arquivos .txt (pode selecionar vários) ou cole o texto abaixo</label>
   <input type="file" id="iFile" accept=".txt,.md,text/plain" multiple>
   <p class="note" id="iMulti"></p>
@@ -294,6 +354,7 @@ Gabarito: Errado</pre></details>
   <div class="hub">
     <button type="button" id="hErr">📕 Caderno de erros<span id="hErrN">0 pendentes</span><b class="badge" id="bdErr"></b></button>
     <button type="button" id="hSim">⏱ Simulado<span id="hSimN">0 questões</span></button>
+    <button type="button" id="hTrail">🗺 Trilhas<span id="hTrN">0 trilhas</span></button>
     <button type="button" id="hStats">📊 Estatísticas<span id="hStatsN">nível 1</span></button>
   </div>
   <h4>Estudo</h4>
@@ -318,12 +379,50 @@ Gabarito: Errado</pre></details>
     <label class="btn" for="iImp">Importar backup</label><input type="file" id="iImp" accept=".json,application/json" style="display:none">
     <button type="button" class="btn danger" id="bWipe">Apagar tudo</button>
   </div>
-  <details style="margin-top:16px"><summary>IA para resumir texto livre (opcional)</summary>
+  <details style="margin-top:16px"><summary>IA: roteiros de trilhas e resumos de texto livre (opcional)</summary>
+    <p class="hint" style="margin:8px 0 12px">Com uma chave de API, a IA escreve o roteiro das trilhas (perguntas e pares do jogo da memória) e resume textos livres. Sem chave, tudo é gerado no próprio aparelho.</p>
     <label for="iKey">Chave de API OpenAI (fica salva só neste aparelho)</label>
     <input id="iKey" type="password" placeholder="sk-..." autocomplete="off">
     <label for="iModel">Modelo</label><input id="iModel" value="gpt-4o-mini">
+    <label for="iUrl">Endereço da API (opcional; padrão OpenAI. Aceita serviços compatíveis)</label><input id="iUrl" type="url" placeholder="https://api.openai.com/v1" autocomplete="off">
   </details>
   <div class="row" style="margin-top:14px"><button type="button" class="btn pri" id="bCfg">Salvar</button><button type="button" class="btn" data-close="mLib">Fechar</button></div>
+</div></div>
+
+<div class="modal" id="mTrail"><div class="box full"><div class="trwrap" id="trBox"></div></div></div>
+
+<div class="modal" id="mVid"><div class="box">
+  <h3>Vídeos curtos</h3>
+  <p class="hint" style="margin:0 0 12px">Cada vídeo vira um card no feed, intercalado com os textos e as questões. Ele toca sozinho quando aparece na tela; toque para pausar. Os vídeos ficam salvos só neste aparelho e não entram no arquivo de backup.</p>
+  <label for="vFile">Arquivos de vídeo (MP4 ou WebM, pode selecionar vários)</label>
+  <input type="file" id="vFile" accept="video/*" multiple>
+  <label for="vUrl">Ou link direto de um vídeo (.mp4 / .webm)</label><input id="vUrl" type="url" placeholder="https://.../aula.mp4">
+  <label for="vTitle">Título</label><input id="vTitle" placeholder="Ex.: Prisão preventiva em 60 segundos">
+  <label for="vSubj">Matéria</label><input id="vSubj" list="areaList" placeholder="Ex.: Processo Penal">
+  <div class="row"><button type="button" class="btn pri" id="bVid">Adicionar ao feed</button><button type="button" class="btn" data-close="mVid">Cancelar</button></div>
+</div></div>
+
+<div class="modal" id="mNewTrail"><div class="box">
+  <h3>Nova trilha</h3>
+  <p class="hint" style="margin:0 0 12px">Jogue o conteúdo aqui e o Mori monta o roteiro: fases de perguntas alternadas com jogo da memória de artigos, terminando em um chefe final.</p>
+  <label for="ntSrc">Fonte do conteúdo</label><select id="ntSrc"></select>
+  <div id="ntOwn">
+    <label for="ntFile">Arquivo (.txt, .md, .pdf ou roteiro .json) ou cole abaixo</label>
+    <input type="file" id="ntFile" accept=".txt,.md,.json,.pdf,text/plain,application/json,application/pdf">
+    <textarea id="ntText" placeholder="Cole aqui a lei seca, o resumo ou o roteiro em JSON..."></textarea>
+  </div>
+  <label for="ntTitle">Título da trilha</label><input id="ntTitle" placeholder="Ex.: Prisões cautelares">
+  <label for="ntSubj">Matéria</label><input id="ntSubj" list="areaList" placeholder="Ex.: Processo Penal">
+  <p class="note" id="ntMode" style="display:block"></p>
+  <details><summary>Formato do roteiro em JSON (para colar um roteiro pronto)</summary>
+<pre>{"titulo":"Prisões cautelares","fases":[
+ {"tipo":"quiz","titulo":"Aquecimento","questoes":[
+  {"enunciado":"...","alternativas":["...","...","...","..."],
+   "gabarito":"B","comentario":"..."}]},
+ {"tipo":"memoria","titulo":"Artigos-chave","pares":[
+  {"artigo":"Art. 312 do CPP","conteudo":"Requisitos da preventiva"}]}
+]}</pre></details>
+  <div class="row"><button type="button" class="btn pri" id="bNewTrail">Gerar trilha</button><button type="button" class="btn" data-close="mNewTrail">Cancelar</button></div>
 </div></div>
 
 <div class="modal" id="mImp"><div class="box">
@@ -387,8 +486,8 @@ const imgStore={
   del(id){if(store.mode==='idb')return new Promise(ok=>{try{const tx=store.db.transaction('kv','readwrite');tx.objectStore('kv').delete('img:'+id);tx.oncomplete=()=>ok(true);tx.onerror=()=>ok(false)}catch(e){ok(false)}});memImg.delete(id);return Promise.resolve(true)}};
 function legacyLS(){try{return localStorage.getItem(LS)||localStorage.getItem('estudofeed_v1')}catch(e){return null}}
 
-let DB={docs:[],cards:[],cfg:{},log:{},tot:{},ach:{}};
-function normalizeDB(j){j=j||{};return{docs:j.docs||[],cards:j.cards||[],cfg:j.cfg||{},log:j.log||{},tot:j.tot||{},ach:j.ach||{}}}
+let DB={docs:[],cards:[],cfg:{},log:{},tot:{},ach:{},trails:[]};
+function normalizeDB(j){j=j||{};return{docs:j.docs||[],cards:j.cards||[],cfg:j.cfg||{},log:j.log||{},tot:j.tot||{},ach:j.ach||{},trails:Array.isArray(j.trails)?j.trails.filter(t=>t&&Array.isArray(t.phases)):[]}}
 let saveT=null,saving=Promise.resolve();
 function save(now){clearTimeout(saveT);if(now)return doSave();saveT=setTimeout(doSave,300)}
 function doSave(){saving=saving.then(()=>store.put(DB)).then(r=>{if(r===false&&!doSave.w){doSave.w=1;toast('Modo temporário: este visualizador não permite salvar. Baixe o arquivo e abra no navegador.',6000)}})
@@ -410,7 +509,7 @@ function confetti(n){if(!C('fx'))return;if(window.matchMedia&&matchMedia('(prefe
     p.style.cssText='left:'+(Math.random()*100)+'vw;background:'+cols[i%cols.length]+';animation-duration:'+dur+'s;animation-delay:'+(Math.random()*.35)+'s;--dx:'+((Math.random()-.5)*160)+'px;--r:'+(Math.random()*900-450)+'deg;'+(Math.random()<.4?'width:7px;height:7px;border-radius:50%':'');
     box.appendChild(p);setTimeout(()=>p.remove(),(dur+.5)*1000)}}
 function loading(on,t){$('loader').style.display=on?'flex':'none';if(t)$('loaderTx').textContent=t}
-function openM(id){$(id).classList.add('show')}
+function openM(id){pauseVideos(feed);$(id).classList.add('show')}
 function closeM(id){$(id).classList.remove('show')}
 function msg(html){$('msgBox').innerHTML=html+'<div class="row" style="margin-top:16px"><button type="button" class="btn pri" data-close="mMsg">OK</button></div>';
   $('msgBox').querySelector('[data-close]').addEventListener('click',()=>closeM('mMsg'));openM('mMsg')}
@@ -481,8 +580,12 @@ function localProcess(doc){const df=freq(doc.text),keys=topKeys(doc.text,25),sec
     branches.push({label:sec.h||('Parte '+(i+1)),children:topKeys(sec.b.join(' '),4)})});
   cards.push(mkCard(doc,'mapa','Mapa mental: '+doc.title,JSON.stringify({center:doc.title,branches:branches.length>1?branches.slice(0,8):keys.slice(0,6).map(k=>({label:k,children:[]}))}),0));
   cards.forEach((c,i)=>c.created=doc.created+i);return cards}
-async function askAI(prompt){const r=await window.fetch('https://api.openai.com/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+DB.cfg.key},
-  body:JSON.stringify({model:DB.cfg.model||'gpt-4o-mini',response_format:{type:'json_object'},messages:[{role:'user',content:prompt}]})});if(!r.ok)throw new Error('API '+r.status);return JSON.parse((await r.json()).choices[0].message.content)}
+function parseJSON(s){s=String(s||'');const a=s.indexOf('{'),b=s.lastIndexOf('}');if(a<0||b<=a)throw new Error('resposta sem JSON');return JSON.parse(s.slice(a,b+1))}
+async function askAI(prompt){const base=(DB.cfg.aiUrl||'https://api.openai.com/v1').replace(/\/+$/,'');
+  const r=await window.fetch(base+'/chat/completions',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+DB.cfg.key},
+    body:JSON.stringify({model:DB.cfg.model||'gpt-4o-mini',response_format:{type:'json_object'},messages:[{role:'user',content:prompt}]})});
+  if(!r.ok){let m='';try{m=((await r.json()).error||{}).message||''}catch(e){}throw new Error('API '+r.status+(m?': '+m.slice(0,120):''))}
+  return parseJSON((await r.json()).choices[0].message.content)}
 async function aiProcess(doc){const j=await askAI('Transforme o texto em tópicos de estudo para concurso da magistratura. Responda SOMENTE JSON: {"topicos":[{"titulo":"...","texto":"parágrafos separados por linha em branco; listas com - no início da linha"}]}. Cada tópico com 120 a 300 palavras, fiel ao texto, preservando exatamente números de artigos, súmulas, temas e julgados.\nTEXTO:\n'+doc.text.slice(0,100000));
   const t=(j.topicos||[]).map(x=>'## '+x.titulo+'\n\n'+x.texto).join('\n\n');if(!isTopicFile(t))throw new Error('resposta vazia');return topicProcess(Object.assign({},doc,{text:t}))}
 
@@ -532,7 +635,10 @@ const ACH=[
   ['story1','Em dia com a matéria','Zerou os stories de uma matéria',()=>T('storiesDone')>=1],
   ['sim1','Primeiro simulado','Concluiu um simulado',()=>T('sims')>=1],
   ['sim90','Nota de aprovação','Simulado com 90% ou mais (mín. 10 questões)',()=>T('sim90')>=1],
-  ['dom50','Base sólida','50 cards dominados (intervalo de 21+ dias)',()=>DB.cards.filter(c=>(c.ivl||0)>=21).length>=50]];
+  ['dom50','Base sólida','50 cards dominados (intervalo de 21+ dias)',()=>DB.cards.filter(c=>(c.ivl||0)>=21).length>=50],
+  ['tr1','Pé na trilha','Concluiu uma fase de trilha',()=>T('phases')>=1],
+  ['tr3','Três estrelas','Fase de trilha sem nenhum erro',()=>T('perfect')>=1],
+  ['trF','Fim da trilha','Concluiu uma trilha inteira',()=>T('trails')>=1]];
 function checkAch(){ACH.forEach(([id,nm,ds,fn])=>{if(!DB.ach[id]){let ok=false;try{ok=fn()}catch(e){}if(ok){DB.ach[id]=Date.now();xp(40);setTimeout(()=>{toast('🏆 Conquista: '+nm+' (+40 XP)',3500);confetti(50);vib([30,40,30])},600)}}})}
 function streakInfo(){const goal=C('goal'),met=k=>DB.log[k]&&DB.log[k].n>=goal,keys=Object.keys(DB.log).sort(),first=keys[0];
   const tk=today(),todayMet=!!met(tk);let s=todayMet?1:0;if(!first)return{s,todayMet,freeze:true};
@@ -615,7 +721,8 @@ function buildQueue(){
   if(mode==='fav')return pool.filter(c=>c.fav).sort(byCreated).map(c=>({c}));
   if(mode==='err')return pool.filter(c=>c.err&&!c.err.done).sort((a,b)=>a.due-b.due).map(c=>({c,tag:'err'}));
   const L=dayLog(),due=pool.filter(c=>c.lr&&c.due<=now).sort((a,b)=>((b.err&&!b.err.done)-(a.err&&!a.err.done))||(a.due-b.due));
-  const newT=pool.filter(c=>!c.lr&&c.type!=='questao'&&c.type!=='imagem').sort(byCreated),newI=pool.filter(c=>!c.lr&&c.type==='imagem').sort(byCreated),newQ=pool.filter(c=>!c.lr&&c.type==='questao').sort(byCreated);
+  const isMedia=c=>c.type==='imagem'||c.type==='video';
+  const newT=pool.filter(c=>!c.lr&&c.type!=='questao'&&!isMedia(c)).sort(byCreated),newI=pool.filter(c=>!c.lr&&isMedia(c)).sort(byCreated),newQ=pool.filter(c=>!c.lr&&c.type==='questao').sort(byCreated);
   let newLeft=Math.max(0,C('newDay')+(L.extraNew||0)-L.nw);const out=[],used=new Set();let tc=0;
   const push=(c,tag)=>{if(c&&!used.has(c.id)){used.add(c.id);out.push({c,tag})}};
   const assign=new Map(),loose=[],tWin=newT.slice(0,600);
@@ -646,8 +753,8 @@ const feed=$('feed');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);e.target.remove();render(false)}}),{root:feed,rootMargin:'300px'});
 function emptyState(m){feed.innerHTML='<div class="empty"><img src="'+LOGO+'" alt="Mori"><p>'+m+'</p></div>'}
 function render(reset){
-  if(reset){feed.innerHTML='';queue=buildQueue();shown=0;feed.scrollTop=0;kwCache.clear();if(mode==='feed'){const s=storiesEl();if(s)feed.appendChild(s)}}
-  if(!DB.cards.length){emptyState('Nenhum conteúdo ainda.<br>Toque em <b>＋</b> para adicionar textos, questões ou mapas mentais.');return}
+  if(reset){stopVideos();feed.innerHTML='';queue=buildQueue();shown=0;feed.scrollTop=0;kwCache.clear();if(mode==='feed'){const s=storiesEl();if(s)feed.appendChild(s)}}
+  if(!DB.cards.length){emptyState('Nenhum conteúdo ainda.<br>Toque em <b>＋</b> para adicionar textos, questões, mapas mentais ou vídeos curtos.');return}
   for(let k=0;k<5&&shown<queue.length;k++)feed.appendChild(cardEl(queue[shown++]));
   if(shown<queue.length){const s=document.createElement('div');s.style.height='1px';feed.appendChild(s);io.observe(s)}
   else if(!feed.querySelector('.card.end'))feed.appendChild(endCard());
@@ -694,6 +801,7 @@ function cardEl(item){if(item.special==='vs')return vsCard();
   let extra='',body;
   try{if(c.type==='mapa'){extra='<span class="tag">mapa mental</span>';body=mindMap(JSON.parse(c.content))}
     else if(c.type==='imagem'){extra='<span class="tag">mapa mental</span>';body='<div class="imap" role="button" tabindex="0" aria-label="Ampliar mapa mental"><span class="ld">Carregando mapa…</span></div><p class="hint" style="margin-top:8px">Toque no mapa para ampliar.</p>'}
+    else if(c.type==='video'){extra='<span class="tag">vídeo</span>';body='<div class="imap vid paused" role="button" tabindex="0" aria-label="Tocar ou pausar o vídeo"><span class="ld">Carregando vídeo…</span></div>'}
     else if(c.type==='questao'){extra=(tag==='rel'?'<span class="tag q">questão do tópico</span>':'<span class="tag q">questão</span>')+(c.tries?'<span class="tag">'+(c.hits||0)+'/'+c.tries+'</span>':'');body=''}
     else{extra='<span class="tag">'+Math.max(1,Math.round((c.wc||c.min*200)/200))+' min</span>';body=c.content}}catch(e){body='<p>Conteúdo indisponível.</p>'}
   d.innerHTML='<div class="inner"><button type="button" class="favbtn'+(c.fav?' on':'')+'" aria-label="Favoritar">'+(c.fav?'♥':'♡')+'</button><button type="button" class="tagbtn" aria-label="Classificar: matéria e tags">🏷</button><div class="meta">'+metaHTML(c,tag,extra,gold)+'</div><h2>'+esc(c.title)+'</h2><div class="body"'+(c.type==='texto'?' data-hl="'+c.id+'"':'')+'>'+body+'</div></div>';
@@ -706,6 +814,7 @@ function cardEl(item){if(item.special==='vs')return vsCard();
     imgStore.get(c.id).then(src=>{if(!src){im.innerHTML='<span class="ld">Imagem não encontrada neste aparelho. Importe o backup com mapas.</span>';return}
       const i=new Image();i.alt=c.title;i.src=src;i.draggable=false;im.innerHTML='';im.appendChild(i);im._src=src});
     imgZoom=()=>{if(im._src)openZoom(im._src,c.title)};im.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();imgZoom()}})}
+  if(c.type==='video')imgZoom=setupVideo(b.querySelector('.imap'),c);
   if(c.type==='questao'){buildQ(d,inner,b,c,tag,gold);return d}
   if(c.type==='texto'){
     if(C('cloze')){const n=applyCloze(b);if(n){const all=document.createElement('button');all.type='button';all.className='czall';all.textContent='Revelar todas as lacunas ('+n+')';
@@ -793,9 +902,9 @@ function storyNext(){if(!ST)return;ST.i++;const segs=$('stSegs').children;[...se
     const left=DB.cards.filter(c=>normArea(areaOf(c))===S.k&&c.lr&&c.due<=Date.now()).length;
     if(S.clears&&!left){addT('storiesDone');checkAch();save();burst(S.nm.replace(/^Direitos?\s+(d[aoe]s?\s+)?/i,'')+' em dia!');confetti(90);vib([20,30,20,30,50])}
     refreshStories();return}
-  const body=$('stBody');body.innerHTML='';body.appendChild(cardEl(ST.items[ST.i]))}
+  const body=$('stBody');pauseVideos(body);body.innerHTML='';body.appendChild(cardEl(ST.items[ST.i]))}
 function refreshStories(){const old=feed.querySelector('.stories');if(mode!=='feed')return;const s=storiesEl();if(old){if(s)old.replaceWith(s);else old.remove()}else if(s)feed.prepend(s)}
-$('stClose').addEventListener('click',()=>{ST=null;closeM('mStory');refreshStories()});
+$('stClose').addEventListener('click',()=>{pauseVideos($('stBody'));ST=null;closeM('mStory');refreshStories()});
 
 /* ---------- Puxar para atualizar ---------- */
 (function(){let y0=null,dy=0;const P=$('ptr');
@@ -894,25 +1003,25 @@ function openStats(){closeM('mLib');const si=streakInfo(),lv=level(),xpT=T('xp')
 /* ---------- Menu ---------- */
 function openLib(){
   $('cGoal').value=C('goal');$('cNew').value=C('newDay');$('cCloze').checked=!!C('cloze');$('cShort').checked=!!C('short');$('cFx').checked=!!C('fx');$('cRem').checked=!!C('remind');$('cRemAt').value=C('remindAt');
-  $('iKey').value=DB.cfg.key||'';$('iModel').value=DB.cfg.model||'gpt-4o-mini';
+  $('iKey').value=DB.cfg.key||'';$('iModel').value=DB.cfg.model||'gpt-4o-mini';$('iUrl').value=DB.cfg.aiUrl||'';$('hTrN').textContent=DB.trails.length+' trilha'+(DB.trails.length===1?'':'s');
   const hasA=!!(window.Android&&window.Android.setReminder);$('remBox').style.display=hasA?'block':'none';$('remNote').style.display=hasA?'none':'block';
   $('hErrN').textContent=DB.cards.filter(c=>c.err&&!c.err.done).length+' pendentes';$('hSimN').textContent=DB.cards.filter(c=>c.type==='questao').length+' questões';$('hStatsN').textContent='nível '+level()+' · '+T('xp')+' XP';
   $('libList').innerHTML=DB.docs.map(d=>{const cs=DB.cards.filter(c=>c.doc===d.id),m=mastery(cs);return'<div class="lib-item"><div class="nm">'+esc(d.title)+' <span style="color:var(--mu)">('+cs.length+' cards)</span><div class="pbar"><i style="width:'+m+'%"></i></div><span class="hint">'+m+'% dominado</span></div><button type="button" class="btn sm" data-del="'+d.id+'">Excluir</button></div>'}).join('')||'<p class="hint">Vazio</p>';
-  const lb=DB.cfg.lastBackup;$('bkInfo').textContent=lb?'Último backup: '+new Date(lb).toLocaleDateString('pt-BR')+' ('+Math.floor((Date.now()-lb)/DAY)+' dias atrás).':'Nenhum backup feito ainda.';
+  const lb=DB.cfg.lastBackup;$('bkInfo').textContent=lb?'Último backup: '+new Date(lb).toLocaleDateString('pt-BR')+' ('+Math.floor((Date.now()-lb)/DAY)+' dias atrás).':'Nenhum backup feito ainda.';if(DB.cards.some(c=>c.type==='video'))$('bkInfo').textContent+=' Os arquivos de vídeo não entram no backup.';
   updateBadges();openM('mLib')}
 $('libList').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;if(!confirm('Excluir este conteúdo e seus cards?'))return;const id=b.dataset.del;
-  DB.cards.filter(c=>c.doc===id&&c.type==='imagem').forEach(c=>imgStore.del(c.id));DB.docs=DB.docs.filter(d=>d.id!==id);DB.cards=DB.cards.filter(c=>c.doc!==id);save();buildFilter();openLib();render(true)});
+  DB.cards.filter(c=>c.doc===id).forEach(mediaDel);DB.docs=DB.docs.filter(d=>d.id!==id);DB.cards=DB.cards.filter(c=>c.doc!==id);save();buildFilter();openLib();render(true)});
 $('bCfg').addEventListener('click',()=>{const g=Math.max(5,Math.min(500,parseInt($('cGoal').value,10)||20)),n=Math.max(0,Math.min(500,parseInt($('cNew').value,10)||0));
-  const wasRem=!!C('remind');Object.assign(DB.cfg,{goal:g,newDay:n,cloze:$('cCloze').checked,short:$('cShort').checked,fx:$('cFx').checked,remind:$('cRem').checked,remindAt:$('cRemAt').value||'20:00',key:$('iKey').value.trim(),model:$('iModel').value.trim()||'gpt-4o-mini'});
+  const wasRem=!!C('remind');Object.assign(DB.cfg,{goal:g,newDay:n,cloze:$('cCloze').checked,short:$('cShort').checked,fx:$('cFx').checked,remind:$('cRem').checked,remindAt:$('cRemAt').value||'20:00',key:$('iKey').value.trim(),model:$('iModel').value.trim()||'gpt-4o-mini',aiUrl:$('iUrl').value.trim()});
   if(DB.cfg.remind&&!wasRem&&window.Android&&window.Android.askNotif)window.Android.askNotif();
   save();updateBar();closeM('mLib');render(true);toast('Configurações salvas')});
-$('bWipe').addEventListener('click',()=>{if(!confirm('Apagar TODOS os conteúdos, grifos, favoritos, questões e estatísticas?'))return;DB.cards.filter(c=>c.type==='imagem').forEach(c=>imgStore.del(c.id));DB=normalizeDB({cfg:DB.cfg});save(true);buildFilter();updateBar();closeM('mLib');setMode('feed')});
+$('bWipe').addEventListener('click',()=>{if(!confirm('Apagar TODOS os conteúdos, grifos, favoritos, questões e estatísticas?'))return;DB.cards.forEach(mediaDel);DB=normalizeDB({cfg:DB.cfg});save(true);buildFilter();updateBar();closeM('mLib');setMode('feed')});
 $('hErr').addEventListener('click',()=>{closeM('mLib');setMode('err')});
 $('hSim').addEventListener('click',openSim);$('hStats').addEventListener('click',openStats);
 
 /* ---------- Backup ---------- */
 async function exportData(){const imgs={};for(const c of DB.cards.filter(c=>c.type==='imagem')){const v=await imgStore.get(c.id);if(v)imgs[c.id]=v}
-  const data=JSON.stringify({v:6,docs:DB.docs,cards:DB.cards,log:DB.log,tot:DB.tot,ach:DB.ach,imgs,cfg:Object.assign({},DB.cfg,{key:''})});DB.cfg.lastBackup=Date.now();save();
+  const data=JSON.stringify({v:7,docs:DB.docs,cards:DB.cards,trails:DB.trails,log:DB.log,tot:DB.tot,ach:DB.ach,imgs,cfg:Object.assign({},DB.cfg,{key:''})});DB.cfg.lastBackup=Date.now();save();
   const name='mori-backup-'+today()+'.json';
   if(window.Android&&window.Android.save){alert('Backup salvo em: '+window.Android.save(name,data));return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download=name;document.body.appendChild(a);a.click();a.remove();toast('Backup exportado')}
@@ -922,10 +1031,11 @@ function mergeData(j){const byId=new Map(DB.cards.map(c=>[c.id,c]));let add=0,up
   (j.cards||[]).forEach(c=>{const e=byId.get(c.id);if(!e){DB.cards.push(c);add++}else if((c.lr||0)>(e.lr||0)){Object.assign(e,c);upd++}});
   Object.entries(j.log||{}).forEach(([k,v])=>{const e=DB.log[k];if(!e||(v.n||0)>(e.n||0))DB.log[k]=v});
   Object.entries(j.tot||{}).forEach(([k,v])=>{if((v||0)>(DB.tot[k]||0))DB.tot[k]=v});
-  Object.entries(j.ach||{}).forEach(([k,v])=>{if(!DB.ach[k])DB.ach[k]=v});return{add,upd}}
+  Object.entries(j.ach||{}).forEach(([k,v])=>{if(!DB.ach[k])DB.ach[k]=v});
+  (j.trails||[]).forEach(t=>{if(!t||!Array.isArray(t.phases))return;const e=DB.trails.find(x=>x.id===t.id);if(!e)DB.trails.push(t);else t.phases.forEach((p,i)=>{const q=e.phases[i];if(q&&(p.stars||0)>(q.stars||0))q.stars=p.stars})});return{add,upd}}
 async function putImgs(j,onlyNew){for(const [id,v] of Object.entries(j.imgs||{})){if(onlyNew&&await imgStore.get(id))continue;await imgStore.put(id,v)}}
 $('bMerge').addEventListener('click',async()=>{await putImgs(impData,true);const r=mergeData(impData);migrate();save(true);closeM('mImp');closeM('mLib');buildFilter();updateBar();setMode('feed');toast(r.add+' cards novos, '+r.upd+' atualizados')});
-$('bReplace').addEventListener('click',async()=>{if(!confirm('Substituir tudo o que está neste aparelho pelo backup?'))return;DB.cards.filter(c=>c.type==='imagem').forEach(c=>imgStore.del(c.id));await putImgs(impData,false);
+$('bReplace').addEventListener('click',async()=>{if(!confirm('Substituir tudo o que está neste aparelho pelo backup?'))return;const keepV=new Set((impData.cards||[]).map(c=>c.id));DB.cards.filter(c=>c.type==='imagem'||!keepV.has(c.id)).forEach(mediaDel);await putImgs(impData,false);
   DB=normalizeDB(Object.assign({},impData,{cfg:Object.assign({},impData.cfg||{},{key:DB.cfg.key||''})}));migrate();save(true);closeM('mImp');closeM('mLib');buildFilter();updateBar();setMode('feed');toast('Backup restaurado')});
 $('bExp').addEventListener('click',exportData);
 
@@ -1033,6 +1143,252 @@ $('bToPdf').addEventListener('click',()=>{closeM('mAdd');buildFilter();openM('mP
 $('bPdf').addEventListener('click',importMaps);
 $('pFile').addEventListener('change',()=>{const f=($('pFile').files||[])[0];if(f&&!$('pTitle').value)$('pTitle').value=f.name.replace(/\.\w+$/,'')});
 
+/* ---------- Vídeos curtos ---------- */
+const memVid=new Map();
+function kvDel(k){return new Promise(ok=>{try{const tx=store.db.transaction('kv','readwrite');tx.objectStore('kv').delete(k);tx.oncomplete=()=>ok(true);tx.onerror=()=>ok(false)}catch(e){ok(false)}})}
+const vidStore={
+  get(id){return store.mode==='idb'?store.get('vid:'+id):Promise.resolve(memVid.get(id)||null)},
+  put(id,v){if(store.mode==='idb')return store.put(v,'vid:'+id);memVid.set(id,v);return Promise.resolve(true)},
+  del(id){if(store.mode==='idb')return kvDel('vid:'+id);memVid.delete(id);return Promise.resolve(true)}};
+function mediaDel(c){if(c.type==='imagem')imgStore.del(c.id);if(c.type==='video')vidStore.del(c.id)}
+const vidURLs=new Set();
+function stopVideos(){document.querySelectorAll('#feed video').forEach(v=>{try{v.pause()}catch(e){}});vidURLs.forEach(u=>URL.revokeObjectURL(u));vidURLs.clear()}
+function pauseVideos(root){(root||document).querySelectorAll('video').forEach(v=>{try{v.pause()}catch(e){}})}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')pauseVideos()});
+const vidIO=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target._vid;if(f)f(e.isIntersecting&&e.intersectionRatio>=.6)}),{threshold:[0,.6]});
+/* Carrega o vídeo só quando o card chega à tela; toca sozinho e pausa ao sair. Devolve a função de tocar/pausar. */
+function setupVideo(im,c){let v=null,mb=null,loaded=false,vis=false,meta={};try{meta=JSON.parse(c.content)||{}}catch(e){}
+  const fail=m=>{v=null;im.classList.add('paused');im.innerHTML='<span class="ld">'+m+'</span>'};
+  const play=()=>{if(!v)return;const p=v.play();if(p&&p.catch)p.catch(()=>{if(v&&!v.muted){v.muted=true;if(mb)mb.textContent='🔇';const q=v.play();if(q&&q.catch)q.catch(()=>{})}})};
+  const load=async()=>{if(loaded)return;loaded=true;let src=meta.url||'';
+    if(!src){const bl=await vidStore.get(c.id);if(!bl){fail('Vídeo não encontrado neste aparelho (vídeos não entram no backup). Adicione-o de novo em ＋.');return}
+      src=URL.createObjectURL(bl);vidURLs.add(src)}
+    v=document.createElement('video');v.loop=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';v.muted=!!DB.cfg.vmute;
+    v.addEventListener('error',()=>fail('Não foi possível reproduzir este vídeo.'));v.src=src;
+    im.innerHTML='';im.appendChild(v);
+    im.insertAdjacentHTML('beforeend','<span class="vplay" aria-hidden="true">▶</span><button type="button" class="vmute" aria-label="Ligar ou desligar o som">'+(v.muted?'🔇':'🔊')+'</button><div class="vbar"><i></i></div>');
+    const bar=im.querySelector('.vbar i');mb=im.querySelector('.vmute');
+    v.addEventListener('timeupdate',()=>{if(v&&v.duration)bar.style.width=(v.currentTime/v.duration*100)+'%'});
+    v.addEventListener('play',()=>im.classList.remove('paused'));v.addEventListener('pause',()=>im.classList.add('paused'));
+    mb.addEventListener('click',e=>{e.stopPropagation();if(!v)return;v.muted=!v.muted;DB.cfg.vmute=v.muted;save();mb.textContent=v.muted?'🔇':'🔊'});
+    if(vis)play()};
+  im._vid=on=>{vis=on;if(on){if(!loaded)load();else play()}else if(v)v.pause()};
+  vidIO.observe(im);
+  const toggle=()=>{if(!v)return;if(v.paused)play();else v.pause()};
+  im.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+  return toggle}
+async function importVideos(){const files=[...($('vFile').files||[])],url=$('vUrl').value.trim();
+  if(!files.length&&!url){alert('Escolha um ou mais vídeos ou informe um link.');return}
+  if(url&&!/^https?:\/\/\S+$/i.test(url)){alert('Link inválido. Use um endereço que comece com http:// ou https://');return}
+  const base=$('vTitle').value.trim(),subj=$('vSubj').value.trim()||'Geral',nm=f=>f.name.replace(/\.\w+$/,'');
+  const doc={id:uid(),title:base||(files[0]?nm(files[0]):'Vídeos'),subj,text:'',kind:'videos',created:Date.now()},cards=[],skipped=[];let n=0;
+  if(files.length&&store.mode!=='idb')toast('Atenção: neste modo os vídeos não ficam salvos depois de fechar.',5000);
+  loading(true,'Salvando vídeos…');
+  try{for(const f of files){
+      if(!/^video\//.test(f.type)&&!/\.(mp4|webm|mov|m4v|3gp|mkv)$/i.test(f.name)){skipped.push(f.name+' (não é vídeo)');continue}
+      if(f.size>300*1048576){skipped.push(f.name+' (maior que 300 MB)');continue}
+      n++;loading(true,'Salvando vídeo '+n+' de '+files.length+'…');
+      const c=mkCard(doc,'video',files.length>1||!base?nm(f):base,JSON.stringify({size:f.size,mime:f.type}),0,subj);c.created=doc.created+n;
+      await vidStore.put(c.id,new Blob([await readBuf(f)],{type:f.type||'video/mp4'}));cards.push(c)}
+    if(url){n++;const c=mkCard(doc,'video',base||'Vídeo '+n,JSON.stringify({url}),0,subj);c.created=doc.created+n;cards.push(c)}}
+  catch(e){loading(false);for(const c of cards)await vidStore.del(c.id);alert('Não consegui salvar os vídeos: '+(e&&e.message||e)+'. Pode ser falta de espaço no aparelho.');return}
+  loading(false);
+  if(!cards.length){alert('Nenhum vídeo foi adicionado.'+(skipped.length?'\nIgnorados: '+skipped.join(', '):''));return}
+  DB.docs.push(doc);DB.cards.push(...cards);save(true);$('vFile').value='';$('vUrl').value='';$('vTitle').value='';
+  alert(cards.length+' vídeo(s) adicionado(s) ao feed.'+(skipped.length?'\nIgnorados: '+skipped.join(', '):''));closeM('mVid');buildFilter();setMode('feed')}
+$('bToVid').addEventListener('click',()=>{closeM('mAdd');buildFilter();openM('mVid')});
+$('bVid').addEventListener('click',importVideos);
+
+/* ---------- Trilhas: fases de perguntas e jogo da memória ---------- */
+const TRX=[0,56,84,56,0,-56,-84,-56];
+const phIcon=p=>p.type==='mem'?'🧠':p.type==='boss'?'⚔':'❓';
+const phKind=p=>p.type==='mem'?'Jogo da memória':p.type==='boss'?'Chefe final':'Perguntas';
+const trStars=t=>t.phases.reduce((a,p)=>a+(p.stars||0),0);
+const trDoneN=t=>t.phases.filter(p=>p.stars>0).length;
+const trUnlocked=(t,i)=>i===0||t.phases[i-1].stars>0;
+const cutTx=(s,n)=>{s=String(s).replace(/\s+/g,' ').trim();return s.length>n?s.slice(0,n-1).replace(/\s+\S*$/,'')+'…':s};
+function htmlText(h){const d=document.createElement('div');d.innerHTML=String(h).replace(/<\/(p|li)>|<br\s*\/?>/g,'$&\n');return d.textContent}
+
+/* Gerador local (sem IA): monta perguntas e pares a partir dos artigos, súmulas, temas e prazos citados no texto */
+function refKind(m){const x=plain(m).trim();
+  if(/^arts?\./.test(x))return 'art';if(/^(sumula|sv)/.test(x))return 'sum';if(/^tema/.test(x))return 'tema';
+  if(/^(lei|lc|dl|decreto|resolucao|res\.)/.test(x))return 'lei';if(/(dia|mes|ano|hora|minuto)/.test(x))return 'prazo';
+  if(/%/.test(x))return 'pct';if(/salario|^r\$/.test(x))return 'val';return 'out'}
+const ARTSUF=/^(?:\s*,\s*(?:§\s*\d+º?|[IVXL]+|caput))*\s*,?\s*(d[ao]s?\s+(?:[A-Z]{2,6}(?:\/\d{2,4})?(?![\wà-ÿ])|Código\s+[A-ZÀ-Ý][\wà-ÿ]+(?:\s+[A-ZÀ-Ý][\wà-ÿ]+)?|Constituição(?:\s+Federal)?|Lei(?:\s+Complementar)?\s+(?:n[º.]?\s*)?\d[\d.]*(?:\/\d{2,4})?))/;
+function numVariants(ref){const m=ref.match(/\d+/);if(!m||/^\d+[.,]\d/.test(ref.slice(m.index)))return[];const n=+m[0],seen=new Set([n]),out=[];
+  [n+1,n-1,n*2,n+5,n+10,Math.round(n/2),n+2,n+3].forEach(v=>{if(v>0&&!seen.has(v)){seen.add(v);out.push(ref.slice(0,m.index)+v+ref.slice(m.index+m[0].length))}});return out}
+function localTrailData(text,extraQs){const sents=[];
+  String(text).replace(/\r/g,'').split(/\n+/).forEach(l=>{l=l.replace(/^\s*(#+|[-•▪●▸]|\d{1,2}[.)])\s+/,'').trim();if(l)sentences(l).forEach(s=>s.split(/(?<=\b[A-Z]{2,6}\.)\s+(?=["“(]?[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-zà-ÿ]*\s)/).forEach(x=>sents.push(x)))});
+  const all=new Map(),cand=[];
+  sents.forEach(s=>{if(s.length<35||s.length>340)return;CZ.lastIndex=0;
+    const ms=[...s.matchAll(CZ)].map(m=>{let end=m.index+m[0].length,label=m[0].replace(/\s+/g,' ');const k=refKind(m[0]);
+        if(k==='art'){const x=s.slice(end).match(ARTSUF);if(x){end+=x[0].length;label+=' '+x[1].replace(/\s+/g,' ')}}
+        return{label,k,i:m.index,end}}).filter(m=>m.k!=='out');
+    if(!ms.length)return;ms.forEach(m=>{if(!all.has(m.k))all.set(m.k,new Map());all.get(m.k).set(plain(m.label),m.label)});cand.push({s,ms})});
+  const PRI={prazo:0,pct:1,val:2,art:3,sum:4,tema:5,lei:6},qs=(extraQs||[]).slice(),pairs=[],seenA=new Set();
+  cand.forEach((cd,ci)=>{if(qs.length>=30)return;const m=cd.ms.slice().sort((a,b)=>PRI[a.k]-PRI[b.k])[0],key=plain(m.label);
+    let ds=shuffle([...all.get(m.k).entries()].filter(e=>e[0]!==key).map(e=>e[1])).slice(0,3);
+    if(ds.length<3)numVariants(m.label).forEach(v=>{if(ds.length<3&&plain(v)!==key&&!ds.some(d=>plain(d)===plain(v)))ds.push(v)});
+    if(!ds.length)return;const s=cd.s;
+    if(ci%3===2||ds.length<3){const good=Math.random()<.5;
+      qs.push({stem:'Julgue o item:\n\n'+(good?s:s.slice(0,m.i)+ds[0]+s.slice(m.end)),opts:[],ans:good?'C':'E',kind:'ce',com:good?'':'O correto é: '+m.label+'.\n'+s})}
+    else{const opts=shuffle([m.label,...ds]).map((t,i)=>({k:'ABCD'[i],t}));
+      qs.push({stem:'Complete a lacuna:\n\n'+s.slice(0,m.i)+'_____'+s.slice(m.end),opts,ans:opts.find(o=>o.t===m.label).k,kind:'mc',com:s})}});
+  const addPairs=ks=>cand.forEach(cd=>cd.ms.forEach(m=>{if(pairs.length>=24||!ks.includes(m.k))return;const key=plain(m.label);if(seenA.has(key))return;
+    const b=cutTx(cd.s.slice(0,m.i)+'(…)'+cd.s.slice(m.end),130);if(b.replace(/[^\wà-ÿ]/gi,'').length<20)return;seenA.add(key);pairs.push({a:cutTx(m.label,60),b})}));
+  addPairs(['art','sum','tema','lei']);if(pairs.length<6)addPairs(['prazo','pct','val']);
+  return{qs,pairs}}
+/* Roteiro vindo da IA (ou colado em JSON) -> fases */
+function normPhases(j){const fs=j&&(j.fases||j.phases||j.etapas);if(!Array.isArray(fs))return[];const out=[];
+  fs.forEach(f=>{if(!f||typeof f!=='object')return;const tp=plain(f.tipo||f.type||''),title=String(f.titulo||f.title||'').trim().slice(0,60);
+    if(/mem/.test(tp)||Array.isArray(f.pares||f.pairs)){const seen=new Set(),pairs=(f.pares||f.pairs||[]).map(p=>({a:cutTx(p&&(p.artigo||p.a||p.termo||p.dispositivo)||'',60),b:cutTx(p&&(p.conteudo||p.b||p.definicao||p.texto)||'',150)}))
+        .filter(p=>p.a&&p.b&&!seen.has(plain(p.a))&&seen.add(plain(p.a))).slice(0,8);
+      if(pairs.length>=2)out.push({type:'mem',title,pairs})}
+    else{const qs=(f.questoes||f.questions||f.perguntas||[]).map(normQ).filter(Boolean);if(qs.length)out.push({type:/chefe|boss|final/.test(tp)?'boss':'quiz',title,qs})}});
+  return out}
+function assembleTrail(title,subj,qs,pairs,pre){const phases=(pre||[]).filter(p=>p.type!=='boss'),boss=(pre||[]).find(p=>p.type==='boss'),qc=[],pc=[];
+  for(let i=0;i<qs.length;i+=5)qc.push(qs.slice(i,i+5));for(let i=0;i<pairs.length;i+=6)pc.push(pairs.slice(i,i+6));
+  if(qc.length>1&&qc[qc.length-1].length<3)qc[qc.length-2].push(...qc.pop());
+  if(pc.length>1&&pc[pc.length-1].length<3)pc[pc.length-2].push(...pc.pop());
+  if(pc.length===1&&pc[0].length<2)pc.pop();
+  while(qc.length||pc.length){if(qc.length)phases.push({type:'quiz',qs:qc.shift()});if(pc.length)phases.push({type:'mem',pairs:pc.shift()})}
+  const allQ=phases.reduce((a,p)=>a.concat(p.qs||[]),[]);
+  if(boss)phases.push(boss);else if(allQ.length>=6)phases.push({type:'boss',qs:shuffle(allQ).slice(0,Math.min(10,allQ.length))});
+  let nq=0,nm=0;phases.forEach(p=>{p.id=uid();p.stars=0;if(p.type==='mem')nm++;else if(p.type==='quiz')nq++;if(!p.title)p.title=p.type==='mem'?'Memória '+nm:p.type==='boss'?'Chefe final':'Perguntas '+nq});
+  return{id:uid(),title,subj,created:Date.now(),phases}}
+const TRAIL_PROMPT='Você cria trilhas gamificadas de estudo jurídico para concursos. A partir do CONTEÚDO abaixo, escreva o roteiro de uma trilha cujas fases alternam perguntas e jogo da memória, do mais básico ao mais difícil, cobrindo o conteúdo na ordem em que aparece. Responda SOMENTE com JSON neste formato:\n'+
+  '{"titulo":"...","fases":[{"tipo":"quiz","titulo":"...","questoes":[{"enunciado":"...","alternativas":["...","...","...","..."],"gabarito":"A","comentario":"fundamento curto, citando o dispositivo"}]},{"tipo":"memoria","titulo":"...","pares":[{"artigo":"Art. 312 do CPP","conteudo":"o que o dispositivo estabelece"}]}]}\n'+
+  'Regras:\n- De 4 a 10 fases, conforme o tamanho do conteúdo, alternando "quiz" e "memoria". Títulos de fase curtos (até 30 caracteres).\n'+
+  '- Fase "quiz": 5 questões. Cada uma com 4 alternativas (sem letra na frente) e uma única correta; "gabarito" é a letra (A a D) da posição da correta; varie essa posição. Também pode usar itens de certo/errado: omita "alternativas" e use "gabarito":"Certo" ou "Errado".\n'+
+  '- Fase "memoria": 6 pares. "artigo" é o dispositivo legal, a súmula, o tema ou o prazo (até 40 caracteres). "conteudo" é o que ele estabelece, em até 110 caracteres, SEM repetir o número do dispositivo. Não use pares repetidos nem ambíguos entre si.\n'+
+  '- Seja fiel ao conteúdo: não invente artigos, súmulas, prazos ou julgados que não estejam nele.\n- Português do Brasil.\nCONTEÚDO:\n';
+const AI_MAX=60000;
+async function pdfText(f){const lib=await loadPdfJs(),pdf=await lib.getDocument({data:new Uint8Array(await readBuf(f)),isEvalSupported:false}).promise;let out='';
+  for(let p=1;p<=pdf.numPages;p++){loading(true,'Lendo página '+p+' de '+pdf.numPages+'…');const page=await pdf.getPage(p),tc=await page.getTextContent();let ly=null;
+    (tc.items||[]).forEach(it=>{if(!it.str)return;const y=it.transform?it.transform[5]:0,h=Math.abs(it.transform?it.transform[3]:0)||it.height||10;
+      if(ly!==null&&Math.abs(y-ly)>2)out+=Math.abs(y-ly)>h*1.8?'\n':' ';out+=it.str;ly=y});out+='\n';page.cleanup&&page.cleanup()}
+  pdf.destroy&&pdf.destroy();return out}
+function openNewTrail(){const areas=new Map();DB.cards.forEach(c=>{if(c.type!=='texto'&&c.type!=='questao')return;const k=normArea(areaOf(c));if(!areas.has(k))areas.set(k,{nm:areaOf(c),t:0,q:0});const a=areas.get(k);c.type==='texto'?a.t++:a.q++});
+  $('ntSrc').innerHTML='<option value="">Texto colado ou arquivo</option>'+(areas.size?'<optgroup label="Da sua biblioteca">'+[...areas.entries()].sort((a,b)=>a[1].nm.localeCompare(b[1].nm)).map(([k,v])=>'<option value="'+esc(k)+'">'+esc(v.nm)+' ('+v.t+' textos, '+v.q+' questões)</option>').join('')+'</optgroup>':'');
+  $('ntOwn').style.display='block';
+  $('ntMode').textContent=DB.cfg.key?'IA ativa ('+(DB.cfg.model||'gpt-4o-mini')+'): o roteiro da trilha será escrito pela IA a partir do conteúdo.':'Sem chave de IA: o roteiro será montado no aparelho a partir dos artigos, súmulas e prazos citados no texto. Para roteiros melhores, configure a IA em ≡ › IA.';
+  buildFilter();closeM('mAdd');openM('mNewTrail')}
+$('ntSrc').addEventListener('change',e=>{$('ntOwn').style.display=e.target.value?'none':'block'});
+$('ntFile').addEventListener('change',async e=>{const f=(e.target.files||[])[0];if(!f)return;let text='';
+  try{if(/pdf$/i.test(f.type)||/\.pdf$/i.test(f.name)){loading(true,'Lendo PDF…');text=await pdfText(f)}else{const a=await readAll([f]);text=a[0]?a[0].text:''}}
+  catch(err){alert('Não consegui ler o arquivo: '+(err&&err.message||err))}finally{loading(false)}
+  if(!text.trim()){if(/\.pdf$/i.test(f.name))alert('Este PDF não tem texto selecionável (parece ser imagem). Cole o texto manualmente.');return}
+  const h=parseHeader(text);$('ntText').value=text;if(!$('ntTitle').value)$('ntTitle').value=h.title||f.name.replace(/\.\w+$/,'');if(h.subj&&!$('ntSubj').value)$('ntSubj').value=h.subj});
+async function createTrail(){const src=$('ntSrc').value,userTitle=$('ntTitle').value.trim();let text=src?'':$('ntText').value.trim(),subj=$('ntSubj').value.trim(),extra=[];
+  if(src){const cs=DB.cards.filter(c=>normArea(areaOf(c))===src);if(!subj&&cs[0])subj=areaOf(cs[0]);
+    text=cs.filter(c=>c.type==='texto').sort(byCreated).map(c=>baseTitle(c.title)+'.\n'+htmlText(c.content)).join('\n\n');
+    extra=shuffle(cs.filter(c=>c.type==='questao')).slice(0,20).map(Q).filter(q=>q.stem&&q.ans)}
+  let title=userTitle||(subj?'Trilha: '+subj:'Nova trilha'),t=null,via='local';subj=subj||'Geral';
+  if(/^\s*\{/.test(text)){let j=null;try{j=JSON.parse(text)}catch(e){}
+    if(j){const ph=normPhases(j);if(!ph.length){alert('O roteiro em JSON não tem fases válidas. Confira o formato.');return}
+      t=assembleTrail(userTitle||String(j.titulo||j.title||'').trim()||title,subj,[],[],ph);via='json'}}
+  if(!t){if(text.length<200&&extra.length<3){alert('Cole um conteúdo maior (ou escolha uma matéria da biblioteca) para gerar a trilha.');return}
+    loading(true,'Criando o roteiro da trilha…');
+    try{if(DB.cfg.key&&text.length>=200){
+        if(text.length>AI_MAX)toast('Conteúdo longo: a IA usará os primeiros '+Math.round(AI_MAX/1000)+' mil caracteres. Divida o texto para cobrir o restante.',6000);
+        try{const j=await askAI(TRAIL_PROMPT+text.slice(0,AI_MAX)),ph=normPhases(j);if(!ph.length)throw new Error('roteiro vazio');
+          t=assembleTrail(userTitle||String(j.titulo||'').trim()||title,subj,extra,[],ph);via='ia'}
+        catch(e){toast('IA indisponível ('+(e&&e.message||e)+'). Usei o gerador local.',5000)}}
+      if(!t){const d=localTrailData(text,extra);
+        if(d.qs.length<3&&d.pairs.length<3){alert('Não encontrei artigos, súmulas ou prazos suficientes neste texto para montar a trilha sem IA. Configure a IA em ≡ › IA ou cole um conteúdo com mais dispositivos legais.');return}
+        t=assembleTrail(title,subj,d.qs,d.pairs)}}
+    finally{loading(false)}}
+  DB.trails.push(t);save(true);$('ntText').value='';$('ntFile').value='';$('ntTitle').value='';closeM('mNewTrail');
+  openTrails();trMap(t);toast('Trilha criada'+(via==='ia'?' pela IA':via==='json'?' a partir do roteiro':'')+': '+t.phases.length+' fases')}
+$('bNewTrail').addEventListener('click',createTrail);
+
+/* Telas da trilha */
+let TRV=null;
+const trBox=$('trBox');
+function openTrails(){closeM('mLib');closeM('mAdd');trHome();openM('mTrail')}
+function trHome(){TRV={v:'home'};const ts=DB.trails.slice().reverse();
+  trBox.innerHTML='<div class="trtop"><h3>🗺 Trilhas</h3><button type="button" class="btn pri sm" data-act="new">＋ Nova</button><button type="button" class="btn sm" data-act="close">Fechar</button></div>'+
+    (ts.length?ts.map(t=>{const n=t.phases.length,d=trDoneN(t);return '<div class="tritem" data-act="open" data-t="'+t.id+'" role="button" tabindex="0"><div class="nm"><b>'+(t.doneAt?'🏆 ':'')+esc(t.title)+'</b><span>'+esc(t.subj)+' · '+d+'/'+n+' fases · ⭐ '+trStars(t)+'/'+n*3+'</span><div class="pbar"><i style="width:'+pct(d,n)+'%"></i></div></div><button type="button" class="btn sm" data-act="del" data-t="'+t.id+'" aria-label="Excluir trilha">🗑</button></div>'}).join('')
+      :'<div class="trmid"><div class="big">🗺</div><h2>Nenhuma trilha ainda</h2><p>Uma trilha transforma o seu conteúdo em um caminho de fases: perguntas, jogo da memória com artigos e um chefe final. Cada fase vale até 3 estrelas e XP.</p><button type="button" class="btn pri" data-act="new">Criar a primeira trilha</button></div>')}
+function trMap(t){TRV={v:'map',t};const n=t.phases.length,cur=t.phases.findIndex((p,i)=>!p.stars&&trUnlocked(t,i));
+  trBox.innerHTML='<div class="trtop"><button type="button" class="btn sm" data-act="home" aria-label="Voltar às trilhas">←</button><h3>'+esc(t.title)+'</h3><span class="sc">⭐ '+trStars(t)+'/'+n*3+'</span></div><div class="trpath">'+
+    t.phases.map((p,i)=>{const un=trUnlocked(t,i);return '<div class="trnode'+(p.stars?' done':'')+(i===cur?' cur':'')+(un?'':' lock')+(p.type==='boss'?' boss':'')+'" style="--x:'+TRX[i%8]+'px"><button type="button" data-act="phase" data-i="'+i+'" aria-label="Fase '+(i+1)+': '+esc(p.title)+(un?'':' (bloqueada)')+'">'+(un?phIcon(p):'🔒')+'</button><div class="st" aria-label="'+(p.stars||0)+' de 3 estrelas">'+[1,2,3].map(s=>'<i class="'+(p.stars>=s?'on':'')+'">★</i>').join('')+'</div><div class="lb">'+esc(p.title)+'</div></div>'}).join('')+
+    '<div class="trend">'+(t.doneAt?'🏆 Trilha concluída! Repita as fases para buscar as 3 estrelas.':'🏁 Chegada')+'</div></div>';
+  const c=trBox.querySelector('.trnode.cur');if(c&&c.scrollIntoView)setTimeout(()=>c.scrollIntoView({block:'center'}),30)}
+function trIntro(t,i){const p=t.phases[i];TRV={v:'intro',t,i};const n=p.type==='mem'?p.pairs.length:p.qs.length;
+  trBox.innerHTML='<div class="trtop"><button type="button" class="btn sm" data-act="map" aria-label="Voltar ao mapa">←</button><h3>Fase '+(i+1)+' de '+t.phases.length+'</h3></div><div class="trmid"><div class="big">'+phIcon(p)+'</div><h2>'+esc(p.title)+'</h2><p>'+
+    (p.type==='mem'?phKind(p)+' · '+n+' pares. Memorize os pares abaixo; depois as cartas viram e você precisa ligar cada dispositivo ao seu conteúdo com o mínimo de jogadas.'
+      :p.type==='boss'?'Chefe final · '+n+' perguntas de toda a trilha. Você só tem 2 vidas e o XP vale em dobro.'
+      :phKind(p)+' · '+n+' perguntas. Você tem 3 vidas; sem erros, leva 3 estrelas. Pergunta errada volta no fim da fase.')+'</p>'+
+    (p.type==='mem'?'<div class="prs">'+p.pairs.map(x=>'<div><b>'+esc(x.a)+'</b>'+esc(x.b)+'</div>').join('')+'</div>':'')+
+    '<div class="row" style="justify-content:center"><button type="button" class="btn pri" data-act="start">'+(p.stars?'Jogar de novo':'Começar')+'</button><button type="button" class="btn" data-act="map">Voltar</button></div></div>';
+  trBox.parentElement.scrollTop=0}
+function playTop(side){return '<div class="trplay"><button type="button" class="btn sm" data-act="quit" aria-label="Sair da fase">✕</button><div class="pbar"><i id="trProg" style="width:0"></i></div><span class="sd" id="trSide">'+side+'</span></div>'}
+const hearts=S=>'❤'.repeat(Math.max(0,S.lives))+'<span style="opacity:.25">'+'❤'.repeat(S.max-Math.max(0,S.lives))+'</span>';
+function trRecord(t,o){recordAction({area:t.subj,subj:t.subj,type:'questao',title:t.title},o);if(goalReached){goalReached=false;celebrateGoal()}}
+function trQuiz(t,i){const p=t.phases[i],boss=p.type==='boss',S={kind:'quiz',t,i,p,boss,queue:p.qs.map(q=>({q,retry:false})),total:p.qs.length,okN:0,errs:0,lives:boss?2:3,max:boss?2:3,xp0:T('xp'),cur:null};
+  TRV={v:'play',t,i,S};quizShow(S)}
+function quizShow(S){const it=S.queue[0];if(!it){trFinish(S,true);return}const q=it.q,L='ABCDEFGH',opts=q.kind==='ce'?[{k:'C',t:'Certo'},{k:'E',t:'Errado'}]:shuffle(q.opts);
+  S.cur={it,opts,done:false};
+  trBox.innerHTML=playTop(hearts(S))+'<div class="trq">'+(it.retry?'<div class="meta"><span class="tag err">De novo: você errou esta</span></div>':'')+'<p class="stem">'+esc(q.stem)+'</p><div class="opts">'+
+    opts.map((o,j)=>'<button type="button" class="opt" data-act="ans" data-k="'+esc(o.k)+'">'+(q.kind==='ce'?'':'<span class="k">'+L[j]+'</span>')+'<span>'+esc(o.t)+'</span></button>').join('')+'</div><div class="res" aria-live="polite"></div></div>';
+  $('trProg').style.width=pct(S.okN,S.total)+'%';trBox.parentElement.scrollTop=0}
+function quizAns(S,bt){if(!S.cur||S.cur.done)return;S.cur.done=true;const it=S.cur.it,q=it.q,ok=bt.dataset.k===q.ans;
+  trBox.querySelectorAll('.opt').forEach(x=>x.classList.add(x.dataset.k===q.ans?'right':(x===bt?'wrong':'dim')));S.queue.shift();
+  if(ok){S.okN++;vib(15)}else{S.errs++;S.lives--;vib([60,40,60]);if(!it.retry&&S.lives>0)S.queue.push({q,retry:true})}
+  trRecord(S.t,{answer:true,ok,boss:S.boss});
+  const right=S.cur.opts.find(o=>o.k===q.ans);
+  trBox.querySelector('.res').innerHTML='<div class="resbox '+(ok?'r':'w')+'">'+(ok?'✓ Acertou!':'✗ Errou. Resposta: '+esc(right?right.t:q.ans))+'</div>'+(q.com?'<p class="com">'+esc(q.com)+'</p>':'')+'<button type="button" class="btn pri next" data-act="qnext">Continuar</button>';
+  $('trSide').innerHTML=hearts(S);$('trProg').style.width=pct(S.okN,S.total)+'%';
+  const nx=trBox.querySelector('.next');if(nx&&nx.scrollIntoView)nx.scrollIntoView({block:'nearest'})}
+function trMem(t,i){const p=t.phases[i],cards=shuffle(p.pairs.reduce((a,pr,j)=>a.concat([{j,s:'a',t:pr.a},{j,s:'b',t:pr.b}]),[]));
+  const S={kind:'mem',t,i,p,cards,open:[],matched:0,moves:0,busy:false,xp0:T('xp')};TRV={v:'play',t,i,S};
+  trBox.innerHTML=playTop('0 jogadas')+'<div class="memgrid">'+cards.map((c,k)=>'<button type="button" class="memc '+c.s+'" data-act="flip" data-k="'+k+'" aria-label="Carta '+(k+1)+'"><span class="bk" aria-hidden="true">§</span><span class="ft">'+esc(c.t)+'</span></button>').join('')+'</div><p class="hint" style="margin:12px 0 0;text-align:center">Vire duas cartas por vez e ligue cada dispositivo (dourado) ao seu conteúdo.</p>';
+  trBox.parentElement.scrollTop=0}
+function memFlip(S,bt){const c=S.cards[+bt.dataset.k];if(S.busy||!c||c.up||c.ok)return;c.up=true;bt.classList.add('up');S.open.push({c,bt});vib(8);
+  if(S.open.length<2)return;S.moves++;$('trSide').textContent=S.moves+' jogada'+(S.moves>1?'s':'');const a=S.open[0],b=S.open[1];S.open=[];
+  if(a.c.j===b.c.j){a.c.ok=b.c.ok=true;a.bt.classList.add('ok');b.bt.classList.add('ok');S.matched++;vib([15,30,15]);trRecord(S.t,{grade:2});
+    $('trProg').style.width=pct(S.matched,S.p.pairs.length)+'%';
+    if(S.matched===S.p.pairs.length)setTimeout(()=>{if(TRV&&TRV.S===S)trFinish(S,true)},700)}
+  else{S.busy=true;a.bt.classList.add('no');b.bt.classList.add('no');
+    setTimeout(()=>{[a,b].forEach(x=>{x.c.up=false;x.bt.classList.remove('up','no')});S.busy=false},1300)}}
+function trFinish(S,win){const p=S.p,t=S.t;let stars=0,trailDone=false;
+  if(win){const n=p.type==='mem'?p.pairs.length:0;
+    stars=p.type==='mem'?(S.moves<=Math.ceil(n*1.7)?3:S.moves<=Math.ceil(n*2.6)?2:1):(S.errs===0?3:S.errs===1?2:1);
+    const prev=p.stars||0;if(!prev)addT('phases');if(stars===3&&prev<3)addT('perfect');
+    xp(stars>prev?(stars-prev)*10*(S.boss?2:1):5);p.stars=Math.max(prev,stars);p.plays=(p.plays||0)+1;
+    if(!t.doneAt&&t.phases.every(x=>x.stars>0)){t.doneAt=Date.now();addT('trails');xp(100);trailDone=true}
+    checkAch();updateBar();confetti(trailDone?140:stars===3?90:50);vib([30,40,30]);if(trailDone)burst('Trilha concluída!')}
+  else vib([80,50,80]);
+  save();const gained=T('xp')-S.xp0,hasNext=win&&S.i+1<t.phases.length;TRV={v:'res',t,i:S.i};
+  trBox.innerHTML='<div class="trmid">'+(win?'<div class="trstars" aria-label="'+stars+' de 3 estrelas">'+[1,2,3].map(s=>'<i class="'+(stars>=s?'on':'')+'">★</i>').join('')+'</div><h2>'+(trailDone?'Trilha concluída! 🏆':stars===3?'Fase perfeita!':'Fase concluída!')+'</h2>'
+      :'<div class="big">💔</div><h2>Acabaram as vidas</h2>')+
+    '<p>'+(p.type==='mem'?S.moves+' jogadas para '+p.pairs.length+' pares.':S.okN+' de '+S.total+' perguntas certas'+(S.errs?' · '+S.errs+' erro(s)':'')+'.')+' +'+gained+' XP'+(trailDone?' (inclui 100 XP de bônus pela trilha)':'')+'.'+
+      (win&&stars<3?'<br>'+(p.type==='mem'?'Use menos jogadas para ganhar 3 estrelas.':'Não erre nenhuma para ganhar 3 estrelas.'):'')+(win?'':'<br>Revise e tente outra vez: a fase recomeça do início.')+'</p>'+
+    (p.type==='mem'?'<div class="prs">'+p.pairs.map(x=>'<div><b>'+esc(x.a)+'</b>'+esc(x.b)+'</div>').join('')+'</div>':'')+
+    '<div class="row" style="justify-content:center">'+(hasNext?'<button type="button" class="btn pri" data-act="nextph">Próxima fase →</button>':'')+'<button type="button" class="btn'+(win?'':' pri')+'" data-act="start">'+(win?'Repetir':'Tentar de novo')+'</button><button type="button" class="btn'+(win&&!hasNext?' pri':'')+'" data-act="map">Mapa da trilha</button></div></div>';
+  trBox.parentElement.scrollTop=0}
+function trStart(t,i){const p=t.phases[i];if(p.type==='mem')trMem(t,i);else trQuiz(t,i)}
+function trQuit(){if(TRV&&TRV.v==='play'){if(!confirm('Sair da fase? O progresso dela será perdido.'))return false;trMap(TRV.t)}return true}
+function trBack(){if(!TRV||TRV.v==='home'){TRV=null;closeM('mTrail');return 1}
+  if(TRV.v==='play'){trQuit();return 1}if(TRV.v==='map'){trHome();return 1}trMap(TRV.t);return 1}
+trBox.addEventListener('click',e=>{const el=e.target.closest('[data-act]');if(!el||!TRV)return;const a=el.dataset.act,t=TRV.t,S=TRV.S;
+  if(a==='close'){TRV=null;closeM('mTrail')}
+  else if(a==='new')openNewTrail();
+  else if(a==='home')trHome();
+  else if(a==='map')trMap(t);
+  else if(a==='open'){const x=DB.trails.find(y=>y.id===el.dataset.t);if(x)trMap(x)}
+  else if(a==='del'){e.stopPropagation();const x=DB.trails.find(y=>y.id===el.dataset.t);if(x&&confirm('Excluir a trilha "'+x.title+'" e o progresso dela?')){DB.trails=DB.trails.filter(y=>y!==x);save();trHome()}}
+  else if(a==='phase'){const i=+el.dataset.i;if(trUnlocked(t,i))trIntro(t,i);else toast('Conclua a fase anterior para desbloquear esta')}
+  else if(a==='start')trStart(t,TRV.i);
+  else if(a==='nextph')trIntro(t,TRV.i+1);
+  else if(a==='quit')trQuit();
+  else if(a==='ans'&&S)quizAns(S,el);
+  else if(a==='qnext'&&S){if(S.lives<=0)trFinish(S,false);else quizShow(S)}
+  else if(a==='flip'&&S)memFlip(S,el)});
+trBox.addEventListener('keydown',e=>{const el=e.target.closest('.tritem');if(el&&e.target===el&&(e.key==='Enter'||e.key===' ')){e.preventDefault();el.click()}});
+$('tTrail').addEventListener('click',openTrails);$('hTrail').addEventListener('click',openTrails);$('bToTrail').addEventListener('click',openNewTrail);
+
 /* ---------- Migração de versões anteriores ---------- */
 function migrate(){DB.cards.forEach(c=>{if(!c.area)c.area=areaOf(c);
     if(c.lr===undefined){if(c.views>0||c.tries>0){c.lr=c.last||Date.now();c.due=Date.now();c.reps=0;c.ivl=0;c.ef=2.5;
@@ -1051,7 +1407,7 @@ $('bToQ').addEventListener('click',()=>{closeM('mAdd');openM('mQ')});
 $('bAdd').addEventListener('click',addContent);
 $('bQ').addEventListener('click',addQuestions);
 document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>closeM(b.dataset.close)));
-['mAdd','mQ','mLib','mImp','mMsg','mPdf','mTag'].forEach(id=>$(id).addEventListener('click',e=>{if(e.target===$(id))closeM(id)}));
+['mAdd','mQ','mLib','mImp','mMsg','mPdf','mTag','mVid','mNewTrail'].forEach(id=>$(id).addEventListener('click',e=>{if(e.target===$(id))closeM(id)}));
 $('iFile').addEventListener('change',async e=>{const all=await readAll(e.target.files||[]);if(!all.length)return;
   if(all.length>1){pending=all;$('iMulti').textContent=all.length+' arquivos selecionados. Matéria e título serão lidos de cada arquivo. Toque em "Gerar cards".';$('iMulti').style.display='block';$('iText').value='';$('iMode').style.display='none';return}
   pending=[];$('iMulti').style.display='none';const f=all[0],h=parseHeader(f.text);$('iText').value=f.text;$('iTitle').value=h.title||f.name;if(h.subj)$('iSubj').value=h.subj;showMode(f.text)});
@@ -1061,7 +1417,8 @@ $('iImp').addEventListener('change',async e=>{const a=await readAll(e.target.fil
   try{const j=JSON.parse(a[0].text);if(!Array.isArray(j.cards))throw 0;impData=j;$('impInfo').textContent='Backup com '+j.cards.length+' cards e '+(j.docs||[]).length+' documentos. Mesclar mantém o que já está aqui e acrescenta o que falta (no mesmo card, fica o progresso mais recente). Substituir apaga os dados atuais.';openM('mImp')}
   catch(_){alert('Arquivo de backup inválido.')}});
 window.moriBack=function(){const m=[...document.querySelectorAll('.modal.show')].pop();if(m){if(m.id==='mSim'&&SIM){if(!confirm('Sair do simulado? O progresso será perdido.'))return 1;clearInterval(SIM.tm);SIM=null}
-    if(m.id==='mStory'){ST=null;refreshStories()}m.classList.remove('show');return 1}
+    if(m.id==='mTrail')return trBack();
+    if(m.id==='mStory'){pauseVideos(m);ST=null;refreshStories()}m.classList.remove('show');return 1}
   if(mode!=='feed'){setMode('feed');return 1}return 0};
 
 /* ---------- Início ---------- */
@@ -1076,7 +1433,7 @@ window.moriBack=function(){const m=[...document.querySelectorAll('.modal.show')]
   const lb=DB.cfg.lastBackup||DB.cfg.firstUse;
   if(DB.cards.length&&now-lb>7*DAY)setTimeout(()=>toast('Último backup há '+Math.floor((now-lb)/DAY)+' dias. Faça um em ≡ › Exportar backup.',5000),3200);
   if(due||errs)setTimeout(()=>toast(due+' revisões vencem hoje'+(errs?' · '+errs+' do caderno de erros':'')),500);
-  window.__mori={DB:()=>DB,store,sentences,calc,streakInfo,buildQueue,render,setMode,gradeQuestion,mergeData,openStory,pullRefresh};
+  window.__mori={DB:()=>DB,store,sentences,calc,streakInfo,buildQueue,render,setMode,gradeQuestion,mergeData,openStory,pullRefresh,localTrailData,assembleTrail,normPhases,vidStore};
 })();
 })();
 </script>
