@@ -512,10 +512,10 @@ Gabarito: Errado</pre></details>
   </div>
   <details style="margin-top:16px"><summary>IA: roteiros de trilhas e resumos de texto livre (opcional)</summary>
     <p class="hint" style="margin:8px 0 12px">Com uma chave de API, a IA escreve o roteiro das trilhas (perguntas e pares do jogo da memória) e resume textos livres. Sem chave, tudo é gerado no próprio aparelho.</p>
-    <label for="iKey">Chave de API OpenAI (fica salva só neste aparelho)</label>
-    <input id="iKey" type="password" placeholder="sk-..." autocomplete="off">
-    <label for="iModel">Modelo</label><input id="iModel" value="gpt-4o-mini">
-    <label for="iUrl">Endereço da API (opcional; padrão OpenAI. Aceita serviços compatíveis)</label><input id="iUrl" type="url" placeholder="https://api.openai.com/v1" autocomplete="off">
+    <label for="iKey">Chave de API da Anthropic (fica salva só neste aparelho; crie em console.anthropic.com › API Keys)</label>
+    <input id="iKey" type="password" placeholder="sk-ant-..." autocomplete="off">
+    <label for="iModel">Modelo</label><select id="iModel"></select>
+    <p class="hint">O uso da API é cobrado pela Anthropic na sua conta do Console, à parte de qualquer assinatura do Claude.</p>
   </details>
   <div class="row" style="margin-top:14px"><button type="button" class="btn pri" id="bCfg">Salvar</button><button type="button" class="btn" data-close="mLib">Fechar</button></div>
 </div></div>
@@ -748,13 +748,32 @@ function localProcess(doc){const df=freq(doc.text),keys=topKeys(doc.text,25),sec
     branches.push({label:sec.h||('Parte '+(i+1)),children:topKeys(sec.b.join(' '),4)})});
   cards.push(mkCard(doc,'mapa','Mapa mental: '+doc.title,JSON.stringify({center:doc.title,branches:branches.length>1?branches.slice(0,8):keys.slice(0,6).map(k=>({label:k,children:[]}))}),0));
   cards.forEach((c,i)=>c.created=doc.created+i);return cards}
+/* ---------- IA: API da Anthropic (Claude) ---------- */
+const AI_MODELS=[['claude-opus-5-5','Claude Opus 5.5 (padrão, mais capaz)'],['claude-sonnet-5-5','Claude Sonnet 5.5 (mais rápido e barato)'],['claude-haiku-5-5','Claude Haiku 5.5 (o mais barato)']];
+const AI_FALLBACK=new Set(['claude-opus-5-5','claude-sonnet-5-5']);
+const aiModel=()=>{const m=DB.cfg.model;return AI_MODELS.some(x=>x[0]===m)?m:AI_MODELS[0][0]};
+const S_TOPICOS={type:'object',additionalProperties:false,required:['topicos'],properties:{topicos:{type:'array',items:{type:'object',additionalProperties:false,required:['titulo','texto'],properties:{titulo:{type:'string'},texto:{type:'string'}}}}}};
+const S_TRILHA={type:'object',additionalProperties:false,required:['titulo','fases'],properties:{titulo:{type:'string'},fases:{type:'array',items:{type:'object',additionalProperties:false,required:['tipo','titulo','questoes','pares'],properties:{
+  tipo:{type:'string',enum:['quiz','memoria']},titulo:{type:'string'},
+  questoes:{type:'array',items:{type:'object',additionalProperties:false,required:['enunciado','alternativas','gabarito','comentario'],properties:{enunciado:{type:'string'},alternativas:{type:'array',items:{type:'string'}},gabarito:{type:'string'},comentario:{type:'string'}}}},
+  pares:{type:'array',items:{type:'object',additionalProperties:false,required:['artigo','conteudo'],properties:{artigo:{type:'string'},conteudo:{type:'string'}}}}}}}}};
 function parseJSON(s){s=String(s||'');const a=s.indexOf('{'),b=s.lastIndexOf('}');if(a<0||b<=a)throw new Error('resposta sem JSON');return JSON.parse(s.slice(a,b+1))}
-async function askAI(prompt){const base=(DB.cfg.aiUrl||'https://api.openai.com/v1').replace(/\/+$/,'');
-  const r=await window.fetch(base+'/chat/completions',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+DB.cfg.key},
-    body:JSON.stringify({model:DB.cfg.model||'gpt-4o-mini',response_format:{type:'json_object'},messages:[{role:'user',content:prompt}]})});
-  if(!r.ok){let m='';try{m=((await r.json()).error||{}).message||''}catch(e){}throw new Error('API '+r.status+(m?': '+m.slice(0,120):''))}
-  return parseJSON((await r.json()).choices[0].message.content)}
-async function aiProcess(doc){const j=await askAI('Transforme o texto em tópicos de estudo para concurso da magistratura. Responda SOMENTE JSON: {"topicos":[{"titulo":"...","texto":"parágrafos separados por linha em branco; listas com - no início da linha"}]}. Cada tópico com 120 a 300 palavras, fiel ao texto, preservando exatamente números de artigos, súmulas, temas e julgados.\nTEXTO:\n'+doc.text.slice(0,100000));
+/* Chamada direta do aparelho à API da Anthropic; a chave fica só neste aparelho. Saída em JSON garantida pelo esquema. */
+async function askAI(prompt,schema){const model=aiModel(),beta=AI_FALLBACK.has(model);
+  const body={model,max_tokens:32000,messages:[{role:'user',content:prompt}]};
+  if(schema)body.output_config={format:{type:'json_schema',schema}};
+  if(beta)body.fallbacks='default';
+  const headers={'content-type':'application/json','x-api-key':DB.cfg.key,'anthropic-version':'2026-10-21','anthropic-dangerous-direct-browser-access':'true'};
+  if(beta)headers['anthropic-beta']='server-side-fallback-2026-07-01';
+  let r;try{r=await window.fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers,body:JSON.stringify(body)})}catch(e){throw new Error('sem conexão com a API')}
+  if(!r.ok){let m='';try{m=((await r.json()).error||{}).message||''}catch(e){}
+    const why={401:'chave inválida',403:'chave sem permissão',404:'modelo indisponível nesta conta',429:'limite de uso atingido, tente em instantes',529:'API sobrecarregada, tente em instantes'}[r.status];
+    throw new Error('API '+r.status+(why?' – '+why:'')+(m&&!why?': '+m.slice(0,120):''))}
+  const j=await r.json();
+  if(j.stop_reason==='refusal')throw new Error('a IA recusou este conteúdo');
+  if(j.stop_reason==='max_tokens')throw new Error('resposta longa demais; divida o conteúdo');
+  return parseJSON((j.content||[]).filter(b=>b.type==='text').map(b=>b.text).join(''))}
+async function aiProcess(doc){const j=await askAI('Transforme o texto em tópicos de estudo para concurso da magistratura. Responda SOMENTE JSON: {"topicos":[{"titulo":"...","texto":"parágrafos separados por linha em branco; listas com - no início da linha"}]}. Cada tópico com 120 a 300 palavras, fiel ao texto, preservando exatamente números de artigos, súmulas, temas e julgados.\nTEXTO:\n'+doc.text.slice(0,100000),S_TOPICOS);
   const t=(j.topicos||[]).map(x=>'## '+x.titulo+'\n\n'+x.texto).join('\n\n');if(!isTopicFile(t))throw new Error('resposta vazia');return topicProcess(Object.assign({},doc,{text:t}))}
 
 /* ---------- Repetição espaçada (SM-2 simplificado) ---------- */
@@ -1172,7 +1191,7 @@ function openStats(){closeM('mLib');const si=streakInfo(),lv=level(),xpT=T('xp')
 /* ---------- Menu ---------- */
 function openLib(){
   $('cGoal').value=C('goal');$('cNew').value=C('newDay');$('cCloze').checked=!!C('cloze');$('cShort').checked=!!C('short');$('cFx').checked=!!C('fx');$('cRem').checked=!!C('remind');$('cRemAt').value=C('remindAt');
-  $('iKey').value=DB.cfg.key||'';$('iModel').value=DB.cfg.model||'gpt-4o-mini';$('iUrl').value=DB.cfg.aiUrl||'';$('hTrN').textContent=DB.trails.length+' trilha'+(DB.trails.length===1?'':'s');
+  $('iKey').value=DB.cfg.key||'';$('iModel').value=aiModel();$('hTrN').textContent=DB.trails.length+' trilha'+(DB.trails.length===1?'':'s');
   const hasA=!!(window.Android&&window.Android.setReminder);$('remBox').style.display=hasA?'block':'none';$('remNote').style.display=hasA?'none':'block';
   $('hErrN').textContent=DB.cards.filter(c=>c.err&&!c.err.done).length+' pendentes';$('hSimN').textContent=DB.cards.filter(c=>c.type==='questao').length+' questões';$('hStatsN').textContent='nível '+level()+' · '+T('xp')+' XP';
   $('libList').innerHTML=DB.docs.map(d=>{const cs=DB.cards.filter(c=>c.doc===d.id),m=mastery(cs);return'<div class="lib-item"><div class="nm">'+esc(d.title)+' <span style="color:var(--mu)">('+cs.length+' cards)</span><div class="pbar"><i style="width:'+m+'%"></i></div><span class="hint">'+m+'% dominado</span></div><button type="button" class="btn sm" data-del="'+d.id+'">Excluir</button></div>'}).join('')||'<p class="hint">Vazio</p>';
@@ -1181,7 +1200,8 @@ function openLib(){
 $('libList').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;if(!confirm('Excluir este conteúdo e seus cards?'))return;const id=b.dataset.del;
   DB.cards.filter(c=>c.doc===id).forEach(mediaDel);DB.docs=DB.docs.filter(d=>d.id!==id);DB.cards=DB.cards.filter(c=>c.doc!==id);save();buildFilter();openLib();render(true)});
 $('bCfg').addEventListener('click',()=>{const g=Math.max(5,Math.min(500,parseInt($('cGoal').value,10)||20)),n=Math.max(0,Math.min(500,parseInt($('cNew').value,10)||0));
-  const wasRem=!!C('remind');Object.assign(DB.cfg,{goal:g,newDay:n,cloze:$('cCloze').checked,short:$('cShort').checked,fx:$('cFx').checked,remind:$('cRem').checked,remindAt:$('cRemAt').value||'20:00',key:$('iKey').value.trim(),model:$('iModel').value.trim()||'gpt-4o-mini',aiUrl:$('iUrl').value.trim()});
+  const wasRem=!!C('remind');Object.assign(DB.cfg,{goal:g,newDay:n,cloze:$('cCloze').checked,short:$('cShort').checked,fx:$('cFx').checked,remind:$('cRem').checked,remindAt:$('cRemAt').value||'20:00',key:$('iKey').value.trim(),model:$('iModel').value});
+  if(DB.cfg.key&&!/^sk-ant-/.test(DB.cfg.key))toast('Atenção: a chave da Anthropic começa com sk-ant-. Confira se colou a chave certa.',5000);
   if(DB.cfg.remind&&!wasRem&&window.Android&&window.Android.askNotif)window.Android.askNotif();
   save();updateBar();closeM('mLib');render(true);toast('Configurações salvas')});
 $('bWipe').addEventListener('click',()=>{if(!confirm('Apagar TODOS os conteúdos, grifos, favoritos, questões e estatísticas?'))return;DB.cards.forEach(mediaDel);DB=normalizeDB({cfg:DB.cfg});save(true);buildFilter();updateBar();closeM('mLib');setMode('feed')});
@@ -1410,7 +1430,8 @@ function localTrailData(text,extraQs){const sents=[];
 /* Roteiro vindo da IA (ou colado em JSON) -> fases */
 function normPhases(j){const fs=j&&(j.fases||j.phases||j.etapas);if(!Array.isArray(fs))return[];const out=[];
   fs.forEach(f=>{if(!f||typeof f!=='object')return;const tp=plain(f.tipo||f.type||''),title=String(f.titulo||f.title||'').trim().slice(0,60);
-    if(/mem/.test(tp)||Array.isArray(f.pares||f.pairs)){const seen=new Set(),pairs=(f.pares||f.pairs||[]).map(p=>({a:cutTx(p&&(p.artigo||p.a||p.termo||p.dispositivo)||'',60),b:cutTx(p&&(p.conteudo||p.b||p.definicao||p.texto)||'',150)}))
+    const qa=f.questoes||f.questions||f.perguntas,pa=f.pares||f.pairs;
+    if(/mem/.test(tp)||(!/quiz|pergunt|quest|chefe|boss|final/.test(tp)&&Array.isArray(pa)&&pa.length&&!(Array.isArray(qa)&&qa.length))){const seen=new Set(),pairs=(f.pares||f.pairs||[]).map(p=>({a:cutTx(p&&(p.artigo||p.a||p.termo||p.dispositivo)||'',60),b:cutTx(p&&(p.conteudo||p.b||p.definicao||p.texto)||'',150)}))
         .filter(p=>p.a&&p.b&&!seen.has(plain(p.a))&&seen.add(plain(p.a))).slice(0,8);
       if(pairs.length>=2)out.push({type:'mem',title,pairs})}
     else{const qs=(f.questoes||f.questions||f.perguntas||[]).map(normQ).filter(Boolean);if(qs.length)out.push({type:/chefe|boss|final/.test(tp)?'boss':'quiz',title,qs})}});
@@ -1440,7 +1461,7 @@ async function pdfText(f){const lib=await loadPdfJs(),pdf=await lib.getDocument(
 function openNewTrail(){const areas=new Map();DB.cards.forEach(c=>{if(c.type!=='texto'&&c.type!=='questao')return;const k=normArea(areaOf(c));if(!areas.has(k))areas.set(k,{nm:areaOf(c),t:0,q:0});const a=areas.get(k);c.type==='texto'?a.t++:a.q++});
   $('ntSrc').innerHTML='<option value="">Texto colado ou arquivo</option>'+(areas.size?'<optgroup label="Da sua biblioteca">'+[...areas.entries()].sort((a,b)=>a[1].nm.localeCompare(b[1].nm)).map(([k,v])=>'<option value="'+esc(k)+'">'+esc(v.nm)+' ('+v.t+' textos, '+v.q+' questões)</option>').join('')+'</optgroup>':'');
   $('ntOwn').style.display='block';
-  $('ntMode').textContent=DB.cfg.key?'IA ativa ('+(DB.cfg.model||'gpt-4o-mini')+'): o roteiro da trilha será escrito pela IA a partir do conteúdo.':'Sem chave de IA: o roteiro será montado no aparelho a partir dos artigos, súmulas e prazos citados no texto. Para roteiros melhores, configure a IA em ≡ › IA.';
+  $('ntMode').textContent=DB.cfg.key?'IA ativa (Claude: '+aiModel()+'): o roteiro da trilha será escrito pela IA a partir do conteúdo.':'Sem chave de IA: o roteiro será montado no aparelho a partir dos artigos, súmulas e prazos citados no texto. Para roteiros melhores, cadastre uma chave da Anthropic em ≡ › IA.';
   buildFilter();closeM('mAdd');openM('mNewTrail')}
 $('ntSrc').addEventListener('change',e=>{$('ntOwn').style.display=e.target.value?'none':'block'});
 $('ntFile').addEventListener('change',async e=>{const f=(e.target.files||[])[0];if(!f)return;let text='';
@@ -1452,7 +1473,7 @@ async function createTrail(){const src=$('ntSrc').value,userTitle=$('ntTitle').v
   if(src){const cs=DB.cards.filter(c=>normArea(areaOf(c))===src);if(!subj&&cs[0])subj=areaOf(cs[0]);
     text=cs.filter(c=>c.type==='texto').sort(byCreated).map(c=>baseTitle(c.title)+'.\n'+htmlText(c.content)).join('\n\n');
     extra=shuffle(cs.filter(c=>c.type==='questao')).slice(0,20).map(Q).filter(q=>q.stem&&q.ans)}
-  let title=userTitle||(subj?'Trilha: '+subj:'Nova trilha'),t=null,via='local';subj=subj||'Geral';
+  let title=userTitle||(subj?'Trilha: '+subj:'Nova trilha'),t=null,via='local',aiErr='';subj=subj||'Geral';
   if(/^\s*\{/.test(text)){let j=null;try{j=JSON.parse(text)}catch(e){}
     if(j){const ph=normPhases(j);if(!ph.length){alert('O roteiro em JSON não tem fases válidas. Confira o formato.');return}
       t=assembleTrail(userTitle||String(j.titulo||j.title||'').trim()||title,subj,[],[],ph);via='json'}}
@@ -1460,15 +1481,15 @@ async function createTrail(){const src=$('ntSrc').value,userTitle=$('ntTitle').v
     loading(true,'Criando o roteiro da trilha…');
     try{if(DB.cfg.key&&text.length>=200){
         if(text.length>AI_MAX)toast('Conteúdo longo: a IA usará os primeiros '+Math.round(AI_MAX/1000)+' mil caracteres. Divida o texto para cobrir o restante.',6000);
-        try{const j=await askAI(TRAIL_PROMPT+text.slice(0,AI_MAX)),ph=normPhases(j);if(!ph.length)throw new Error('roteiro vazio');
+        try{const j=await askAI(TRAIL_PROMPT+text.slice(0,AI_MAX),S_TRILHA),ph=normPhases(j);if(!ph.length)throw new Error('roteiro vazio');
           t=assembleTrail(userTitle||String(j.titulo||'').trim()||title,subj,extra,[],ph);via='ia'}
-        catch(e){toast('IA indisponível ('+(e&&e.message||e)+'). Usei o gerador local.',5000)}}
+        catch(e){aiErr=e&&e.message||String(e)}}
       if(!t){const d=localTrailData(text,extra);
         if(d.qs.length<3&&d.pairs.length<3){alert('Não encontrei artigos, súmulas ou prazos suficientes neste texto para montar a trilha sem IA. Configure a IA em ≡ › IA ou cole um conteúdo com mais dispositivos legais.');return}
         t=assembleTrail(title,subj,d.qs,d.pairs)}}
     finally{loading(false)}}
   DB.trails.push(t);save(true);$('ntText').value='';$('ntFile').value='';$('ntTitle').value='';closeM('mNewTrail');
-  openTrails();trMap(t);toast('Trilha criada'+(via==='ia'?' pela IA':via==='json'?' a partir do roteiro':'')+': '+t.phases.length+' fases')}
+  openTrails();trMap(t);toast(aiErr?'IA indisponível ('+aiErr+'). Trilha montada pelo gerador local: '+t.phases.length+' fases.':'Trilha criada'+(via==='ia'?' pelo Claude':via==='json'?' a partir do roteiro':'')+': '+t.phases.length+' fases',aiErr?7000:2600)}
 $('bNewTrail').addEventListener('click',createTrail);
 
 /* Telas da trilha */
@@ -1562,7 +1583,8 @@ trBox.addEventListener('keydown',e=>{const el=e.target.closest('.tritem');if(el&
 $('tTrail').addEventListener('click',openTrails);$('hTrail').addEventListener('click',openTrails);$('bToTrail').addEventListener('click',openNewTrail);
 
 /* ---------- Migração de versões anteriores ---------- */
-function migrate(){DB.cards.forEach(c=>{if(!c.area)c.area=areaOf(c);
+function migrate(){if(DB.cfg.key&&!/^sk-ant-/.test(DB.cfg.key)){DB.cfg.key='';DB.cfg.aiSwitched=1}if(DB.cfg.model&&!/^claude-/.test(DB.cfg.model))delete DB.cfg.model;delete DB.cfg.aiUrl;
+  DB.cards.forEach(c=>{if(!c.area)c.area=areaOf(c);
     if(c.lr===undefined){if(c.views>0||c.tries>0){c.lr=c.last||Date.now();c.due=Date.now();c.reps=0;c.ivl=0;c.ef=2.5;
       if(c.type==='questao'&&c.lastOk===false)c.err={reason:'',at:c.lr,step:1,done:false}}}
     if(c.wc===undefined&&c.type==='texto')c.wc=String(c.content).replace(/<[^>]+>/g,' ').split(/\s+/).filter(Boolean).length;
@@ -1600,6 +1622,8 @@ window.moriBack=function(){const m=[...document.querySelectorAll('.modal.show')]
   DB=normalizeDB(j);migrate();
   if(!DB.cfg.firstUse)DB.cfg.firstUse=Date.now();
   if(store.mode!=='idb'&&store.mode!=='ls')setTimeout(()=>toast('Modo temporário: este visualizador não permite salvar. Baixe o arquivo e abra no navegador.',6000),400);
+  $('iModel').innerHTML=AI_MODELS.map(m=>'<option value="'+m[0]+'">'+esc(m[1])+'</option>').join('');
+  if(DB.cfg.aiSwitched){delete DB.cfg.aiSwitched;setTimeout(()=>toast('A IA agora usa o Claude (Anthropic). Cadastre sua chave em ≡ › IA.',6000),3800)}
   buildFilter();updateBar();render(true);save();
   const now=Date.now(),due=DB.cards.filter(c=>c.lr&&c.due<=now).length,errs=DB.cards.filter(c=>c.err&&!c.err.done&&c.due<=now).length;
   const lb=DB.cfg.lastBackup||DB.cfg.firstUse;
