@@ -1,0 +1,453 @@
+# PACOTE protesto-notas | Protesto e Notas
+
+## DOC Tabelionato de Protesto I | Registros Públicos
+
+### Conceito, funções e efeitos do protesto
+**Lei 9.492/1997 (LP), art. 1º**: ato formal e solene que prova a inadimplência e o descumprimento de obrigação de **títulos e outros documentos de dívida**, inclusive **CDA** de todos os entes, autarquias e fundações.
+
+Conceito mais amplo: prova de circunstância fática relevante diante da **inércia** do protestado **após intimação** (falta de pagamento, de **aceite** ou de **devolução**).
+
+Funções: **probatória**, **conservatória** de direitos e **informativa**.
+
+Efeitos **exclusivos** do protesto (extrajudicialmente):
+- protesto **cambial** para preservar o direito contra **coobrigados** (endossantes e avalistas); facultativo contra o devedor principal;
+- protesto **para fins falimentares** (art. 94, I, da Lei 11.101);
+- **interrupção da prescrição** por ato extrajudicial do credor (art. 202, III, do CC).
+
+Efeitos **não exclusivos** (também obtidos por notificação): mora ex persona, insolvência notória, condição para busca e apreensão na alienação fiduciária e reintegração no leasing, termo legal da falência.
+
+### Legislação, atribuições e funcionamento
+- Base: art. 236 da CF, **Lei 9.492/1997** (a LRP **não** trata de protesto), **Lei 8.935/1994** e normas do CNJ e das corregedorias.
+- Compete **privativamente** ao tabelião de protesto: protocolizar, intimar, acolher devolução ou aceite, receber o pagamento, lavrar e registrar o protesto ou acatar a **desistência**, averbar e dar certidões (art. 3º).
+- Também atua em **conciliação** e incentivo à renegociação.
+- **CENPROT**: central nacional obrigatória de serviços eletrônicos (art. 41-A).
+- Atendimento ao público de no mínimo **6 horas diárias** (art. 4º).
+- **Protocolo** em **24 horas** da apresentação, em ordem cronológica (art. 5º).
+- **Distribuição prévia** obrigatória só onde houver **mais de um** tabelionato (art. 7º), no mesmo dia.
+- Distinga: **apresentação** (entrega do título), **distribuição** (controle entre cartórios) e **protocolo** (apontamento).
+
+### Apresentação eletrônica, unitariedade e certidões
+- **Duplicata escritural** (Lei 13.775/2018): apresentada eletronicamente.
+- Duplicata física pode ser apresentada por **indicações** em meio magnético; o título fica com o apresentante (art. 8º, § 1º).
+- **Unitariedade**: não há dois protestos para a mesma dívida; o segundo é **nulo**.
+- O cartório pode comunicar protestos a **cadastros de inadimplentes**.
+- **Certidão** de protesto não cancelado a **qualquer pessoa**, sem motivação, mas por **requerimento escrito** (art. 31).
+- Arquivamento e livros podem ser **eletrônicos**.
+
+### Qualificação e casos especiais
+- O tabelião examina só os **caracteres formais**; título com vício formal **não é protestado** (art. 9º, parágrafo único: nega o registro, não suscita dúvida).
+- **Não** lhe cabe investigar **prescrição ou caducidade** (texto do art. 9º; há controvérsia, mas a prova segue a lei).
+- O **apresentante é o senhor do protesto**: responde pelos dados fornecidos.
+- **Cheque**: protesto no **lugar do pagamento** ou do **domicílio do emitente**, com prova da apresentação ao banco, salvo protesto para medidas contra o próprio banco (art. 6º).
+- **Moeda estrangeira**: título emitido no exterior exige **tradução juramentada**; o pagamento é em reais, com conversão pelo apresentante **na data da apresentação** (art. 10).
+
+## DOC Tabelionato de Protesto II | Registros Públicos
+
+### Valor, títulos protestáveis e competência
+- Título com correção ou juros: o apresentante indica o valor; conversão no dia da **apresentação** (art. 11), com demonstrativo se diferente do nominal.
+- Protestáveis: títulos de crédito, **CDA**, **sentença** transitada após o prazo de pagamento voluntário (art. 517 do CPC) e outros documentos de dívida.
+- Dívida de jogo contraída no exterior onde é lícita pode ser cobrada no Brasil (STJ, REsp 1.628.974).
+- **Competência**: em regra, o tabelionato do **lugar do pagamento** indicado no título.
+- Espécies: por falta de **pagamento**, de **aceite** ou de **devolução**; **comum** ou **para fins falimentares**; **necessário** (contra coobrigados) ou **facultativo** (contra o devedor principal).
+
+### Prazo, intimação, desistência e sustação
+- **Registro** do protesto em **3 dias úteis** da protocolização, **excluindo o dia do protocolo** e **incluindo o do vencimento** (art. 12). Ex.: protocolo na terça, dia 19, registro até sexta, dia 22.
+- Dia **não útil**: sem expediente bancário normal.
+- **Intimação** no endereço indicado; **por edital** se desconhecido, em lugar incerto, fora da competência territorial ou se ninguém a receber. Intimação feita no último dia do prazo por força maior: protesto no primeiro dia útil seguinte.
+- **Desistência**: o apresentante retira o título **antes da lavratura**, pagando emolumentos e despesas (art. 16).
+- **Sustação judicial**: o título fica à disposição do juízo; pagar, protestar ou retirar depende de **ordem judicial** (art. 17). Revogada a sustação, o protesto é lavrado até o **primeiro dia útil** seguinte, **sem nova intimação**.
+- **Dúvida**: o tabelião pode suscitá-la; já intimado o devedor, aguarda o julgamento.
+
+### Pagamento, registro e cancelamento
+- **Pagamento** no próprio tabelionato (dívida + emolumentos + despesas), repassado ao apresentante no **primeiro dia útil** seguinte (art. 19); em cheque, a quitação depende da compensação.
+- Sem pagamento nem sustação, o protesto **deve** ser lavrado; o tabelião não pode retardá-lo.
+- Depois de lavrado, o cartório **não recebe** pagamento: o devedor paga o credor.
+- **Cancelamento** (art. 26) a pedido de qualquer interessado, com o **título protestado**, **carta de anuência** do credor (firma reconhecida), **decisão judicial** ou documento que prove a extinção.
+- **Ônus do devedor** pedir o cancelamento após pagar (STJ, REsp 1.339.436, repetitivo).
+- A **prescrição do título** executivo, por si, não cancela protesto de dívida ainda exigível (REsp 671.486).
+
+### Dano moral, responsabilidade e emolumentos
+- **Protesto indevido** gera, em regra, **dano moral**; o mero **apontamento** irregular não.
+- Não há dano quando a dívida existe e só o **valor** foi excessivo, ou no protesto de título com prescrição cambial ainda cobrável por monitória.
+- Vício **formal** que o tabelião deveria ter barrado: ele responde **solidariamente** com o apresentante; vício **material**: só o apresentante.
+- Tabeliães de protesto respondem **civilmente** por culpa ou dolo, pessoalmente e pelos prepostos, **com regresso** (art. 38).
+- **Emolumentos**: em regra antecipados pelo apresentante; bancos, concessionárias, credores de sentença e outros podem **postergar**, sendo pagos pelo **devedor** ao final (Provimento 86/2019). Parcelamento no cartão é admitido.
+
+## DOC Tabelionato de Notas I | Registros Públicos
+
+### Notariado latino e legislação
+Tipos de notariado:
+- **administrativo ou judicial**: notário é servidor do Estado ou do Judiciário (ex-URSS, Cuba, Baden);
+- **anglo-saxão**: só reconhece firmas e autentica, sem exigência técnica e com preço livre;
+- **latino** (Brasil, cerca de 80 países): o notário **redige** atos conforme o direito; exige alta qualificação.
+
+Legislação: arts. **6º a 10 da Lei 8.935/1994**, normas do CNJ e das corregedorias; art. 215 do CC (escrituras), Lei 7.433/1985 (imóveis), Provimento 88/2019 (prevenção à lavagem de dinheiro), Resolução 35/2007 (inventário e divórcio), arts. 1.864 a 1.875 do CC (testamentos).
+
+**Competência exclusiva** do tabelião de notas (art. 7º): escrituras e procurações públicas, testamentos públicos e aprovação de cerrados, **atas notariais**, **reconhecimento de firmas** e **autenticação de cópias**.
+
+### Classificação dos atos e convênios
+- **Atos de formalização da vontade**: escrituras que formalizam atos e negócios jurídicos (inclusive atos stricto sensu, como reconhecimento de paternidade).
+- **Atos de autenticação**: reconhecimento de firma, autenticação de cópia, ata notarial, escritura meramente declaratória e carta de sentença.
+- **Convênios** (art. 7º, § 5º, Lei 14.382/2022): outros serviços remunerados com órgãos e empresas, respeitadas as formas do CC; para o autor, devem ter interesse público e homologação correcional.
+- Vedado exigir **testemunhas só porque** a parte tem **deficiência** (art. 7º, § 2º), salvo lei (como no testamento).
+
+### Reconhecimento de firma
+- **Por autenticidade**: o signatário assina ou confirma a assinatura **pessoalmente** perante o tabelião. Obrigatório na transferência de veículos (**ATPV-e**).
+- **Por semelhança**: confere a assinatura com o **cartão de firmas**, sem presença.
+- **Por abono**: vedado em regra; exceção do **preso**, cuja firma é abonada pelo diretor do presídio.
+- **Abono de sinal público**: reconhecer a firma de **tabelião de outro Estado** pela **CNSIP**.
+- O **cartão de firmas** é aberto antes, com qualificação e versões da assinatura.
+- Não se reconhece firma em documento **sem data, incompleto ou rasurado**; o tabelião não examina o conteúdo.
+- Firma de pessoa falecida: só por semelhança. Em título de crédito, há cautela para o tabelião não virar coobrigado (em MG, só por autenticidade, em papel à parte).
+
+## DOC Tabelionato de Notas II | Registros Públicos
+
+### Autenticação de cópia e carta de sentença
+- **Autenticação**: atesto de que a cópia **confere com o original**; o tabelião não julga a **legalidade** do conteúdo.
+- Em regra no **anverso**; no verso, inutilizando o espaço restante.
+- Vedada **cópia de cópia** autenticada (salvo documentos com força de original, como cartas de sentença) e documento que **aparenta ser cópia** (impressos sem singularização).
+- Normas locais vedam originais ilegíveis, rasurados e papéis frágeis (térmico, lápis).
+- Várias cópias numa folha: só com **todos os originais**.
+- Modalidades eletrônicas (Provimento 100/2020): **desmaterialização** (digitalizar com assinatura ICP-Brasil), **materialização** (imprimir documento eletrônico) e **autenticação digital**.
+- **Carta de sentença notarial**: o tabelião reúne cópias autenticadas das peças do processo com termos de abertura e encerramento. Pode expedir **cartas** (sentença, formal de partilha), mas **não mandados** em sentido estrito, que exigem interpretar a decisão.
+
+### Ata notarial e escrituras
+- **Ata notarial** (art. 384 do CPC): o tabelião **narra objetivamente o que viu ou ouviu**, podendo incluir imagens e sons; é descritiva, mesmo se o fato for ilícito. Instrui a **usucapião extrajudicial**.
+- **Escritura meramente declaratória**: formaliza declaração sem conteúdo negocial (ex.: depoimento de testemunha).
+- **Escritura pública** (art. 215 do CC): documento dotado de **fé pública**, com **prova plena**; formaliza atos jurídicos e prova fatos. Necessária para negócios sobre imóveis de valor superior a **30 salários mínimos** (art. 108 do CC).
+- O usuário escolhe livremente o tabelião (art. 8º da LNR), mas este não pratica atos fora do município da delegação (art. 9º).
+
+### Quem pode lavrar e princípios notariais
+- **Testamento**: só o **tabelião** ou o **substituto**; demais prepostos não podem. Os demais atos podem ser lavrados por escreventes autorizados.
+- **Taxatividade**: o notário só pratica atos previstos em lei.
+- **Autonomia da vontade do utente**: respeita a vontade livre, traduzindo-a juridicamente.
+- **Juridicidade**: zela pela existência, validade e eficácia do ato.
+- **Imparcialidade**: o tabelião é **impedido** em atos de seu interesse ou de parentes próximos.
+- **Imediação**: deve estar próximo das partes para captar a vontade.
+- **Rogação**: só age a requerimento.
+- **Publicidade**: atos acessíveis, com exceções; o **testamento** tem publicidade mitigada: antes da morte, só o testador ou seu representante obtém certidão de inteiro teor.
+
+## TRILHA Tabelionato de Protesto I | Registros Públicos
+
+FASE quiz Conceito e efeitos
+Q Os serviços de protesto sujeitam-se ao regime da Lei 6.015/1973 (Lei de Registros Públicos).
+= Errado
+C: O regime é o da Lei 9.492/1997, com disposições gerais da Lei 8.935/1994.
+Q Incluem-se entre os títulos sujeitos a protesto as certidões de dívida ativa da União, dos Estados, do DF, dos Municípios e de suas autarquias e fundações.
+= Certo
+C: Art. 1º, parágrafo único, da Lei 9.492/1997.
+Q É efeito exclusivo do protesto, extrajudicialmente:
+- constituir o devedor em mora ex persona
+* interromper a prescrição por ato extrajudicial do credor
+- caracterizar a insolvência notória
+- permitir a busca e apreensão na alienação fiduciária
+C: Art. 202, III, do CC; os demais também se obtêm por notificação.
+Q Contra o emitente da nota promissória, o protesto é em regra facultativo; contra endossantes e avalistas, é necessário.
+= Certo
+C: Sem protesto, perde-se o direito contra os coobrigados.
+Q O protesto pode ser tirado por falta de:
+- pagamento apenas
+* pagamento, aceite ou devolução
+- pagamento e endosso
+- aceite e aval
+C: Art. 21 da Lei 9.492/1997.
+
+FASE mem Números da Lei de Protesto
+P 6 horas = Atendimento mínimo diário ao público
+P 24 horas = Prazo para protocolizar o título apresentado
+P 3 dias úteis = Prazo para registrar o protesto
+P Mais de um tabelionato = Distribuição prévia obrigatória
+P CENPROT = Central nacional de serviços eletrônicos do protesto
+P Art. 9º da LP = Qualificação só dos caracteres formais
+
+FASE quiz Funcionamento e qualificação
+Q Onde houver mais de um tabelionato de protesto, os títulos estão sujeitos a prévia distribuição obrigatória.
+= Certo
+C: Art. 7º da Lei 9.492/1997.
+Q Cabe ao tabelião de protesto investigar a ocorrência de prescrição ou caducidade antes de lavrar o protesto.
+= Errado
+C: O art. 9º diz o contrário; examina só os caracteres formais.
+Q Diante de irregularidade formal no título, o tabelião deve:
+- suscitar dúvida ao juiz
+* negar o registro do protesto
+- lavrar o protesto com ressalva
+- intimar o devedor para corrigir
+C: Art. 9º, parágrafo único.
+Q Um segundo protesto da mesma dívida já protestada é:
+- válido, se de outro cartório
+* nulo, pelo princípio da unitariedade
+- válido, se de outra espécie
+- anulável a pedido do devedor
+C: Não pode haver mais de um protesto para a mesma dívida.
+Q A certidão de protesto não cancelado pode ser pedida por qualquer pessoa, sem motivação, mas por escrito.
+= Certo
+C: Art. 31 da Lei 9.492/1997.
+
+FASE quiz Cheque e moeda estrangeira
+Q O protesto do cheque pode ser lavrado:
+* no lugar do pagamento ou do domicílio do emitente
+- apenas no domicílio do credor
+- apenas na sede do banco sacado
+- em qualquer tabelionato do país
+C: Art. 6º, com prova da apresentação ao banco.
+Q Títulos em moeda estrangeira emitidos fora do Brasil não podem ser protestados.
+= Errado
+C: Podem, com tradução juramentada (art. 10).
+Q Na nota promissória em dólar, o pagamento em cartório é feito em reais, com conversão pelo apresentante:
+- na data do pagamento
+* na data da apresentação para protesto
+- na data da emissão
+- na data do vencimento
+C: Art. 10, § 2º.
+Q Título em língua estrangeira de fácil compreensão dispensa tradução juramentada para protesto.
+= Errado
+C: A tradução por tradutor público é exigida.
+Q A duplicata física pode ser apresentada a protesto por indicações em meio magnético, ficando o título com o apresentante.
+= Certo
+C: Art. 8º, parágrafo único, da Lei 9.492/1997.
+
+## TRILHA Tabelionato de Protesto II | Registros Públicos
+
+FASE quiz Prazos e procedimento
+Q Na contagem do prazo de 3 dias úteis para registrar o protesto:
+* exclui-se o dia da protocolização e inclui-se o do vencimento
+- incluem-se ambos
+- excluem-se ambos
+- inclui-se o da protocolização e exclui-se o do vencimento
+C: Art. 12, § 1º.
+Q Protocolado o título na terça-feira, dia 19, o protesto deve ser registrado até:
+- segunda, dia 25
+* sexta, dia 22
+- quarta, dia 27
+- quinta, dia 21
+C: Conta de quarta (20) a sexta (22).
+Q Revogada a ordem de sustação, o devedor deve ser intimado novamente.
+= Errado
+C: O protesto é lavrado até o primeiro dia útil seguinte, sem nova intimação (art. 17, § 2º).
+Q A desistência do protesto pelo apresentante é possível:
+- a qualquer tempo, mesmo após a lavratura
+* antes da lavratura, pagando emolumentos e despesas
+- só com concordância do devedor
+- só por ordem judicial
+C: Art. 16.
+Q Título com protesto sustado judicialmente só pode ser pago, protestado ou retirado com autorização judicial.
+= Certo
+C: Art. 17, § 1º.
+
+FASE mem Pagamento e cancelamento
+P Art. 19 da LP = Pagamento no tabelionato antes do protesto
+P Art. 26 da LP = Cancelamento do protesto
+P Carta de anuência = Documento do credor para cancelar o protesto
+P REsp 1.339.436 = Ônus do devedor de cancelar o protesto
+P Art. 38 da LP = Responsabilidade civil do tabelião de protesto
+P Provimento 86/2019 = Postergação dos emolumentos
+
+FASE quiz Cancelamento e dano moral
+Q Depois de lavrado o protesto, o devedor pode pagar a dívida diretamente no cartório para cancelá-lo.
+= Errado
+C: Paga ao credor e apresenta título, anuência ou decisão judicial.
+Q Quitada a dívida diretamente com o credor, o ônus de pedir o cancelamento do protesto é, em regra:
+* do devedor
+- do credor
+- do tabelião
+- do banco apresentante
+C: STJ, repetitivo.
+Q O simples apontamento irregular do título para protesto gera dano moral.
+= Errado
+C: Não abala o crédito; o dano surge com a lavratura indevida.
+Q A prescrição do título executivo, por si só, autoriza o cancelamento do protesto de dívida ainda exigível.
+= Errado
+C: STJ, REsp 671.486.
+Q Protesto indevido por vício formal que o tabelião deveria ter barrado gera responsabilidade:
+- só do apresentante
+* solidária do tabelião com o apresentante
+- só do Estado
+- só do devedor
+C: Em vício material, só o apresentante responde.
+
+FASE quiz Títulos e emolumentos
+Q A sentença judicial transitada em julgado pode ser levada a protesto após o prazo para pagamento voluntário.
+= Certo
+C: Art. 517 do CPC.
+Q O tabelião de protesto responde civil e penalmente, sem direito de regresso contra os prepostos.
+= Errado
+C: Responde civilmente, por culpa ou dolo, com direito de regresso (art. 38).
+Q Podem deixar de antecipar os emolumentos do protesto, que serão pagos pelo devedor ao final:
+* bancos, concessionárias de serviço público e credores de sentença
+- apenas pessoas físicas pobres
+- apenas a Fazenda Pública
+- qualquer apresentante, sempre
+C: Provimento 86/2019 do CNJ.
+Q Nota promissória de dívida de jogo contraída em cassino legal no exterior não pode ser cobrada no Brasil.
+= Errado
+C: STJ, REsp 1.628.974: não ofende a ordem pública.
+Q Em regra, é competente para o protesto o tabelionato:
+* do lugar do pagamento indicado no título
+- do domicílio do credor
+- da capital do Estado
+- escolhido livremente pelo apresentante
+C: Com regras próprias para cheque.
+
+## TRILHA Tabelionato de Notas I | Registros Públicos
+
+FASE quiz Notariado e competência
+Q O Brasil adota o notariado:
+- anglo-saxão
+- de base administrativa
+* latino
+- de base judicial
+C: O notário redige atos conforme o direito, com alta qualificação técnica.
+Q No notariado anglo-saxão, o notário redige os contratos das partes.
+= Errado
+C: Apenas reconhece firmas e autentica cópias.
+Q Compete com exclusividade ao tabelião de notas:
+* lavrar atas notariais e reconhecer firmas
+- registrar contratos de locação
+- protestar títulos
+- registrar pessoas jurídicas
+C: Art. 7º da Lei 8.935/1994.
+Q Pode-se exigir duas testemunhas para escritura apenas porque a parte é pessoa com deficiência visual.
+= Errado
+C: Art. 7º, § 2º, da LNR, salvo previsão legal como no testamento.
+Q A autenticação de cópia é ato notarial de formalização da vontade.
+= Errado
+C: É ato de autenticação, como reconhecimento de firma e ata notarial.
+
+FASE mem Espécies de reconhecimento de firma
+P Por autenticidade = Signatário comparece perante o tabelião
+P Por semelhança = Conferência com o cartão de firmas
+P Por abono = Terceiro atesta a firma, como o diretor do presídio
+P Abono de sinal público = Firma de tabelião de outro Estado via CNSIP
+P ATPV-e = Transferência de veículo com firma por autenticidade
+P Cartão de firmas = Arquivo com versões da assinatura
+
+FASE quiz Reconhecimento de firma
+Q O reconhecimento de firma por abono é, em regra, vedado.
+= Certo
+C: Exceção do preso, com abono do diretor da casa prisional.
+Q Para transferir veículo (ATPV-e), exige-se reconhecimento de firma:
+- por semelhança
+* por autenticidade
+- por abono
+- dispensado
+C: Resolução Contran 809/2020.
+Q O abono de sinal público serve para:
+- reconhecer a firma de preso
+* reconhecer a firma de tabelião de outro Estado
+- autenticar cópia digital
+- lavrar procuração pública
+C: Consulta à CNSIP.
+Q Ao reconhecer a firma, o tabelião deve analisar a validade do negócio contido no documento.
+= Errado
+C: Verifica a assinatura e a integridade (data, rasuras), não o conteúdo.
+Q A firma de pessoa já falecida pode ser reconhecida por semelhança.
+= Certo
+C: Não há proibição legal.
+
+FASE quiz Convênios e legislação
+Q Pela Lei 14.382/2022, os tabeliães de notas podem prestar outros serviços remunerados por convênio, respeitadas as formas do Código Civil.
+= Certo
+C: Art. 7º, § 5º, da LNR.
+Q A norma que traz os requisitos formais das escrituras públicas em geral é o:
+* art. 215 do Código Civil
+- art. 384 do CPC
+- art. 1.864 do CC
+- art. 9º da Lei 9.492/1997
+C: O art. 384 do CPC trata da ata notarial.
+Q A escritura de reconhecimento de paternidade é um exemplo de ato stricto sensu formalizado por escritura.
+= Certo
+C: Por isso o autor evita falar só em escrituras negociais.
+Q Documento sem data, incompleto ou com espaços em branco:
+- pode ter a firma reconhecida normalmente
+* não deve ter a firma reconhecida
+- exige reconhecimento por abono
+- só com autorização judicial
+C: Normas das corregedorias.
+Q O inventário e o divórcio por escritura pública são regulados, no CNJ, pela:
+- Resolução 228/2016
+* Resolução 35/2007
+- Provimento 65/2017
+- Provimento 88/2019
+C: Com o art. 610 e o art. 733 do CPC.
+
+## TRILHA Tabelionato de Notas II | Registros Públicos
+
+FASE quiz Autenticação e carta de sentença
+Q Na autenticação de cópia, o tabelião atesta:
+* que a cópia confere com o original
+- a legalidade do conteúdo
+- a autenticidade da assinatura do original
+- a vigência do documento
+C: É atesto de identidade física dos documentos.
+Q É admitida autenticação de cópia feita a partir de outra cópia autenticada.
+= Errado
+C: Salvo documentos com força de original, como cartas de sentença.
+Q O tabelião de notas pode expedir carta de sentença, mas não mandado em sentido estrito.
+= Certo
+C: A carta é autenticação de peças; o mandado exige interpretar a decisão.
+Q Digitalizar um documento físico com atesto do tabelião e assinatura ICP-Brasil é:
+- materialização
+* desmaterialização
+- carta de sentença
+- ata notarial
+C: Provimento 100/2020 do CNJ.
+Q Uma folha com cópias de cinco cheques pode ser autenticada desde que apresentados todos os originais.
+= Certo
+C: Norma do DF citada no material.
+
+FASE mem Princípios notariais
+P Taxatividade = Só pratica atos previstos em lei
+P Autonomia da vontade = Respeita a vontade do utente
+P Juridicidade = Evita defeitos de existência, validade e eficácia
+P Imparcialidade = Impedimento em atos de seu interesse
+P Imediação = Proximidade com as partes
+P Publicidade mitigada = Certidão do testamento antes da morte só ao testador
+
+FASE quiz Ata notarial e escrituras
+Q Na ata notarial, o tabelião:
+* narra objetivamente o que viu ou ouviu
+- qualifica juridicamente os fatos
+- decide sobre a licitude do fato
+- formaliza negócio jurídico
+C: Art. 384 do CPC; é ato descritivo.
+Q A ata notarial pode conter imagens e sons gravados em arquivos eletrônicos.
+= Certo
+C: Art. 384, parágrafo único, do CPC.
+Q A escritura pública é exigida para negócios sobre imóveis de valor superior a:
+- 10 salários mínimos
+* 30 salários mínimos
+- 50 salários mínimos
+- 100 salários mínimos
+C: Art. 108 do CC.
+Q A escritura em que testemunhas declaram o que sabem de um fato é chamada:
+- escritura negocial
+* escritura meramente declaratória
+- ata notarial
+- carta de sentença
+C: Formaliza declaração sem conteúdo negocial.
+Q O usuário pode escolher livremente o tabelião de notas, qualquer que seja seu domicílio.
+= Certo
+C: Art. 8º da LNR; o tabelião só não atua fora do município da delegação.
+
+FASE quiz Atribuições e publicidade
+Q O testamento público pode ser lavrado por qualquer escrevente autorizado.
+= Errado
+C: Só pelo tabelião ou pelo substituto.
+Q Antes da morte do testador, a certidão de inteiro teor do testamento pode ser obtida:
+- por qualquer pessoa
+- pelos herdeiros necessários
+* apenas pelo testador ou seu representante
+- pelo Ministério Público, sempre
+C: Publicidade mitigada.
+Q Pelo princípio da rogação, o tabelião só lavra atos a requerimento dos interessados.
+= Certo
+C: Também chamado de princípio da instância.
+Q O tabelião pode lavrar escritura em que seu irmão figure como comprador.
+= Errado
+C: Princípio da imparcialidade: há impedimento.
+Q Pelo princípio da taxatividade, o notário:
+* só pode praticar os atos previstos em lei
+- pode criar novos atos por analogia
+- pode recusar qualquer ato sem motivação
+- escolhe a forma do ato livremente
+C: Princípio específico do direito notarial.

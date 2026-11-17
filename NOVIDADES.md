@@ -1,3 +1,13 @@
+## Mori 8.3 — Protesto e Notas
+
+Novo pacote pré-instalado com 4 trilhas e cards no feed:
+- Tabelionato de Protesto I (conceito, efeitos, funcionamento, qualificação, cheque e moeda estrangeira)
+- Tabelionato de Protesto II (prazos, intimação, sustação, pagamento, cancelamento, dano moral, emolumentos)
+- Tabelionato de Notas I (notariado latino, competência, convênios, reconhecimento de firma)
+- Tabelionato de Notas II (autenticação, carta de sentença, ata notarial, escrituras, princípios)
+
+Quem já tem o app recebe o pacote automaticamente ao atualizar.
+
 ## Mori 8.2 — Registros Públicos II
 
 Novo pacote **Registros Públicos e Notas II**, com 3 trilhas e cards no feed:
