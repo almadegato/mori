@@ -1,0 +1,497 @@
+# PACOTE registros | Registros Públicos e Notas
+
+## DOC Teoria geral notarial e registral | Registros Públicos
+
+### Responsabilização dos oficiais
+O delegatário é **agente público** (particular em colaboração, por delegação do art. 236 da CF) e responde nas esferas **penal, civil, administrativa** e por **improbidade**.
+
+- As instâncias são, em regra, **independentes** (arts. 23 e 24 da LNR).
+- Exceção: a sentença criminal que **nega o fato ou a autoria** vincula as demais esferas. A LNR é omissa, mas aplica-se por analogia (art. 935 do CC; art. 126 da Lei 8.112; art. 21, § 3º, da LIA).
+
+**Tipos disciplinares** (art. 31 da LNR) são **abertos** (ex.: "inobservância das prescrições legais ou normativas"; descumprir os deveres do art. 30). Exige-se tipicidade **formal e material**: mera irregularidade isolada (atrasar uma certidão uma vez) não é infração.
+
+Infração específica de pena máxima: descumprir a **gratuidade** do registro de nascimento e óbito e da primeira certidão (art. 39, VI).
+
+### Penas, suspensão e perda da delegação
+Penas (art. 32 da LNR), conforme a gravidade:
+- **repreensão**;
+- **multa**;
+- **suspensão por 90 dias, prorrogável por mais 30**;
+- **perda da delegação**.
+
+Sempre com processo administrativo e **ampla defesa**. A perda também decorre de **sentença judicial transitada em julgado** (art. 35).
+
+**Suspensão cautelar** (art. 36): nas infrações que podem levar à perda, ou quando a permanência atrapalhar a apuração; assume um **interventor**. O titular recebe **metade da renda líquida**; a outra metade vai para conta especial: se absolvido, volta a ele; se condenado, vai ao interventor.
+
+### Responsabilidade civil: oficial e Estado
+- **Oficial** (art. 22 da LNR, Lei 13.286/2016): responde **pessoalmente**, por **culpa ou dolo** (subjetiva), pelos seus atos e pelos dos substitutos e escreventes, com regresso. Basta a culpa do **preposto**: o oficial responde por ato de terceiro sem discutir culpa in vigilando ou in eligendo (arts. 932, III, e 933 do CC).
+- Pretensão de reparação prescreve em **3 anos** da lavratura do ato.
+- **Estado** (**Tema 777 do STF**): responde **objetivamente** pelos danos dos tabeliães e registradores, com **dever de regresso** por dolo ou culpa, **sob pena de improbidade**.
+- Tabeliães de protesto: mesma regra subjetiva (art. 38 da Lei 9.492/1997).
+
+### Ingresso, substituição e incompatibilidades
+- **Concurso** de provas e títulos; nenhuma serventia vaga por **mais de 6 meses** sem concurso (art. 236, § 3º, da CF).
+- Vagas: **2/3 por provimento** e **1/3 por remoção** (concurso de títulos); remoção só para quem exerce há **mais de 2 anos**.
+- Não bacharéis podem concorrer com **10 anos** de exercício em serviço notarial ou de registro.
+- Concurso pelo Judiciário com participação da **OAB, MP, um notário e um registrador**.
+- **Prepostos**: substitutos, escreventes e auxiliares sob a **CLT**, quantos o titular entender necessários; ele designa **um** substituto para responder nas ausências e envia os nomes ao juízo.
+- **ADI sobre o art. 20 da LNR**: preposto não concursado não pode substituir por **mais de 6 meses**.
+- **Incompatibilidades** (art. 25): advocacia, intermediação dos próprios serviços e qualquer cargo, emprego ou função pública, **ainda que em comissão**.
+- **Territorialidade** (art. 12): só para **Registro de Imóveis** e **RCPN**. Ao menos um RCPN em cada sede municipal.
+
+### Emolumentos, tributos e SERP
+- **Lei 10.169/2000**: normas gerais de emolumentos; Estados e DF fixam os valores; **vedado** cobrar em **percentual** sobre o valor do negócio; tabelas publicadas e afixadas.
+- Gratuidade do registro de **nascimento e óbito** e da **primeira certidão** (não de todas).
+- Oficiais devem **fiscalizar o recolhimento** dos tributos dos atos; respondem pelo art. 134, VI, do CTN (na prática, subsidiariamente).
+- **SERP** (Lei 14.382/2022): digitalização dos registros, custeada pelos próprios oficiais (não pelo Poder Público), via **ONSERP** e operadores setoriais (Provimento 139/2023). Centrais: **ONR/SREI** (imóveis), **CRC** (RCPN), **CENPROT** (protesto), **CENSEC** (notas), central de RTD/RCPJ.
+- **Assinaturas eletrônicas**: simples, **avançada** e **qualificada (ICP-Brasil)**. A qualificada vale para qualquer ato; certificado do **e-Notariado** emitido presencialmente em cartório de notas, válido por **3 anos**; ato notarial eletrônico com **videoconferência notarial** (Provimento 100/2020).
+- **LGPD**: o oficial é **controlador**, nomeia **encarregado** e mantém inventário de dados (Provimento 134/2022).
+
+## DOC Usucapião extrajudicial | Registros Públicos
+
+### Noções gerais
+Usucapião é aquisição **originária**: o direito nasce com o **decurso do prazo**; o registro é **declaratório**.
+
+Via judicial: procedimento comum, com citação **pessoal dos confinantes** (dispensada em unidade de condomínio) e **edital** de interessados (arts. 246, § 3º, e 259, I, do CPC).
+
+Via extrajudicial (**art. 216-A da LRP**, incluído pelo CPC/2015; **Provimento 65/2017 do CNJ**):
+- só para direitos reais sobre **imóveis** (propriedade e outros usucapíveis);
+- é **facultativa**: "sem prejuízo da via jurisdicional"; pode-se suspender a ação por **30 dias** ou desistir dela para usar a via extrajudicial, aproveitando as provas;
+- **não** cabe para **bens públicos**;
+- representação por **advogado ou defensor público** é **obrigatória**;
+- duas fases: **ata notarial** e processamento no **Registro de Imóveis**.
+
+### Ata notarial de especialização
+- Lavrada pelo tabelião do **município do imóvel** (ou da maior parte dele): exceção à livre escolha do tabelião.
+- Atesta tempo e características da posse do requerente e antecessores, forma de aquisição, **modalidade** de usucapião, descrição e **valor** do imóvel.
+- O tabelião **não pode se basear só nas declarações** do requerente: usa documentos, imagens, sons, testemunhas e pode **ir ao imóvel**.
+- Deve advertir que declaração falsa é crime e consignar que a ata **não confirma a propriedade**: serve só para instruir o pedido.
+
+### Requerimento e documentos
+Ao **Registro de Imóveis da comarca** do imóvel (havendo mais de uma circunscrição, a da **maior parte**), com:
+- **ata notarial**;
+- **planta e memorial descritivo** assinados por profissional habilitado, **com ART/RRT**, e pelos titulares de direitos na matrícula e pelos **confinantes**;
+- **certidões negativas** dos distribuidores (Justiça Estadual e Federal) da situação do imóvel;
+- **justo título** ou documentos da posse (impostos, taxas);
+- georreferenciamento, quando exigido; procuração com poderes especiais.
+
+Dispensas: planta em **unidade autônoma de condomínio** ou loteamento regular; consentimento do cônjuge do requerente na **separação absoluta**. Composse: todos requerem juntos.
+
+**Prenotação** prorrogada até o fim do procedimento: prioridade sobre pedidos posteriores; desídia do requerente leva ao arquivamento.
+
+### Notificações, editais e entes públicos
+- **Titulares tabulares e confinantes** que não assinaram a planta são **notificados** para consentir em **15 dias**: o **silêncio é concordância** (art. 216-A, § 2º).
+- Notificando não encontrado: **edital publicado duas vezes**, por 15 dias cada, silêncio como concordância.
+- Área idêntica à descrição da matrícula dispensa o consentimento.
+- **Condomínio edilício** (o imóvel ou o confinante): basta notificar o **síndico**.
+- **União, Estado, DF e Município**: ciência para manifestação em **15 dias**; o silêncio **não** é consentimento, mas também **não impede** o procedimento.
+- **Edital** para terceiros, que se manifestam em **15 dias**.
+- Herdeiros de titular falecido podem assinar se comprovados como únicos por escritura declaratória.
+
+### Qualificação, impugnação e desfecho
+- O registrador faz **qualificação de mérito** (prazo, posse...), podendo **realizar ou exigir diligências**.
+- Faltando prova documental da posse: **justificação administrativa** no próprio cartório (art. 216-A, § 15).
+- **Impugnação justificada** (redação da **Lei 14.382/2022**): o oficial remete os autos ao **juízo** da comarca e o requerente **emenda a inicial** para o procedimento comum.
+- **Impugnação injustificada**: o oficial **não a admite**; o interessado pode suscitar **dúvida** (art. 198).
+- Tudo em ordem: **registra a aquisição**, podendo **abrir matrícula**.
+- **Rejeição** por nota fundamentada: cabe **dúvida** ou **ação judicial**; a rejeição **não impede** a ação de usucapião.
+- Emolumentos: 50% da tabela de registro pelo processamento e 50% pelo registro, se deferido.
+
+## DOC Registro Civil das Pessoas Naturais I | Registros Públicos
+
+### Atribuições do RCPN
+**Típicas**: registro, averbação e anotação de fatos ligados aos **atributos da personalidade** (nascimento, casamento, óbito, emancipação, interdição, ausência...). Estado civil: individual, familiar (prevalece incluir a união estável) e político.
+
+**Atípicas**:
+- **Ofícios da cidadania** (art. 29, §§ 3º e 4º, da LRP): serviços remunerados ligados à **identificação** do cidadão (documentos, CPF), por convênio, credenciamento ou matrícula, firmado pela entidade de classe e **homologado pelo Judiciário**. A **ADI 5.855** derrubou a expressão "independe de homologação".
+- **Apostilamento** de documentos públicos.
+- Autenticação de livros empresariais, em alguns Estados.
+
+Legislação: arts. **29 a 113 da LRP**, arts. 9º e 10 do CC e o **Código Nacional de Normas** (Provimento 149/2023).
+
+### Apostilamento
+- Substitui a **consularização** (legalização) de documento público para uso em países da **Convenção da Apostila** (Decreto 8.660/2016).
+- Autoridade competente: **CNJ**, que delega a órgãos públicos e a **cartórios credenciados** pela Corregedoria Nacional.
+- Documento público inclui diplomas e históricos de instituições privadas.
+- Documento **privado** não se apostila, salvo para atestar o **reconhecimento de firma** ou a **autenticação** feitos pelo tabelião (com tradução juramentada, se estrangeiro), consignando isso na apostila.
+- A autoridade **não examina o conteúdo**, salvo **ilicitude manifesta**. Suspeita de falsidade: procedimento prévio; impugnação ao oficial em **5 dias**; sem reconsideração, a corregedoria decide em **30 dias**.
+
+### Cidadania, gratuidade e livros
+- Gratuidade constitucional aos pobres (art. 5º, LXXVI); a LRP (art. 30) dá a **todos** a gratuidade do registro de **nascimento e óbito** e da **primeira certidão**. Reincidência em cobrar gera **perda da delegação**.
+- Também gratuitos: **reconhecimento de paternidade** (para todos) e a opção de **sexo ignorado** com sua averbação.
+- **Sub-registro**: a **DNV** (Lei 12.662/2012) permite exercer direitos, mas não dispensa o registro.
+- Dados ao Poder Público: **Sirc** (Executivo), alimentado via **CRC** (Arpen).
+- Livros (art. 33): **A** (nascimento), **B** (casamento), **B-Auxiliar** (casamento religioso com efeitos civis), **C** (óbitos), **C-Auxiliar** (natimortos), **D** (proclamas) e **E** (demais atos: emancipação, interdição, ausência, opção de nacionalidade, traslados do exterior, união estável), só no **1º Ofício**.
+- Título judicial não isenta de emolumentos, salvo lei ou dispensa no mandado.
+
+### Princípios do RCPN
+- **Fé pública**: presunção **relativa** de veracidade.
+- **Publicidade**: certidões a **qualquer pessoa**, **sem motivo** e sem ordem judicial, salvo sigilos legais. Havendo averbação, a certidão menciona "elementos de averbação à margem" (art. 21; divergência quanto ao reconhecimento de paternidade).
+- **Legalidade estrita**; **independência**; **rogação** (não atua de ofício, art. 13).
+- **Territorialidade** (só RCPN e RI): nascimento no lugar do **parto ou da residência dos pais**; óbito no lugar do **falecimento ou residência**; casamento na residência de **um dos nubentes**. Violar a competência **não invalida** o ato, mas gera responsabilidade disciplinar.
+- **Conservação** perpétua; **continuidade** (mais flexível que no RI); **verdade registral**.
+
+### Retificação, restauração e suprimento
+- **Retificar** pressupõe **erro** no registro; mudar regime de bens ou nome é **alteração**, não retificação. Retirar o pai após negatória é retificação.
+- Erro notado na lavratura: corrige-se antes de novo registro, com nova assinatura (art. 39); depois, só pelos arts. 109 a 112 (art. 41).
+- **Extrajudicial** (art. 110): **facultativa**, no próprio cartório, de ofício ou a pedido, **sem MP**, para erros de **constatação imediata** (ex.: data do casamento diferente da ata).
+- **Judicial** (art. 109): erros complexos; jurisdição voluntária, com oitiva do **MP**; **apelação** com duplo efeito; o oficial **não** é parte. Cumulada com outro pedido, segue o procedimento comum.
+- O STJ **não admite** retificar a **profissão** (ex.: lavrador) para fins previdenciários.
+- **Restauração**: reconstituir livro ou ato perdido; **suprimento**: completar registro incompleto. Ambos têm via judicial e via **extrajudicial** no próprio RCPN (Provimento 177/2024).
+
+## DOC Registro Civil das Pessoas Naturais II | Registros Públicos
+
+### Atos típicos: registro, averbação e anotação
+- **Registro**: ato principal, em rol em regra **taxativo** (nascimento, casamento, óbito, emancipação, interdição, ausência, opção de nacionalidade; união estável por norma do CNJ).
+- **Averbação** (arts. 97 a 105): **modifica** registro anterior; rol **exemplificativo** (divórcio, reconhecimento de filho, perda da nacionalidade, perda do poder familiar, cessação da ausência). Depende de **ordem judicial** ou **requerimento** com documento; **não exige mais o MP** (Lei 13.484/2017). Cancelamentos se fazem por averbação.
+- **Anotação** (arts. 106 a 108): **remissão** a outro ato, sem modificá-lo (óbito anotado no casamento e no nascimento; casamento no nascimento). Prazo de **5 dias**, comunicação via **CRC**; atraso gera responsabilidade.
+- **Trasladação**: reproduzir registro de outra serventia (consular, marítimo, militar).
+- **Certidões**: inteiro teor, resumo ou relatório.
+
+**Adoção**: gera **dois atos**: averbação do **cancelamento** do assento original e **novo registro** de nascimento, que pode ser feito no RCPN do **domicílio** do adotado, a pedido.
+
+### Fatos no exterior e nacionalidade
+- Filho de **estrangeiro a serviço do seu país** nascido no Brasil: registro no **Livro E** com a observação de que **não é brasileiro**.
+- Filho de estrangeiro **não** a serviço: **brasileiro nato**, registro no **Livro A**.
+- Casamento ou óbito de brasileiro no exterior: registro no **consulado** ou no órgão estrangeiro, com **traslado** ao **1º Ofício** do domicílio (ou do **DF**, sem domicílio conhecido).
+- Filho de brasileiro **a serviço do Brasil** nascido no exterior: nato; registro consular e traslado ao Livro E.
+- Filho de brasileiro **não a serviço**: pode **optar** pela nacionalidade (art. 12, I, c, da CF); a opção é registrada no **Livro E** e anotada no nascimento.
+- Traslado de nascimento e óbito do exterior é **gratuito**.
+
+### Registro de nascimento: prazos e declarantes
+- **Competência**: lugar do **parto** ou da **residência dos pais**, sem preferência entre pai e mãe (Lei 13.112/2015).
+- **Prazo**: **15 dias**; até **3 meses** se o cartório estiver a mais de **30 km**; **+45 dias** quando declara pessoa indicada pelos pais.
+- **Declarantes** (ordem do art. 52): pai ou mãe; indicado por eles; parente mais próximo; administrador do hospital, médico ou parteira; pessoa idônea da casa; responsável pela guarda.
+- **Unidades interligadas** em maternidades (art. 54, § 5º): só **pai ou mãe** declaram ali.
+- Criança de menos de 1 ano morta sem registro: o cartório do óbito faz antes o **registro de nascimento**.
+- Gêmeos: menção recíproca; gêmeos com o mesmo prenome precisam de nome que os distinga.
+- **Naturalidade**: lugar do nascimento **ou** do domicílio da **mãe**, à escolha do declarante.
+- Parto em hospital: **DNV** obrigatória. Fora de hospital: **duas testemunhas** que conheçam a mãe e a gravidez, comunicação ao **MP em 5 dias** e emissão de DNV.
+
+### Nome civil
+- Elementos: **prenome**, **sobrenome** e **agnome** (Filho, Júnior, Neto).
+- Quem escolhe são os **pais**; divergindo, decide o juiz (art. 1.631 do CC).
+- **Individualização**: irmãos não podem ter nomes completos iguais; o registrador **orienta** acrescentar sobrenomes contra homonímia, mas não impõe. No **silêncio**, põe **um sobrenome do pai e um da mãe**, sem ordem obrigatória.
+- **Veracidade do sobrenome**: só sobrenomes da linha ascendente (comprovada a cadeia, se de avós ou mais distantes), salvo cônjuge, companheiro ou padrasto/madrasta.
+- **Dignidade**: o oficial **recusa prenome ridículo** (art. 55, § 1º); os pais podem levar ao juiz.
+- **Imutabilidade relativa** (arts. 56 a 58, Lei 14.382/2022): prenome alterável **uma vez, imotivadamente**, após a maioridade, no cartório; inclusão de sobrenome de cônjuge, companheiro (união registrada) ou **padrasto/madrasta** com concordância destes; colaborador ameaçado pode mudar o nome por decisão judicial.
+- Adoção: acrescenta o sobrenome do adotante e permite mudar o prenome (art. 47 do ECA).
+
+## TRILHA Teoria geral notarial e registral | Registros Públicos
+
+FASE quiz Responsabilidades
+Q A responsabilidade civil dos oficiais de registro independe da responsabilidade criminal pelos delitos que cometerem.
+= Certo
+C: Arts. 23 e 24 da LNR: independência das instâncias, salvo sentença penal que negue o fato ou a autoria.
+Q A responsabilidade civil pessoal do notário e do registrador, pela Lei 8.935/1994, é:
+- objetiva, pelo risco da atividade
+* subjetiva, por culpa ou dolo
+- inexistente, pois só o Estado responde
+- objetiva apenas nos atos omissivos
+C: Art. 22 da LNR, com a redação da Lei 13.286/2016.
+Q Pelo Tema 777 do STF, o Estado responde objetivamente pelos atos dos tabeliães e registradores, com dever de regresso nos casos de dolo ou culpa, sob pena de improbidade.
+= Certo
+C: É a tese de repercussão geral.
+Q O oficial responde pelo dano causado culposamente por seu escrevente, ainda que prove não ter tido culpa na escolha ou na vigilância.
+= Certo
+C: Basta a culpa do preposto (art. 22 da LNR c/c arts. 932, III, e 933 do CC).
+Q A responsabilidade civil e criminal dos oficiais abrange as omissões nas comunicações que devem ser remetidas a outros cartórios.
+= Certo
+C: Também prevista no art. 108 da LRP para as anotações.
+
+FASE mem Números da Lei 8.935/1994
+P 90 + 30 dias = Suspensão, como pena ou cautelar
+P Metade da renda líquida = O que recebe o titular suspenso cautelarmente
+P 6 meses = Máximo de vacância sem concurso e de substituição por não concursado
+P 2/3 e 1/3 = Provimento por concurso e por remoção
+P 2 anos = Exercício mínimo para concorrer à remoção
+P 10 anos = Exercício que permite ao não bacharel concorrer
+
+FASE quiz Delegação e disciplina
+Q Estão sujeitos à circunscrição geográfica, por disposição expressa da Lei 8.935/1994:
+- tabeliães de notas e de protesto
+* oficiais de registro de imóveis e de registro civil das pessoas naturais
+- oficiais de títulos e documentos e de pessoas jurídicas
+- todos os notários e registradores
+C: Art. 12 da LNR.
+Q Durante a suspensão cautelar para apurar falta, o titular:
+- perde toda a renda da serventia
+* recebe metade da renda líquida, depositando-se a outra metade em conta especial
+- recebe a renda integral
+- nomeia o próprio substituto como interventor
+C: Art. 36 da LNR; a metade retida reverte a ele se absolvido.
+Q É dever do notário e do registrador organizar associações ou sindicatos de classe e deles participar.
+= Errado
+C: Não é dever legal; a participação é livre.
+Q Preposto não concursado, indicado pelo titular ou pelo tribunal, pode substituir o titular afastado por mais de 6 meses.
+= Errado
+C: O STF deu interpretação conforme ao art. 20 da LNR, vedando substituições superiores a 6 meses.
+Q O exercício da atividade notarial e de registro é incompatível com qualquer cargo, emprego ou função pública:
+* ainda que em comissão
+- exceto os em comissão
+- apenas os do Judiciário
+- apenas os eletivos
+C: Art. 25 da LNR, ao lado da advocacia e da intermediação dos próprios serviços.
+
+FASE quiz Emolumentos e serviços eletrônicos
+Q É permitido fixar emolumentos em percentual sobre o valor do negócio jurídico objeto do ato.
+= Errado
+C: A Lei 10.169/2000 veda.
+Q São gratuitos, para qualquer pessoa, os registros de nascimento e de óbito e todas as certidões desses atos.
+= Errado
+C: A gratuidade universal alcança a primeira certidão; as demais, só aos pobres.
+Q O custeio do SERP (Lei 14.382/2022) cabe:
+- ao Tesouro Nacional
+- aos tribunais de justiça
+* aos próprios oficiais, a partir dos emolumentos
+- aos usuários, por taxa específica
+C: Por meio do ONSERP e dos operadores setoriais (Provimento 139/2023).
+Q O certificado digital notarizado do e-Notariado é emitido presencialmente em cartório de notas e tem validade de:
+- 1 ano
+* 3 anos
+- 5 anos
+- prazo indeterminado
+C: Depois, emite-se um novo em qualquer cartório de notas.
+Q No tratamento de dados pessoais pelos cartórios, o oficial atua como controlador e deve nomear encarregado de proteção de dados.
+= Certo
+C: LGPD e Provimento 134/2022 do CNJ.
+
+## TRILHA Usucapião extrajudicial | Registros Públicos
+
+FASE quiz Cabimento e ata notarial
+Q A usucapião extrajudicial do art. 216-A da LRP:
+- substitui obrigatoriamente a via judicial
+* é facultativa e restrita a direitos reais sobre imóveis
+- alcança bens móveis e imóveis
+- admite bens públicos dominicais
+C: Provimento 65 do CNJ, art. 2º; vedada para bens públicos.
+Q É dispensada a representação do usucapiente por advogado no procedimento extrajudicial.
+= Errado
+C: Advogado ou defensor público é obrigatório.
+Q A ata notarial da usucapião extrajudicial deve ser lavrada:
+- por qualquer tabelião do país
+* pelo tabelião do município do imóvel ou da maior parte dele
+- pelo registrador de imóveis
+- pelo juiz corregedor
+C: Art. 5º do Provimento 65; exceção à livre escolha do tabelião.
+Q A ata notarial pode basear-se exclusivamente nas declarações do requerente.
+= Errado
+C: Deve reunir documentos, imagens, testemunhas e pode incluir diligência no imóvel.
+Q A planta e o memorial descritivo podem ser assinados por qualquer pessoa, sem anotação de responsabilidade técnica.
+= Errado
+C: Profissional habilitado, com ART ou RRT.
+
+FASE mem Prazos e regras do art. 216-A
+P 15 dias = Prazo dos notificados, dos entes públicos e do edital
+P Silêncio do confinante = Concordância
+P Silêncio do ente público = Não é consentimento nem impede o procedimento
+P Edital duas vezes = Notificando não encontrado
+P 30 dias = Suspensão da ação judicial para usar a via extrajudicial
+P Síndico = Notificado no caso de condomínio edilício
+
+FASE quiz Processamento no Registro de Imóveis
+Q Notificado o titular de direito na matrícula que não assinou a planta, seu silêncio em 15 dias é interpretado como:
+- recusa
+* concordância
+- impugnação justificada
+- desistência do requerente
+C: Art. 216-A, § 2º, da LRP.
+Q Após a Lei 14.382/2022, qualquer impugnação, ainda que injustificada, impede a usucapião extrajudicial.
+= Errado
+C: Só a justificada leva o caso ao juízo; a injustificada não é admitida, cabendo dúvida.
+Q Em caso de impugnação justificada, o oficial:
+- rejeita o pedido e arquiva
+* remete os autos ao juízo da comarca, cabendo ao requerente emendar a inicial
+- suscita dúvida de ofício
+- decide a impugnação no mérito
+C: Art. 216-A, § 10.
+Q O registrador pode realizar ou solicitar diligências para esclarecer pontos de dúvida.
+= Certo
+C: Art. 216-A, § 5º; a qualificação vai além da conferência formal.
+Q Imóvel em duas circunscrições: o pedido vai ao Registro de Imóveis:
+- de livre escolha do requerente
+* da circunscrição da maior parte do imóvel
+- do domicílio do requerente
+- de qualquer um, em qualquer caso
+C: Provimento 65 do CNJ, art. 2º.
+
+FASE quiz Desfecho
+Q A rejeição do pedido extrajudicial impede o ajuizamento da ação de usucapião.
+= Errado
+C: Art. 216-A, § 9º.
+Q Em qualquer hipótese, é vedada a abertura de matrícula ao registrar a usucapião extrajudicial.
+= Errado
+C: O registro pode abrir matrícula, se for o caso (§ 6º).
+Q Sendo insuficientes os documentos da posse, ela pode ser comprovada por:
+- simples declaração do requerente
+* justificação administrativa perante o próprio cartório
+- testemunho do confinante por escrito particular
+- certidão do município
+C: Art. 216-A, § 15, com o rito dos arts. 382 e 383 do CPC.
+Q É vedada a suscitação de dúvida no procedimento de usucapião extrajudicial.
+= Errado
+C: Art. 216-A, § 7º: é sempre lícito suscitar dúvida.
+Q A usucapião extrajudicial pode recair sobre outros direitos reais além da propriedade.
+= Certo
+C: Art. 2º, § 1º, do Provimento 65.
+
+## TRILHA Registro Civil das Pessoas Naturais I | Registros Públicos
+
+FASE quiz Atribuições
+Q Os ofícios da cidadania podem prestar, por convênio, serviços remunerados:
+* ligados à identificação do cidadão, com homologação do Judiciário
+- de qualquer natureza, sem homologação
+- apenas gratuitos
+- de registro de imóveis
+C: Art. 29, §§ 3º e 4º, da LRP; ADI 5.855.
+Q O apostilamento substitui a consularização de documento público para uso em países signatários da Convenção da Apostila.
+= Certo
+C: Decreto 8.660/2016; o CNJ é a autoridade competente.
+Q Documento particular com firma reconhecida pode ser apostilado para atestar o reconhecimento de firma feito pelo tabelião.
+= Certo
+C: Consignando na apostila que não se trata de documento público.
+Q A impugnação contra a instauração de procedimento por suspeita de falsidade no apostilamento deve ser apresentada em:
+- 15 dias, ao juiz
+* 5 dias, ao próprio oficial
+- 30 dias, à Corregedoria Nacional
+- 10 dias, ao MP
+C: Sem reconsideração, a corregedoria decide em 30 dias.
+Q A Declaração de Nascido Vivo dispensa o registro de nascimento.
+= Errado
+C: A DNV só atenua os efeitos do sub-registro.
+
+FASE mem Livros do RCPN
+P Livro A = Nascimento
+P Livro B = Casamento
+P Livro C = Óbitos
+P Livro C-Auxiliar = Natimortos
+P Livro D = Proclamas
+P Livro E = Emancipação, interdição, ausência e opção de nacionalidade
+
+FASE quiz Princípios
+Q O pedido de certidão ao RCPN precisa ser motivado.
+= Errado
+C: Art. 17 da LRP: qualquer pessoa pode requerer sem informar o motivo, salvo sigilos legais.
+Q O registro de nascimento lavrado fora da circunscrição competente:
+- é nulo
+- é inexistente
+* é válido, mas sujeita o oficial a responsabilidade disciplinar
+- deve ser cancelado de ofício
+C: A territorialidade é regra administrativa.
+Q É competente para o registro de casamento o cartório:
+* da residência de ao menos um dos nubentes
+- do local da celebração religiosa
+- do domicílio dos pais da noiva
+- de livre escolha
+C: Art. 67 da LRP.
+Q Pelo princípio da rogação, o registrador, em regra, só atua mediante provocação.
+= Certo
+C: Art. 13 da LRP, salvo anotações e averbações obrigatórias.
+Q A presunção de veracidade do registro civil é absoluta.
+= Errado
+C: É relativa; o registro civil não admite sistema como o Torrens.
+
+FASE quiz Retificações
+Q A retificação extrajudicial do art. 110 da LRP:
+- exige manifestação do MP
+* independe do MP e cabe para erros de constatação imediata
+- é obrigatória antes da via judicial
+- serve para mudar o regime de bens
+C: É facultativa e pode ser feita de ofício ou a pedido.
+Q Mudar o regime de bens do casamento é hipótese de retificação do registro.
+= Errado
+C: É alteração do fato registrado; retificação pressupõe erro.
+Q No procedimento judicial de retificação do art. 109 da LRP, o oficial de registro é parte legítima passiva.
+= Errado
+C: É jurisdição voluntária; o oficial não é parte nem interessado.
+Q O STJ admite retificar a profissão no assento para fazer prova previdenciária de trabalho rural.
+= Errado
+C: É informação periférica do registro.
+Q O procedimento destinado a completar registro incompleto chama-se:
+- restauração
+* suprimento
+- retificação
+- trasladação
+C: Restauração reconstitui livro ou ato perdido.
+
+## TRILHA Registro Civil das Pessoas Naturais II | Registros Públicos
+
+FASE quiz Atos do RCPN
+Q O rol de atos de averbação na LRP e no Código Civil é:
+- taxativo
+* exemplificativo
+- definido só pelo CNJ
+- limitado ao divórcio e à filiação
+C: Qualquer fato que altere registro anterior pode ser averbado.
+Q A averbação requerida com documento idôneo exige prévia manifestação do Ministério Público.
+= Errado
+C: A Lei 13.484/2017 retirou a oitiva do MP do art. 97.
+Q O óbito é anotado nos assentos de nascimento e de casamento, com remissões recíprocas.
+= Certo
+C: Art. 107 da LRP; prazo de 5 dias.
+Q Do ponto de vista registral, a adoção gera:
+- só uma averbação no assento original
+- só um novo registro
+* averbação do cancelamento do assento original e novo registro de nascimento
+- um assento de adoção no Livro E
+C: Art. 47 do ECA.
+Q O filho de estrangeiros a serviço de seu país nascido no Brasil é registrado no Livro A como brasileiro nato.
+= Errado
+C: Registra-se no Livro E, com a observação de que não tem a nacionalidade brasileira.
+
+FASE mem Prazos e lugares do nascimento
+P 15 dias = Prazo para registrar o nascimento
+P 3 meses = Prazo se o cartório fica a mais de 30 km
+P 45 dias = Prorrogação quando declara pessoa indicada pelos pais
+P 5 dias = Comunicação ao MP no parto fora de hospital
+P Lugar do parto ou residência dos pais = Competência para o nascimento
+P Lugar do nascimento ou domicílio da mãe = Opções de naturalidade
+
+FASE quiz Nascimento
+Q Se os pais residem em locais diversos, o nascimento deve ser registrado preferencialmente no cartório da residência do pai.
+= Errado
+C: Desde a Lei 13.112/2015 não há preferência.
+Q Nas unidades interligadas das maternidades, a declaração de nascimento pode ser feita:
+* apenas pelo pai ou pela mãe
+- por qualquer parente
+- pelo administrador do hospital
+- por qualquer declarante do art. 52
+C: Os demais declarantes vão à serventia.
+Q No parto fora de estabelecimento de saúde, exigem-se:
+- três testemunhas que assistiram ao parto
+* duas testemunhas que conheçam a mãe e a gravidez, além da comunicação ao MP
+- apenas a declaração da mãe
+- autorização judicial
+C: Art. 54, item 9º, da LRP; também se emite a DNV.
+Q Criança com menos de 1 ano que morreu sem registro de nascimento terá o nascimento registrado previamente pelo cartório do óbito.
+= Certo
+C: Art. 77, § 1º, da LRP.
+Q O traslado para o Brasil do registro de óbito de brasileiro lavrado no exterior é:
+* gratuito
+- cobrado pela tabela integral
+- cobrado pela metade
+- isento só para os pobres
+C: Segue a gratuidade do registro de nascimento e óbito.
+
+FASE quiz Nome civil
+Q No silêncio do declarante, o registrador acrescenta ao prenome:
+- só o sobrenome do pai
+- só o sobrenome da mãe
+* um sobrenome do pai e um da mãe, em qualquer ordem
+- os sobrenomes dos avós
+C: Art. 55, § 2º, da LRP.
+Q O registrador pode obrigar os pais a acrescentar mais sobrenomes para evitar homonímia.
+= Errado
+C: Deve orientar, não impor.
+Q O prenome pode ser alterado imotivadamente, no cartório, depois da maioridade:
+- quantas vezes a pessoa quiser
+* uma única vez
+- só com autorização judicial
+- apenas até os 19 anos
+C: Art. 56 da LRP, com a Lei 14.382/2022.
+Q O enteado pode averbar o sobrenome do padrasto, havendo motivo justificável e concordância deste.
+= Certo
+C: Art. 57, § 8º, da LRP, sem perder os próprios sobrenomes.
+Q O oficial deve recusar o registro de prenome suscetível de expor a pessoa ao ridículo.
+= Certo
+C: Art. 55, § 1º; os pais podem submeter a recusa ao juiz.

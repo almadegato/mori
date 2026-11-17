@@ -1,3 +1,13 @@
+## Mori 8.1 — trilhas de Registros Públicos
+
+Novo pacote **Registros Públicos e Notas**, com 4 trilhas (uma por material) e cards no feed:
+- Teoria geral notarial e registral (responsabilidade, disciplina, delegação, emolumentos, SERP)
+- Usucapião extrajudicial (art. 216-A da LRP e Provimento 65 do CNJ)
+- Registro Civil das Pessoas Naturais I (atribuições, apostilamento, princípios, retificação)
+- Registro Civil das Pessoas Naturais II (atos do RCPN, nascimento, nome civil)
+
+Quem já usa o app recebe o pacote novo automaticamente ao atualizar.
+
 ## Mori 8.0 — conteúdo pré-instalado
 
 Esta versão já vem com material de estudo pronto no feed e nas trilhas:
