@@ -1,0 +1,211 @@
+# PACOTE fgv-adm | Resumos FGV · Direito Administrativo
+
+## DOC Resumos FGV · Direito Administrativo | Direito Administrativo
+
+### Improbidade e Lei Anticorrupção
+- Só há improbidade **dolosa**; divergência interpretativa baseada em jurisprudência não é improbidade.
+- **Art. 10** exige **perda patrimonial efetiva**; **art. 11** é rol taxativo.
+- Sanções: art. 9º (suspensão de direitos políticos e proibição de contratar até **14 anos**); art. 10 (até **12 anos**); art. 11 (multa de até **24 vezes** a remuneração e proibição de contratar até **4 anos**, **sem** perda da função nem suspensão de direitos políticos).
+- Prescrição: **8 anos** do fato. O texto previa recontagem pela **metade** (4 anos) após a interrupção, mas o STF afastou essa regra nas ADIs 7156 e 7236 (2026), com prazo global de 20 anos.
+- **Tema 897**: imprescritível o ressarcimento por ato **doloso**. **Súmula 634 do STJ**: particular segue o mesmo regime prescricional. O particular **não** figura sozinho no polo passivo.
+- **Tema 576**: agentes políticos (salvo o Presidente) respondem por crime de responsabilidade **e** improbidade.
+- ADIs 7.042 e 7.043: legitimidade **concorrente** das pessoas jurídicas lesadas para a ação e o ANPC.
+- **Lei Anticorrupção** (12.846/2013): responsabilidade **objetiva** da pessoa jurídica, independente da dos dirigentes; multa de **0,1% a 20%** do faturamento bruto.
+- **Leniência**: ser a **primeira**, cessar a conduta, admitir e cooperar; reduz a multa em até **2/3**; não exime da reparação integral. Prescrição de 5 anos da ciência.
+
+### Desapropriação e intervenção na propriedade
+- Caducidade da declaração: **5 anos** (utilidade pública) e **2 anos** (interesse social); nova declaração após 1 ano.
+- **Imissão provisória**: urgência + depósito; requerida em **120 dias** da alegação de urgência.
+- **Contestação**: só vício do processo ou **preço**; o resto, por ação direta.
+- **Juros compensatórios** de até **6% ao ano** sobre a diferença entre **80%** da oferta e o valor da sentença (ADI 2.332; superada a Súmula 618). Moratórios de até 6% a partir de 1º de janeiro do exercício seguinte.
+- **Tredestinação ilícita** gera retrocessão (preferência pelo preço atual); a lícita (outra finalidade pública), não. Bem incorporado não se reivindica: perdas e danos.
+- **Tema 1.019 do STJ**: desapropriação indireta prescreve em **10 anos** quando há obras ou serviços.
+- Desistência possível antes do pagamento integral, se o bem puder ser devolvido como estava. Estados desapropriam bens municipais, não o inverso.
+- **Tombamento**: coisa tombada não se destrói nem se restaura sem autorização; vizinhança não pode reduzir a visibilidade. A preferência do art. 22 do DL 25 foi revogada.
+- **Requisição**: perigo público iminente, indenização posterior se houver dano. **Servidão**: direito real, indenizável se houver prejuízo. **Limitação**: geral, em regra sem indenização.
+- Desapropriação é aquisição **originária**: o bem vem livre de ônus, e terceiros se sub-rogam no preço.
+
+### Agentes públicos e PAD (Lei 8.112/1990)
+- Penalidades: advertência, **suspensão até 90 dias**, demissão, cassação de aposentadoria (constitucional, ADPF 418), destituição.
+- **Abandono**: mais de **30 dias** consecutivos; **inassiduidade**: **60 dias** interpolados em 12 meses.
+- **Acumulação ilegal**: opção em **10 dias**; até o fim da defesa, boa-fé.
+- **Prescrição**: **5 anos** (demissão), **2 anos** (suspensão), **180 dias** (advertência), da ciência pela **autoridade competente**; interrompida pela instauração, volta a correr após **140 dias** (Súmula 635).
+- **PAD**: comissão de **3 servidores estáveis**; **60 dias** prorrogáveis; julgamento em **20 dias**.
+- Súmulas do STJ: **591** (prova emprestada com contraditório), **592** (excesso de prazo só anula com prejuízo), **611** (denúncia anônima com investigação prévia), **650** (sem discricionariedade para pena diversa da demissão nas hipóteses do art. 132), **665** (controle judicial de legalidade e proporcionalidade).
+- **SV 5**: falta de advogado no PAD não ofende a Constituição.
+- Absolvição criminal por inexistência do fato ou negativa de autoria afasta a responsabilidade administrativa.
+
+### Serviços públicos, concessões e PPP
+- **Serviço adequado**: regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade. Corte após **aviso prévio** por razão técnica ou inadimplemento; **não** pode começar na sexta, fim de semana, feriado ou véspera.
+- **Concessão** (pessoa jurídica ou consórcio, concorrência ou diálogo competitivo) x **permissão** (pessoa física ou jurídica, adesão, precária).
+- Extinção: **encampação** (interesse público, **lei específica** e **prévia** indenização); **caducidade** (inexecução, decreto após processo, indenização **posterior**); **rescisão** (concessionária, **judicial**, sem parar o serviço até o trânsito).
+- **PPP**: patrocinada ou administrativa; vedada abaixo de **R$ 10 milhões**, prazo menor que **5 anos** ou só mão de obra/equipamento/obra; prazo de **5 a 35 anos**; SPE e repartição de riscos.
+- **Tema 130**: responsabilidade objetiva da concessionária também perante **não usuários**.
+- Corte por **débito antigo** é vedado; dívida de antigo ocupante é **pessoal**, não propter rem. Súmulas **407** (tarifa por faixas) e **356** (assinatura básica).
+
+### Licitações e contratos (Lei 14.133/2021)
+- **Modalidades**: pregão, concorrência, concurso, leilão e **diálogo competitivo**; extintos tomada de preços e convite.
+- Fases: preparatória, edital, propostas, **julgamento antes da habilitação** (regra), recursal e homologação.
+- **Inexigibilidade** (art. 74): rol **exemplificativo** (fornecedor exclusivo, artista consagrado, notória especialização, credenciamento, imóvel singular).
+- **Dispensa** (art. 75): rol **taxativo**; emergência com contrato de até **1 ano**, sem prorrogação nem recontratação.
+- Contratos contínuos: até **5 anos**, prorrogáveis até **10**; contratos de eficiência até 35 com investimento; escopo predefinido prorroga automaticamente.
+- **Sanções**: impedimento no ente por até **3 anos**; **inidoneidade** em todos os entes de **3 a 6 anos**; prescrição de 5 anos.
+- **Trabalhistas** (art. 121): Administração responde **solidariamente** pelos previdenciários e **subsidiariamente** pelos trabalhistas na dedicação exclusiva de mão de obra, **se** falhou na fiscalização. **Tema 1.118**: ônus da prova da falha é do **empregado**.
+- Normas gerais são da **União** (art. 22, XXVII); crimes estão no CP (arts. 337-E a 337-P).
+
+### Atos e processo administrativo (Lei 9.784/1999)
+- **Motivação** obrigatória em atos que afetam direitos, sanções, licitações, recursos, anulação e convalidação; admite motivação **aliunde**.
+- **Decadência**: **5 anos** para anular ato favorável, salvo **má-fé**; efeitos patrimoniais contínuos contam do primeiro pagamento. **Súmula 633 do STJ**: aplicável a Estados e Municípios sem lei própria.
+- **Convalidação**: defeito sanável sem lesão ao interesse público nem a terceiros.
+- **Recurso**: legalidade e mérito; reconsideração em **5 dias**; até **3 instâncias**; prazo de **10 dias**; sem caução (**SV 21**); em regra sem efeito suspensivo.
+- **Reformatio in pejus**: admitida no **recurso**, cientificando o recorrente; **vedada na revisão**.
+- Indelegáveis: atos normativos, decisão de recursos e competência exclusiva.
+- **Tema 532**: delegação do poder de polícia, por lei, a estatal de capital majoritariamente público prestadora exclusiva de serviço público, em regime não concorrencial (BHTrans).
+- Elementos: competência, finalidade, forma (vinculados); motivo e objeto (mérito). **Motivos determinantes** vinculam o ato.
+
+### Estatais, terceiro setor e LAI
+- **Estatais** (Lei 13.303/2016): criação autorizada por lei específica; empresa pública com capital **integralmente público** e qualquer forma; SEM é **S.A.** com maioria votante pública.
+- Conselho com **25%** de independentes; licitação própria; dispensa por valor de **R$ 100 mil** (obras) e **R$ 50 mil** (demais); contratos até 5 anos; **não se sujeitam à falência**.
+- **Tema 1.022**: dispensa de empregados deve ser **motivada**, sem processo administrativo. **Tema 253**: SEM em concorrência com lucro não tem precatórios.
+- **OS**: qualificação **discricionária**, **contrato de gestão**; sem licitação formal nem concurso, com procedimento objetivo (ADI 1.923).
+- **OSCIP**: qualificação **vinculada**, **termo de parceria**.
+- **MROSC**: termo de **colaboração** (proposta da Administração), de **fomento** (proposta da OSC) e **acordo de cooperação** (sem repasse); chamamento público.
+- **LAI**: pedido sem motivação; resposta em **20 dias** + 10; recurso em 10 dias. Sigilo: ultrassecreta **25**, secreta **15**, reservada **5** anos. Informações pessoais até **100 anos**. Transparência ativa para municípios com mais de **10 mil** habitantes.
+- **Tema 483**: divulgação nominal de remunerações é legítima. **Tema 569**: Sistema S sem concurso.
+
+### Responsabilidade do Estado, notários e registradores
+- **Art. 37, § 6º, da CF**: PJ de direito público e privadas prestadoras de serviço público respondem **objetivamente**; regresso contra o agente por dolo ou culpa.
+- **Tema 940** (dupla garantia): a vítima processa o **Estado**, não o agente.
+- **Tema 592**: o Estado responde pela morte de detento quando descumpre o dever específico de proteção. **Tema 365**: indeniza presos em situação degradante. **Tema 362**: crime de **foragido** só gera responsabilidade com nexo causal direto com a fuga.
+- **Notários e registradores** (art. 22 da Lei 8.935): respondem **pessoalmente**, por **culpa ou dolo** (subjetiva); prescrição de **3 anos** da lavratura do ato.
+- **Tema 777**: o **Estado** responde **objetivamente** pelos atos de tabeliães e registradores, com **regresso obrigatório** por dolo ou culpa (sob pena de improbidade).
+- O tabelionato não tem personalidade: responde o **titular na data do ato**. Notários não se aposentam compulsoriamente (ADI 2.602).
+- Risco administrativo admite excludentes; risco integral (nuclear, ambiental), não.
+
+### Autarquias e agências reguladoras
+- **Autarquias**: criadas por **lei específica**, direito público, atividade típica de Estado. Prerrogativas: bens públicos, imunidade recíproca, **prazo em dobro**, precatórios e remessa necessária.
+- **Agências reguladoras** (Lei 13.848/2019): autarquias de **regime especial**, sem subordinação hierárquica, com autonomia e dirigentes a termo.
+- Dirigentes: indicação do Presidente com aprovação do **Senado**; mandato de **5 anos**, não coincidentes, **sem recondução**; perda só por renúncia, condenação transitada ou PAD; **quarentena de 6 meses**.
+- **AIR** (Análise de Impacto Regulatório) obrigatória antes de atos normativos de interesse geral; ouvidor com mandato de 3 anos.
+- **Agência executiva**: qualificação de autarquia ou fundação com contrato de gestão; não é nova entidade.
+- **ADI 1.717**: conselhos profissionais são **autarquias**; **Tema 877**: não usam precatórios. **ADI 3.026**: a OAB não integra a Administração indireta.
+- **ADI 4.874**: poder normativo técnico da ANVISA. **ADI 1.949**: lei estadual não pode permitir exoneração ad nutum de dirigente de agência.
+- **Descentralização** cria outra pessoa (controle de tutela, finalístico); **desconcentração** distribui entre órgãos (hierarquia).
+
+## TRILHA Resumos FGV · Direito Administrativo | Direito Administrativo
+
+FASE quiz Improbidade e desapropriação
+Q A condenação por ato de improbidade do art. 11 pode gerar:
+- perda da função pública
+- suspensão dos direitos políticos
+* multa de até 24 vezes a remuneração e proibição de contratar até 4 anos
+- perda dos bens acrescidos
+C: Art. 12, III, após a Lei 14.230/2021.
+Q A multa da Lei Anticorrupção varia de:
+- 1% a 10% do lucro
+* 0,1% a 20% do faturamento bruto do exercício anterior
+- 5% a 30% do contrato
+- até 2/3 do dano
+C: Art. 6º, I, da Lei 12.846/2013.
+Q Os juros compensatórios na desapropriação são de até 6% ao ano sobre a diferença entre 80% da oferta e o valor da sentença.
+= Certo
+C: ADI 2.332; superada a Súmula 618 do STF.
+Q A tredestinação lícita, para outra finalidade pública, gera direito de retrocessão.
+= Errado
+C: Só a tredestinação ilícita gera retrocessão.
+
+FASE quiz Servidores e PAD
+Q A inassiduidade habitual que leva à demissão corresponde a faltas sem justa causa por:
+- 30 dias consecutivos
+* 60 dias interpolados em 12 meses
+- 90 dias no ano
+- 15 dias no mês
+C: Art. 132 c/c art. 139 da Lei 8.112; abandono é mais de 30 dias consecutivos.
+Q A prescrição disciplinar, interrompida pela instauração do PAD, volta a correr após:
+- 60 dias
+- 120 dias
+* 140 dias
+- 1 ano
+C: Súmula 635 do STJ.
+Q A falta de defesa técnica por advogado no PAD não ofende a Constituição.
+= Certo
+C: SV 5.
+Q O excesso de prazo para conclusão do PAD gera nulidade automática.
+= Errado
+C: Súmula 592: só com demonstração de prejuízo.
+
+FASE mem Prazos administrativos
+P 5 anos = Decadência para anular ato favorável (Lei 9.784)
+P 10 dias = Prazo do recurso administrativo
+P 120 dias = Pedido de imissão provisória após a urgência
+P 180 dias = Prescrição da advertência no PAD
+P 3 a 6 anos = Declaração de inidoneidade
+P 25 anos = Sigilo da informação ultrassecreta
+
+FASE quiz Concessões e licitações
+Q A encampação exige:
+- inadimplemento da concessionária
+* lei autorizativa específica e prévia indenização
+- ação judicial da concessionária
+- decreto com indenização posterior
+C: Art. 37 da Lei 8.987/1995; caducidade é por inexecução.
+Q A responsabilidade objetiva da concessionária alcança também terceiros não usuários.
+= Certo
+C: Tema 130 do STF.
+Q O rol de hipóteses de dispensa de licitação na Lei 14.133/2021 é:
+* taxativo
+- exemplificativo
+- definido por decreto de cada ente
+- igual ao da inexigibilidade
+C: O da inexigibilidade (art. 74) é exemplificativo.
+Q Na terceirização com dedicação exclusiva de mão de obra, a Administração responde subsidiariamente pelos encargos trabalhistas mesmo sem falha na fiscalização.
+= Errado
+C: Exige falha comprovada; ônus do empregado (Tema 1.118).
+
+FASE quiz Atos, estatais e terceiro setor
+Q A reformatio in pejus no processo administrativo federal é:
+- vedada em qualquer caso
+* admitida no recurso, com prévia ciência do recorrente, e vedada na revisão
+- admitida apenas na revisão
+- admitida sem ciência do recorrente
+C: Arts. 64 e 65 da Lei 9.784/1999.
+Q É exigível depósito prévio como condição para recurso administrativo.
+= Errado
+C: SV 21 e Súmula 373 do STJ.
+Q As organizações sociais vinculam-se ao Poder Público por:
+- termo de parceria
+* contrato de gestão
+- termo de fomento
+- acordo de cooperação
+C: Lei 9.637/1998; OSCIP usa termo de parceria.
+Q As estatais devem motivar a dispensa de seus empregados, sem necessidade de processo administrativo.
+= Certo
+C: Tema 1.022 do STF.
+
+FASE mem Temas do STF no Administrativo
+P Tema 897 = Ressarcimento por improbidade dolosa é imprescritível
+P Tema 576 = Agente político responde por improbidade e crime de responsabilidade
+P Tema 1.019 do STJ = Desapropriação indireta prescreve em 10 anos
+P Tema 532 = Delegação de poder de polícia a estatal (BHTrans)
+P Tema 1.118 = Ônus da prova da falha na fiscalização é do empregado
+P Tema 483 = Divulgação nominal de remunerações
+
+FASE quiz Responsabilidade do Estado e agências
+Q Pela teoria da dupla garantia (Tema 940), a vítima de dano causado por agente público deve ajuizar a ação contra:
+* o Estado ou a prestadora de serviço público
+- o agente, diretamente
+- ambos, em litisconsórcio necessário
+- o agente, se houver dolo
+C: O agente é parte ilegítima; responde em regresso.
+Q Notários e registradores respondem pessoalmente pelos danos que causarem, por culpa ou dolo.
+= Certo
+C: Art. 22 da Lei 8.935/1994; o Estado responde objetivamente (Tema 777).
+Q O mandato dos dirigentes de agências reguladoras federais é de:
+- 3 anos, com uma recondução
+- 4 anos, coincidente com o do Presidente
+* 5 anos, não coincidentes, vedada a recondução
+- indeterminado
+C: Lei 9.986/2000, com a Lei 13.848/2019.
+Q Os conselhos de fiscalização profissional submetem-se ao regime de precatórios.
+= Errado
+C: Tema 877 do STF.

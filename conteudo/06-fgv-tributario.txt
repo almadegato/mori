@@ -1,0 +1,195 @@
+# PACOTE fgv-trib | Resumos FGV · Direito Tributário
+
+## DOC Resumos FGV · Direito Tributário | Direito Tributário
+
+### Impostos em espécie: ITBI, ITCMD, ITR, IR, IOF e PIS/COFINS
+- **ITBI**: transmissão onerosa inter vivos de imóveis e direitos reais (exceto garantia). Não incide na **integralização de capital** nem em fusão, incorporação, cisão ou extinção, salvo atividade preponderante imobiliária. **Tema 796**: a imunidade não cobre o valor que **excede** o capital integralizado.
+- **Tema 1.124 do STF**: fato gerador do ITBI só com o **registro**; não incide na promessa nem na cessão de direitos.
+- **Tema 1.113 do STJ**: base do ITBI é o valor de **mercado**, não vinculado ao IPTU; o valor declarado presume-se verdadeiro, afastável só por processo (art. 148); vedado valor de referência unilateral.
+- **ITCMD**: imóveis, Estado da **situação**; móveis, Estado do **domicílio do falecido** ou do doador; teto de **8%** (Senado); **progressivo obrigatório** (EC 132). Súmulas do STF **112** (alíquota da abertura da sucessão), **113** (valor na avaliação), **114**, **331** (incide na morte presumida), **590**.
+- **ITR**: progressivo; imune a **pequena gleba** explorada por quem não tem outro imóvel; município que fiscaliza fica com **100%**.
+- **IR**: generalidade, universalidade e progressividade. Súmulas do STJ: **498** (não incide sobre dano moral), **386** (férias proporcionais isentas), **598** (moléstia grave sem laudo oficial), **627** (sem contemporaneidade dos sintomas). **Tema 1.037**: isenção por moléstia não vale para quem está **em atividade**. **Tema 808**: não incide sobre juros de mora de verbas remuneratórias pagas com atraso.
+- **IOF**: alíquotas por ato do Executivo, exceção às anterioridades; ouro ativo financeiro só IOF (mín. 1%); **Súmula 664** (não incide sobre saque da poupança).
+- **Tema 69**: **ICMS fora da base do PIS/COFINS** (o destacado), efeitos desde 15/3/2017.
+- **Tema 745**: ICMS sobre energia e telecomunicações acima da alíquota geral viola a **seletividade**.
+
+### Crédito tributário: suspensão, extinção, decadência e prescrição
+- **Lançamento** vinculado, regido pela lei da data do fato gerador (art. 144).
+- **Suspensão** (art. 151, rol taxativo): moratória, depósito integral, impugnações, liminar em MS, liminar/tutela, parcelamento (e as novas hipóteses da LC 236/2026). **Súmula 112 do STJ**: depósito só suspende se **integral e em dinheiro**.
+- **Exclusão**: isenção e **anistia** (só infrações anteriores à lei).
+- **Decadência**: art. 173, I, ou art. 150, § 4º. **Súmula 555** (sem declaração, art. 173, I); **Súmula 436** (declaração constitui o crédito); **Súmula 622** (a notificação do auto faz cessar a decadência; a prescrição começa após a instância administrativa).
+- **Prescrição** (art. 174): 5 anos da constituição definitiva; interrompe pelo **despacho que ordena a citação**, protesto (inclusive **extrajudicial**, LC 208/2024), ato que constitua em mora e reconhecimento do débito. **Súmula 653**: pedido de parcelamento, **mesmo indeferido**, interrompe.
+- **SV 8**: prescrição e decadência exigem **lei complementar**.
+- **Súmula 446**: declarado e não pago, legítima a recusa de certidão.
+- Art. 185: presunção de fraude na alienação após **inscrição em dívida ativa**; art. 185-A: indisponibilidade com citação, sem pagamento e sem bens.
+
+### Execução fiscal e cautelar fiscal
+- **Embargos** em **30 dias** da garantia; sem garantia, não cabem; sem reconvenção nem compensação não reconhecida.
+- **Tema 1.184 do STF**: legítima a extinção de execução de **baixo valor** por falta de interesse; ajuizamento exige tentativa de conciliação e **protesto** prévio. Resolução CNJ 547/2024: extinção abaixo de **R$ 10 mil** sem movimentação útil há mais de 1 ano.
+- **Tema 566**: suspensão de 1 ano automática; só **constrição efetiva ou citação** interrompem a intercorrente; falta de intimação da Fazenda só anula com prejuízo. **Tema 390**: art. 40 da LEF constitucional.
+- **Averbação pré-executória**: constitucional a averbação, **inconstitucional** a indisponibilidade administrativa sem juiz.
+- Súmulas do STJ: **392** (substituir a CDA até a sentença dos embargos, sem mudar o sujeito passivo), **314**, **106** (demora da Justiça não gera prescrição), **393**, **515** (reunião de execuções é faculdade).
+- Seguro garantia e fiança substituem dinheiro com acréscimo de **30%**.
+- **Cautelar fiscal** (Lei 8.397): após a constituição do crédito (exceções do art. 2º, V, b, e VII); hipóteses como dívidas acima de **30%** do patrimônio.
+
+### Responsabilidade tributária
+- **Art. 130**: adquirente sub-roga-se nos tributos do imóvel, salvo prova de quitação no título; na **arrematação**, sub-rogação **no preço**. **Tema 1.134 do STJ**: edital não pode atribuir ao arrematante débitos anteriores.
+- **Art. 131**: sucessor e meeiro até o limite do quinhão ou meação; espólio pelos tributos do falecido.
+- **Art. 133** (fundo de comércio): integral se o alienante cessa; **subsidiária** se prossegue ou recomeça em **6 meses**; não se aplica à alienação judicial na falência ou de UPI na recuperação.
+- **Art. 134**: terceiros (pais, tutores, inventariante, **tabeliães**...) "solidariamente", mas só se impossível cobrar do contribuinte; só multas **moratórias**.
+- **Art. 135**: administradores por excesso de poderes ou infração à lei. **Súmula 430**: inadimplemento não gera responsabilidade do sócio. **Súmula 435**: dissolução irregular.
+- **Tema 981**: redireciona-se a quem administrava na **dissolução irregular**, ainda que não no fato gerador. **Tema 962**: não a quem saiu regularmente e não deu causa à dissolução.
+- **Súmula 554**: sucessora responde também pelas **multas** até a sucessão. Nome na CDA inverte o ônus (Tema 103).
+- **Tema 13 do STF**: inconstitucional a solidariedade automática dos sócios por débitos previdenciários (art. 13 da Lei 8.620).
+
+### Imunidades tributárias
+- **Art. 150, VI**: recíproca; templos e suas organizações assistenciais; partidos, sindicatos de trabalhadores, educação e assistência sem fins lucrativos; livros, jornais e papel; fonogramas brasileiros.
+- Recíproca alcança autarquias, fundações e, pela EC 132, a empresa pública **postal**; não alcança atividade econômica ou com tarifa.
+- **IPTU de templos**: imunes mesmo **locatárias** (EC 116/2022). **SV 52**: imóvel alugado a terceiros continua imune se a renda for aplicada nas finalidades.
+- Requisitos do **art. 14 do CTN**: não distribuir patrimônio, aplicar recursos **no País**, escrituração regular.
+- **SV 57**: e-book e e-readers são imunes. **Súmula 730**: previdência fechada só se não houver contribuição dos beneficiários.
+- **Tema 32**: o modo beneficente (art. 195, § 7º) exige **lei complementar**.
+- **Cartórios pagam ISS** (ADI 3.089), sobre os emolumentos.
+- **Temas 385 e 437**: concessionária privada de bem público paga IPTU. **Tema 508**: SEM com ações em bolsa não tem imunidade.
+- Imunidade beneficia só o **contribuinte de direito** (Tema 342); interpretação **ampliativa** (isenção é literal, art. 111).
+
+### Legalidade e anterioridade
+- **Exceções à legalidade** (alíquotas): II, IE, IPI, IOF, CIDE-combustíveis e ICMS monofásico.
+- **Exceções às duas anterioridades**: II, IE, IOF, extraordinário de guerra e empréstimo compulsório de guerra/calamidade.
+- **Só à anual**: IPI, contribuições da seguridade (só 90 dias), CIDE e ICMS-combustíveis no restabelecimento.
+- **Só à nonagesimal**: IR e base de cálculo do IPTU e do IPVA.
+- **MP** que majora imposto (salvo II, IE, IPI, IOF e extraordinário) só produz efeitos no exercício seguinte se **convertida** até o fim do ano.
+- **SV 50**: mudar o prazo de recolhimento não se sujeita à anterioridade.
+- Revogação de benefício fiscal = **majoração indireta**, sujeita às anterioridades.
+- **Súmula 160 do STJ**: atualizar o IPTU por decreto acima da correção é vedado.
+- **Tema 829**: lei pode autorizar ato infralegal a fixar o valor de taxa, com teto. **Tema 939**: Executivo reduz e restabelece PIS/COFINS sobre receitas financeiras nos limites da lei.
+- **DIFAL** (LC 190/2022): sem anterioridade anual, com a nonagesimal.
+
+### Obrigação tributária e sujeição passiva
+- Obrigação **principal** (tributo ou penalidade) e **acessória** (deveres instrumentais); descumprida, a acessória converte-se em principal quanto à multa.
+- Fato gerador: de fato (circunstâncias materiais) e jurídico (definitivamente constituído); condição **suspensiva** no implemento; **resolutória** desde o ato.
+- **Pecunia non olet** (art. 118): tributa-se até atividade ilícita.
+- **Art. 123**: convenções particulares não alteram o sujeito passivo perante o Fisco. **Súmula 614**: locatário não discute nem repete IPTU.
+- **Solidariedade** (arts. 124 e 125): interesse comum ou lei; **sem benefício de ordem**; isenção pessoal só exonera o beneficiado; interrupção da prescrição atinge todos.
+- **Tema 122 do STJ**: promitente comprador e proprietário são contribuintes do IPTU; **Súmula 399**: lei municipal define o sujeito passivo.
+- Capacidade tributária passiva independe da capacidade civil. Domicílio de eleição pode ser recusado.
+
+### Denúncia espontânea e multas
+- **Art. 138**: denúncia com pagamento do tributo e **juros** exclui a responsabilidade; não é espontânea após início de procedimento fiscal.
+- **Súmula 360 do STJ**: não cabe para tributo **declarado** e pago com atraso. Cabe na **retificação** antes da fiscalização com pagamento da diferença.
+- Afasta **multa moratória e punitiva**; não se aplica à **obrigação acessória autônoma** (atraso na declaração); **parcelamento não** é denúncia espontânea.
+- **Tema 736**: inconstitucional multa isolada pelo mero indeferimento de compensação ou ressarcimento, salvo má-fé.
+- Multa qualificada federal: **100%**, **150%** na reincidência (Lei 14.689/2023; Tema 863). Moratória até 20%.
+
+### Repetição de indébito e compensação
+- **Art. 165**: restituição independe de protesto. **Art. 166**: tributo indireto só a quem provar que **assumiu o encargo** ou estiver autorizado (**Súmula 546**). **Tema 173 do STJ**: contribuinte de fato não tem legitimidade, salvo exceções (energia elétrica).
+- Prazo de **5 anos** da extinção (pagamento antecipado, LC 118/2005; **Tema 4**: ações a partir de 9/6/2005). Anulatória da decisão que nega restituição: **2 anos** (art. 169).
+- **Compensação** depende de lei; vedada antes do **trânsito** quando o tributo é contestado (art. 170-A).
+- Tributos federais: só **SELIC** desde o pagamento. **Súmula 162** (correção desde o pagamento), **188** (juros do trânsito, afastada pela SELIC).
+- **Súmula 461**: escolher precatório ou compensação. **Súmula 213**: MS declara o direito à compensação; **Súmula 460**: não convalida compensação já feita. **Súmula 625**: pedido administrativo não interrompe a prescrição.
+
+### Reforma tributária e taxas
+- **IBS** (Estados e Municípios, Comitê Gestor) substitui ICMS e ISS; **CBS** (federal) substitui PIS, COFINS e IPI (zerado, salvo ZFM).
+- Comuns: base ampla, **não cumulatividade plena**, **destino**, **por fora**, legislação única, reduções de 30% ou 60%, alíquota zero e **cashback**.
+- **Imposto Seletivo**: bens prejudiciais à saúde ou ao meio ambiente; não incide em exportação, energia e telecomunicações.
+- **Transição**: teste em **2026** (CBS 0,9%, IBS 0,1%); CBS cheia em **2027**; redução de ICMS e ISS de 2029 a 2032; extinção em **2033**.
+- IPVA sobre aeronaves e embarcações e ambiental; ITCMD progressivo; base do IPTU atualizável pelo Executivo.
+- **Taxas**: poder de polícia ou serviço **específico e divisível**; sem base própria de imposto. **SV 19** (lixo: válida), **SV 29** (pode usar elementos da base de imposto sem identidade integral), **SV 41** (iluminação pública não por taxa; há a COSIP). Segurança pública não comporta taxa. **Tema 217**: taxa de renovação de alvará com órgão estruturado.
+
+## TRILHA Resumos FGV · Direito Tributário | Direito Tributário
+
+FASE quiz Impostos em espécie
+Q O fato gerador do ITBI ocorre:
+- na assinatura da promessa de compra e venda
+- na lavratura da escritura
+* com a efetiva transferência da propriedade, pelo registro
+- no pagamento do preço
+C: Tema 1.124 do STF.
+Q A base de cálculo do ITBI está vinculada ao valor venal do IPTU.
+= Errado
+C: Tema 1.113 do STJ: valor de mercado; vedado valor de referência unilateral.
+Q Não incide imposto de renda sobre indenização por danos morais.
+= Certo
+C: Súmula 498 do STJ.
+Q O ITCMD sobre bens móveis compete ao Estado:
+- da situação dos bens
+* do domicílio do falecido ou do doador
+- do domicílio do herdeiro
+- onde se processar o inventário, sempre
+C: Art. 155, § 1º, II, com a EC 132/2023.
+
+FASE quiz Crédito e execução fiscal
+Q O depósito suspende a exigibilidade do crédito tributário se for:
+- parcial, em dinheiro
+* integral e em dinheiro
+- integral, em bens
+- por seguro garantia, em qualquer caso
+C: Súmula 112 do STJ.
+Q O pedido de parcelamento indeferido não interrompe a prescrição.
+= Errado
+C: Súmula 653: configura confissão extrajudicial e interrompe.
+Q Na execução fiscal, a prescrição intercorrente só é interrompida por:
+- requerimento de diligência pela Fazenda
+* efetiva constrição patrimonial ou citação
+- despacho de mero expediente
+- intimação da Fazenda
+C: Tema 566 do STJ.
+Q A Fazenda pode substituir a CDA para alterar o sujeito passivo até a sentença dos embargos.
+= Errado
+C: Súmula 392: só para erro material ou formal.
+
+FASE mem Súmulas do crédito
+P Súmula 436 do STJ = Declaração do débito constitui o crédito
+P Súmula 555 do STJ = Sem declaração, decadência pelo art. 173, I
+P Súmula 622 do STJ = Notificação do auto encerra a decadência
+P Súmula 653 do STJ = Pedido de parcelamento interrompe a prescrição
+P SV 8 = Prescrição e decadência exigem lei complementar
+P Tema 1.184 do STF = Extinção de execução fiscal de baixo valor
+
+FASE quiz Responsabilidade e imunidades
+Q Na arrematação em hasta pública, os créditos tributários do imóvel:
+- transferem-se integralmente ao arrematante
+* sub-rogam-se no preço
+- extinguem-se
+- podem ser atribuídos ao arrematante pelo edital
+C: Art. 130, parágrafo único; Tema 1.134 do STJ.
+Q O adquirente de fundo de comércio responde subsidiariamente se o alienante prosseguir na exploração ou iniciar nova atividade em até:
+- 3 meses
+* 6 meses
+- 1 ano
+- 2 anos
+C: Art. 133, II, do CTN.
+Q Os serviços notariais e de registro estão sujeitos ao ISS.
+= Certo
+C: ADI 3.089; não há imunidade recíproca.
+Q A imunidade do IPTU dos templos alcança o imóvel em que a entidade religiosa é apenas locatária.
+= Certo
+C: Art. 156, § 1º-A, da CF (EC 116/2022).
+
+FASE quiz Anterioridade, denúncia e repetição
+Q É exceção apenas à anterioridade nonagesimal:
+- o IPI
+- o IOF
+* o imposto de renda
+- as contribuições da seguridade
+C: IR e base de cálculo do IPTU e do IPVA.
+Q Norma que altera o prazo de recolhimento do tributo sujeita-se à anterioridade.
+= Errado
+C: SV 50.
+Q A denúncia espontânea se aplica a tributo sujeito a lançamento por homologação regularmente declarado e pago com atraso.
+= Errado
+C: Súmula 360 do STJ.
+Q Na repetição de indébito de tributos federais, aplica-se:
+- correção pelo IPCA e juros de 1% ao mês
+* exclusivamente a taxa SELIC, desde o pagamento indevido
+- juros a partir do trânsito em julgado
+- TR mais juros de 6% ao ano
+C: Art. 39, § 4º, da Lei 9.250/1995.
+
+FASE mem Reforma tributária e taxas
+P IBS = Substitui ICMS e ISS, competência compartilhada
+P CBS = Substitui PIS e COFINS
+P Imposto Seletivo = Bens prejudiciais à saúde ou ao meio ambiente
+P 2033 = Extinção do ICMS e do ISS
+P SV 41 = Iluminação pública não pode ser remunerada por taxa
+P SV 19 = Taxa de coleta de lixo domiciliar é válida

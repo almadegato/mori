@@ -1,0 +1,15 @@
+## Mori 8.0 — conteúdo pré-instalado
+
+Esta versão já vem com material de estudo pronto no feed e nas trilhas:
+
+- **TJMG 2026 · Discursiva (2ª rodada)**: desconsideração da personalidade jurídica; posse, usucapião e registro de imóveis; responsabilidade civil; judicialização da saúde; improbidade após a reforma; Fazenda Pública e tributação estadual; proteção integral e adoção; ato infracional e Sinase.
+- **TJMG 2026 · Discursiva (3ª rodada)**: recuperação judicial; falência; contratos bancários; prova e nulidade no processo civil; praticidade e planejamento tributário; processo administrativo fiscal e federalismo; autonomia privada na família; planejamento sucessório.
+- **Resumos FGV**: Direito Civil, Constitucional, Administrativo, Tributário e Empresarial (50 temas).
+
+Ao todo: 124 cards de resumo, 21 mapas mentais, 252 questões e 21 trilhas com jogo da memória e chefe final.
+
+Também nesta versão:
+- O que você adiciona aparece antes do conteúdo pré-instalado no feed.
+- Menu › Biblioteca › "Restaurar conteúdos do Mori" traz de volta o que você excluiu.
+
+Instale por cima da versão anterior: seus dados são mantidos e o conteúdo novo é acrescentado automaticamente.

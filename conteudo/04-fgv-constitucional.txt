@@ -1,0 +1,198 @@
+# PACOTE fgv-const | Resumos FGV · Direito Constitucional
+
+## DOC Resumos FGV · Direito Constitucional | Direito Constitucional
+
+### Repartição de competências e iniciativa
+- **União**: material exclusiva (art. 21) e legislativa **privativa** (art. 22); LC pode autorizar Estados a legislar sobre questões específicas.
+- **Comum** (art. 23): material de todos (saúde, meio ambiente, patrimônio histórico).
+- **Concorrente** (art. 24): União edita **normas gerais**; Estados suplementam; sem lei federal, competência **plena**; lei federal superveniente **suspende a eficácia** da estadual no que for contrária, **sem revogá-la**.
+- **Estados**: remanescente; gás canalizado; regiões metropolitanas por LC.
+- **Municípios** (art. 30): **interesse local** e suplementar no que couber.
+- **Iniciativa privativa do Chefe do Executivo** (art. 61, § 1º): cargos, remuneração, organização administrativa, regime de servidores, órgãos. Aplica-se por simetria.
+- **Sanção não convalida** vício de iniciativa (Súmula 5 do STF superada).
+- **Tema 917**: lei parlamentar que cria despesa sem tratar de estrutura de órgãos nem de regime de servidores é válida.
+- SV **46** (crimes de responsabilidade: União), **38** (horário do comércio: Município), **49** (proibir comércio do mesmo ramo em área ofende livre concorrência), **39** (vencimentos das polícias do DF: União).
+- Vícios: formal **orgânico** (competência), formal **subjetivo** (iniciativa), formal objetivo (rito) e material.
+
+### Direitos fundamentais e mandado de segurança
+- Aplicação imediata (art. 5º, § 1º); tratados de direitos humanos com **3/5 em dois turnos** nas duas Casas equivalem a emendas (§ 3º).
+- **Domicílio**: flagrante, desastre ou socorro a qualquer hora; ordem judicial **durante o dia**. **Tema 280**: ingresso sem mandado exige **fundadas razões** justificadas a posteriori.
+- **MS**: direito líquido e certo; **120 dias** decadenciais (Súmula 632: constitucional); sem honorários; não cabe contra ato de gestão comercial de estatal nem decisão com recurso com efeito suspensivo ou transitada.
+- Súmulas: **266** (não cabe contra lei em tese), **269** (não substitui cobrança), **271** (sem efeitos patrimoniais pretéritos), **625** (controvérsia de direito não impede).
+- **MS coletivo**: partido com representação no Congresso; sindicato, entidade de classe ou associação **em funcionamento há 1 ano**; dispensa autorização (Súmulas 629 e 630).
+- Cotas raciais constitucionais (ADPF 186, ADC 41), com heteroidentificação. Lei 15.142/2025: **30%** das vagas em concursos.
+- **Tema 225**: Receita acessa dados bancários sem ordem judicial; **Tema 990**: compartilhamento de relatórios da UIF com o MP sem autorização judicial.
+- Eficácia **horizontal** (RE 201.819: exclusão de associado exige ampla defesa).
+
+### Administração pública e servidores
+- **Concurso**: validade até **2 anos**, prorrogável uma vez. **Tema 161**: aprovado **dentro das vagas** tem direito à nomeação; **Tema 784**: novas vagas não geram direito, salvo preterição arbitrária.
+- **Teto**: subsídio do Ministro do STF; subteto do Judiciário estadual em **90,25%**; parcelas **indenizatórias** fora. **Temas 377 e 384**: na acumulação lícita, o teto incide **sobre cada** remuneração.
+- **Acumulação**: dois de professor; professor + técnico/científico; dois de saúde regulamentados; com compatibilidade de horários.
+- **Estabilidade**: **3 anos** + avaliação especial; perda por sentença, PAD, avaliação periódica ou excesso de despesa.
+- **Previdência** (EC 103/2019, União): **62/65 anos**, 25 de contribuição, 10 no serviço público, 5 no cargo; compulsória aos **75**.
+- SV **43** (vedado provimento em outra carreira sem concurso), **44** (psicotécnico só por lei), **13** (nepotismo), **37** (Judiciário não aumenta vencimentos por isonomia); Súmula **683** (limite de idade só se justificado pelo cargo).
+- **Tema 41**: não há direito adquirido a regime jurídico; só irredutibilidade nominal.
+
+### Ordem social: saúde, indígenas, terra e cultura
+- **Saúde**: SUS com direção única em cada esfera; privados de forma **complementar**, preferência às filantrópicas; vedados recursos públicos a entidades com fins lucrativos.
+- **Indígenas**: direitos **originários**; terras são **bens da União**, inalienáveis, indisponíveis e imprescritíveis; remoção só ad referendum do Congresso. **Tema 1.031**: afastado o **marco temporal** (Lei 14.701/2023 em discussão).
+- **Reforma agrária**: União desapropria imóvel improdutivo com **TDA resgatáveis em até 20 anos**; benfeitorias úteis e necessárias **em dinheiro**. Insuscetíveis: pequena e média propriedade (se única) e a **produtiva**.
+- Função social rural (art. 186): requisitos **simultâneos** (aproveitamento, ambiente, relações de trabalho, bem-estar).
+- Títulos da reforma agrária inegociáveis por **10 anos**.
+- **Expropriação confiscatória** (art. 243): psicotrópicos ilegais e **trabalho escravo**, sem indenização.
+- Quilombos: documentos e sítios tombados; propriedade definitiva (art. 68 do ADCT); Decreto 4.887/2003 válido (autoatribuição).
+- Saúde: **Temas 793, 500, 1.234 e 6** (SV 60 e 61).
+
+### Controle de constitucionalidade
+- **Legitimados** (art. 103); com **pertinência temática**: Mesas de Assembleias, Governadores, confederações sindicais e entidades de classe nacionais.
+- Sem desistência nem intervenção de terceiros (salvo **amicus curiae**); cautelar ex nunc; **modulação por 2/3**.
+- **ADPF**: lei municipal e norma **pré-constitucional**; **subsidiariedade**.
+- **ADO**: ciência ao Poder; a órgão administrativo, prazo de **30 dias**.
+- **Reserva de plenário** (art. 97; **SV 10**); dispensada se já houver pronunciamento do plenário ou do STF.
+- **Tema 484**: TJ controla lei municipal tendo como parâmetro norma da CF de **reprodução obrigatória**, com RE.
+- **Mutação do art. 52, X** (ADIs 3.406 e 3.470): a declaração incidental do Plenário já tem efeito erga omnes; o Senado só dá publicidade.
+- Legitimidade do partido aferida na **propositura**.
+- **Súmula vinculante**: 2/3 do STF; Município propõe incidentalmente; descumprimento gera **reclamação**.
+
+### Nacionalidade, direitos políticos e partidos
+- **Natos**: nascidos no Brasil (salvo pais estrangeiros a serviço de seu país); filhos de brasileiro a serviço do Brasil; filhos de brasileiro **registrados** em repartição ou que venham residir e **optem** após a maioridade.
+- **Naturalização**: lusófonos com **1 ano** de residência e idoneidade; demais com **15 anos** sem condenação.
+- **Cargos de nato**: Presidente e Vice, Presidentes da Câmara e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas, Ministro da Defesa.
+- **Perda (EC 131/2023)**: cancelamento da naturalização por fraude ou atentado à ordem democrática; pedido expresso (sem gerar apatridia). Adquirir outra nacionalidade **deixou de ser causa**.
+- Extradição: nato **nunca**; naturalizado por crime comum anterior ou tráfico.
+- Voto facultativo: analfabetos, maiores de 70, 16 e 17 anos. Idades: **35** (Presidente, Senador), **30** (Governador), **21** (Deputado, Prefeito), **18** (Vereador).
+- **Inelegibilidade reflexa** até o 2º grau; **SV 18**: a dissolução do vínculo no mandato não a afasta. **Tema 564**: vedado o prefeito itinerante.
+- **Anterioridade eleitoral** (art. 16): não se aplica à eleição em até 1 ano.
+- Infidelidade não alcança cargos **majoritários** (ADI 5.081).
+
+### Tribunais de Contas
+- **TCU** auxilia o Congresso: parecer prévio das contas do Presidente em **60 dias** (julgamento pelo Congresso); **julga** contas dos administradores; registra admissões (exceto comissionados) e aposentadorias.
+- **Contratos**: sustação pelo **Congresso**; se não agir em **90 dias**, o Tribunal decide.
+- Decisões com débito ou multa são **título executivo**. TCU com **9** Ministros; TCE com **7** Conselheiros; vedados novos tribunais de contas municipais.
+- **Contas de Prefeito**: parecer só cai por **2/3** da Câmara. **Temas 835 e 157**: a Câmara julga contas de governo e de gestão para inelegibilidade; parecer opinativo, sem julgamento ficto.
+- **Tema 899**: ressarcimento fundado em decisão de TC prescreve em **5 anos**. **Tema 642**: o **Município** executa a multa do TCE por dano municipal. **Tema 445**: 5 anos para julgar aposentadoria.
+- **SV 3**: contraditório quando puder anular ato benéfico, salvo apreciação inicial de aposentadoria.
+- TCU não quebra sigilo bancário; não faz controle de constitucionalidade com efeitos gerais (MS 35.410).
+
+### Competência da Justiça Federal
+- **Art. 109, I**: União, autarquia ou empresa pública federal como parte, **exceto** falência, acidente de trabalho, eleitoral e trabalhista.
+- Crimes contra bens e interesses da União (**não** contravenções; Súmula 38), crimes à distância previstos em tratado, contra a organização do trabalho, a bordo de navios ou aeronaves, direitos indígenas **coletivos**.
+- Foro: União autora no domicílio do réu; ré, no do autor, do fato, da coisa ou no DF.
+- **Delegada previdenciária**: comarca sem vara federal a mais de **70 km**.
+- **IDC**: PGR suscita no **STJ** em grave violação de direitos humanos.
+- Súmulas do STJ: **150** (JF decide sobre o interesse federal), **254**, **42** (sociedade de economia mista na JE), **66** (conselhos profissionais na JF; OAB também, Tema 258), **208/209** (verba sujeita a contas federais na JF; incorporada ao município na JE), **122** (conexão atrai a JF), **147**, **140** (indígena autor ou vítima na JE).
+- **Tema 393**: pornografia infantil na internet com alcance transnacional é da JF. Interesse da União deve ser **jurídico**, não só econômico.
+
+### Ordem econômica e intervenção federal
+- **Art. 170**: valorização do trabalho e livre iniciativa; livre exercício de atividade sem autorização, salvo lei.
+- **Art. 173**: exploração direta só por **segurança nacional** ou **relevante interesse coletivo**; estatais exploradoras seguem regime privado e não têm privilégios fiscais.
+- Planejamento: **determinante** para o setor público, **indicativo** para o privado. Monopólio da União: petróleo, gás e minérios nucleares.
+- Plano diretor para cidades com mais de **20 mil** habitantes.
+- Estatais prestadoras de serviço público sem concorrência (ECT) têm **imunidade recíproca** e **precatórios**. **ADI 5.624**: vender o controle da estatal exige lei e licitação; subsidiárias, autorização genérica, sem licitação. **Tema 967**: município não pode proibir transporte por aplicativo.
+- **Intervenção federal** (art. 34): integridade nacional, invasão, ordem pública, livre exercício dos Poderes, finanças, execução de lei/ordem judicial e **princípios sensíveis**.
+- Decretação espontânea (I, II, III, V); por **solicitação** do Poder coacto ou **requisição** do STF; desobediência judicial por requisição do STF, STJ ou TSE; princípios sensíveis e lei federal por **representação do PGR** provida pelo STF.
+- Decreto ao Congresso em **24 horas**, dispensado quando apenas suspende o ato impugnado. Não se emenda a CF na intervenção. Precatório: só descumprimento **voluntário e intencional**. **Súmula 637**: não cabe RE contra decisão de TJ em intervenção estadual.
+
+## TRILHA Resumos FGV · Direito Constitucional | Direito Constitucional
+
+FASE quiz Competências
+Q Lei federal superveniente sobre normas gerais, na competência concorrente:
+- revoga a lei estadual
+* suspende a eficácia da lei estadual no que lhe for contrário
+- é inconstitucional
+- só vale após 1 ano
+C: Art. 24, § 4º, da CF.
+Q A sanção do Chefe do Executivo convalida o vício de iniciativa.
+= Errado
+C: O STF superou a Súmula 5.
+Q Fixar o horário de funcionamento de estabelecimento comercial é competência:
+* do Município
+- do Estado
+- da União
+- concorrente
+C: SV 38.
+Q A definição dos crimes de responsabilidade e das normas de seu processo é competência legislativa privativa da União.
+= Certo
+C: SV 46.
+
+FASE quiz Direitos e servidores
+Q O prazo para impetrar mandado de segurança é de:
+- 30 dias
+- 90 dias
+* 120 dias
+- 2 anos
+C: Art. 23 da Lei 12.016/2009; Súmula 632.
+Q Para impetrar MS coletivo, a associação deve estar em funcionamento há pelo menos:
+- 6 meses
+* 1 ano
+- 2 anos
+- 3 anos
+C: Art. 5º, LXX, da CF e art. 21 da Lei 12.016.
+Q Nas acumulações lícitas de cargos, o teto incide sobre a soma das remunerações.
+= Errado
+C: Temas 377 e 384: incide sobre cada uma isoladamente.
+Q O candidato aprovado dentro do número de vagas do edital tem direito subjetivo à nomeação.
+= Certo
+C: Tema 161 do STF.
+
+FASE mem Súmulas vinculantes
+P SV 10 = Reserva de plenário em decisão que afasta lei
+P SV 13 = Nepotismo
+P SV 18 = Dissolução do vínculo não afasta inelegibilidade reflexa
+P SV 43 = Vedado provimento em outra carreira sem concurso
+P SV 44 = Exame psicotécnico só por lei
+P SV 3 = Contraditório no TCU, salvo registro inicial de aposentadoria
+
+FASE quiz Controle e nacionalidade
+Q Exigem pertinência temática para ADI:
+- Presidente da República e PGR
+* Governadores, Mesas de Assembleias e confederações ou entidades de classe nacionais
+- Conselho Federal da OAB
+- Partidos políticos com representação
+C: Os demais são legitimados universais.
+Q A legitimidade do partido político para ADI é aferida:
+* no momento da propositura
+- no julgamento
+- na data da publicação da lei
+- a cada sessão
+C: A perda posterior da representação não prejudica a ação.
+Q Após a EC 131/2023, a aquisição voluntária de outra nacionalidade é causa de perda da nacionalidade brasileira.
+= Errado
+C: Deixou de ser causa; restam o cancelamento da naturalização e o pedido expresso.
+Q É privativo de brasileiro nato o cargo de:
+- Senador
+- Ministro do STJ
+* Ministro de Estado da Defesa
+- Governador
+C: Art. 12, § 3º, VII.
+
+FASE quiz Contas, Justiça Federal e intervenção
+Q O parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixa de prevalecer por decisão de:
+- maioria simples da Câmara
+- maioria absoluta da Câmara
+* 2/3 da Câmara Municipal
+- 3/5 da Câmara Municipal
+C: Art. 31, § 2º, da CF.
+Q Crime em que indígena figure como autor ou vítima é, em regra, da Justiça Estadual.
+= Certo
+C: Súmula 140 do STJ; a JF atua em disputa sobre direitos indígenas coletivos.
+Q Contravenção penal praticada em detrimento da União é julgada:
+- pela Justiça Federal
+* pela Justiça Estadual
+- pelo STJ
+- pela Justiça Militar
+C: Súmula 38 do STJ.
+Q O decreto de intervenção federal deve ser submetido ao Congresso em:
+- 10 dias
+- 48 horas
+* 24 horas
+- 5 dias
+C: Art. 36, § 1º, salvo quando dispensada a apreciação.
+
+FASE mem Temas do STF
+P Tema 280 = Ingresso em domicílio sem mandado com fundadas razões
+P Tema 484 = TJ controla lei municipal com parâmetro de reprodução obrigatória
+P Tema 899 = Ressarcimento por decisão de TC prescreve em 5 anos
+P Tema 642 = Município executa multa do TCE
+P Tema 1.031 = Afastado o marco temporal indígena
+P Tema 967 = Município não proíbe transporte por aplicativo

@@ -1,0 +1,244 @@
+# PACOTE fgv-civil | Resumos FGV · Direito Civil
+
+## DOC Resumos FGV · Direito Civil | Direito Civil
+
+### Contratos em espécie
+- **Contrato preliminar** (arts. 462 a 466): tem os requisitos do definitivo, salvo a forma; sem arrependimento, qualquer parte exige o definitivo e o juiz supre a vontade do inadimplente.
+- **Promessa de compra e venda** sem arrependimento e **registrada** gera direito real à aquisição (arts. 1.417 e 1.418). Adjudicação compulsória também **extrajudicial** (art. 216-B da Lei 6.015).
+- **Súmula 239 do STJ**: a adjudicação compulsória **não depende do registro** do compromisso; mas exige **quitação** (o adimplemento substancial não supre).
+- **Súmula 76**: sem registro, a mora exige prévia interpelação. **Súmula 543**: resolução sob o CDC, restituição imediata, integral se culpa do vendedor.
+- **Mandato**: em termos gerais, só administração; alienar, hipotecar e transigir exigem **poderes especiais e expressos** (art. 661, § 1º). Irrevogabilidade gera perdas e danos (art. 683); em causa própria, a revogação é ineficaz (art. 685).
+- **Doação**: revogável por **ingratidão** (art. 557), exceto as **remuneratórias**, com encargo cumprido, por obrigação natural e propter nuptias (art. 564).
+- **Corretagem**: comissão devida com o **resultado útil**, mesmo se as partes se arrependerem (art. 725). Tema 938: válida a transferência da comissão ao comprador, se informada com destaque.
+- **Empreitada** (art. 618): garantia de **5 anos** pela solidez; decai em **180 dias** do vício; depois, indenização com prescrição de **10 anos**.
+
+### Direito das obrigações
+- **Solidariedade não se presume** (art. 265): resulta da lei ou da vontade.
+- **Novação** com um devedor solidário exonera os demais (art. 365). Exige animus novandi (art. 361). Anuláveis podem ser novadas; nulas e extintas, não (art. 367).
+- **Prescrição**: interrupção contra um devedor solidário alcança os demais; contra **um herdeiro**, não prejudica os outros herdeiros nem codevedores, salvo indivisível (art. 204, § 2º). Suspensão em favor de um credor solidário só aproveita aos outros se indivisível (art. 201).
+- **Indivisibilidade**: decorre do objeto; com vários credores, paga-se a todos ou a um com **caução de ratificação** (art. 260); perde-se com a conversão em perdas e danos (art. 263). A solidariedade, não.
+- **Assunção de dívida**: exige consentimento **expresso** do credor; o silêncio é recusa, **salvo** o credor hipotecário notificado que não impugna em **30 dias** (art. 303).
+- **Cessão de crédito**: eficácia perante o devedor após **notificação** (art. 290); o cedente oneroso responde pela existência, não pela solvência. O devedor notificado que nada opõe perde a compensação contra o cedente (art. 377).
+
+### Personalidade e capacidade
+- **Absolutamente incapazes**: só os **menores de 16** (art. 3º).
+- **Relativamente**: 16 a 18, ébrios habituais e viciados, quem não pode exprimir vontade, pródigos (art. 4º).
+- **Emancipação** (art. 5º, parágrafo único): pelos pais por **instrumento público**, sem homologação (16 anos); por sentença (tutor); **casamento**; emprego público efetivo; **colação de grau em curso superior**; estabelecimento ou emprego com **economia própria** (16 anos). É irrevogável.
+- **Estatuto da Pessoa com Deficiência**: a deficiência não afeta a capacidade; curatela é **extraordinária** e só para atos **patrimoniais e negociais**. A pessoa com deficiência mental **não** é absolutamente incapaz.
+- **Tomada de decisão apoiada** (art. 1.783-A): a pessoa escolhe **ao menos dois** apoiadores, que não a representam.
+- **Nome**: alteração imotivada do prenome **uma vez**, após a maioridade, no cartório (art. 56 da Lei 6.015). Pessoa trans altera prenome e gênero sem cirurgia nem ação judicial (ADI 4.275).
+- **Súmula 403 do STJ**: uso comercial não autorizado da imagem gera indenização sem prova de prejuízo.
+
+### LINDB: tempo e espaço
+- **Art. 6º**: efeito imediato e geral, respeitados ato jurídico perfeito, direito adquirido e coisa julgada.
+- Graus de retroatividade: máxima, média e **mínima** (efeitos futuros de atos anteriores). **ADI 493**: a vedação alcança até a retroatividade mínima, salvo norma constitucional originária.
+- **Art. 7º**: lei do **domicílio** rege personalidade, nome, capacidade e família. Casamento no Brasil: impedimentos e formalidades pela lei brasileira. Invalidade e regime de bens: lei do domicílio dos nubentes ou do **primeiro domicílio conjugal**.
+- **Art. 10**: sucessão pela lei do **domicílio do falecido**; bens de estrangeiro no Brasil, lei brasileira em favor de cônjuge e filhos brasileiros, se mais favorável (art. 5º, XXXI, da CF).
+- Inventário de bens no Brasil: **competência exclusiva** brasileira; a lei brasileira não rege bens no exterior (pluralidade de juízos sucessórios).
+- Lei estrangeira aplicada equipara-se a lei federal para recurso especial.
+- Arts. 20 a 30 (Lei 13.655/2018): consequencialismo, regime de transição e responsabilidade do agente só por **dolo ou erro grosseiro** (art. 28).
+
+### Ausência e morte presumida
+- **Curador do ausente** (art. 25): cônjuge (não separado de fato há mais de **2 anos**), depois pais, depois descendentes.
+- **Sucessão provisória**: após **1 ano** da arrecadação, ou **3 anos** se deixou procurador (art. 26); sentença produz efeitos **180 dias** após publicada; imóveis só se alienam por ordem judicial ou desapropriação.
+- **Sucessão definitiva**: **10 anos** após o trânsito da provisória, ou direto se o ausente tem **80 anos** e **5 anos** sem notícias (art. 38), mesmo sem bens.
+- Retorno em 10 anos da definitiva: recebe os bens no estado em que estiverem (art. 39).
+- **Morte presumida sem ausência** (art. 7º): perigo de vida com morte extremamente provável, ou desaparecido em guerra não encontrado em 2 anos; após esgotadas as buscas, com a **sentença fixando a data** provável.
+- **Comoriência** (art. 8º): morte simultânea presumida, sem transmissão entre os comorientes.
+
+### Direitos reais e garantias
+- Direito real sobre imóvel por ato entre vivos só se adquire com o **registro** (art. 1.227).
+- **Servidão aparente** usucapível (10 anos com título, 20 sem); a não aparente, não.
+- **Hipoteca**: abrange acessões; é **nula** a cláusula que proíbe alienar o imóvel (art. 1.475); garante dívida futura; perempção em **30 anos**. **Súmula 308**: hipoteca da construtora com o banco não vale contra os adquirentes.
+- **Multipropriedade**: frações de tempo indivisíveis de no mínimo **7 dias**; transferência sem anuência dos demais, salvo previsão.
+- **Alienação fiduciária de imóvel** (Lei 9.514): consolidação após intimação sem purga e leilões. **Tema 982 do STF**: execução extrajudicial constitucional. **Tema 1.095 do STJ**: resolução segue a Lei 9.514, não o CDC.
+- **Lei 14.711/2023**: agente de garantia e execução extrajudicial da hipoteca.
+- Bens públicos não se usucapem (Súmula 340 do STF).
+
+## TRILHA Resumos FGV · Direito Civil | Direito Civil
+
+FASE quiz Contratos em espécie
+Q O direito à adjudicação compulsória:
+* não depende do registro do compromisso de compra e venda
+- exige registro prévio no cartório de imóveis
+- dispensa a quitação do preço
+- só existe na via judicial
+C: Súmula 239 do STJ; exige quitação, e há via extrajudicial (art. 216-B da Lei 6.015).
+Q Para alienar ou hipotecar, o mandatário precisa de poderes especiais e expressos.
+= Certo
+C: Art. 661, § 1º, do CC.
+Q A doação puramente remuneratória pode ser revogada por ingratidão.
+= Errado
+C: Art. 564 do CC.
+Q O prazo de garantia do empreiteiro pela solidez e segurança da obra é de:
+- 1 ano
+- 3 anos
+* 5 anos
+- 10 anos
+C: Art. 618; o dono decai em 180 dias do aparecimento do vício.
+
+FASE quiz Obrigações
+Q A novação feita entre o credor e um dos devedores solidários:
+- só obriga o devedor que novou
+* exonera os demais devedores
+- é nula
+- depende do consentimento de todos
+C: Art. 365 do CC.
+Q O silêncio do credor diante de pedido de assunção de dívida é, em regra, interpretado como:
+- aceitação
+* recusa
+- novação tácita
+- remissão
+C: Art. 299, parágrafo único; exceção do credor hipotecário (art. 303).
+Q A interrupção da prescrição contra um herdeiro do devedor solidário prejudica os demais herdeiros, ainda que a obrigação seja divisível.
+= Errado
+C: Art. 204, § 2º.
+Q O devedor notificado da cessão que nada opõe perde a compensação que teria contra o cedente.
+= Certo
+C: Art. 377 do CC.
+
+FASE mem Obrigações e contratos
+P Art. 265 do CC = Solidariedade não se presume
+P Art. 303 do CC = Silêncio do credor hipotecário em 30 dias é assentimento
+P Art. 290 do CC = Cessão eficaz perante o devedor após notificação
+P Art. 725 do CC = Corretagem devida com resultado útil
+P Súmula 543 do STJ = Restituição imediata na resolução da promessa
+P Art. 260 do CC = Caução de ratificação na obrigação indivisível
+
+FASE quiz Personalidade e LINDB
+Q É absolutamente incapaz, após o Estatuto da Pessoa com Deficiência:
+- a pessoa com deficiência mental grave
+* apenas o menor de 16 anos
+- o pródigo
+- quem não pode exprimir vontade
+C: Art. 3º do CC.
+Q A colação de grau em curso de ensino médio emancipa o menor.
+= Errado
+C: A emancipação exige colação de grau em curso de ensino superior (art. 5º, IV).
+Q O regime de bens de nubentes com domicílios diversos rege-se pela lei:
+- brasileira, sempre
+- do local da celebração
+* do primeiro domicílio conjugal
+- da nacionalidade do marido
+C: Art. 7º, § 4º, da LINDB.
+Q Na tomada de decisão apoiada, os apoiadores representam a pessoa com deficiência nos atos da vida civil.
+= Errado
+C: Prestam apoio; a decisão continua sendo da pessoa (art. 1.783-A).
+
+FASE quiz Ausência e direitos reais
+Q Pode-se requerer diretamente a sucessão definitiva provando que o ausente tem:
+- 70 anos e 3 anos sem notícias
+* 80 anos e 5 anos sem notícias
+- 65 anos e 10 anos sem notícias
+- 75 anos e 2 anos sem notícias
+C: Art. 38 do CC; não exige bens.
+Q Na morte presumida sem decretação de ausência, a data provável do falecimento é fixada:
+- pelo oficial do registro civil
+* pela sentença
+- pela autoridade policial
+- pela data do desaparecimento, automaticamente
+C: Art. 7º, parágrafo único, após esgotadas as buscas.
+Q É válida a cláusula que proíbe o proprietário de alienar o imóvel hipotecado.
+= Errado
+C: Art. 1.475: é nula.
+Q A hipoteca entre construtora e agente financeiro não tem eficácia perante os adquirentes das unidades.
+= Certo
+C: Súmula 308 do STJ.
+
+FASE mem Ausência e garantias
+P 1 ano = Sucessão provisória após a arrecadação
+P 10 anos = Sucessão definitiva após o trânsito da provisória
+P 7 dias = Fração mínima de tempo na multipropriedade
+P 30 anos = Perempção da hipoteca
+P Tema 982 do STF = Execução extrajudicial da alienação fiduciária
+P Art. 8º do CC = Comoriência
+
+## DOC Resumos FGV · Direito Civil | Direito Civil
+
+### Responsabilidade civil (FGV)
+- **Abuso de direito** (art. 187) é ilícito de natureza **objetiva** (Enunciado 37 do CJF).
+- **Fato do animal** (art. 936): objetiva do dono ou detentor, salvo culpa da vítima ou força maior.
+- **Pensão** por redução da capacidade de trabalho (art. 950), que pode ser paga de uma vez. Perda da visão de um olho em idade escolar presume redução futura: **pensionamento vitalício** (STJ).
+- **Dano nuclear**: risco **integral**, sem excludentes, nem fato de terceiro.
+- **Marco Legal dos Seguros** (Lei 15.040/2024): só a provocação **dolosa** do sinistro afasta a indenização; o beneficiário **inimputável** que mata o segurado recebe.
+- **Abandono afetivo**: ilícito civil expresso no ECA (lei de 2025); "amar é faculdade, cuidar é dever" (REsp 1.159.242).
+- Súmulas: **37** (material + moral cumuláveis), **387** (estético + moral), **54** (juros do evento), **362** (correção do dano moral desde o **arbitramento**), **479** (fortuito interno bancário).
+- **Tema 210 do STF**: no transporte aéreo internacional, **Varsóvia e Montreal** prevalecem sobre o CDC quanto ao dano **material**.
+
+### Teoria geral dos contratos e boa-fé (FGV)
+- **Arts. 421 e 421-A**: intervenção mínima e revisão excepcional; nos paritários, presume-se simetria.
+- **Boa-fé**: funções interpretativa (art. 113), integrativa (deveres anexos, art. 422) e limitadora (art. 187).
+- **Vícios redibitórios** (art. 445): **30 dias** (móvel) e **1 ano** (imóvel) da entrega; vício oculto conta da ciência, até 180 dias ou 1 ano. Com **garantia convencional**, os prazos legais não correm, mas o defeito deve ser **denunciado em 30 dias** do descobrimento (art. 446).
+- **Estipulação em favor de terceiro**: estipulante e beneficiário podem exigir o cumprimento.
+- **Exceção de contrato não cumprido** (art. 476) alcança **contratos coligados** (inclusive a seguradora no seguro garantia).
+- Adimplemento substancial **não se aplica** à alienação fiduciária do DL 911/1969.
+- **Art. 231**: quem recusa exame médico não aproveita a recusa (**tu quoque**); **Súmula 301**: recusa ao DNA presume paternidade (relativa).
+- Figuras parcelares: **venire contra factum proprium**, **tu quoque**, **supressio**, **surrectio** e **duty to mitigate the loss**.
+
+### Sucessões (FGV)
+- **Testamento**: maiores de **16 anos** com discernimento podem testar. Incapacidade superveniente **não invalida**; o testamento do incapaz **não se convalida** com a capacidade posterior.
+- Formas ordinárias: público, cerrado e particular; especiais: marítimo, aeronáutico e militar. **Vedado o conjuntivo** (art. 1.863).
+- **Colação**: doação a descendente adianta a legítima (art. 544); a **dispensa** deve ser **expressa**, no testamento ou no título, saindo da disponível (arts. 2.005 e 2.006).
+- Negócio simulado convertido em doação presume **adiantamento de legítima** (STJ).
+- Valor na colação: CC manda o valor ao tempo da **liberalidade** (art. 2.004); o CPC (art. 639), o da abertura da sucessão (divergência).
+- **Indignidade** decorre da lei e é declarada por sentença; **deserdação** exige testamento com causa expressa.
+
+### Família (FGV)
+- **Alimentos**: binômio necessidade/possibilidade; reciprocidade entre pais e filhos; obrigação sucessiva e complementar entre parentes (art. 1.698).
+- **Idoso** (art. 12 do Estatuto): obrigação alimentar **solidária**; pode cobrar de qualquer filho.
+- **Súmula 309**: prisão civil pelas **3 prestações** anteriores ao ajuizamento e as que vencerem no curso. **Súmula 596**: avós respondem de forma **complementar e subsidiária**. **Súmula 621**: decisão que altera alimentos **retroage à citação**, sem compensação nem repetição.
+- Prestações alimentares prescrevem em **2 anos** (art. 206, § 2º); o direito é imprescritível e irrenunciável.
+- **Escusa da tutela** (art. 1.736): maiores de **60 anos**, quem tem mais de 3 filhos, enfermos, quem mora longe, quem já exerce tutela ou curatela, **militares em serviço**.
+- **Outorga conjugal** (art. 1.647) para alienar imóveis, fiança e aval, salvo separação absoluta.
+- **Súmula 377 do STF**: na separação legal, comunicam-se os aquestos, com **prova do esforço comum** (STJ).
+- **Tema 622 do STF**: **multiparentalidade** (socioafetiva e biológica simultâneas).
+
+## TRILHA Resumos FGV · Direito Civil | Direito Civil
+
+FASE quiz Responsabilidade e contratos
+Q O beneficiário inimputável que causa a morte do segurado, sem dolo, tem direito à indenização do seguro.
+= Certo
+C: A Lei 15.040/2024 só afasta a indenização na provocação dolosa do sinistro.
+Q A correção monetária do dano moral incide desde:
+- o evento danoso
+- a citação
+* o arbitramento
+- o trânsito em julgado
+C: Súmula 362 do STJ.
+Q Com garantia convencional, o adquirente que descobre o vício deve denunciá-lo ao alienante em:
+- 7 dias
+* 30 dias do descobrimento
+- 90 dias da entrega
+- 1 ano da entrega
+C: Art. 446 do CC, sob pena de decadência.
+Q A teoria do adimplemento substancial se aplica à alienação fiduciária de bens móveis do DL 911/1969.
+= Errado
+C: O STJ afasta essa aplicação.
+
+FASE quiz Sucessões e família
+Q O testamento feito por quem depois perde o discernimento:
+* continua válido
+- torna-se nulo
+- torna-se anulável
+- depende de confirmação dos herdeiros
+C: A incapacidade superveniente não invalida o testamento (art. 1.861).
+Q A dispensa de colação pode ser presumida quando o bem foi doado a um único filho.
+= Errado
+C: Deve ser expressa, no testamento ou no título da liberalidade (art. 2.006).
+Q A prisão civil por dívida alimentar abrange:
+- todas as prestações vencidas
+* as 3 prestações anteriores ao ajuizamento e as que vencerem no curso do processo
+- apenas a última prestação
+- as 12 últimas prestações
+C: Súmula 309 do STJ.
+Q A obrigação alimentar em favor do idoso é solidária, podendo ele escolher entre os prestadores.
+= Certo
+C: Art. 12 do Estatuto da Pessoa Idosa.
+
+FASE mem Súmulas da família e da responsabilidade
+P Súmula 596 do STJ = Alimentos dos avós: complementares e subsidiários
+P Súmula 621 do STJ = Alteração dos alimentos retroage à citação
+P Súmula 301 do STJ = Recusa ao DNA presume paternidade
+P Súmula 37 do STJ = Danos material e moral cumuláveis
+P Tema 622 do STF = Multiparentalidade
+P Tema 210 do STF = Convenções de Varsóvia e Montreal no transporte aéreo

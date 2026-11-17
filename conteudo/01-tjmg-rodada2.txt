@@ -1,0 +1,979 @@
+# PACOTE tjmg-r2 | TJMG 2026 · Discursiva (2ª rodada)
+
+## DOC Desconsideração da personalidade jurídica | Direito Civil
+
+### Desconsideração: o que é e o que não é
+A desconsideração afasta **episodicamente** a separação entre o patrimônio da sociedade e o dos sócios, para que **certas e determinadas relações de obrigações** alcancem os bens de quem se beneficiou do abuso (art. 50 do CC).
+
+A pessoa jurídica não é extinta, anulada nem declarada inválida: continua existindo, e só naquela obrigação a autonomia patrimonial deixa de proteger o sócio.
+
+A limitação de responsabilidade não é privilégio: é instrumento de fomento da atividade econômica. A desconsideração é a exceção que preserva essa função quando a separação patrimonial passa a servir à fraude.
+
+Não há desconsideração (imputação direta, sem véu a levantar):
+- administrador que age com excesso de poderes ou violação da lei/contrato responde por ato próprio;
+- sócio responde pelo capital não integralizado;
+- responsabilidade tributária do art. 135 do CTN.
+
+### Teoria maior x teoria menor
+- **Teoria maior** (art. 50 do CC, regra geral): exige **abuso** da personalidade, por desvio de finalidade ou confusão patrimonial. Típica de execução entre empresários.
+- **Teoria menor** (art. 28, § 5º, do CDC e microssistemas de vulneráveis, como o ambiental): basta que a personalidade seja **obstáculo ao ressarcimento**. A insolvência pode bastar.
+
+Traduzindo: em ação de consumo, a falta de bens da fornecedora pode autorizar a medida; entre empresários, o autor precisa provar o abuso.
+
+ATENÇÃO: teoria maior e menor tratam do que se prova (direito material). Não mudam o rito: mesmo na teoria menor, pedido posterior à inicial exige o incidente dos arts. 133 a 137 do CPC.
+
+### Pressupostos do art. 50 após a Lei 13.874/2019
+- **Desvio de finalidade** (§ 1º): uso da pessoa jurídica com o **propósito** de lesar credores e praticar ilícitos. É subjetivo: prova-se a intenção.
+- **Confusão patrimonial** (§ 2º): ausência de separação de fato entre os patrimônios. É **objetiva**, dispensa prova de fraude. Exemplos legais: cumprimento repetitivo pela sociedade de obrigações do sócio (ou vice-versa) e transferência de ativos/passivos sem contraprestação, salvo valor insignificante.
+
+Atalhos fechados pela lei:
+- **grupo econômico**, por si, não autoriza a desconsideração (§ 4º);
+- **expansão ou alteração** da finalidade original não é desvio (§ 5º);
+- **insolvência** não presume abuso.
+
+A decisão precisa apontar o **ato concreto** de desvio ou confusão.
+
+### Desconsideração inversa e expansiva
+- **Inversa** (art. 50, § 3º, do CC e art. 133, § 2º, do CPC): a sociedade responde por obrigação do sócio que escondeu patrimônio pessoal dentro dela. Exemplo clássico: cônjuge empresário que transfere imóveis para a sociedade antes da partilha.
+- **Expansiva**: alcança o **sócio oculto**, que não está no contrato social mas controla a sociedade de fato. Mesmos pressupostos do art. 50, com prova adicional do controle real.
+
+Limites dos efeitos:
+- objetivo: só a obrigação indicada, não todo o passivo;
+- subjetivo: só quem se beneficiou, direta ou indiretamente, do abuso; o minoritário sem gestão nem proveito não é alcançado;
+- alienação em fraude à execução é **ineficaz em relação ao requerente** (art. 137 do CPC), não erga omnes.
+
+### O incidente (arts. 133 a 137 do CPC)
+- Requerido pela parte ou pelo MP, cabível em **todas as fases**, inclusive cumprimento de sentença e execução de título extrajudicial.
+- **Dispensado** se o pedido vier na petição inicial (art. 134, § 2º): o sócio já é citado como réu.
+- A instauração **suspende** o processo, salvo pedido na inicial.
+- O sócio é citado para se manifestar e requerer provas em **15 dias**.
+- Ônus da prova de quem pede (art. 134, § 4º); a falta de bens não inverte o ônus.
+- Resolvido por **decisão interlocutória**: cabe **agravo de instrumento** (art. 1.015, IV); se do relator, agravo interno.
+
+▸ Como o examinador decide
+TJMG (Des. Gilson Soares Lemes, 2026): pedido posterior à inicial, inclusive no cumprimento de sentença, segue o rito completo do incidente; a teoria menor do CDC não dispensa o contraditório do sócio.
+
+### Desconsideração, fraude contra credores e fraude à execução
+- **Desconsideração**: pressuposto é o abuso da personalidade; efeito é **estender** a obrigação ao patrimônio do beneficiário; via é o incidente.
+- **Fraude contra credores**: disposição em estado de insolvência com ciência do adquirente; efeito é **anular** o ato; via é a ação pauliana.
+- **Fraude à execução**: alienação na pendência de demanda capaz de levar à insolvência; efeito é tornar o ato **ineficaz** perante o exequente; reconhecida nos autos.
+
+Na recuperação e na falência (Lei 14.112/2020), a **consolidação substancial** de ativos e passivos de várias devedoras tem requisitos próprios e não se confunde com a desconsideração. Grupo em crise não autoriza nenhuma das duas por si só.
+
+## TRILHA Desconsideração da personalidade jurídica | Direito Civil
+
+FASE quiz Conceito e teorias
+Q A desconsideração da personalidade jurídica, na disciplina do art. 50 do Código Civil:
+- extingue a pessoa jurídica que praticou o abuso
+* estende certas e determinadas obrigações aos bens dos beneficiados pelo abuso
+- declara nula a constituição da sociedade
+- atinge todo o passivo da sociedade
+C: A pessoa jurídica continua existindo; apenas aquela relação obrigacional alcança o patrimônio de quem se beneficiou.
+Q Em ação de consumo, a mera insolvência da fornecedora pode autorizar a desconsideração, pela teoria menor do art. 28 do CDC.
+= Certo
+C: Pela teoria menor, basta que a personalidade seja obstáculo ao ressarcimento do consumidor.
+Q Segundo o art. 50, § 2º, do CC, a confusão patrimonial exige prova da intenção de fraudar credores.
+= Errado
+C: A confusão patrimonial é objetiva: ausência de separação de fato entre os patrimônios. O elemento subjetivo é próprio do desvio de finalidade.
+Q Qual destas situações autoriza, por si só, a desconsideração pela teoria maior?
+- a existência de grupo econômico
+- a alteração do objeto social
+- a ausência de bens penhoráveis
+* o pagamento repetitivo de despesas do sócio pela sociedade
+C: Grupo econômico (§ 4º), mudança de finalidade (§ 5º) e insolvência não bastam. O cumprimento repetitivo de obrigações do sócio pela sociedade é confusão patrimonial (§ 2º, I).
+Q A responsabilidade do diretor pelo crédito tributário com base no art. 135 do CTN depende de desconsideração da personalidade jurídica.
+= Errado
+C: É imputação direta por lei; não há véu a levantar, e o pedido se dirige ao responsável como parte.
+
+FASE mem Dispositivos-chave
+P Art. 50 do CC = Teoria maior: abuso por desvio de finalidade ou confusão patrimonial
+P Art. 28, § 5º, do CDC = Teoria menor: personalidade como obstáculo ao ressarcimento
+P Art. 50, § 3º, do CC = Desconsideração inversa
+P Art. 134, § 2º, do CPC = Dispensa do incidente quando pedida na inicial
+P Art. 137 do CPC = Alienação em fraude à execução ineficaz perante o requerente
+P Art. 50, § 4º, do CC = Grupo econômico, por si, não autoriza a medida
+
+FASE quiz Incidente e efeitos
+Q Pedida a desconsideração na fase de cumprimento de sentença, o sócio deve ser citado para se manifestar no prazo de:
+- 5 dias
+- 10 dias
+* 15 dias
+- 30 dias
+C: Art. 135 do CPC: citação para manifestação e requerimento de provas em 15 dias.
+Q A decisão que resolve o incidente de desconsideração em primeiro grau é impugnável por:
+- apelação
+* agravo de instrumento
+- embargos de declaração com efeito infringente
+- mandado de segurança
+C: É decisão interlocutória (art. 136 do CPC), agravável pelo art. 1.015, IV.
+Q Por se tratar de relação de consumo, o pedido de desconsideração formulado após a inicial dispensa o incidente.
+= Errado
+C: A teoria menor muda o que se prova, não o rito. Só o pedido feito na inicial dispensa o incidente (art. 134, § 2º).
+Q Na desconsideração, o sócio minoritário sem poder de gestão e sem proveito do abuso:
+- responde solidariamente com os demais
+* não é alcançado pelo simples fato de ser sócio
+- responde até o valor de suas quotas
+- responde subsidiariamente
+C: O art. 50 alcança os sócios e administradores beneficiados direta ou indiretamente pelo abuso.
+Q Qual é o efeito típico da fraude contra credores, que a distingue da desconsideração?
+- estender a obrigação ao sócio
+- tornar o ato ineficaz perante o exequente
+* anular o ato de disposição
+- suspender a execução
+C: A pauliana anula; a fraude à execução torna ineficaz; a desconsideração não desfaz ato, só estende a responsabilidade.
+
+## DOC Posse, usucapião e registro de imóveis | Direito Civil
+
+### Posse e detenção
+O CC adotou a teoria **objetiva** (Ihering): possuidor é quem exerce de fato algum dos poderes inerentes à propriedade (art. 1.196), sem exigir ânimo de dono. O locatário é possuidor e tem interditos.
+
+**Detentor** (art. 1.198) é quem conserva a posse em nome de outro, em relação de dependência e cumprindo ordens: caseiro, vigia, empregado em imóvel funcional. Não usucapem e, em regra, não têm possessória contra o dono.
+
+O parágrafo único cria **presunção de detenção** para quem começou nessa condição: quem alega ter virado possuidor precisa provar a mudança.
+
+Classificações úteis:
+- **direta e indireta** (locatário e locador; ambos defendem a posse, inclusive um contra o outro);
+- **justa e injusta** (violenta, clandestina ou precária; a injusta não gera usucapião enquanto durar o vício);
+- **boa-fé e má-fé** (frutos, benfeitorias, usucapião ordinária);
+- **composse** sobre coisa indivisa.
+
+Posse nova (menos de ano e dia) permite rito especial com liminar; posse velha segue o procedimento comum, sem perder a natureza possessória.
+
+### Interversão da posse e ações possessórias
+O caseiro ou ocupante por tolerância só passa a usucapir com a **interversão da posse**: ato **inequívoco e exterior** de oposição ao dono (parar de prestar contas, alugar em nome próprio, recolher IPTU, resistir à desocupação). O prazo corre da interversão, e a sentença precisa fixar esse marco.
+
+Ações possessórias:
+- **reintegração**: esbulho (perda da posse);
+- **manutenção**: turbação (perturbação sem perda);
+- **interdito proibitório**: ameaça, com cominação de pena.
+
+Há **fungibilidade** (art. 554 do CPC) e cumulação com perdas e danos, frutos e desfazimento de obra.
+
+Litígio coletivo (art. 554, §§ 1º e 3º): citação pessoal de quem está no local e por edital dos demais, intimação do **MP** e, havendo hipossuficientes, da **Defensoria**, e ampla publicidade. O art. 565 exige **audiência de mediação** quando o esbulho ou turbação é antigo.
+
+### Modalidades de usucapião de imóvel
+Usucapião é modo **originário** de aquisição: dispensa encadeamento registral e, em regra, não carrega os ônus anteriores.
+- **Extraordinária** (art. 1.238): 15 anos, sem justo título nem boa-fé; **10 anos** com moradia habitual ou obras produtivas.
+- **Ordinária** (art. 1.242): 10 anos com justo título e boa-fé; **5 anos** se adquirido onerosamente com registro depois cancelado, com moradia ou investimento.
+- **Especial urbana**: 5 anos, até 250 m², para moradia, sem outro imóvel.
+- **Especial rural**: 5 anos, até 50 hectares, com trabalho produtivo e moradia.
+- **Familiar** (art. 1.240-A): **2 anos**, imóvel urbano até 250 m² dividido com ex-cônjuge ou ex-companheiro que **abandonou o lar**; posse direta e **exclusiva**; reconhecida uma única vez.
+
+A sentença **declara** a aquisição e serve de título para o registro; não transfere o domínio. "Abandono do lar" é abandono da posse e dos deveres sobre o imóvel, não juízo moral sobre o fim da relação.
+
+### Direito real de laje
+Incluído pela Lei 13.465/2017 (art. 1.510-A), no contexto da regularização fundiária urbana.
+
+O proprietário da **construção-base** cede a superfície superior ou inferior para que o titular da laje mantenha **unidade autônoma**, com **matrícula própria**.
+
+Laje x condomínio edilício:
+- no condomínio, cada unidade tem **fração ideal** do solo e há áreas comuns com rateio;
+- na laje, **não há fração ideal** do terreno nem condomínio sobre a construção-base;
+- o titular da laje responde pelos encargos e tributos da sua unidade.
+
+### Registro de imóveis: princípios e procedimentos
+- **Fé pública**: presunção **relativa** de veracidade; absoluta só por lei (sistema Torrens).
+- **Continuidade**: cada ato se encadeia ao titular anterior; a usucapião, por ser originária, dispensa.
+- **Especialidade**: imóvel e partes individualizados.
+- **Prioridade**: quem protocola primeiro prefere; a prenotação reserva a prioridade.
+- **Legalidade**: o registrador qualifica o título e pode recusá-lo.
+
+**Registro** constitui, transfere ou declara direito real e gera oponibilidade; **averbação** anota fato que altera o registro (estado civil, construção, demolição).
+
+**Usucapião extrajudicial** (art. 216-A da Lei 6.015/1973): no cartório do imóvel, com advogado, ata notarial e planta assinada; é **alternativa** à via judicial. Havendo impugnação, o caso vai ao Judiciário.
+
+**Dúvida registral**: recusado o título, o juízo corregedor decide em procedimento **administrativo**, sem coisa julgada material.
+
+▸ Como o examinador decide
+TJMG (2026): usucapião não é via adequada para regularizar bem em inventário com testamento; a herança forma condomínio pro indiviso, e a ação foi extinta por falta de interesse processual.
+
+## TRILHA Posse, usucapião e registro | Direito Civil
+
+FASE quiz Posse e detenção
+Q O caseiro que conserva o imóvel em nome do proprietário e cumpre suas ordens é, segundo o Código Civil:
+- possuidor direto
+* detentor
+- compossuidor
+- possuidor de má-fé
+C: Art. 1.198 do CC: quem conserva a posse em nome de outro, em relação de dependência, é detentor.
+Q Para que o ocupante por mera tolerância passe a usucapir, basta a mudança interna de intenção.
+= Errado
+C: A interversão da posse exige ato inequívoco e exterior de oposição ao proprietário.
+Q A ação cabível quando o possuidor perde a posse é:
+- manutenção de posse
+* reintegração de posse
+- interdito proibitório
+- imissão na posse
+C: Esbulho (perda) gera reintegração; turbação gera manutenção; ameaça gera interdito proibitório.
+Q Em possessória com grande número de réus, o CPC exige a intimação do Ministério Público e, havendo hipossuficientes, da Defensoria Pública.
+= Certo
+C: Art. 554, § 1º, do CPC, além da citação pessoal de quem está no local e por edital dos demais.
+Q A posse injusta é aquela:
+- exercida sem justo título
+* violenta, clandestina ou precária
+- exercida por quem ignora o vício
+- exercida há menos de ano e dia
+C: A posse injusta não gera usucapião enquanto o vício perdurar.
+
+FASE mem Prazos de usucapião
+P Usucapião extraordinária = 15 anos, ou 10 com moradia ou obras produtivas
+P Usucapião ordinária = 10 anos, com justo título e boa-fé
+P Usucapião familiar = 2 anos, imóvel urbano até 250 m²
+P Usucapião especial rural = 5 anos, até 50 hectares
+P Usucapião especial urbana = 5 anos, até 250 m², para moradia
+P Ordinária com registro cancelado = 5 anos, aquisição onerosa e moradia
+
+FASE quiz Usucapião, laje e registro
+Q A sentença de usucapião:
+- transfere o domínio do antigo proprietário
+* declara a aquisição e serve de título para o registro
+- constitui direito real novo a partir do trânsito em julgado
+- depende do encadeamento com o titular registral anterior
+C: A aquisição ocorre pelo decurso do prazo; a sentença declara e viabiliza o registro (art. 1.238 do CC).
+Q Na usucapião familiar, a posse exigida é direta e exclusiva, e o direito só pode ser reconhecido uma vez ao mesmo possuidor.
+= Certo
+C: Art. 1.240-A, caput e § 1º, do CC.
+Q No direito real de laje, o titular:
+- recebe fração ideal do terreno
+- integra condomínio sobre a construção-base
+* tem unidade autônoma com matrícula própria
+- divide encargos com o proprietário da construção-base
+C: Art. 1.510-A do CC: não há fração ideal nem condomínio; a unidade é autônoma.
+Q A usucapião extrajudicial é condição para o ajuizamento da ação de usucapião.
+= Errado
+C: O art. 216-A da Lei 6.015/1973 admite a via extrajudicial sem prejuízo da via jurisdicional.
+Q O ato que anota a mudança de estado civil do proprietário na matrícula é:
+- registro
+* averbação
+- prenotação
+- dúvida
+C: Averbação anota fato que altera o registro, sem criar direito real.
+
+## DOC Responsabilidade civil: risco, fortuito e quantificação | Direito Civil
+
+### Regimes de imputação
+**Subjetiva** (regra; art. 186 do CC): conduta, **culpa** em sentido amplo, dano e nexo causal.
+
+**Objetiva** (art. 927, parágrafo único) tem duas portas:
+- previsão legal expressa (CDC; art. 37, § 6º, da CF);
+- **cláusula geral de risco**: atividade normalmente desenvolvida que, **por sua natureza**, cria risco para direitos de outrem (bancos, transporte, energia, tratamento de dados).
+
+É a teoria do **risco do empreendimento**: quem lucra com a atividade suporta os riscos que ela cria.
+
+Contratual x extracontratual:
+- prescrição: **10 anos** (art. 205) para inadimplemento sem prazo específico; **3 anos** (art. 206, § 3º, V) para reparação civil;
+- juros: na contratual, da constituição em mora (art. 397); na extracontratual, do **evento danoso** (Súmula 54 do STJ);
+- correção do dano por ato ilícito: da data do efetivo prejuízo (Súmula 43).
+
+Lei 14.905/2024: sem convenção, correção pelo **IPCA** e juros pela **taxa legal** (Selic menos o IPCA), evitando somar inflação duas vezes.
+
+### Fortuito interno e externo
+**Súmula 479 do STJ**: os bancos respondem objetivamente por danos de **fortuito interno** relativo a fraudes e delitos de terceiros em operações bancárias.
+
+- **Fortuito interno**: pertence ao risco da atividade e **não rompe** o nexo (clonagem de cartão, conta aberta com documento falso, falha do sistema).
+- **Fortuito externo**: estranho à atividade e **rompe** o nexo (fato da natureza sem relação com o serviço, fato exclusivo de terceiro).
+
+Golpes de engenharia social: verificar se houve falha de segurança do fornecedor (ex.: ausência de detecção de operação atípica) ou se o dano decorreu só da conduta do titular. Objetividade dispensa culpa, **não dispensa nexo**.
+
+▸ Como o examinador decide
+TJMG (2026): cancelamento de voo por readequação de malha aérea é fortuito interno; retenção do reembolso gera repetição em dobro; a Convenção de Montreal limita o dano material, não o moral.
+
+### Nexo causal e excludentes
+Teorias:
+- equivalência das condições: toda condição é causa;
+- causalidade adequada: causa é a conduta idônea, no curso normal das coisas;
+- **dano direto e imediato**: adotada pelo CC no **art. 403**.
+
+Excludentes do nexo: culpa exclusiva da vítima, fato exclusivo de terceiro (fortuito externo), caso fortuito e força maior.
+
+A **culpa concorrente** não exclui o dever de indenizar: reduz o valor conforme a gravidade da culpa da vítima (art. 945).
+
+Responsabilidade por fato de terceiro (arts. 932 e 933): pais pelos filhos menores sob sua autoridade e companhia, tutor e curador, empregador pelos empregados, hoteleiros e educadores, quem participou gratuitamente do produto do crime. É **objetiva**: a defesa não é a ausência de culpa, mas a ruptura do nexo. Há direito de regresso, salvo contra descendente incapaz.
+
+### O dano indenizável
+- **Dano emergente**: o que o patrimônio perdeu.
+- **Lucro cessante**: o que razoavelmente deixou de ganhar, a partir do que efetivamente auferia.
+- **Dano moral**: lesão a direito da personalidade; a pessoa jurídica pode sofrê-lo (**Súmula 227**), na honra objetiva.
+- **Dano estético**: autônomo e **cumulável** com o moral (**Súmula 387**).
+- **Perda de uma chance**: oportunidade **séria e real**; o valor acompanha a probabilidade perdida, não o resultado esperado (advogado que perde prazo: indeniza-se a chance de êxito do recurso).
+- **Dano reflexo** (por ricochete): terceiro ligado à vítima, com repercussão concreta.
+- **Dano in re ipsa**: presume-se o abalo, mas o fato gerador precisa ser provado (ex.: inscrição indevida em cadastro).
+
+### Fato x vício no CDC e quantificação do dano moral
+- **Fato do produto/serviço** (art. 12): acidente de consumo; defeito é falta da **segurança** legitimamente esperada. Prazo **prescricional de 5 anos** do conhecimento do dano e da autoria (art. 27).
+- **Vício** (art. 26): inadequação da prestação, sem acidente. Prazo **decadencial** de **30 dias** (serviço e produto não durável) e **90 dias** (duráveis); a reclamação ao fornecedor obsta a decadência.
+- Fora do consumo: 3 anos para reparação civil; 10 anos para inadimplemento contratual.
+
+Quantificação: a indenização mede-se pela **extensão do dano** (art. 944); o parágrafo único permite **reduzir** por desproporção entre culpa e dano. Método **bifásico**: valor-base pelo grupo de casos semelhantes e ajuste pelas circunstâncias (gravidade, duração, repercussão, condição das partes, grau de culpa, conduta posterior).
+
+ATENÇÃO: a função punitiva não autoriza majorar sem limite, e a condição econômica do ofensor é ajuste, não critério principal.
+
+## TRILHA Responsabilidade civil | Direito Civil
+
+FASE quiz Imputação e fortuito
+Q A cláusula geral de responsabilidade objetiva do art. 927, parágrafo único, do CC alcança:
+- qualquer atividade lucrativa
+* a atividade que, por sua natureza, implica risco para direitos de outrem
+- apenas as hipóteses previstas no CDC
+- somente atos de agentes públicos
+C: Exige risco inerente à atividade normalmente desenvolvida.
+Q A clonagem de cartão é fortuito interno e não rompe o nexo causal da responsabilidade do banco.
+= Certo
+C: Súmula 479 do STJ: fraudes de terceiros no âmbito das operações bancárias são fortuito interno.
+Q Na responsabilidade extracontratual, os juros moratórios fluem:
+- da citação
+* do evento danoso
+- do arbitramento
+- do trânsito em julgado
+C: Súmula 54 do STJ.
+Q Pela Lei 14.905/2024, sem convenção, a atualização monetária segue o IPCA e os juros correspondem à Selic deduzido o índice de atualização.
+= Certo
+C: É a taxa legal do art. 406 do CC, que evita contar a inflação duas vezes.
+Q A teoria do nexo causal adotada pelo art. 403 do CC é a:
+- equivalência das condições
+- causalidade adequada
+* do dano direto e imediato
+- imputação objetiva
+C: As perdas e danos só incluem os prejuízos por efeito direto e imediato da inexecução.
+
+FASE mem Súmulas e artigos
+P Súmula 479 do STJ = Banco responde por fortuito interno em fraudes de terceiros
+P Súmula 54 do STJ = Juros desde o evento danoso na extracontratual
+P Súmula 227 do STJ = Pessoa jurídica pode sofrer dano moral
+P Súmula 387 do STJ = Dano estético cumulável com dano moral
+P Art. 945 do CC = Culpa concorrente reduz a indenização
+P Art. 944 do CC = Indenização mede-se pela extensão do dano
+
+FASE quiz Danos e prazos
+Q A pretensão de reparação por fato do produto prescreve em:
+- 90 dias
+- 3 anos
+* 5 anos, do conhecimento do dano e da autoria
+- 10 anos, da data do fato
+C: Art. 27 do CDC.
+Q Para vício aparente em produto durável, o prazo decadencial para reclamar é de:
+- 30 dias
+* 90 dias
+- 1 ano
+- 5 anos
+C: Art. 26, II, do CDC; 30 dias para serviço e produto não durável.
+Q A culpa concorrente da vítima exclui o dever de indenizar.
+= Errado
+C: Apenas repercute no valor (art. 945 do CC).
+Q Na perda de uma chance, a indenização corresponde:
+- ao valor integral do resultado esperado
+* à probabilidade séria e real perdida
+- ao dano moral presumido
+- ao lucro cessante integral
+C: Indeniza-se a oportunidade, não o resultado; chance remota não é indenizável.
+Q A responsabilidade dos pais pelos atos dos filhos menores sob sua autoridade e companhia é:
+- subjetiva, com culpa presumida
+* objetiva
+- subsidiária
+- excluída se provarem boa vigilância
+C: Art. 933 do CC: respondem ainda que não haja culpa de sua parte.
+
+## DOC Judicialização da saúde e políticas públicas | Direito Constitucional
+
+### Saúde: reserva do possível e mínimo existencial
+Saúde é direito social (art. 6º da CF) e, pelo **art. 196**, direito de todos e dever do Estado, garantido por políticas que visem à redução do risco e ao acesso universal e igualitário.
+
+- **Reserva do possível**: limite fático e orçamentário. Não é fórmula de recusa: exige **prova concreta** da insuficiência de recursos, com dados.
+- **Mínimo existencial**: núcleo de prestações indispensáveis à dignidade. Sobre ele a reserva do possível **não prevalece**.
+
+A reserva do possível é ônus argumentativo do Poder Público, não escudo automático.
+
+### Solidariedade dos entes (Tema 793)
+STF, **Tema 793**: os entes são **solidariamente** responsáveis nas demandas de saúde, cabendo ao juiz **direcionar** o cumprimento conforme a repartição de competências do SUS e determinar o **ressarcimento** a quem suportou o ônus.
+
+Três partes, três problemas:
+- **solidariedade**: legitimidade passiva; a parte escolhe o réu, sem litisconsórcio necessário;
+- **direcionamento**: quem executa, segundo as regras do SUS;
+- **ressarcimento**: quem paga ao final.
+
+**Tema 1234**: organiza competência, custeio e fluxo entre os entes e torna o prévio requerimento administrativo parte do ônus do autor. Seus efeitos quanto à **competência** só alcançam ações ajuizadas após a publicação do mérito (**19/9/2024**); processos anteriores seguem a disciplina antiga.
+
+### Medicamento fora das listas do SUS (Tema 6 e SV 61)
+Separe a hipótese:
+- **sem registro na ANVISA**: vedação como regra; exceção estreita por mora irrazoável da agência, ação contra a **União**;
+- **registrado mas não incorporado**: Tema 6 e **Súmula Vinculante 61**;
+- **incorporado e não fornecido**: problema de efetivação (Tema 793 e medidas executivas).
+
+STJ, **Tema 106** (processos distribuídos a partir de 4/5/2018): laudo fundamentado, incapacidade financeira e registro na ANVISA.
+
+STF, **Tema 6** (2024): a regra passou a ser a **não concessão**. Exceção com requisitos cumulativos, ônus do autor:
+- negativa administrativa;
+- ilegalidade ou mora na (não) incorporação pela Conitec;
+- **insubstituibilidade** por item das listas;
+- evidência científica de alto nível (ensaios clínicos randomizados, revisão sistemática ou meta-análise);
+- imprescindibilidade clínica por laudo fundamentado;
+- incapacidade financeira.
+
+Sob pena de **nulidade**, o juiz analisa o ato de não incorporação, consulta previamente o **NATJUS** (quando disponível) e, ao deferir, oficia para avaliação da incorporação. Não basta a prescrição médica. Descumprida a SV 61, cabe **reclamação** ao STF.
+
+### Prova insuficiente e descumprimento da ordem
+- Requisitos do Tema 6 mal provados: **improcedência** (são mérito; art. 373 do CPC).
+- Falta de prévio requerimento administrativo: **extinção sem mérito** por falta de interesse de agir (não há pretensão resistida).
+- Julgar sem consultar o núcleo técnico gera **nulidade**: prova insuficiente pede instrução, não atalho.
+
+Desabastecimento sistêmico de medicamento padronizado comporta **ação civil pública**; não se discute incorporação, e sim cumprimento de política existente.
+
+**Bloqueio de verbas** (STJ, **Tema 84**): o juiz pode determinar até o sequestro de valores para garantir medicamento, sempre com **fundamentação adequada**. Não é automático nem a primeira medida.
+
+### Controle judicial de políticas públicas (Tema 698)
+STF, **Tema 698**: a intervenção judicial diante de ausência ou deficiência grave do serviço **não viola** a separação dos Poderes. Em regra, a decisão aponta as **finalidades** e manda a Administração apresentar um **plano**, em vez de medidas pontuais. Na saúde, o déficit de pessoal pode ser suprido por concurso, remanejamento ou contratação de OS e OSCIP.
+
+Parâmetros:
+- prova da falha (inércia ou morosidade excessiva);
+- viabilidade de **universalizar** a obrigação;
+- determinar o **fim, não o meio**, prestigiando consenso e diálogo institucional;
+- apoio em manifestações técnicas;
+- participação de amici curiae e audiências públicas.
+
+## TRILHA Saúde e políticas públicas | Direito Constitucional
+
+FASE quiz Solidariedade e reserva do possível
+Q A reserva do possível, invocada pelo Poder Público:
+- impede qualquer condenação em prestação de saúde
+* exige demonstração concreta da insuficiência de recursos
+- prevalece sobre o mínimo existencial
+- é presumida em favor dos Municípios
+C: É ônus argumentativo da Administração e não prevalece sobre o mínimo existencial.
+Q Pelo Tema 793 do STF, a parte pode escolher contra qual ente litigar, sem litisconsórcio necessário.
+= Certo
+C: A solidariedade resolve a legitimidade; o juiz direciona o cumprimento e ressalva o ressarcimento.
+Q Os efeitos do Tema 1234 quanto à competência alcançam:
+- todos os processos em curso
+* apenas ações ajuizadas após a publicação do mérito, em 19/9/2024
+- somente ações coletivas
+- apenas recursos pendentes no STJ
+C: Houve modulação; processos anteriores seguem a disciplina antiga.
+Q Medicamento sem registro na ANVISA, em hipótese excepcional de mora irrazoável da agência, deve ser pedido em ação contra:
+- o Município
+- o Estado
+* a União
+- a própria ANVISA, apenas
+C: Tema 500 do STF, referido no quadro das três situações.
+Q Na judicialização da saúde, a decisão que segue o Tema 793 deve reconhecer a solidariedade, direcionar o cumprimento e ressalvar o ressarcimento.
+= Certo
+C: São as três partes da tese.
+
+FASE mem Teses da saúde
+P Tema 793 do STF = Solidariedade, direcionamento e ressarcimento entre entes
+P Tema 6 do STF = Medicamento registrado e não incorporado: regra de não concessão
+P Súmula Vinculante 61 = Concessão de não incorporado deve seguir o Tema 6
+P Tema 106 do STJ = Laudo, incapacidade financeira e registro na ANVISA
+P Tema 84 do STJ = Sequestro de valores para garantir medicamento
+P Tema 698 do STF = Intervenção em políticas públicas por plano e finalidades
+
+FASE quiz Tema 6 e controle de políticas
+Q Segundo o Tema 6, a decisão que concede medicamento não incorporado sem analisar o ato de não incorporação e sem consultar o NATJUS (quando disponível) é:
+- válida, se houver laudo médico
+- anulável apenas a pedido da Fazenda
+* nula
+- inexistente
+C: A tese impõe esses deveres sob pena de nulidade (art. 489, § 1º, V e VI, do CPC).
+Q Qual destes NÃO é requisito do Tema 6 para concessão excepcional?
+- impossibilidade de substituição por medicamento das listas
+- evidência científica de alto nível
+- incapacidade financeira do autor
+* custo do medicamento inferior a determinado teto
+C: A tese não usa teto de custo; a regra de não concessão vale independentemente do custo.
+Q A falta de prévio requerimento administrativo leva à improcedência do pedido de medicamento.
+= Errado
+C: Falta pretensão resistida, logo interesse de agir: extinção sem resolução de mérito.
+Q Pelo Tema 698, em regra a decisão judicial em políticas públicas deve:
+- determinar a medida pontual mais eficaz
+* apontar as finalidades e exigir um plano da Administração
+- substituir o gestor na escolha do meio
+- limitar-se a declarar a omissão
+C: Fim, não meio, com prestígio à solução consensual.
+Q O bloqueio de verbas públicas para fornecimento de medicamento é a primeira medida a ser adotada, dispensando fundamentação.
+= Errado
+C: Tema 84 do STJ: é possível, mas exige adequada fundamentação e eficácia como critério.
+
+## DOC Improbidade administrativa após a reforma | Direito Administrativo
+
+### O dolo no centro do sistema
+Após a Lei 14.230/2021, só há improbidade por **conduta dolosa** tipificada nos arts. 9º, 10 e 11 (art. 1º, § 1º).
+
+- **Dolo** é a vontade livre e consciente de alcançar o **resultado ilícito** tipificado; **não basta a voluntariedade** (§ 2º).
+- O mero exercício da função, sem ato doloso com fim ilícito, **afasta** a responsabilização (§ 3º).
+- Aplicam-se os princípios do **direito administrativo sancionador** (§ 4º): tipicidade estrita, individualização, proporcionalidade e vedação do bis in idem.
+
+Distinga:
+- **irregularidade**: falha formal sem prejuízo nem fim ilícito; correção pelo controle interno ou TCE;
+- **ilegalidade**: descumprimento da norma; invalidação e, havendo dano, ressarcimento;
+- **improbidade**: tipicidade + dolo.
+
+O **art. 11** virou rol **taxativo**: é preciso indicar o inciso; violação genérica a princípio não basta.
+
+### Tema 1199: a reforma no tempo
+Quatro teses do STF:
+- exige-se **dolo** nos arts. 9º, 10 e 11;
+- a revogação da modalidade culposa é **irretroativa** quanto à coisa julgada e à execução das penas;
+- aplica-se aos atos culposos **sem trânsito em julgado**, cabendo ao juiz examinar eventual dolo;
+- o novo regime **prescricional é irretroativo**, valendo a partir da publicação da lei.
+
+ADI 6678: a cautelar que afastou a suspensão de direitos políticos em atos culposos teve efeitos mantidos para processos sem trânsito em julgado; o descumprimento comporta reclamação.
+
+### ADIs 7156 e 7236 (2026)
+O que o STF decidiu sobre a reforma:
+- dolo e rol taxativo: **constitucionais**;
+- divergência interpretativa (art. 1º, § 8º): só protege se apoiada em entendimento do STF, de tribunal superior ou, na falta, de colegiado de 2º grau;
+- sócios e colaboradores: responde quem participou com dolo, **mesmo sem benefício direto**;
+- o juiz **não fica vinculado à capitulação** da inicial;
+- mantida a vedação de impor o ônus da prova ao réu, sem afastar o dever de cumprir ordens de instrução;
+- **indisponibilidade**: caíram os trechos que exigiam prova concreta de risco imediato; admitido o bloqueio diante de **indícios especialmente fortes**, mas a urgência não é presumida automaticamente; pode alcançar o enriquecimento ilícito além do dano;
+- caiu a oitiva obrigatória do **Tribunal de Contas** no ANPC;
+- sanções individualizadas, mas **ressarcimento solidário**;
+- perda da função alcança, em regra, **todas** as funções; proibição de contratar vale nos três níveis;
+- absolvição criminal só encerra a ação se negar o fato ou a autoria ou reconhecer excludente;
+- caiu a prescrição **pela metade** após interrupção; prazo máximo global de **20 anos**.
+
+### Prescrição e acordo de não persecução civil
+**Prescrição** (art. 23): **8 anos** contados do **fato** (ou da cessação da permanência). Inquérito civil ou processo administrativo **suspende** por até **180 dias**. O protesto cautelar não interrompe o prazo (rol fechado; TJMG, 2026).
+
+O ressarcimento ao erário por ato **doloso** de improbidade é **imprescritível** (art. 37, § 5º, da CF, na leitura do STF).
+
+**ANPC** (art. 17-B): resultados mínimos inegociáveis:
+- **integral ressarcimento** do dano;
+- **reversão** da vantagem indevida.
+
+Exige oitiva do ente lesado e aprovação pelo órgão do MP que revisa arquivamentos (até 60 dias, se antes da ação). A oitiva do TCE foi declarada inconstitucional.
+
+Colaboração premiada na esfera cível (Tema 1043): declarações do colaborador sozinhas não bastam para iniciar a ação; ressarcimento integral não se transaciona; acordo pelo MP com interveniência da pessoa jurídica lesada e homologação judicial.
+
+### Roteiro de resposta em improbidade
+- Tipicidade: art. 9º, 10 ou 11 (no art. 11, o inciso).
+- Dolo do § 2º do art. 1º, afastando a mera voluntariedade.
+- Juiz não vinculado à capitulação (ADIs 7156 e 7236).
+- Separar improbidade de ilegalidade e irregularidade.
+- Tutela de urgência: art. 16, §§ 3º e 4º, com a ressalva das ADIs.
+- Direito intertemporal: as quatro teses do Tema 1199.
+- Solução negociada: art. 17-B.
+- Dosimetria: individualizar as sanções do art. 12; ressarcimento é reparação, não sanção.
+
+## TRILHA Improbidade após a reforma | Direito Administrativo
+
+FASE quiz Dolo e tipicidade
+Q Para a Lei 8.429/1992, com a redação da Lei 14.230/2021, dolo é:
+- a mera voluntariedade da conduta
+* a vontade livre e consciente de alcançar o resultado ilícito tipificado
+- a culpa grave do agente público
+- a consciência da ilegalidade do ato
+C: Art. 1º, § 2º: não basta a voluntariedade.
+Q Após a reforma, a violação genérica aos princípios da Administração basta para condenação pelo art. 11.
+= Errado
+C: O rol do art. 11 passou a ser taxativo; é preciso apontar o inciso.
+Q A revogação da improbidade culposa pela Lei 14.230/2021:
+- desconstitui condenações transitadas em julgado
+- extingue execuções de penas em curso
+* aplica-se a processos sem trânsito, cabendo examinar eventual dolo
+- não tem qualquer aplicação a fatos anteriores
+C: Tema 1199, teses 2 e 3.
+Q O novo regime prescricional da Lei 14.230/2021 retroage por ser mais benéfico.
+= Errado
+C: Tema 1199, tese 4: é irretroativo.
+Q Segundo as ADIs 7156 e 7236, o juiz fica vinculado à capitulação jurídica feita na petição inicial da ação de improbidade.
+= Errado
+C: Os fatos cabem ao autor; o enquadramento jurídico é atribuição do Judiciário.
+
+FASE mem Números da improbidade
+P 8 anos = Prazo prescricional, contado do fato
+P 180 dias = Suspensão máxima da prescrição pelo inquérito civil
+P 20 anos = Prazo máximo global da ação, fixado pelo STF
+P Tema 1199 = Retroatividade da Lei 14.230/2021
+P Art. 17-B = Acordo de não persecução civil
+P Tema 1043 = Colaboração premiada na ação de improbidade
+
+FASE quiz Urgência, acordo e sanções
+Q No acordo de não persecução civil, é inegociável:
+- o parcelamento do dano
+- a forma de pagamento
+* o integral ressarcimento do dano e a reversão da vantagem indevida
+- a aplicação da multa civil
+C: Art. 17-B, I e II; negociam-se forma e condições.
+Q Após as ADIs 7156 e 7236, a celebração do ANPC depende de prévia manifestação do Tribunal de Contas sobre o valor do dano.
+= Errado
+C: O § 3º do art. 17-B foi declarado inconstitucional.
+Q Quanto à solidariedade entre corréus condenados por improbidade, o STF decidiu que:
+- é vedada em qualquer caso
+* as sanções são individualizadas, mas o ressarcimento pode ser solidário
+- todas as sanções são solidárias
+- só há solidariedade entre agentes públicos
+C: O art. 17-C, § 2º, foi declarado parcialmente inconstitucional.
+Q A pretensão de ressarcimento ao erário por ato doloso de improbidade é imprescritível.
+= Certo
+C: Art. 37, § 5º, da CF, na leitura do STF; não alcança o ilícito civil comum.
+Q A absolvição criminal encerra automaticamente a ação de improbidade quando:
+- a absolvição se dá por falta de provas
+* reconhece a inexistência do fato ou a negativa de autoria
+- o MP não recorre
+- a pena prescreve
+C: Também nas excludentes de legítima defesa, estrito cumprimento do dever legal e exercício regular de direito.
+
+## DOC Fazenda Pública em juízo e tributação estadual | Direito Tributário
+
+### Execução fiscal: as três vias de defesa
+A CDA goza de presunção de certeza e liquidez **relativa** (juris tantum), que o executado pode afastar por prova inequívoca (art. 3º da LEF).
+
+- **Embargos à execução** (art. 16 da LEF): exigem **garantia do juízo**; admitem toda matéria útil, com ampla prova; toda a defesa deve ser alegada no prazo.
+- **Exceção de pré-executividade** (**Súmula 393 do STJ**): sem garantia, só matérias **conhecíveis de ofício** que **não demandem dilação probatória** (prescrição evidente, decadência, ilegitimidade manifesta, vício formal do título).
+- **Ação anulatória**: ampla, inclusive mérito do lançamento; sem garantia, não suspende a exigibilidade.
+
+Auto de infração que não descreve a conduta, não indica o dispositivo ou a base de cálculo é inválido: a consequência é **extinguir** a execução, não reduzir o valor.
+
+**Causa madura** (art. 1.013, § 3º, I, do CPC): reformada sentença terminativa, se o processo estiver pronto, o tribunal **deve** julgar o mérito.
+
+### LC 236/2026: o novo contencioso fiscal
+**Suspensão da exigibilidade** (art. 151 do CTN) ganhou quatro hipóteses:
+- arbitragem tributária e aduaneira;
+- proposta de **transação** aceita;
+- acordo de **mediação**;
+- aceitação pelo credor de **seguro garantia** ou **fiança bancária** na execução.
+
+É vedado exigir caução ou depósito para recorrer no processo administrativo (§ 2º).
+
+**Prescrição** (art. 174): segue 5 anos da constituição definitiva; novas causas de interrupção: protesto da CDA, instauração da mediação, instituição da arbitragem, sentença de extinção por não localização do devedor ou de bens (se a intercorrente não começou) e habilitação na falência.
+
+**Extinção** (art. 156): sentença arbitral favorável transitada e cumprimento do acordo de mediação.
+
+ATENÇÃO: no art. 151, mediação e arbitragem **suspendem** a exigibilidade; no art. 174, **interrompem** a prescrição.
+
+Auto de infração (art. 208-B): identificação, descrição clara dos fatos, dispositivo e penalidade, **subsunção dos fatos à norma**, exigência e intimação, local/data/hora e assinatura. Duplo grau administrativo obrigatório para entes com mais de 100 mil habitantes.
+
+Redução da multa (art. 142): 50% pagando no prazo da impugnação; 40% parcelando nesse prazo; 30% pagando antes da inscrição; 20% parcelando nesse intervalo.
+
+### Prescrição intercorrente e redirecionamento
+**Súmula 314 do STJ**: não localizados bens, suspende-se a execução por **1 ano**, findo o qual corre a prescrição intercorrente de **5 anos**.
+
+**Tema 566 do STJ**: o ano de suspensão começa **automaticamente** da ciência da Fazenda sobre a não localização do devedor ou de bens; o juiz deve declarar, mas a falta de declaração não impede a contagem.
+
+**Súmula 435 do STJ**: presume-se **dissolvida irregularmente** a empresa que deixa de funcionar no domicílio fiscal sem comunicação, autorizando redirecionar ao **sócio-gerente**.
+
+O simples **inadimplemento** não autoriza o redirecionamento (art. 135 do CTN exige excesso de poderes ou infração à lei, ao contrato ou ao estatuto). O redirecionamento é imputação direta e dispensa o incidente de desconsideração.
+
+**Execução contra a Fazenda** (art. 100 da CF): precatório em ordem cronológica; RPV para pequeno valor; **vedado fracionar** para fugir do precatório. O sequestro do Tema 84 serve a obrigação de fazer urgente na saúde, sem contradição.
+
+### Substituição tributária e multas
+**Substituição** (art. 128 do CTN): a lei atribui de modo **expresso** o dever de pagar a terceiro **vinculado ao fato gerador**.
+- **Progressiva (para frente)**: recolhimento antecipado com base presumida (indústria recolhe o ICMS da venda futura ao consumidor).
+- **Regressiva (para trás)**: diferimento; o adquirente recolhe pela operação anterior (indústria pelo produtor rural).
+
+**Multas e não confisco** (art. 150, IV, da CF):
+- **moratória**: até **20%** do tributo (TJMG); juros podem incidir sobre ela (art. 139 do CTN);
+- **punitiva**: até o valor do **tributo (100%)**;
+- **isolada** (Tema 487, 2025): até **60%** do tributo, ou **100%** com agravantes; sem crédito vinculado, **20%** do valor da operação, ou **30%** com agravantes. Os tetos não alcançam multas predominantemente administrativas, como as **aduaneiras**.
+
+Lei que reduz **penalidade** retroage a ato não definitivamente julgado (art. 106, II, c, do CTN); a que reduz **tributo**, não.
+
+### Responsabilidade civil do Estado
+- Conduta **comissiva**: objetiva, pelo **risco administrativo** (art. 37, § 6º, da CF); admite excludentes de nexo.
+- **Omissão específica** (dever concreto de agir, posição de garante): objetiva. Ex.: preso lesionado sob custódia.
+- **Omissão genérica**: falta do serviço, com exame da razoabilidade do que se podia exigir; o Estado não é segurador universal.
+- **Risco integral**: exceção, sem excludentes, com previsão específica (dano nuclear e ambiental).
+
+## TRILHA Fazenda Pública e tributação | Direito Tributário
+
+FASE quiz Execução fiscal
+Q A exceção de pré-executividade na execução fiscal é admitida para:
+- qualquer matéria, desde que garantido o juízo
+* matérias conhecíveis de ofício que não demandem dilação probatória
+- discussão que dependa de perícia contábil
+- apenas a alegação de pagamento
+C: Súmula 393 do STJ.
+Q Os embargos à execução fiscal dispensam a garantia do juízo.
+= Errado
+C: Art. 16, § 1º, da LEF: não são admissíveis antes de garantida a execução.
+Q Pela Súmula 314 do STJ, não localizados bens, a execução fica suspensa por:
+- 6 meses
+* 1 ano, após o que corre a prescrição intercorrente de 5 anos
+- 2 anos
+- 5 anos, após o que se extingue o processo
+C: E o Tema 566 fixa que a contagem começa automaticamente da ciência da Fazenda.
+Q O mero inadimplemento do tributo autoriza o redirecionamento da execução ao sócio.
+= Errado
+C: Exige-se ato com excesso de poderes ou infração à lei; a dissolução irregular (Súmula 435) é o exemplo típico.
+Q O redirecionamento da execução fiscal ao sócio-gerente por dissolução irregular exige o incidente de desconsideração da personalidade jurídica.
+= Errado
+C: É imputação direta (art. 135 do CTN), feita nos próprios autos.
+
+FASE mem Percentuais e súmulas
+P 20% do tributo = Teto da multa moratória
+P 100% do tributo = Teto da multa punitiva
+P 60% do tributo = Teto da multa isolada sem agravantes
+P Súmula 435 do STJ = Dissolução irregular presumida autoriza redirecionamento
+P Súmula 393 do STJ = Exceção de pré-executividade na execução fiscal
+P Art. 106, II, c, do CTN = Retroatividade da penalidade menos severa
+
+FASE quiz LC 236/2026 e responsabilidade do Estado
+Q Pela LC 236/2026, a aceitação de seguro garantia pelo credor na execução fiscal:
+- interrompe a prescrição
+* suspende a exigibilidade do crédito
+- extingue o crédito
+- apenas permite embargar
+C: Nova hipótese do art. 151 do CTN, enquanto não caracterizado sinistro.
+Q No art. 174 do CTN, a instauração do procedimento de mediação interrompe a prescrição.
+= Certo
+C: E no art. 151 o acordo de mediação suspende a exigibilidade; o cumprimento extingue o crédito.
+Q Qual requisito do auto de infração, previsto no art. 208-B do CTN, exige ligar os fatos à norma?
+- identificação do autuado
+* subsunção dos fatos descritos ao dispositivo infringido
+- local, data e hora
+- assinatura do autuante
+C: Inciso IV, que dá base legal à nulidade do auto que só enumera normas.
+Q Na omissão específica, como a lesão a preso sob custódia, a responsabilidade do Estado é:
+* objetiva
+- subjetiva, com culpa provada
+- excluída pela culpa de terceiro em qualquer caso
+- integral
+C: Há dever concreto de agir e posição de garante.
+Q A lei nova que reduz a alíquota de um tributo retroage aos fatos geradores não definitivamente julgados.
+= Errado
+C: A retroatividade benéfica do art. 106, II, c, alcança penalidades, não tributo.
+
+## DOC Proteção integral, entrega voluntária e adoção | Infância e Juventude
+
+### Proteção integral e Conselho Tutelar
+Criança e adolescente são **sujeitos de direitos**, com **prioridade absoluta** (art. 227 da CF; art. 4º do ECA): primazia no atendimento, precedência nos recursos e preferência nas políticas.
+
+Princípios de ponderação:
+- **melhor interesse** no caso concreto;
+- **condição peculiar de pessoa em desenvolvimento**;
+- **excepcionalidade e provisoriedade** do afastamento familiar.
+
+**Conselho Tutelar**: órgão permanente, autônomo e **não jurisdicional**, mantido pelo município.
+
+O Conselho **não** pode determinar acolhimento: o afastamento do convívio familiar é **competência exclusiva do juiz**, em procedimento contencioso com contraditório dos pais (art. 101, § 2º). Em urgência, a **entidade** pode acolher sem ordem judicial, comunicando o juiz em até **24 horas** (art. 93).
+
+Acolhimento institucional e familiar são medidas **provisórias e excepcionais** (art. 101, § 1º).
+
+### Família natural, extensa e prazos do acolhimento
+- **Família natural** (art. 25): pais ou qualquer deles e descendentes.
+- **Família extensa**: parentes próximos com quem a criança **convive** e mantém **vínculos de afinidade e afetividade**. Parentesco sem convivência não basta.
+- **Família substituta**: guarda, tutela ou adoção, só depois de esgotadas as anteriores.
+
+Prazos:
+- reavaliação do acolhimento no máximo a cada **3 meses**, com relatório interprofissional;
+- permanência máxima de **18 meses**, salvo necessidade fundamentada;
+- processo de perda ou suspensão do poder familiar concluído em **120 dias**.
+
+### Entrega voluntária (art. 19-A)
+A gestante ou mãe que quer entregar o filho é encaminhada à **Justiça da Infância**. Sequência:
+- escuta pela **equipe interprofissional**, considerando os efeitos do estado gestacional e puerperal;
+- encaminhamento à rede de saúde e assistência, com concordância dela;
+- busca da **família extensa** em até **90 dias**, prorrogáveis por igual período;
+- sem pai indicado nem família extensa apta, extinção do poder familiar e guarda provisória a habilitado ou entidade;
+- após o nascimento, manifestação em audiência, com **sigilo** sobre a entrega.
+
+É ato **judicial**, acompanhado e sigiloso, não renúncia informal. O relatório afere se a vontade é livre e esclarecida, sem pressionar a mãe. Afastar a busca da família extensa exige fundamentação concreta sobre risco à mãe.
+
+**Adoção à brasileira** (registrar filho alheio como próprio) é ilícita. Entrega mediante paga é crime (**art. 238 do ECA**, 1 a 4 anos), punindo quem entrega e quem paga. Entrega irregular para adoção gera **perda do poder familiar** (art. 1.638, V, do CC).
+
+### Adoção, guarda e tutela
+Adoção é **excepcional e irrevogável**, atribui a condição de filho com todos os direitos, inclusive sucessórios.
+- exige habilitação e observância do **cadastro**;
+- estágio de convivência acompanhado, dispensável se já houver guarda ou tutela com vínculo comprovado;
+- **grupos de irmãos** não se separam, salvo inviabilidade fundamentada.
+
+Adoção fora do cadastro (art. 50, § 13): **unilateral**; por **parente** com vínculo de afinidade e afetividade; ou por quem detém **tutela ou guarda legal** de criança maior de 3 anos ou adolescente com laços comprovados, sem má-fé nem as condutas dos arts. 237 e 238.
+
+- **Guarda**: não pressupõe perda do poder familiar; revogável.
+- **Tutela**: pressupõe perda ou suspensão; representação e administração de bens; revogável.
+- **Adoção**: extingue o vínculo anterior; irrevogável.
+
+### Poder familiar
+Exercido por ambos os pais, em igualdade.
+- **Suspensão**: temporária, cessa com a causa.
+- **Perda** (art. 1.638 do CC): sanção judicial por castigo imoderado, abandono, atos contrários à moral, reiteração de faltas ou entrega irregular para adoção.
+- **Extinção**: fato jurídico (morte, maioridade, adoção).
+
+**Pobreza não é causa** de perda do poder familiar: gera inclusão em programas de apoio.
+
+Bens dos filhos (art. 1.691): os pais não alienam nem gravam imóveis dos filhos nem assumem obrigações além da simples administração sem autorização judicial.
+
+▸ Como a examinadora decide
+TJMG: receber indenização por acordo homologado não viola o art. 1.691; sem indício mínimo de malversação, não se impõem cautelas extras. A intervenção protetiva exige fato concreto, não presunção contra a família.
+
+## TRILHA Proteção integral e adoção | Infância e Juventude
+
+FASE quiz Acolhimento e família
+Q O afastamento da criança do convívio familiar é de competência:
+- do Conselho Tutelar
+- da entidade de acolhimento
+* exclusiva da autoridade judiciária
+- do Ministério Público
+C: Art. 101, § 2º, do ECA, em procedimento contencioso com contraditório dos pais.
+Q A entidade de acolhimento pode receber criança em urgência sem ordem judicial, comunicando o juiz em até 24 horas.
+= Certo
+C: Art. 93 do ECA.
+Q Para integrar a família extensa, nos termos do art. 25, parágrafo único, do ECA, é necessário:
+- apenas parentesco até o terceiro grau
+* parentesco próximo com convivência e vínculos de afinidade e afetividade
+- residir no mesmo município
+- ter sido indicado pela mãe
+C: O critério é convivência somada a afeto.
+Q A permanência em acolhimento institucional não deve ultrapassar:
+- 6 meses
+- 12 meses
+* 18 meses, salvo necessidade fundamentada
+- 24 meses
+C: Art. 19, § 2º, do ECA; reavaliação a cada 3 meses.
+Q A falta de recursos materiais é causa suficiente para a perda do poder familiar.
+= Errado
+C: A pobreza leva à inclusão em programas de apoio, não à retirada da criança.
+
+FASE mem Entrega e adoção
+P Art. 19-A do ECA = Entrega voluntária com escuta interprofissional e sigilo
+P 90 dias = Busca da família extensa na entrega voluntária, prorrogável
+P Art. 238 do ECA = Crime de entrega de filho mediante paga ou recompensa
+P Art. 1.638, V, do CC = Perda do poder familiar por entrega irregular para adoção
+P Art. 50, § 13, do ECA = Adoção por não cadastrado em hipóteses legais
+P Art. 1.691 do CC = Limites à administração dos bens dos filhos
+
+FASE quiz Entrega voluntária e adoção
+Q Gestante manifesta no hospital o desejo de entregar o bebê. O encaminhamento correto é:
+- entregar a criança a casal interessado e idôneo
+* encaminhá-la à Justiça da Infância e da Juventude
+- lavrar escritura pública de renúncia
+- comunicar apenas ao Conselho Tutelar para adoção direta
+C: Art. 19-A do ECA: escuta técnica, rede de apoio e procedimento judicial.
+Q No crime do art. 238 do ECA, também responde quem oferece ou efetiva a paga.
+= Certo
+C: O parágrafo único pune as duas pontas.
+Q Admite-se adoção por candidato não cadastrado quando:
+- o pretendente tem melhor condição financeira
+* o pedido é de adoção unilateral
+- a mãe escolheu o adotante antes do parto
+- a criança tem menos de 3 anos e está sob guarda de fato
+C: Art. 50, § 13: unilateral, parente com vínculo, ou tutor/guardião legal de maior de 3 anos.
+Q A adoção é revogável se o adotante demonstrar incompatibilidade com o adotado.
+= Errado
+C: A adoção é irrevogável; o vínculo não é experimental.
+Q A tutela, diferentemente da guarda:
+- dispensa decisão judicial
+* pressupõe a perda ou suspensão do poder familiar
+- é irrevogável
+- extingue o vínculo de parentesco
+C: Guarda não pressupõe perda; adoção extingue o vínculo anterior.
+
+## DOC Ato infracional, Sinase e proteção contra a violência | Infância e Juventude
+
+### Ato infracional: distinções de partida
+**Ato infracional** é a conduta descrita como crime ou contravenção.
+- **Criança** (até 12 anos incompletos): só **medidas protetivas**.
+- **Adolescente** (12 a 18): **medidas socioeducativas**.
+
+A medida é prioritariamente **pedagógica**, não retributiva. Garantias: contraditório, ampla defesa, **defesa técnica obrigatória**, devido processo, direito de ser ouvido; privação de liberdade só em flagrante ou por ordem judicial escrita e fundamentada.
+
+Medidas do **art. 112**: advertência, reparação do dano, prestação de serviços à comunidade, liberdade assistida, semiliberdade, internação e protetivas do art. 101, I a VI.
+
+Pelo § 1º, a escolha considera, nesta ordem: **capacidade de cumprir**, circunstâncias e gravidade.
+
+**Remissão** (art. 127): pode excluir, suspender ou extinguir o processo; não implica reconhecimento de responsabilidade nem gera antecedentes; pode vir com medida, **exceto semiliberdade e internação**.
+
+**Internação provisória** (art. 108): máximo de **45 dias**, improrrogáveis, com indícios suficientes e **necessidade imperiosa**.
+
+### Internação: rol taxativo e limites
+Princípios do **art. 121**: brevidade, excepcionalidade e respeito à condição peculiar de pessoa em desenvolvimento. Sem prazo determinado, com reavaliação no máximo a cada **6 meses** e limite de **3 anos** de internação.
+
+Hipóteses do **art. 122** (taxativas):
+- ato com **violência ou grave ameaça** à pessoa;
+- **reiteração** em outras infrações graves;
+- **descumprimento reiterado e injustificável** de medida anterior (internação-sanção de até **3 meses**).
+
+Pelo § 2º, havendo **outra medida adequada**, a internação é vedada. Gravidade abstrata, clamor social ou condição social não a autorizam.
+
+A reavaliação se faz sobre o **PIA** (Plano Individual de Atendimento, Lei 12.594/2012), com metas de escolarização, profissionalização, saúde e convivência familiar.
+
+### Súmulas do STJ sobre ato infracional
+- **492**: ato análogo ao **tráfico**, por si só, não impõe internação.
+- **605**: a maioridade penal não interfere na apuração nem na medida em curso, até os **21 anos**.
+- **265**: é necessária a **oitiva** do adolescente antes da **regressão**.
+- **342**: é nula a desistência de outras provas diante da **confissão**.
+- **338**: a **prescrição penal** se aplica às medidas socioeducativas.
+- **108**: aplicar medida socioeducativa é competência **exclusiva do juiz**.
+
+Prescrição: apura-se pela medida aplicada ou, antes da sentença, pela pena máxima do crime correspondente, **reduzida pela metade** (art. 115 do CP, menor de 21 anos).
+
+Extinção: cumprimento, **21 anos**, morte ou prescrição. Medidas podem ser substituídas; na unificação, adota-se a mais grave, sem somar prazos.
+
+▸ Como a examinadora decide
+TJMG (2026): o **juiz das garantias** (arts. 3º-B a 3º-F do CPP) não se aplica à apuração de ato infracional; a cisão é incompatível com a jurisdição protetiva, célere e integral do ECA. O teste é a compatibilidade com o microssistema.
+
+### A criança vítima de violência
+Lei 13.431/2017:
+- **Escuta especializada** (art. 7º): perante a **rede de proteção**; finalidade **protetiva**; relato limitado ao estritamente necessário.
+- **Depoimento especial** (art. 8º): perante autoridade **policial ou judiciária**; finalidade **probatória**; profissional especializado, ambiente adequado e registro audiovisual.
+
+Objetivo comum: evitar a **revitimização**. Formas de violência: física, psicológica (inclui intimidação sistemática e **alienação parental**), sexual e institucional.
+
+**Lei 14.344/2022** (Lei Henry Borel): medidas protetivas de urgência em favor da criança, com estrutura semelhante à Maria da Penha, e dever de comunicação à rede.
+
+Crimes dos arts. 240 a 241-E do ECA: produzir, oferecer, publicar, armazenar e simular cena de sexo explícito ou pornográfica. Tráfico de pessoas (art. 149-A do CP) inclui a finalidade de **adoção ilegal**.
+
+▸ Como a examinadora decide
+TJMG (2026): no art. 241-B, é preciso provar que o material retrata criança ou adolescente; a suposição do agente sobre a idade não basta. Proteção integral não dispensa a prova de cada elemento do tipo: na dúvida, in dubio pro reo.
+
+## TRILHA Ato infracional e Sinase | Infância e Juventude
+
+FASE quiz Medidas e internação
+Q À criança que pratica ato infracional aplicam-se:
+- medidas socioeducativas
+* apenas medidas protetivas
+- internação em casos graves
+- liberdade assistida
+C: Medidas socioeducativas são para adolescentes (12 a 18 anos).
+Q A internação provisória, antes da sentença, tem prazo máximo de:
+- 30 dias
+* 45 dias
+- 60 dias
+- 90 dias
+C: Art. 108 do ECA; exige necessidade imperiosa.
+Q A remissão pode vir acompanhada de qualquer medida socioeducativa, inclusive internação.
+= Errado
+C: Art. 127: exceto semiliberdade e internação.
+Q Qual hipótese autoriza a internação, nos termos do art. 122 do ECA?
+- gravidade abstrata do ato
+- clamor social
+* ato infracional cometido com violência ou grave ameaça à pessoa
+- ausência de responsável legal
+C: O rol é taxativo e há subsidiariedade (§ 2º).
+Q A internação por descumprimento reiterado e injustificável de medida anterior não pode passar de 3 meses.
+= Certo
+C: Art. 122, § 1º, do ECA.
+
+FASE mem Súmulas do STJ
+P Súmula 492 = Ato análogo ao tráfico não impõe internação por si só
+P Súmula 605 = Maioridade penal não afeta medida em curso até os 21 anos
+P Súmula 265 = Oitiva do adolescente antes da regressão
+P Súmula 342 = Nula a desistência de provas diante da confissão
+P Súmula 338 = Prescrição penal aplica-se às medidas socioeducativas
+P Súmula 108 = Medida socioeducativa é competência exclusiva do juiz
+
+FASE quiz Execução e criança vítima
+Q A reavaliação da internação deve ocorrer, no máximo, a cada:
+- 3 meses
+* 6 meses
+- 1 ano
+- 18 meses
+C: Art. 121, § 2º, do ECA, sobre o cumprimento do PIA.
+Q O prazo prescricional das medidas socioeducativas é reduzido pela metade, aplicando-se o art. 115 do Código Penal.
+= Certo
+C: O adolescente é menor de 21 anos ao tempo do fato.
+Q A escuta especializada da Lei 13.431/2017:
+- é conduzida pela autoridade judiciária com finalidade probatória
+* ocorre perante a rede de proteção, limitada ao estritamente necessário
+- substitui o depoimento especial no processo penal
+- exige registro audiovisual integral
+C: Depoimento especial é o que tem finalidade probatória perante autoridade policial ou judiciária.
+Q Para o TJMG, os arts. 3º-B a 3º-F do CPP (juiz das garantias) aplicam-se à apuração de ato infracional.
+= Errado
+C: A cisão é incompatível com o microssistema protetivo do ECA.
+Q A Lei 14.344/2022 trata de:
+- adoção internacional
+* violência doméstica e familiar contra criança e adolescente
+- execução de medidas socioeducativas
+- Conselho Tutelar
+C: Criou medidas protetivas de urgência em favor da criança e do adolescente.

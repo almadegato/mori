@@ -1,0 +1,908 @@
+# PACOTE tjmg-r3 | TJMG 2026 · Discursiva (3ª rodada)
+
+## DOC Recuperação judicial | Direito Empresarial
+
+### Finalidade e requisitos de acesso
+**Art. 47 da Lei 11.101/2005**: a recuperação viabiliza a superação da crise para manter a **fonte produtora**, o **emprego** e os **interesses dos credores**, preservando a empresa e sua função social.
+
+Não serve para dispensar o empresário de pagar: protege a atividade porque dela dependem trabalhadores e credores.
+
+Princípios: **preservação da empresa**, **função social** e **igualdade entre credores** (quem executou primeiro não ganha vantagem).
+
+Requisitos do **art. 48**:
+- atividade regular há **mais de 2 anos**;
+- não ser falido (ou ter as obrigações extintas por sentença);
+- não ter obtido recuperação nos últimos **5 anos**;
+- não ter condenação, própria ou de administrador/controlador, por crime falimentar.
+
+Podem pedir também o cônjuge sobrevivente, herdeiros, inventariante e sócio remanescente (§ 1º).
+
+### Deferimento do processamento e stay period
+O **deferimento do processamento** (art. 52) é juízo de **admissibilidade** documental (art. 51): nomeia o administrador judicial e intima MP e Fazendas. A viabilidade econômica vem depois, no plano.
+
+Não confunda com a **concessão** (art. 58), que ocorre quando o plano não sofre objeção ou é aprovado em assembleia. Entre um e outro, o devedor tem **60 dias improrrogáveis** para apresentar o plano, sob pena de falência (art. 53).
+
+Efeitos do **art. 6º**: suspende a prescrição e as execuções por créditos sujeitos e veda constrições sobre bens do devedor.
+
+**Stay period** (art. 6º, § 4º): **180 dias**, prorrogável **uma única vez**, por igual período, em caráter excepcional, **se o devedor não concorreu** para a demora. A complexidade da causa, sozinha, não justifica; a prorrogação não é automática.
+
+ATENÇÃO: a suspensão não alcança execuções contra **coobrigados** (Súmula 581) nem os créditos excluídos pelo art. 49, §§ 3º e 4º.
+
+### Créditos sujeitos e não sujeitos
+Regra (**art. 49**): sujeitam-se **todos os créditos existentes na data do pedido, ainda que não vencidos**.
+
+- **Tema 1.051 do STJ**: a existência do crédito se define pela **data do fato gerador**, não pela sentença que o reconhece. Indenização trabalhista por fato anterior, reconhecida depois, entra no plano.
+- **Coobrigados** (avalista, fiador): **não** são alcançados pela suspensão nem pela novação (art. 49, § 1º; **Tema 885** e **Súmula 581**).
+- **Credor fiduciário, arrendador mercantil** e titulares do art. 49, § 3º: **não se sujeitam** (o bem não integra o patrimônio do devedor), mas **bens de capital essenciais** permanecem no estabelecimento durante o stay.
+- **ACC** (adiantamento a contrato de câmbio): excluído (art. 49, § 4º).
+
+### Plano, assembleia e cram down
+- Plano em **60 dias** (art. 53), com meios de recuperação, viabilidade e laudos.
+- Objeção de qualquer credor em **30 dias** (art. 55).
+- Havendo objeção, assembleia em até **150 dias** do deferimento (art. 56, § 1º).
+
+Classes (art. 41): trabalhistas; garantia real; quirografários, privilégio e subordinados; ME e EPP.
+
+Aprovação ordinária (art. 45): **todas** as classes; nas de garantia real e quirografários, **dupla maioria** (valor e número de presentes); nas de trabalhistas e ME/EPP, maioria simples dos presentes.
+
+**Cram down** (art. 58, § 1º), requisitos cumulativos:
+- mais da metade do **valor de todos** os créditos presentes;
+- aprovação de 3 classes (se só 3 votarem, 2; se só 2, 1);
+- na classe que rejeitou, voto favorável de **mais de 1/3** dos credores;
+- sem tratamento diferenciado dentro dessa classe (§ 2º).
+
+### Concessão, novação e convolação
+Concedida a recuperação (art. 58), o plano gera **novação** dos créditos anteriores e obriga devedor e credores sujeitos (art. 59), **sem atingir os coobrigados**. A decisão é **título executivo judicial**, agravável por credor ou MP.
+
+O juiz pode manter o devedor em recuperação até o cumprimento das obrigações que vencerem em até **2 anos** da concessão (art. 61); descumprir o plano nesse período leva à **falência**. Outras hipóteses de convolação (art. 73): não apresentar o plano a tempo e esvaziamento patrimonial em prejuízo de credores não sujeitos.
+
+▸ Posição da examinadora
+Razoável duração não é sinônimo de celeridade. Demora inerente (assembleia) é **dano marginal**; demora causada por ato protelatório é **dano patológico**, que os credores não precisam suportar. Daí a prorrogação do stay só para o devedor que não concorreu para o atraso.
+
+## TRILHA Recuperação judicial | Direito Empresarial
+
+FASE quiz Acesso e suspensão
+Q Deferido o processamento da recuperação, o banco credor pode prosseguir na execução contra os sócios avalistas?
+* Sim, porque a recuperação não alcança os coobrigados
+- Não, porque o stay period suspende todas as execuções
+- Apenas após a aprovação do plano
+- Apenas se o crédito não estiver sujeito ao plano
+C: Tema 885 e Súmula 581 do STJ; art. 49, § 1º.
+Q O prazo de suspensão do art. 6º, § 4º, é de:
+- 90 dias, prorrogáveis indefinidamente
+* 180 dias, prorrogável uma vez, se o devedor não concorreu para a demora
+- 180 dias, improrrogáveis
+- 360 dias, contados do pedido
+C: A prorrogação é excepcional e depende da conduta do devedor.
+Q A indenização trabalhista reconhecida em sentença posterior ao pedido, por fato anterior a ele, sujeita-se à recuperação.
+= Certo
+C: Tema 1.051 do STJ: vale a data do fato gerador.
+Q Para pedir recuperação judicial, o devedor deve exercer regularmente a atividade há mais de:
+- 1 ano
+* 2 anos
+- 3 anos
+- 5 anos
+C: Art. 48 da Lei 11.101/2005.
+Q O credor fiduciário pode retirar do estabelecimento, durante o stay period, bens de capital essenciais à atividade.
+= Errado
+C: Não se sujeita à recuperação, mas não retira bens de capital essenciais durante a suspensão (art. 49, § 3º).
+
+FASE mem Números da recuperação
+P 60 dias = Prazo improrrogável para apresentar o plano
+P 30 dias = Prazo para objeção de credor ao plano
+P 150 dias = Limite para a assembleia, contado do deferimento
+P 180 dias = Prazo do stay period
+P Mais de 1/3 = Adesão mínima na classe que rejeitou, no cram down
+P 2 anos = Período de supervisão após a concessão
+
+FASE quiz Plano e concessão
+Q Nas classes de garantia real e de quirografários, a aprovação do plano exige:
+- maioria simples dos presentes
+* maioria de valor e de número de credores presentes
+- unanimidade
+- dois terços do valor
+C: Art. 45, § 1º; trabalhistas e ME/EPP votam por maioria simples de presentes.
+Q No cram down, a maioria global de valor basta para impor o plano à classe inteiramente contrária.
+= Errado
+C: Exige-se também voto favorável de mais de 1/3 dos credores da classe que rejeitou e igualdade de tratamento nela.
+Q O plano de recuperação aprovado implica:
+- extinção das garantias dos coobrigados
+* novação dos créditos anteriores ao pedido
+- suspensão definitiva das execuções contra avalistas
+- conversão automática em falência
+C: Art. 59, sem prejuízo das garantias.
+Q Deferimento do processamento e concessão da recuperação são o mesmo ato.
+= Errado
+C: O deferimento admite o pedido; a concessão ocorre após o plano não ser objetado ou ser aprovado (art. 58).
+Q O adiantamento a contrato de câmbio para exportação:
+- sujeita-se ao plano como quirografário
+* está excluído da recuperação
+- tem prioridade sobre trabalhistas
+- sujeita-se apenas ao stay period
+C: Art. 49, § 4º, c/c art. 86, II.
+
+## DOC Falência e processo concursal | Direito Empresarial
+
+### Regras de tempo e decretação
+Lei 14.112/2020: a falência busca **preservar e otimizar** os bens, **liquidar com celeridade** empresas inviáveis e permitir o **retorno célere** do falido à atividade (art. 75).
+
+**Art. 189, § 1º**: prazos em **dias corridos** e decisões impugnáveis por **agravo de instrumento**, salvo previsão diversa.
+
+Caminhos para a decretação (art. 94):
+- **impontualidade**: obrigação líquida em títulos **protestados** acima de **40 salários mínimos**;
+- **execução frustrada**: não paga, não deposita, não nomeia bens;
+- **atos de falência** (liquidação precipitada, negócio simulado...).
+
+Defesa: contestação em **10 dias**; **depósito elisivo** (valor + correção + juros + honorários, **Súmula 29**) afasta a quebra, sem encerrar a discussão; pode-se pedir recuperação no prazo da contestação.
+
+**Súmula 248**: duplicata não aceita, mas **protestada**, com prova do serviço, instrui pedido de falência. **Súmula 361**: a notificação do protesto exige identificar quem a recebeu.
+
+Sentença: termo legal até **90 dias** antes do pedido ou do primeiro protesto. O falido perde a administração dos bens (art. 103), mas fiscaliza e recorre, e fica **inabilitado** para empresa até a extinção das obrigações (art. 102).
+
+### Verificação e classificação dos créditos
+Verificação pelo **administrador judicial** (art. 7º): habilitações ou divergências em **15 dias** do edital; **impugnação** ao juiz em **10 dias** (art. 8º); da decisão cabe agravo. Quem perde o prazo habilita como **retardatário**.
+
+Ordem (após os **extraconcursais** do art. 84):
+- **trabalhistas** até **150 salários mínimos** por credor e acidente de trabalho;
+- **garantia real** até o valor do bem;
+- **tributários** (exceto multas);
+- **quirografários** (inclui saldo trabalhista excedente);
+- **multas** contratuais e penas pecuniárias, inclusive tributárias;
+- **subordinados**;
+- juros vencidos após a decretação.
+
+**Tema 637 do STJ**: honorários advocatícios equiparam-se a trabalhistas (com o limite); honorários por serviço à **massa** após a quebra são **extraconcursais**.
+
+**Restituição** (arts. 85 e 86): devolve o que nunca integrou a massa (bem de terceiro; coisa vendida a crédito nos 15 dias anteriores ao pedido).
+
+### Ineficácia, revocatória e venda sem sucessão
+- **Ineficácia objetiva** (art. 129): independe de conhecimento da crise ou intenção de fraudar (pagamento de dívida não vencida no termo legal, atos gratuitos nos **2 anos** anteriores, renúncia a herança).
+- **Revocatória** (art. 130): demais atos, exigindo prova de **intenção de prejudicar**, **conluio** e **prejuízo**.
+
+Alienação de ativos (**art. 141, II**): livre de ônus e **sem sucessão** do arrematante nas dívidas, inclusive tributárias e trabalhistas; credores se sub-rogam no produto.
+
+Exceção (§ 1º): há sucessão se o arrematante for **sócio**, sociedade controlada pelo falido, **parente** até o 4º grau ou agente do falido para fraudar.
+
+**Extinção das obrigações** (art. 158): pagamento de todos os créditos; pagamento de **mais de 25%** dos quirografários após realizado o ativo; decurso de **3 anos** da decretação; ou encerramento.
+
+## TRILHA Falência | Direito Empresarial
+
+FASE quiz Decretação
+Q No processo falimentar, os prazos da Lei 11.101/2005 são contados em:
+- dias úteis, pelo art. 219 do CPC
+* dias corridos
+- dias úteis, salvo para a Fazenda
+- meses
+C: Art. 189, § 1º, I.
+Q Pela impontualidade, a falência exige títulos protestados que somem mais de:
+- 20 salários mínimos
+* 40 salários mínimos
+- 100 salários mínimos
+- 150 salários mínimos
+C: Art. 94, I.
+Q O depósito elisivo afasta a decretação da falência, mas o juiz prossegue no exame do crédito.
+= Certo
+C: Se o pedido for procedente, o credor levanta o depósito (art. 98, parágrafo único).
+Q A duplicata não aceita, mas protestada e com comprovação do serviço, é título hábil para pedir falência.
+= Certo
+C: Súmula 248 do STJ.
+Q Decretada a falência, o falido:
+- perde a condição de parte nos processos
+* perde a administração dos bens, mas pode fiscalizá-la e recorrer
+- continua administrando seus bens sob fiscalização
+- fica inabilitado apenas por 1 ano
+C: Arts. 102 e 103.
+
+FASE mem Ordem e institutos
+P Art. 83, I = Trabalhistas até 150 salários mínimos
+P Art. 84 = Créditos extraconcursais
+P Art. 129 = Ineficácia objetiva, sem prova de fraude
+P Art. 130 = Revocatória com prova de conluio e prejuízo
+P Art. 141, II = Alienação sem sucessão do arrematante
+P Tema 637 do STJ = Honorários equiparados aos trabalhistas
+
+FASE quiz Créditos e realização do ativo
+Q As multas tributárias, na falência, classificam-se:
+- junto com os créditos tributários
+* entre as multas e penas pecuniárias, após os quirografários
+- como extraconcursais
+- como subordinadas
+C: Art. 83, VII.
+Q A doação de imóvel feita pelo devedor um ano antes da decretação é ineficaz perante a massa, sem prova de fraude.
+= Certo
+C: Art. 129, IV: atos gratuitos nos 2 anos anteriores.
+Q O arrematante de bens do falido sucede nas dívidas quando for:
+- terceiro de boa-fé
+* parente do falido até o quarto grau
+- empresa do mesmo ramo
+- credor quirografário
+C: Art. 141, § 1º.
+Q Honorários de advogado por trabalho prestado à massa falida depois da decretação são:
+- quirografários
+- equiparados a trabalhistas
+* extraconcursais
+- subordinados
+C: Tema 637 do STJ, item II.
+Q As obrigações do falido se extinguem após 3 anos da decretação, ressalvada a utilização dos bens já arrecadados.
+= Certo
+C: Art. 158, V; favorece o retorno célere do empreendedor.
+
+## DOC Contratos bancários e práticas abusivas | Direito do Consumidor
+
+### CDC nos contratos bancários: alcance e limites
+**Súmula 297 do STJ**: o CDC aplica-se às instituições financeiras.
+
+Deveres de informação: art. 52 (juros de mora, taxa efetiva anual, número e periodicidade das prestações, total a pagar) e **art. 54-D** (natureza do crédito, custos, consequências do inadimplemento, avaliação responsável, cópia do contrato). Descumpridos, o juiz pode **reduzir encargos e dilatar prazos** (parágrafo único).
+
+Limites:
+- **Súmula 381**: o juiz **não conhece de ofício** da abusividade de cláusulas bancárias;
+- **Súmula 382**: juros acima de **12% ao ano**, por si, não são abusivos;
+- **Súmula 530**: sem prova da taxa contratada, aplica-se a **taxa média de mercado** (salvo se a cobrada for menor).
+
+O pedido de revisão não se julga em bloco só porque o contrato é de adesão.
+
+### Capitalização de juros e encargos da mora
+**Capitalização** (MP 2.170-36/2001): admitida em periodicidade inferior a um ano, se **expressamente pactuada** (Súmulas **539** e **541**; Temas 246 e 247). Basta a taxa anual **superior ao duodécuplo** da mensal.
+
+▸ Posição da examinadora
+Na capitalização **diária**, a comparação mensal/anual não basta: é preciso indicar a **taxa diária**, sob pena de abusividade por falta de informação.
+
+Encargos da mora:
+- **multa** de mora limitada a **2%** da prestação (art. 52, § 1º, do CDC);
+- **comissão de permanência** (**Súmula 472**): limitada à soma dos encargos contratuais e **não cumulável** com juros remuneratórios, moratórios e multa.
+
+### Tarifas, registro e seguro
+- **Tarifa de cadastro**: válida no início do relacionamento (contratos após 30/4/2008; **Súmula 566**).
+- **Avaliação do bem** e **registro do contrato**: válidas, salvo serviço não prestado ou onerosidade excessiva; o banco **prova** o serviço (**Tema 958**).
+- **Serviços de terceiros sem especificação**: abusiva.
+- **Comissão do correspondente bancário**: abusiva a partir de **25/2/2011** (Res.-CMN 3.954).
+- **Seguro com seguradora do banco sem escolha**: **venda casada** (art. 39, I, do CDC; **Tema 972**).
+
+A abusividade de encargos **acessórios** **não descaracteriza a mora** (Tema 972, item 3).
+
+### Repetição do indébito em dobro
+Art. 42, parágrafo único, do CDC: devolução em **dobro**, salvo **engano justificável**.
+
+**EAREsp 676.608** (Corte Especial): a dobra **independe do elemento volitivo** e cabe quando a cobrança contraria a **boa-fé objetiva**.
+
+Modulação (contratos de consumo fora de serviço público): vale para cobranças pagas **após 30/3/2021**. Antes disso, devolução **simples**, salvo prova de má-fé. Em contrato antigo, a sentença separa as duas parcelas.
+
+### Práticas abusivas fora do crédito
+- Exigir **cheque-caução** ou garantia para atendimento de **emergência** é crime (**art. 135-A do CP**).
+- Cobertura de urgência e emergência é obrigatória (art. 35-C da Lei 9.656/1998); **Súmula 597**: carência acima de **24 horas** nesses casos é abusiva.
+- Cancelamento de evento por risco **previsível** (ex.: clima anunciado) é **fortuito interno**: o fornecedor responde.
+
+## TRILHA Contratos bancários | Direito do Consumidor
+
+FASE quiz Limites da revisão
+Q Nos contratos bancários, o juiz pode reconhecer de ofício a abusividade das cláusulas.
+= Errado
+C: Súmula 381 do STJ.
+Q Juros remuneratórios superiores a 12% ao ano:
+- são sempre abusivos
+* por si sós, não indicam abusividade
+- são vedados pelo CDC
+- só valem com autorização do Banco Central
+C: Súmula 382 do STJ.
+Q Sem prova da taxa contratada, aplica-se:
+- a taxa de 1% ao mês
+- a Selic
+* a taxa média de mercado do Banco Central, salvo se a cobrada for mais vantajosa
+- a taxa legal do Código Civil
+C: Súmula 530 do STJ.
+Q A capitalização mensal é lícita se a taxa anual for superior ao duodécuplo da mensal, em contrato posterior a 31/3/2000.
+= Certo
+C: Súmulas 539 e 541 do STJ.
+Q A multa de mora nos contratos de crédito ao consumidor não pode superar:
+* 2% da prestação
+- 10% da prestação
+- 20% do débito
+- o valor dos juros remuneratórios
+C: Art. 52, § 1º, do CDC.
+
+FASE mem Súmulas bancárias
+P Súmula 297 = CDC aplicável às instituições financeiras
+P Súmula 472 = Comissão de permanência não cumulável
+P Súmula 566 = Tarifa de cadastro no início do relacionamento
+P Tema 958 = Tarifa de avaliação e registro, se provado o serviço
+P Tema 972 = Seguro imposto pelo banco é venda casada
+P Súmula 597 = Carência acima de 24 horas na emergência é abusiva
+
+FASE quiz Tarifas e repetição
+Q A cobrança de serviços de terceiros sem especificação do serviço prestado é:
+- válida, se prevista no contrato
+* abusiva
+- válida até 2011
+- válida se de pequeno valor
+C: Tema 958, item 2.1.
+Q A abusividade da tarifa de avaliação descaracteriza a mora do devedor.
+= Errado
+C: Tema 972, item 3: encargos acessórios abusivos não afastam a mora.
+Q Pelo EAREsp 676.608, a restituição em dobro do art. 42 do CDC exige:
+- prova de má-fé do fornecedor
+- prova de culpa grave
+* cobrança contrária à boa-fé objetiva, sem engano justificável
+- reclamação administrativa prévia
+C: Independe do elemento volitivo; vale para cobranças após 30/3/2021.
+Q Valores indevidos pagos antes de 30/3/2021, sem prova de má-fé, são devolvidos de forma simples.
+= Certo
+C: É a modulação do EAREsp 676.608.
+Q Exigir cheque-caução para atendimento médico de emergência:
+- é lícito se houver contrato
+- é mera infração administrativa
+* é crime previsto no art. 135-A do Código Penal
+- só é vedado a hospitais públicos
+C: Lei 12.653/2012.
+
+## DOC Prova e nulidade no processo civil | Processo Civil
+
+### Direito à prova e poderes do juiz
+- **Art. 369**: as partes podem usar todos os meios legais e moralmente legítimos para provar e **influir** na convicção do juiz.
+- **Art. 370**: o juiz determina as provas necessárias, de ofício ou a requerimento, e **indefere em decisão fundamentada** as diligências inúteis ou protelatórias.
+- **Art. 371**: aprecia a prova independentemente de quem a produziu, indicando as razões do convencimento.
+
+O juiz é o destinatário da prova, mas **não é dono dela**: decide o que é necessário de modo fundamentado e no momento próprio.
+
+**Julgamento antecipado** (art. 355, I) só cabe se não houver necessidade de outras provas; não quando o ponto controvertido depende justamente da prova pedida.
+
+### Saneamento e estabilidade
+No **saneamento** (art. 357), o juiz resolve questões pendentes, fixa os pontos de fato e os meios de prova, distribui o ônus, delimita as questões de direito e designa audiência.
+
+**§ 1º**: as partes podem pedir **esclarecimentos ou ajustes** em **5 dias**; depois, a decisão se torna **estável**. Alterá-la exige decisão expressa e fundamentada, não o silêncio até a sentença.
+
+STJ (**REsp 2.160.220**): esse pedido não é pedido de reconsideração; o prazo do agravo corre da decisão que o aprecia.
+
+- § 2º: **delimitação consensual** das questões, que homologada vincula partes e juiz.
+- § 3º: em causa complexa, saneamento **em cooperação**, com audiência.
+
+**Ônus da prova** (art. 373): autor, fato constitutivo; réu, fatos impeditivos, modificativos ou extintivos. A **redistribuição** (§ 1º) é fundamentada e feita **antes** da instrução, sem gerar encargo impossível; anunciá-la na sentença viola o art. 10.
+
+### Cerceamento de defesa e nulidades
+Regime orientado pelo **aproveitamento**:
+- art. 277: o ato que alcança a finalidade é válido;
+- art. 278: a nulidade é alegada na **primeira oportunidade** de falar nos autos;
+- art. 282, § 1º: sem **prejuízo**, não se repete o ato; § 2º: se o mérito puder ser decidido a favor de quem aproveitaria a nulidade, ela não é pronunciada.
+
+Condutas do juiz:
+- indeferir diligência inútil, fundamentadamente: **válido**;
+- julgar antecipadamente sem necessidade de outras provas: **válido**;
+- **suprimir sem decisão prova deferida no saneamento** e julgar contra quem dela dependia: **cerceamento de defesa** e **decisão surpresa** (art. 10), com nulidade da sentença.
+
+A parte que só soube do vício pela sentença alega a nulidade na **apelação**: é a primeira oportunidade.
+
+▸ Posição da examinadora
+TJMG (2025): o indeferimento imotivado de prova oral antes deferida no saneamento configura cerceamento de defesa e anula a sentença.
+
+### Produção antecipada, litispendência e litigância abusiva
+**Produção antecipada** (art. 381): receio de perecimento da prova, viabilizar autocomposição ou justificar/evitar o ajuizamento. O juiz não se pronuncia sobre o fato; não há defesa nem recurso, salvo contra o indeferimento total (art. 382).
+
+- **Litispendência**: repetição de ação **em curso** (mesmas partes, causa de pedir e pedido); extinção sem mérito; conhecível **de ofício**.
+- **Coisa julgada**: repetição de ação já **transitada**; extinção sem mérito.
+- **Conexão**: pedido ou causa de pedir comum; **reunião** para decisão conjunta, salvo se uma já foi sentenciada.
+
+O critério é a **identidade material**, não o rótulo: exibição de documentos "convertida" em produção antecipada continua idêntica à anterior (TJMG, 2026).
+
+**Tema 1198 do STJ** (litigância abusiva): com indícios de abuso, o juiz pode exigir, fundamentadamente, **emenda da inicial** para demonstrar interesse de agir e autenticidade da postulação. Não autoriza indeferir por suspeita genérica.
+
+## TRILHA Prova e nulidade | Processo Civil
+
+FASE quiz Saneamento e prova
+Q Realizado o saneamento, as partes podem pedir esclarecimentos ou ajustes no prazo de:
+- 3 dias
+* 5 dias
+- 10 dias
+- 15 dias
+C: Art. 357, § 1º; depois disso a decisão se torna estável.
+Q O pedido de esclarecimentos e ajustes do art. 357, § 1º, equivale a pedido de reconsideração e não altera o prazo do agravo.
+= Errado
+C: REsp 2.160.220: é mecanismo específico; o agravo conta da decisão que o aprecia.
+Q A redistribuição do ônus da prova deve ocorrer:
+- na sentença, conforme a prova produzida
+* antes da instrução, em decisão fundamentada
+- apenas nas relações de consumo
+- somente a requerimento do réu
+C: A parte só se desincumbe de ônus que conhece (art. 373, § 1º, e art. 10).
+Q O juiz pode indeferir diligências inúteis ou protelatórias em decisão fundamentada.
+= Certo
+C: Art. 370, parágrafo único.
+Q Homologada a delimitação consensual das questões de fato e de direito, ela:
+- vincula apenas as partes
+* vincula as partes e o juiz
+- pode ser revista livremente na sentença
+- depende de concordância do MP
+C: Art. 357, § 2º.
+
+FASE mem Artigos do CPC
+P Art. 357, § 1º = Estabilidade do saneamento após 5 dias
+P Art. 373, § 1º = Distribuição dinâmica do ônus da prova
+P Art. 10 = Vedação à decisão surpresa
+P Art. 278 = Nulidade alegada na primeira oportunidade
+P Art. 282, § 1º = Sem prejuízo, o ato não se repete
+P Tema 1198 = Emenda da inicial diante de litigância abusiva
+
+FASE quiz Nulidade e litispendência
+Q O juiz que suprime, sem decisão, prova deferida no saneamento e julga contra a parte por falta dela:
+- atua regularmente, por ser o destinatário da prova
+* incorre em cerceamento de defesa, com nulidade da sentença
+- comete mera irregularidade
+- deve apenas complementar a fundamentação
+C: Arts. 10, 357, § 1º, e 282, § 1º.
+Q A parte que só tomou conhecimento da supressão da prova pela sentença perdeu o direito de alegar a nulidade.
+= Errado
+C: A primeira oportunidade de falar (art. 278) surge com a própria sentença; alega-se na apelação.
+Q A litispendência:
+- só pode ser alegada pelo réu
+* pode ser conhecida de ofício
+- leva à reunião das ações
+- exige trânsito em julgado da primeira ação
+C: Art. 337, § 5º; leva à extinção da segunda ação.
+Q Na conexão, a consequência típica é:
+- extinção da segunda ação
+* reunião das ações para decisão conjunta
+- suspensão por 1 ano
+- remessa ao tribunal
+C: Art. 55, salvo se uma delas já foi sentenciada.
+Q Pelo Tema 1198, indícios de litigância abusiva autorizam o indeferimento imediato da inicial por suspeita genérica.
+= Errado
+C: Autorizam exigir emenda fundamentada para demonstrar interesse de agir e autenticidade.
+
+## DOC Praticidade e planejamento tributário | Direito Tributário
+
+### Praticidade: o Fisco trabalha com o provável
+**Praticidade** é o conjunto de técnicas que dá **exequibilidade** à lei tributária diante de fatos em massa de difícil identificação: presunções, ficções, valores prefixados e substituição tributária.
+
+O padrão nunca coincide com o fato real, e a diferença recai sobre alguém. Daí a tensão com a **capacidade contributiva** (art. 145, § 1º, da CF).
+
+A EC 132/2023 incluiu no art. 145 o **§ 3º**: simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente. A simplicidade ganhou assento constitucional, **ao lado** da justiça tributária, não acima dela.
+
+▸ Posição do examinador
+A praticidade é instrumento de eficiência e de justiça, porque universaliza o alcance da lei; mas, como decidiu o STF no Tema 201, não prepondera quando viola igualdade, capacidade contributiva e não confisco.
+
+### Presunção, ficção e arbitramento
+- **Presunção relativa**: de um fato conhecido extrai-se outro provável; admite prova em contrário e **desloca o ônus** ao contribuinte.
+- **Presunção absoluta**: não admite prova contrária e aproxima-se da **ficção**.
+- **Ficção**: a lei atribui consequência sabendo que não corresponde à realidade.
+
+**Tema 842 do STF**: é constitucional o **art. 42 da Lei 9.430/1996** (depósitos bancários de origem não comprovada como omissão de receita). Não se tributa o depósito, mas a renda presumida, afastável pela prova da origem.
+
+**Arbitramento** (art. 148 do CTN): só quando as declarações forem **omissas ou não merecerem fé**, mediante **processo regular**, com **avaliação contraditória**. É reação à falha da informação, não ponto de partida.
+
+**Pauta fiscal** (valor fixado de antemão para todas as operações) é **ilegal** (**Súmula 431 do STJ**), pois dispensa a verificação da declaração e o contraditório.
+
+### Substituição para frente e o Tema 201
+**Art. 150, § 7º, da CF**: a lei pode exigir o imposto antes do fato gerador futuro, assegurada a **imediata e preferencial restituição** se ele não se realizar.
+
+**Tema 201 do STF** (RE 593.849, legislação mineira): é devida a **restituição da diferença** do ICMS-ST quando a base efetiva for **inferior à presumida**. Superou parcialmente a ADI 1.851: basta que o fato não ocorra como tributado.
+
+A praticidade **não prepondera** sobre igualdade, capacidade contributiva, não confisco e neutralidade do ICMS; a restituição não inviabiliza a técnica.
+
+Modulação: vale para litígios **futuros** e os **pendentes** submetidos à repercussão geral; não reabre processos encerrados.
+
+Comparativo:
+- base presumida da ST: **válida**, com restituição da diferença;
+- arbitramento: **válido**, com processo regular e contraditório;
+- pauta fiscal: **ilegal**.
+
+### Elisão, evasão e elusão
+Regras de interpretação do CTN: art. 109 (o direito privado define o conteúdo dos institutos, não seus efeitos tributários), art. 110 (a lei tributária não altera institutos usados pela CF para definir competência) e art. 118 (o fato gerador abstrai a validade dos atos).
+
+- **Elisão**: meio **lícito**, **antes** do fato gerador; economia que o Fisco não pode desconsiderar.
+- **Evasão**: meio **ilícito** (dolo, fraude, simulação) para ocultar fato gerador **já ocorrido**; lançamento de ofício (art. 149, VII).
+- **Elusão**: ato formalmente lícito para **dissimular** o fato gerador; desconsideração pelo art. 116, parágrafo único.
+
+**Dissimulação** (art. 167 do CC): há o negócio aparente e o real escondido. É nulo o simulado, mas **subsiste o dissimulado** se válido; o tributo incide sobre o real.
+
+### Art. 116, parágrafo único, e a ADI 2446
+A autoridade pode **desconsiderar** atos praticados para **dissimular** o fato gerador ou os elementos da obrigação, **observados os procedimentos da lei ordinária**.
+
+**ADI 2446** (STF, 2022): norma **constitucional**. Para a relatora, é norma de combate à **evasão**, não à elisão: não proíbe a economia fiscal por vias legítimas. Não há tributação por analogia (art. 108, § 1º): incide sobre o fato que efetivamente ocorreu.
+
+O critério é a **ocultação do fato gerador**, não a economia em si. A falta de propósito negocial pode **indicar** dissimulação, mas a finalidade de dissimular precisa ser demonstrada.
+
+Exemplo: integralizar imóvel em sociedade (imune ao ITBI, art. 156, § 2º, I, da CF) e retirar-se dias depois recebendo o valor em dinheiro pode ser compra e venda dissimulada, sujeita ao ITBI. Integralizar para servir de sede, sem retirada, é elisão lícita.
+
+ATENÇÃO: a constitucionalidade da norma não dispensa o **procedimento da lei ordinária**.
+
+## TRILHA Praticidade e planejamento tributário | Direito Tributário
+
+FASE quiz Técnicas de praticidade
+Q A presunção relativa no direito tributário:
+- impede prova em contrário
+* admite prova em contrário e desloca o ônus ao contribuinte
+- equivale à ficção jurídica
+- só pode ser instituída por emenda constitucional
+C: Quanto menos espaço deixa à realidade, mais se aproxima da ficção.
+Q Pelo Tema 842, é constitucional presumir omissão de receita a partir de depósitos bancários de origem não comprovada pelo titular intimado.
+= Certo
+C: Art. 42 da Lei 9.430/1996; o contribuinte afasta a presunção provando a origem.
+Q O arbitramento do art. 148 do CTN pressupõe:
+- apenas a conveniência da fiscalização
+* declarações omissas ou que não mereçam fé, com processo regular e avaliação contraditória
+- tabela de valores editada pelo Fisco
+- autorização judicial prévia
+C: É reação à falha da informação do sujeito passivo.
+Q A cobrança de ICMS com base em pauta fiscal é:
+- válida, por praticidade
+* ilegal, segundo a Súmula 431 do STJ
+- válida apenas na substituição tributária
+- válida se publicada em decreto
+C: Dispensa a verificação e o contraditório exigidos pelo art. 148.
+Q A EC 132/2023 colocou a simplicidade acima da justiça tributária no art. 145, § 3º.
+= Errado
+C: Simplicidade e justiça tributária figuram lado a lado.
+
+FASE mem Precedentes e dispositivos
+P Tema 201 do STF = Restituição do ICMS-ST quando a base efetiva é menor
+P Súmula 431 do STJ = Pauta fiscal é ilegal
+P Art. 150, § 7º, da CF = Substituição para frente com restituição assegurada
+P Art. 148 do CTN = Arbitramento com processo regular
+P ADI 2446 = Constitucionalidade da norma do art. 116, parágrafo único
+P Art. 167 do CC = Subsiste o negócio dissimulado, se válido
+
+FASE quiz Planejamento tributário
+Q Pelo Tema 201, o contribuinte substituído tem direito à restituição quando:
+- o fato gerador presumido não ocorre, apenas
+* a base de cálculo efetiva for inferior à presumida
+- o Estado modificar a alíquota
+- a mercadoria for exportada
+C: Basta que o fato não ocorra da forma como antecipadamente tributado.
+Q A elisão fiscal:
+* usa meio lícito, antes do fato gerador
+- oculta fato gerador já ocorrido
+- dissimula a natureza do negócio
+- sempre autoriza a desconsideração pelo Fisco
+C: Evasão usa meio ilícito; elusão dissimula com ato formalmente lícito.
+Q Segundo o voto condutor da ADI 2446, o art. 116, parágrafo único, do CTN proíbe a economia fiscal obtida por meios lícitos.
+= Errado
+C: É norma de combate à evasão; não proíbe a economia fiscal legítima.
+Q A desconsideração prevista no art. 116, parágrafo único, do CTN depende:
+- apenas da ausência de propósito negocial
+* da demonstração da finalidade de dissimular e do procedimento previsto em lei ordinária
+- de autorização judicial
+- de prévia transação com o contribuinte
+C: A falta de propósito negocial pode indicar, mas não substitui a prova da dissimulação.
+Q O Tema 201 permite reabrir processos já encerrados sob o entendimento anterior.
+= Errado
+C: A modulação alcança litígios futuros e pendentes submetidos à repercussão geral.
+
+## DOC Processo administrativo fiscal e federalismo | Direito Tributário
+
+### Partilha do ICMS e do IBS com os Municípios
+Pelo **art. 158, IV, da CF** (EC 132/2023), cabem aos Municípios **25%** do ICMS e **25%** do IBS distribuído ao Estado.
+
+ICMS (§ 1º):
+- no mínimo **65%** pelo **valor adicionado** no território;
+- até 35% por lei estadual, dos quais **no mínimo 10 pontos** por indicadores de **aprendizagem e equidade** (EC 108/2020).
+
+IBS (§ 2º):
+- **80%** pela **população**;
+- **10%** por educação;
+- **5%** por preservação ambiental;
+- **5%** em partes iguais.
+
+**ADI 7630** (STF, 2026): constitucional a lei mineira (Lei 24.431/2023) que distribui o ICMS Educação pelo Índice de Educação do Município. Os parâmetros passaram antes por **mediação no Cejusc** do TJMG.
+
+### Lançamento e decadência
+**Lançamento** (art. 142 do CTN) é atividade administrativa **vinculada e obrigatória**.
+
+- **Art. 150, § 4º**: tributo por homologação com declaração/pagamento: **5 anos do fato gerador**.
+- **Art. 173, I**: **5 anos do primeiro dia do exercício seguinte**. Aplica-se sem declaração (**Súmula 555**) e, pela LC 236/2026, a **dolo, fraude ou simulação** (art. 150, § 5º).
+- **Súmula 436**: a **declaração do débito constitui o crédito**; não há lançamento nem decadência, só prescrição para cobrar.
+
+Exemplo (fatos de março de 2021): pagamento parcial com declaração conta de março de 2021; sem declaração, conta de 1º/1/2022; débito declarado e não pago já está constituído.
+
+A suspensão da exigibilidade **não impede** o lançamento para prevenir decadência; nesse caso, se a suspensão foi anterior a procedimento de ofício, **não há multa** de ofício nem de mora (art. 142, §§ 2º e 3º).
+
+### Processo administrativo fiscal (arts. 208-A a 208-J do CTN)
+- **Duplo grau** obrigatório para entes com mais de **100 mil habitantes**.
+- **Impugnação** tempestiva instaura o contencioso e **suspende** a exigibilidade.
+- Sem recurso hierárquico ao Executivo contra decisão definitiva favorável ao contribuinte.
+- Prazos de impugnação e recurso: **20 dias úteis**.
+- **Preclusão**: fatos, direito e provas documentais na primeira oportunidade, salvo força maior ou fato superveniente.
+- Ação judicial com o mesmo objeto = **renúncia** ao recurso administrativo.
+- **Precedentes qualificados** do STF e STJ vinculam o julgador administrativo.
+- Nulidade dispensada se o mérito puder ser decidido a favor de quem ela aproveitaria (como no art. 282, § 2º, do CPC).
+
+### Consensualidade fiscal
+CTN: **transação** (art. 171), **arbitragem** (171-A, sentença vinculante) e **mediação** (171-B). Nenhuma delas é renúncia de receita para a LRF (171-C).
+
+**Lei 13.988/2020** (transação federal):
+- desistência de impugnações e renúncia às alegações de direito;
+- **vedado reduzir o principal**; descontos sobre multas, juros e encargos;
+- só créditos **irrecuperáveis ou de difícil recuperação**;
+- até **65%** e **120 meses**; pessoa natural, ME e EPP até **70%** e **145 meses**;
+- vedada a redução de multa penal e a transação com **devedor contumaz**;
+- adesão em relevante e disseminada controvérsia não serve de prognóstico da tese.
+
+Lei 13.140/2015: câmaras de conflitos na Advocacia Pública; o procedimento consensual suspende a prescrição.
+
+### Contencioso do IBS e custas como taxa
+**IBS** (art. 156-A): competência **compartilhada**; regras iguais às da CBS (art. 149-B); regulamento, arrecadação e contencioso exclusivamente pelo **Comitê Gestor** (art. 156-B).
+
+LC 227/2026:
+- impugnação em **20 dias**, com provas sob pena de preclusão;
+- **paridade** entre Estados e Municípios em toda a estrutura;
+- 1ª instância: 27 Câmaras de Julgamento; 2ª: 27 Câmaras Recursais (com contribuintes); Câmara Superior do IBS uniformiza;
+- **Câmara Nacional de Integração** (IBS e CBS): recurso especial em **10 dias úteis** contra divergência na legislação comum, com efeito suspensivo e decisão vinculante para União e Comitê Gestor.
+
+**Custas judiciais** são **taxas** (ADI 1145), destinadas à Justiça (art. 98, § 2º, da CF). Nas Justiças estaduais são tributo **estadual**: a União não pode isentá-las (**isenção heterônoma**, art. 151, III).
+
+▸ Posição do examinador
+Ações de busca e apreensão distribuídas sem custas e canceladas após acordo extrajudicial configuram abuso de direito; o art. 290 do CPC não pode funcionar como isenção das custas mineiras, devidas na distribuição (Lei 14.939/2003, art. 12).
+
+## TRILHA Processo administrativo fiscal | Direito Tributário
+
+FASE quiz Lançamento e decadência
+Q Quando não há declaração do débito, o prazo decadencial conta-se:
+- do fato gerador
+* do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado
+- da notificação do contribuinte
+- da inscrição em dívida ativa
+C: Súmula 555 do STJ e art. 173, I, do CTN.
+Q A declaração do contribuinte reconhecendo o débito constitui o crédito tributário, dispensando lançamento.
+= Certo
+C: Súmula 436 do STJ.
+Q Pela LC 236/2026, nos casos de dolo, fraude ou simulação, aplica-se ao tributo por homologação o prazo:
+- do art. 150, § 4º
+* do art. 173, I
+- de 10 anos
+- de 2 anos
+C: Novo § 5º do art. 150 do CTN.
+Q A suspensão da exigibilidade por liminar impede o lançamento destinado a prevenir a decadência.
+= Errado
+C: O lançamento é possível; sem multa, se a suspensão foi anterior a procedimento de ofício (art. 142, §§ 2º e 3º).
+Q O prazo de impugnação e recurso no processo administrativo fiscal, nas normas gerais do CTN, é de:
+- 15 dias corridos
+* 20 dias úteis
+- 30 dias corridos
+- 10 dias úteis
+C: Art. 208-D do CTN.
+
+FASE mem Partilha e transação
+P 25% = Parcela do ICMS e do IBS dos Municípios
+P 65% = Mínimo do ICMS municipal pelo valor adicionado
+P 80% = Parcela do IBS municipal pela população
+P 120 meses = Prazo máximo da transação federal (regra geral)
+P 70% = Desconto máximo na transação para pessoa natural, ME e EPP
+P ADI 1145 = Custas judiciais são taxas
+
+FASE quiz Consenso e federalismo
+Q Na transação da Lei 13.988/2020, é vedado:
+- conceder descontos sobre juros
+- parcelar em mais de 12 meses
+* reduzir o montante principal do crédito
+- incluir créditos de difícil recuperação
+C: Os descontos recaem sobre multas, juros e encargos (art. 11).
+Q O ajuizamento de ação judicial com o mesmo objeto implica renúncia ao recurso administrativo.
+= Certo
+C: Art. 208-E do CTN.
+Q O contencioso administrativo do IBS é decidido:
+- por cada Município isoladamente
+- pelo CARF
+* exclusivamente pelo Comitê Gestor, com paridade entre Estados e Municípios
+- pela Receita Federal
+C: Art. 156-B da CF e LC 227/2026.
+Q A Câmara Nacional de Integração julga:
+- recursos sobre a legislação específica do IBS
+* recurso especial contra divergência na legislação comum do IBS e da CBS
+- ações de inconstitucionalidade de leis tributárias
+- recursos sobre o ICMS
+C: Art. 323-G da LC 214/2025, com decisão vinculante.
+Q A União pode isentar as custas judiciais da Justiça estadual por lei federal.
+= Errado
+C: As custas são taxa estadual; seria isenção heterônoma vedada pelo art. 151, III, da CF.
+
+## DOC Autonomia privada nas relações de família | Direito de Família
+
+### União estável, namoro qualificado e concubinato
+**Art. 1.723 do CC**: união estável é a convivência **pública, contínua e duradoura**, estabelecida com o **objetivo de constituição de família**.
+
+- **Namoro qualificado**: relação pública e duradoura **sem intenção atual** de constituir família; o projeto futuro não basta (REsp 1.454.643). Não gera efeitos patrimoniais nem sucessórios.
+- **União estável**: intenção **atual** de constituir família. **Coabitação e patrimônio comum são dispensáveis** (REsp 2.227.076, 2026). Regime: **comunhão parcial**, salvo contrato escrito (art. 1.725); sucessão pelo art. 1.829 (Tema 809).
+- **Concubinato**: relação não eventual entre impedidos de casar (art. 1.727); não é união estável. O separado de fato pode constituir união estável (art. 1.723, § 1º); causa suspensiva não impede (§ 2º).
+
+### Contrato de namoro, de convivência e pacto antenupcial
+- **Contrato de namoro**: não é instituto do Código; tem valor **probatório** e **cede** diante da convivência que revela família. Não escolhe regime.
+- **Contrato de convivência**: pressupõe a união e é o único meio de afastar a comunhão parcial entre companheiros; basta a **forma escrita** (art. 1.725).
+- **Pacto antenupcial**: **escritura pública**, sob pena de nulidade; ineficaz se não houver casamento (art. 1.653); eficácia perante terceiros após registro no Registro de Imóveis (art. 1.657).
+
+O regime pode ser **alterado** por autorização judicial, em pedido motivado de ambos, ressalvados direitos de terceiros (art. 1.639, § 2º).
+
+**Comunhão parcial**: comunicam-se os bens adquiridos **onerosamente** na constância (arts. 1.658 e 1.660, I); não se comunicam os anteriores, os recebidos por **doação ou sucessão**, os sub-rogados e os proventos do trabalho pessoal (art. 1.659).
+
+### Maior de 70 anos: Tema 1.236
+O art. 1.641, II, do CC impõe separação de bens a quem casa após os 70 anos. **Tema 1.236 do STF** (2024): lido como cogente, viola a **dignidade** (autonomia) e a **igualdade** (idade como critério de desequiparação).
+
+A separação obrigatória virou **regime legal facultativo**: vale no silêncio, mas pode ser afastada por **expressa manifestação de vontade em escritura pública**, no casamento e na **união estável** (aqui, o contrato escrito do art. 1.725 **não basta**).
+
+Efeitos **prospectivos**, sem alcançar situações definitivamente constituídas; admite mudança consensual pelo art. 1.639, § 2º.
+
+ATENÇÃO: sem a escritura, segue a separação obrigatória, que afasta a concorrência do sobrevivente com descendentes (art. 1.829, I).
+
+### Divórcio, nome e separação judicial
+- Divórcio **sem prévia partilha** é possível (art. 1.581).
+- **Nome**: o divorciado pode **manter** o sobrenome de casado (art. 1.571, § 2º), salvo disposição contrária em sentença de separação judicial anterior.
+- **Tema 1.053 do STF**: após a EC 66/2010, a separação judicial **não é requisito** do divórcio nem subsiste como figura autônoma; preserva-se o estado de quem já estava separado (ato jurídico perfeito). O art. 1.578 (perda do nome pelo culpado) só vale para separações já decretadas.
+- **Divórcio extrajudicial** (art. 733 do CPC): consensual, sem nascituro ou filhos incapazes, por escritura com advogado. A Resolução 35/2007 do CNJ (redação de 2024) admite mesmo com filhos menores, se guarda, visitas e alimentos já foram **resolvidos judicialmente**.
+
+▸ Posição do examinador
+Defende contratos para organizar a família (namoro, convivência, escritura do regime). Converge com o art. 1.725 e o Tema 1.236; o limite é o contrato de namoro, que vale como prova e não afasta a família que os fatos constituíram.
+
+## TRILHA Autonomia privada na família | Direito de Família
+
+FASE quiz União estável
+Q O contrato de namoro impede o reconhecimento de união estável quando a convivência posterior revela intenção atual de constituir família?
+- Sim, por força da autonomia privada
+* Não, porque tem valor probatório e cede aos fatos
+- Sim, se celebrado por escritura pública
+- Não, apenas se houver filhos
+C: A união estável se reconhece pela convivência do art. 1.723.
+Q A coabitação é requisito indispensável para a configuração da união estável.
+= Errado
+C: REsp 2.227.076: coabitação e patrimônio comum são dispensáveis.
+Q O elemento que distingue o namoro qualificado da união estável é:
+- a duração mínima de 2 anos
+- a existência de filhos
+* a intenção atual de constituir família
+- a publicidade da relação
+C: O projeto futuro de casar não basta.
+Q Sem contrato escrito, aplica-se à união estável o regime da:
+- separação convencional
+- comunhão universal
+* comunhão parcial
+- participação final nos aquestos
+C: Art. 1.725 do CC.
+Q O pacto antenupcial pode ser feito por instrumento particular.
+= Errado
+C: Exige escritura pública, sob pena de nulidade (art. 1.653).
+
+FASE mem Temas e artigos da família
+P Tema 1.236 do STF = Separação do maior de 70 anos afastável por escritura
+P Tema 1.053 do STF = Separação judicial deixou de existir como figura autônoma
+P Art. 1.725 do CC = Comunhão parcial na união estável sem contrato
+P Art. 1.653 do CC = Pacto antenupcial por escritura pública
+P Art. 1.571, § 2º, do CC = Divorciado pode manter o nome de casado
+P Art. 1.639, § 2º, do CC = Alteração do regime por autorização judicial
+
+FASE quiz Regimes e divórcio
+Q Para o maior de 70 anos afastar a separação obrigatória na união estável, basta contrato escrito.
+= Errado
+C: O Tema 1.236 exige escritura pública, também na união estável.
+Q Na comunhão parcial, não se comunicam:
+- bens adquiridos onerosamente na constância
+* bens recebidos por doação ou sucessão
+- frutos dos bens comuns
+- bens adquiridos por fato eventual
+C: Art. 1.659, I.
+Q Após a EC 66/2010, segundo o Tema 1.053:
+- a separação judicial continua requisito facultativo do divórcio
+* a separação judicial não subsiste como figura autônoma, preservado o estado de quem já era separado
+- quem estava separado volta ao estado de casado
+- o divórcio exige prazo de 1 ano de separação de fato
+C: A separação judicial já decretada é ato jurídico perfeito.
+Q O divórcio pode ser decretado sem prévia partilha de bens.
+= Certo
+C: Art. 1.581 do CC.
+Q O divórcio extrajudicial com filhos menores é admitido pela Resolução 35/2007 do CNJ quando:
+- os pais concordam na escritura sobre a guarda
+* as questões de guarda, visitas e alimentos já foram resolvidas judicialmente
+- o MP comparece ao cartório
+- os filhos têm mais de 16 anos
+C: Art. 34, § 2º, na redação da Resolução 571/2024.
+
+## DOC Planejamento sucessório e sucessão legítima | Direito das Sucessões
+
+### Cônjuge e companheiro na mesma ordem
+**Temas 809 e 498 do STF** (2017): é **inconstitucional** a distinção do art. 1.790; aplica-se a **cônjuge e companheiro** o regime do **art. 1.829**.
+
+Modulação: vale para inventários judiciais **sem trânsito** da sentença de partilha e partilhas extrajudiciais **sem escritura**.
+
+Questão aberta: a tese não menciona o **art. 1.845**, que lista só o cônjuge como herdeiro necessário. Afirmar ou negar essa condição ao companheiro exige enfrentar a tensão entre a letra do artigo e a premissa de igualdade do Tema 809.
+
+### Ordem de vocação e concorrência
+**Art. 1.829**:
+- **I**: descendentes, em concorrência com o cônjuge, **salvo** comunhão universal, separação obrigatória ou comunhão parcial **sem bens particulares**;
+- **II**: ascendentes, em concorrência com o cônjuge;
+- **III**: cônjuge;
+- **IV**: colaterais.
+
+As exceções evitam que o sobrevivente receba duas vezes sobre o mesmo patrimônio.
+
+Quinhões:
+- com descendentes: igual ao de cada um que herda por cabeça; mínimo de **1/4** se for **ascendente** dos herdeiros com quem concorre (art. 1.832);
+- com ascendentes: **1/3** ou **metade** (art. 1.837);
+- sozinho: tudo (art. 1.838).
+
+**Meação x herança**: meação é a metade dos bens comuns que **já pertence** ao sobrevivente; não se transmite. Herança é o patrimônio do falecido. Pode-se ser meeiro sem ser herdeiro (comunhão universal) e herdeiro sem ser meeiro (separação convencional).
+
+### Legítima e testamento
+**Herdeiros necessários** (art. 1.845): descendentes, ascendentes e cônjuge; a eles pertence **metade** da herança (art. 1.846). Havendo herdeiros necessários, só se dispõe da **metade** (art. 1.789).
+
+Cálculo (art. 1.847): bens na abertura, **menos** dívidas e funeral, **mais** bens sujeitos a colação.
+
+**Testamento**: dispõe da parte disponível; a legítima não pode ser incluída (art. 1.857, § 1º); valem disposições não patrimoniais (§ 2º). É **personalíssimo** e **revogável** a qualquer tempo (art. 1.858), pela mesma forma (art. 1.969).
+
+**Deserdação**: único meio de afastar herdeiro necessário da legítima; causas dos arts. 1.814, 1.962 e 1.963; **causa expressa no testamento** (art. 1.964); prova pelo beneficiado em **4 anos** da abertura do testamento (art. 1.965).
+
+### Doação, colação e partilha em vida
+- **Art. 544**: doação de ascendente a descendente, ou entre cônjuges, **adianta a legítima**.
+- **Colação** (arts. 2.002 e 2.003): descendentes e cônjuge conferem o valor das doações, sob pena de **sonegação**; protege a **igualdade das legítimas**; aferição na abertura da sucessão.
+- **Doação inoficiosa** (art. 549): qualquer donatário; é **nula a parte que exceder** o que o doador poderia dispor em testamento, aferida no **momento da liberalidade**.
+- **Partilha em vida** (art. 2.018): válida se não prejudicar a legítima.
+
+O planejamento organiza a sucessão **dentro** da legítima, não contra ela.
+
+### Inventário e partilha
+**Saisine** (art. 1.784): a herança se transmite desde logo aos herdeiros; até a partilha, o direito é indivisível e segue as regras do **condomínio** (art. 1.791). Qualquer herdeiro pode defender a posse dos bens comuns (art. 1.314), mesmo com inventariante omisso.
+
+- **Inventário extrajudicial** (art. 610 do CPC): todos capazes e concordes, com advogado.
+- Partilha amigável entre capazes no judicial: homologação de plano (art. 659).
+- Resolução 571/2024 do CNJ: escritura admitida com **incapaz** (quinhão em parte ideal de cada bem, sem disposição, com parecer favorável do MP) e com **testamento** (se o juízo autorizou por sentença transitada na ação de abertura e cumprimento).
+
+▸ Posição do examinador
+Planejamento como cuidado com os herdeiros e revisão periódica do testamento, o que converge com os arts. 1.858 e 1.969; o limite é a legítima.
+
+## TRILHA Planejamento sucessório | Direito das Sucessões
+
+FASE quiz Ordem de vocação
+Q Pelo Tema 809, a sucessão do companheiro segue:
+- o art. 1.790 do CC
+* o art. 1.829 do CC, como a do cônjuge
+- regras próprias do contrato de convivência
+- a lei da união estável (Lei 9.278/1996)
+C: A distinção foi declarada inconstitucional.
+Q O cônjuge casado na comunhão universal concorre com os descendentes na herança.
+= Errado
+C: Já é meeiro de todo o acervo comum; art. 1.829, I.
+Q Na comunhão parcial, o cônjuge concorre com os descendentes:
+- sempre
+- nunca
+* se o falecido deixou bens particulares
+- apenas sobre os bens comuns
+C: Sem bens particulares, a herança só tem bens de que ele já é meeiro.
+Q Concorrendo com descendentes comuns, o cônjuge tem quota mínima de:
+- 1/3 da herança
+* 1/4 da herança
+- metade da herança
+- não há quota mínima
+C: Art. 1.832, quando é ascendente dos herdeiros com quem concorre.
+Q Concorrendo apenas com ascendentes de primeiro grau (pai e mãe), o cônjuge recebe:
+* 1/3 da herança
+- 1/4 da herança
+- metade da herança
+- toda a herança
+C: Art. 1.837: 1/3 com ambos os pais; metade se houver um só ascendente ou se maior o grau.
+
+FASE mem Sucessões em pares
+P Art. 1.845 do CC = Herdeiros necessários: descendentes, ascendentes e cônjuge
+P Art. 1.846 do CC = Metade da herança é a legítima
+P Art. 544 do CC = Doação a descendente adianta a legítima
+P Art. 549 do CC = Doação inoficiosa: nula no excesso
+P Art. 2.018 do CC = Partilha em vida sem prejuízo da legítima
+P Art. 1.784 do CC = Saisine: transmissão imediata da herança
+
+FASE quiz Legítima e planejamento
+Q Havendo herdeiros necessários, o testador pode dispor:
+- de toda a herança
+* da metade da herança
+- de 1/3 da herança
+- apenas de bens móveis
+C: Art. 1.789 do CC.
+Q A meação do sobrevivente integra a herança do falecido.
+= Errado
+C: A meação já lhe pertence; só se separa do acervo.
+Q A doação inoficiosa é aferida:
+- na abertura da sucessão
+* no momento da liberalidade
+- na partilha
+- na colação
+C: Art. 549; a colação é aferida na abertura da sucessão.
+Q A deserdação exige declaração expressa da causa no testamento.
+= Certo
+C: Art. 1.964; prova pelo beneficiado em 4 anos (art. 1.965).
+Q Pela Resolução 571/2024 do CNJ, havendo herdeiro incapaz, o inventário extrajudicial:
+- é sempre vedado
+* é admitido, com quinhão em parte ideal de cada bem e manifestação favorável do MP
+- depende só de concordância do curador
+- exige autorização do juiz da infância
+C: Arts. 12-A e 12-B da Resolução 35/2007.

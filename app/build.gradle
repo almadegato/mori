@@ -2,7 +2,7 @@ plugins{ id 'com.android.application' }
 android{
   namespace 'br.mori.app'
   compileSdk 34
-  defaultConfig{ applicationId "br.mori.app"; minSdk 24; targetSdk 34; versionCode 8; versionName "7.0" }
+  defaultConfig{ applicationId "br.mori.app"; minSdk 24; targetSdk 34; versionCode 9; versionName "8.0" }
   signingConfigs{
     fixa{ storeFile file('mori.keystore'); storePassword 'MoriEstudo2026'; keyAlias 'mori'; keyPassword 'MoriEstudo2026' }
   }

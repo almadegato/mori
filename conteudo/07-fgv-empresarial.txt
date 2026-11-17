@@ -1,0 +1,191 @@
+# PACOTE fgv-emp | Resumos FGV · Direito Empresarial
+
+## DOC Resumos FGV · Direito Empresarial | Direito Empresarial
+
+### Marcas
+- **Registráveis**: sinais distintivos **visualmente perceptíveis** (art. 122 da LPI); o art. 124 lista os não registráveis (genéricos, descritivos, reprodução de marca alheia no mesmo ramo).
+- **Sistema atributivo**: a propriedade nasce do **registro** (art. 129), com uso exclusivo em todo o território.
+- **Precedência** (art. 129, § 1º): quem usava de boa-fé há pelo menos **6 meses** marca idêntica ou semelhante no mesmo ramo.
+- **Alto renome** (art. 125): proteção em **todos os ramos**, exige registro no Brasil e reconhecimento pelo INPI. **Notoriamente conhecida** (art. 126): proteção **no seu ramo**, mesmo sem registro no Brasil.
+- **Vigência**: **10 anos** da concessão, prorrogáveis indefinidamente. **Caducidade**: sem uso por **5 anos**.
+- **Nulidade**: administrativa em **180 dias** da expedição; **ação** em **5 anos** da concessão, na **Justiça Federal** (INPI como interveniente sui generis). Registro de **má-fé** de marca notória não se sujeita aos 5 anos.
+- **Súmula 143 do STJ**: perdas e danos por uso de marca prescrevem em **5 anos**. Dano material e moral **in re ipsa** na contrafação.
+- A Justiça Estadual julga abstenção e indenização entre particulares, mas **não declara a nulidade** do registro, nem incidentalmente.
+- Princípios: territorialidade, **especialidade** e atributividade. Marcas evocativas têm proteção mitigada; **secondary meaning**.
+
+### Registro empresarial e nome
+- **DREI**: órgão central normativo; **Juntas** subordinadas administrativamente ao Estado e **tecnicamente ao DREI**.
+- Atos arquivados em **30 dias** da assinatura retroagem; depois, efeitos do deferimento.
+- **Empresário** (art. 966): atividade econômica **organizada**; profissional intelectual só se constituir **elemento de empresa**.
+- Inscrição obrigatória antes do início, mas com natureza **declaratória** (Enunciado 199). Empresário **rural**: registro facultativo, e então equipara-se. Casado aliena imóveis da empresa **sem outorga** (art. 978). Incapaz continua empresa com autorização judicial.
+- **Nome**: firma ou denominação; **S.A. só denominação**; inalienável; proteção **estadual** (art. 1.166). Princípios da **veracidade** e **novidade**; pode ser o **número do CNPJ**.
+- EIRELIs viraram **sociedades limitadas** (Lei 14.195/2021).
+- MS contra o Presidente da Junta em atividade de registro: **Justiça Federal**; litígios entre particulares sobre o ato: Estadual.
+- Atos: **matrícula** (leiloeiros, tradutores), **arquivamento** e **autenticação**. Irregular não pede recuperação nem falência de terceiro.
+
+### Protesto
+- Prova a inadimplência de títulos e documentos de dívida, inclusive **CDA** (constitucional, ADI 5.135).
+- Por falta de pagamento, aceite ou devolução; registro em **3 dias úteis** do protocolo. Intimação por edital se desconhecido, incerto ou fora da competência.
+- **Cancelamento** no tabelionato com o título ou a **anuência** do credor; outro motivo, só por ordem judicial. **Tema 725**: quitada a dívida, cabe ao **devedor** cancelar o protesto, salvo pacto.
+- Falência: títulos protestados acima de **40 salários mínimos**; **Súmula 361** (identificar quem recebeu a notificação) e **248**.
+- **Súmula 475**: endossatário **translativo** responde por protesto indevido de título viciado; **Súmula 476**: endosso-**mandato** só se extrapolar os poderes.
+- Cheque pode ser protestado após o prazo de apresentação, enquanto não prescrita a execução.
+- Protesto **necessário** contra endossantes e seus avalistas; **facultativo** contra o devedor principal. Interrompe a prescrição (art. 202, III, do CC).
+
+### Duplicata
+- Título **causal**, de modelo vinculado, à ordem e de **aceite obrigatório** (só recusável por avaria, vícios, divergência de prazo ou preço).
+- **Protesto por indicações** quando o sacado retém o título; sem protesto em **30 dias** do vencimento, perde-se o regresso contra endossantes e avalistas.
+- **Execução**: aceita, com ou sem protesto; **sem aceite**, exige protesto + comprovante de entrega ou serviço + ausência de recusa formal.
+- **Prescrição**: **3 anos** contra sacado e avalistas (do vencimento); **1 ano** contra endossantes (do protesto); 1 ano no regresso.
+- **Duplicata escritural** (Lei 13.775/2018): sistema eletrônico autorizado pelo Banco Central; o **extrato** é título executivo. **Duplicata virtual** (boleto) + protesto por indicação + comprovante de entrega também.
+- Duplicata **simulada** sem aceite não obriga o sacado; é crime (art. 172 do CP). Aceita e circulada, ganha abstração.
+
+### Créditos fiscais e bens essenciais na recuperação
+- **Execuções fiscais não se suspendem** com a recuperação (art. 187 do CTN; art. 6º, § 7º-B). O juízo da recuperação pode **substituir constrições** sobre **bens de capital essenciais**, por cooperação jurisdicional.
+- **Bem de capital**: bem **corpóreo** usado no processo produtivo e na posse da empresa; **recebíveis cedidos fiduciariamente não são** (consumíveis).
+- **Regularidade fiscal** (art. 57 da Lei 11.101 e art. 191-A do CTN): após a Lei 14.112/2020, exigem-se certidões para conceder a recuperação.
+- Parcelamentos e transações especiais (Lei 10.522, arts. 10-A a 10-C); descumprir leva à **falência** (art. 73, V).
+- **Súmula 480 do STJ**: o juízo da recuperação não decide sobre bens **fora do plano**. Tema 987 cancelado.
+
+### Sociedades
+- **Sociedade simples**: contrato escrito; sócio de serviço não pode trabalhar fora. **Cessão de quotas** sem consentimento é ineficaz perante os sócios; o cedente responde **solidariamente por 2 anos** após a averbação.
+- Sócios respondem subsidiariamente pelo saldo, com **benefício de ordem** (arts. 1.023 e 1.024). Credor particular do sócio alcança lucros ou a quota em liquidação.
+- **Exclusão** judicial por falta grave, por iniciativa da maioria; de pleno direito do sócio falido.
+- **Limitada**: supletiva pelas regras da simples (ou da LSA, se previsto); **unipessoal**; alteração contratual por **mais da metade do capital** (Lei 14.451/2022). **Exclusão extrajudicial** do minoritário: justa causa, previsão contratual, maioria do capital e defesa.
+- **S.A.**: voto da ação com **usufruto** exige acordo entre proprietário e usufrutuário (art. 114). Direitos essenciais do art. 109.
+- **Dissolução parcial de S.A. fechada familiar** com quebra da affectio e sem lucros (EREsp 1.079.763). Haveres por **balanço de determinação**.
+- Cooperativa é sempre **simples**; S.A., sempre **empresária**.
+
+### Títulos de crédito
+- **Cláusula não à ordem** (art. 11 da LUG): transmite-se só por **cessão** civil.
+- **Endosso**: na LUG o endossante **garante** aceite e pagamento; no CC, **não responde**, salvo cláusula. **Endosso póstumo**: na LUG, após protesto ou prazo, vale como cessão; no CC, produz os mesmos efeitos.
+- **Cessão**: cedente garante existência, não solvência; exceções oponíveis. **Endosso**: inoponibilidade das exceções pessoais ao portador de boa-fé.
+- **Aval parcial**: vedado no CC, admitido na LUG. **Outorga conjugal** no aval só para títulos **inominados** do CC.
+- **Cheque**: apresentação em **30** (mesma praça) ou **60 dias**; execução em **6 meses** após esse prazo; enriquecimento em 2 anos.
+- Súmulas do STJ: **503** (monitória de cheque em **5 anos**), **504** (nota promissória), **531** (sem mencionar o negócio subjacente), **370** (cheque pré-datado antecipado gera dano moral), **258** (NP ligada a abertura de crédito sem autonomia), **26**.
+
+### Patentes
+- **Invenção**: novidade, **atividade inventiva** e aplicação industrial; **modelo de utilidade**: novidade, **ato inventivo**, aplicação industrial e melhoria funcional.
+- Não são invenção: descobertas, teorias, métodos matemáticos, **programa de computador em si**, técnicas cirúrgicas. Não patenteáveis: seres vivos (salvo **microrganismos transgênicos**).
+- **Prioridade unionista**: **12 meses** (patentes) e 6 meses (desenhos e marcas). **Prioridade interna**: 1 ano. **Período de graça**: 12 meses antes do depósito.
+- **Vigência**: **20 anos** (invenção) e **15 anos** (modelo), do **depósito**. **ADI 5.529**: caiu o prazo mínimo após a concessão (10/7 anos).
+- Licença compulsória por abuso, falta de exploração, dependência ou **emergência nacional**.
+- Nulidade a qualquer tempo da vigência, na **Justiça Federal**. Desenho industrial é **registro**, não patente.
+
+### Falência e execução fiscal
+- Ordem do art. 83 com classes de privilégio **extintas** (Lei 14.112/2020); multas tributárias após os quirografários.
+- **Incidente de classificação de crédito público** (art. 7º-A): instaurado de ofício; execuções fiscais suspensas quanto aos atos de constrição; o juízo falimentar decide cálculo, classificação e arrecadação.
+- O crédito tributário não prefere aos extraconcursais, às restituições e à garantia real até o valor do bem.
+- **Tema 1.092 do STJ**: a Fazenda pode habilitar na falência crédito com execução fiscal em curso, sem pedido de constrição.
+- **ADPF 357**: não recepcionado o concurso de preferência entre entes (Súmula 563 do STF cancelada).
+- Lei 11.101 não se aplica a estatais, instituições financeiras, cooperativas de crédito, operadoras de saúde e seguradoras.
+
+### Sociedades cooperativas
+- Sempre **simples** (art. 982), **não sujeitas à falência**, arquivadas na Junta.
+- Características (art. 1.094): capital variável ou dispensado; **um voto por sócio**; quórum pelo número de sócios; quotas **intransferíveis** a terceiros; resultados proporcionais às operações; **fundo de reserva indivisível**.
+- Responsabilidade **limitada** ou **ilimitada** (art. 1.095).
+- **Ato cooperativo** (art. 79 da Lei 5.764): entre cooperativa e associados; não é operação de mercado.
+- **Adequado tratamento tributário** (art. 146, III, c) não é imunidade: incidem PIS/COFINS sobre atos **com terceiros** (RE 599.362). **Súmula 262**: IR sobre aplicações financeiras.
+- Atos cooperativos não se sujeitam à recuperação judicial (art. 6º, § 13). Cooperativas de crédito: LC 130/2009, liquidação extrajudicial.
+- Mínimo de **20** pessoas (singulares); **7** nas de trabalho; centrais com 3 singulares.
+
+## TRILHA Resumos FGV · Direito Empresarial | Direito Empresarial
+
+FASE quiz Marcas e registro
+Q A ação de nulidade do registro de marca prescreve em:
+- 180 dias
+- 2 anos
+* 5 anos, contados da concessão
+- 10 anos
+C: Art. 174 da LPI; na Justiça Federal.
+Q A Justiça Estadual pode declarar incidentalmente a nulidade de registro de marca em ação entre particulares.
+= Errado
+C: Só a Justiça Federal, com o INPI.
+Q A marca de alto renome tem proteção:
+- apenas no seu ramo, sem registro
+* em todos os ramos, desde que registrada no Brasil
+- só no Estado do registro
+- por 5 anos
+C: Art. 125 da LPI; a notoriamente conhecida é protegida no seu ramo, sem registro.
+Q A sociedade anônima pode operar sob firma.
+= Errado
+C: Só sob denominação (art. 1.160 do CC).
+
+FASE quiz Protesto e duplicata
+Q Quitada a dívida de título legitimamente protestado, o cancelamento do protesto cabe, em regra:
+* ao devedor
+- ao credor
+- ao tabelião, de ofício
+- ao juiz
+C: Tema 725 do STJ.
+Q A execução de duplicata sem aceite exige protesto e comprovante da entrega da mercadoria ou da prestação do serviço.
+= Certo
+C: Art. 15, II, da Lei 5.474/1968, além da ausência de recusa formal.
+Q A pretensão executiva da duplicata contra o sacado prescreve em:
+- 6 meses
+- 1 ano
+* 3 anos do vencimento
+- 5 anos
+C: Art. 18, I; contra endossantes, 1 ano do protesto.
+Q O endossatário por endosso-mandato responde por protesto indevido em qualquer caso.
+= Errado
+C: Súmula 476: só se extrapolar os poderes de mandatário.
+
+FASE mem Prazos empresariais
+P 10 anos = Vigência da marca, prorrogável
+P 20 anos = Vigência da patente de invenção, do depósito
+P 15 anos = Vigência do modelo de utilidade
+P 12 meses = Prioridade unionista para patentes
+P 30 dias = Arquivamento na Junta com efeito retroativo
+P 6 meses = Execução do cheque após o prazo de apresentação
+
+FASE quiz Recuperação, sociedades e títulos
+Q Com o deferimento da recuperação judicial, as execuções fiscais:
+- ficam suspensas por 180 dias
+* prosseguem, podendo o juízo da recuperação substituir constrições sobre bens de capital essenciais
+- são extintas
+- passam ao juízo da recuperação
+C: Art. 6º, § 7º-B, da Lei 11.101.
+Q Recebíveis cedidos fiduciariamente são bens de capital essenciais.
+= Errado
+C: Bem de capital é corpóreo e usado na produção; recebíveis são consumíveis.
+Q Na sociedade simples, o cedente de quotas responde solidariamente com o cessionário, após a averbação, por:
+- 6 meses
+- 1 ano
+* 2 anos
+- 5 anos
+C: Art. 1.003, parágrafo único, do CC.
+Q Título com cláusula não à ordem transmite-se:
+- por endosso em branco
+* pela forma e com os efeitos de cessão ordinária de crédito
+- por tradição simples
+- somente por endosso-mandato
+C: Art. 11 da LUG.
+
+FASE quiz Patentes, falência e cooperativas
+Q Programa de computador em si é considerado invenção patenteável.
+= Errado
+C: Art. 10 da LPI.
+Q Pela ADPF 357, o concurso de preferência entre União, Estados e Municípios na cobrança do crédito tributário:
+- foi mantido
+* não foi recepcionado pela Constituição
+- vale só na falência
+- vale só para autarquias
+C: Súmula 563 do STF cancelada.
+Q A sociedade cooperativa:
+* é sempre simples e não se sujeita à falência
+- é empresária quando explora atividade econômica
+- só pode ser constituída como S.A.
+- sujeita-se à recuperação judicial em todos os atos
+C: Art. 982, parágrafo único, do CC; art. 4º da Lei 5.764.
+Q O adequado tratamento tributário do ato cooperativo equivale à imunidade de PIS e COFINS sobre todas as receitas da cooperativa.
+= Errado
+C: Incidem sobre negócios com terceiros (RE 599.362).
+
+FASE mem Súmulas empresariais
+P Súmula 143 do STJ = Perdas e danos por uso de marca em 5 anos
+P Súmula 475 do STJ = Endossatário translativo responde por protesto indevido
+P Súmula 503 do STJ = Monitória de cheque em 5 anos
+P Súmula 370 do STJ = Cheque pré-datado antecipado gera dano moral
+P Súmula 480 do STJ = Juízo da recuperação não decide sobre bens fora do plano
+P Súmula 262 do STJ = IR sobre aplicações financeiras das cooperativas
