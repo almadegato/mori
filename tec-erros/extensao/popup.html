@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>TEC Erros</title>
+<style>
+  body { width: 340px; margin: 0; padding: 14px; font: 14px/1.4 system-ui, sans-serif; background: #fff; color: #1d1d1f; }
+  h1 { font-size: 16px; margin: 0 0 10px; }
+  .nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 12px; }
+  .nums div { background: #f4f1ec; border-radius: 8px; padding: 8px; text-align: center; }
+  .nums b { display: block; font-size: 20px; }
+  .nums span { font-size: 11px; color: #666; }
+  button { width: 100%; padding: 8px; margin: 3px 0; border: 1px solid #ccc; border-radius: 8px; background: #fafafa; font: inherit; cursor: pointer; }
+  button:hover { background: #eee; }
+  button.pri { background: #b02a30; color: #fff; border-color: #b02a30; }
+  button.perigo { color: #b02a30; }
+  button.confirmar { background: #b02a30; color: #fff; }
+  #msg { min-height: 18px; font-size: 12px; color: #2a7a3a; margin: 6px 0; }
+  #diag { display: none; margin-top: 8px; }
+  #diag pre { max-height: 260px; overflow: auto; background: #f4f4f4; padding: 8px; border-radius: 6px; font-size: 11px; white-space: pre-wrap; word-break: break-word; }
+  .dica { font-size: 11px; color: #777; margin-top: 8px; }
+</style>
+</head>
+<body>
+  <h1>✗ TEC Erros</h1>
+  <div class="nums">
+    <div><b id="nErros">0</b><span>erros guardados</span></div>
+    <div><b id="nRep">0</b><span>repetidas (2×+)</span></div>
+    <div><b id="nCads">0</b><span>cadernos</span></div>
+  </div>
+  <button class="pri" id="bBaixar">⬇ Baixar JSON</button>
+  <button id="bCopiar">📋 Copiar JSON</button>
+  <button id="bDiag">🔎 Diagnóstico desta aba</button>
+  <button class="perigo" id="bLimpar">🗑 Limpar tudo</button>
+  <div id="msg"></div>
+  <div id="diag">
+    <pre id="diagTxt"></pre>
+    <button id="bCopiarDiag">📋 Copiar relatório</button>
+  </div>
+  <p class="dica">Os dados ficam só neste navegador. Nada é enviado para servidor nenhum.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

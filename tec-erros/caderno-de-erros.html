@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caderno de erros</title>
+<style>
+:root{--bg:#f6f4f0;--card:#fff;--card2:#efebe4;--tx:#1d1b18;--mu:#6f6a62;--line:#ddd7cc;--ac:#b02a30;--ok:#1f7a45;--okbg:#e3f3e8;--bad:#b02a30;--badbg:#fbe6e6;--warn:#8a5a00;--warnbg:#fff2d6;--blue:#2b5f9e;--bluebg:#e5eefa}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141414;--card:#1d1d1d;--card2:#282828;--tx:#f0ece4;--mu:#9a958c;--line:#333;--ac:#e0646a;--ok:#5fcf8a;--okbg:#173d27;--bad:#ff8f8f;--badbg:#4a1a1a;--warn:#ffd08a;--warnbg:#3d2e12;--blue:#9cc3ff;--bluebg:#1d2a3d}}
+:root[data-theme="dark"]{--bg:#141414;--card:#1d1d1d;--card2:#282828;--tx:#f0ece4;--mu:#9a958c;--line:#333;--ac:#e0646a;--ok:#5fcf8a;--okbg:#173d27;--bad:#ff8f8f;--badbg:#4a1a1a;--warn:#ffd08a;--warnbg:#3d2e12;--blue:#9cc3ff;--bluebg:#1d2a3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{font-size:18px;margin:0;white-space:nowrap}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:none;border:0;color:var(--mu);font:inherit;font-weight:600;padding:6px 12px;border-radius:999px;cursor:pointer}
+nav button.on{background:var(--tx);color:var(--bg)}
+#sync{margin-left:auto;font-size:12px;color:var(--mu)}
+#sync.on{color:var(--ok)}
+main{max-width:980px;margin:0 auto;padding:16px}
+section{display:none}section.on{display:block}
+h2{font-size:17px;margin:20px 0 10px}
+.btn{background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+.btn:hover{filter:brightness(.96)}
+.btn.pri{background:var(--ac);border-color:var(--ac);color:#fff}
+.btn.sm{padding:3px 9px;font-size:13px}
+.btn.perigo{color:var(--bad)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+select,input,textarea{font:inherit;font-size:14px;background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+textarea{width:100%;min-height:120px;resize:vertical}
+.filtros{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:10px}
+.resumo{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+.resumo div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:13px;color:var(--mu)}
+.resumo b{color:var(--tx);font-size:17px;margin-right:4px}
+.aviso{background:var(--warnbg);color:var(--warn);border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:14px}
+.aviso .btn{margin-left:6px}
+.dica{font-size:13px;color:var(--mu)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.item.rep{border:2px solid var(--bad)}
+.meta{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;margin-bottom:8px}
+.tag{background:var(--card2);color:var(--mu);padding:2px 9px;border-radius:999px}
+.tag.mat{background:var(--bluebg);color:var(--blue);cursor:pointer}
+.tag.top{cursor:pointer}
+.tag.pend{background:var(--warnbg);color:var(--warn);cursor:pointer}
+.tag.rep{background:var(--bad);color:#fff;font-weight:700}
+.tag.st-novo{background:var(--warnbg);color:var(--warn);font-weight:700}
+.tag.st-rev{background:var(--okbg);color:var(--ok);font-weight:700}
+.tag.st-card{background:var(--bluebg);color:var(--blue);font-weight:700}
+.enun{white-space:pre-line;margin:0 0 8px}
+.enun.curto{max-height:9.5em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 65%,transparent);mask-image:linear-gradient(#000 65%,transparent)}
+.alts{list-style:none;padding:0;margin:0 0 8px;font-size:14px}
+.alts li{padding:4px 8px;border-radius:6px;margin-bottom:2px}
+.alts li.gab{background:var(--okbg)}
+.alts li.marc{background:var(--badbg)}
+.alts b{margin-right:6px}
+.resp{font-size:14px;margin-bottom:6px}
+.resp .m{color:var(--bad);font-weight:700}.resp .g{color:var(--ok);font-weight:700}
+details.com{background:var(--card2);border-radius:8px;padding:6px 10px;font-size:14px;margin-bottom:8px}
+details.com summary{cursor:pointer;font-weight:600}
+details.com div{white-space:pre-line;margin-top:6px}
+.acoes{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px}
+.acoes a{color:var(--blue)}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--mu);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.tabwrap{overflow-x:auto}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--tx);max-width:520px;width:92vw;padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog h3{margin:0 0 10px;font-size:17px}
+dialog select,dialog input{width:100%;margin:6px 0 12px}
+#toast{position:fixed;right:16px;bottom:16px;background:var(--tx);color:var(--bg);padding:10px 14px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;max-width:360px;z-index:20}
+#toast.on{opacity:1}
+.vazio{text-align:center;color:var(--mu);padding:40px 10px}
+@media (max-width:600px){main{padding:12px 16px}header{padding:10px 16px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>📕 Caderno de erros</h1>
+  <nav>
+    <button type="button" data-aba="erros" class="on">Erros</button>
+    <button type="button" data-aba="cadernos">Cadernos</button>
+    <button type="button" data-aba="edital">Edital</button>
+    <button type="button" data-aba="dados">Importar / dados</button>
+  </nav>
+  <span id="sync" title="Ponte com a extensão">extensão não conectada</span>
+</header>
+
+<main>
+<!-- ===================== ERROS ===================== -->
+<section id="aba-erros" class="on">
+  <div id="avisoAlias"></div>
+  <div class="resumo" id="resumo"></div>
+  <div class="filtros">
+    <select id="fMat"></select>
+    <select id="fAss"></select>
+    <select id="fBanca"></select>
+    <select id="fSt">
+      <option value="">Todos os status</option>
+      <option value="novo">Novos</option>
+      <option value="rev">Revisados</option>
+      <option value="card">Viraram card</option>
+    </select>
+    <select id="fOrd">
+      <option value="rec">Mais recentes</option>
+      <option value="rep">Mais repetidas</option>
+      <option value="ant">Mais antigas</option>
+    </select>
+    <input id="fBusca" type="search" placeholder="Buscar no texto…">
+  </div>
+  <div class="row" style="margin-bottom:12px">
+    <label class="dica"><input type="checkbox" id="fRep"> Só repetidas (errei 2× ou mais)</label>
+    <button type="button" class="btn sm" id="bCopiarFiltradas" style="margin-left:auto">📋 Copiar as filtradas (texto)</button>
+  </div>
+  <div id="lista"></div>
+</section>
+
+<!-- ===================== CADERNOS ===================== -->
+<section id="aba-cadernos">
+  <p class="aviso">Evite contar em dobro: as questões que você resolve no TEC já entram aqui pelos totais do caderno. Se você também anota questões à mão (aqui embaixo ou em outra planilha), <b>deixe esses campos vazios quando a prática foi feita no TEC</b>.</p>
+  <label class="dica"><input type="checkbox" id="cAuto"> Registrar automaticamente a diferença dos cadernos já acompanhados (a cada importação ou sincronização)</label>
+  <h2>Cadernos lidos pela extensão</h2>
+  <div class="tabwrap" id="tabCads"></div>
+  <h2>Desempenho registrado</h2>
+  <div class="resumo" id="resDes"></div>
+  <div class="tabwrap" id="tabDes"></div>
+  <h2>Registro manual (só questões feitas fora do TEC)</h2>
+  <div class="row">
+    <input type="date" id="mData">
+    <select id="mMat"></select>
+    <input type="number" id="mRes" min="0" placeholder="Resolvidas" style="width:110px">
+    <input type="number" id="mAc" min="0" placeholder="Acertos" style="width:100px">
+    <button type="button" class="btn pri" id="bManual">Registrar</button>
+  </div>
+  <h2>Histórico de registros</h2>
+  <div class="tabwrap" id="tabLog"></div>
+</section>
+
+<!-- ===================== EDITAL ===================== -->
+<section id="aba-edital">
+  <p class="dica">Uma matéria por linha começando com <b>#</b>. Depois da barra <b>|</b>, palavras-chave (separadas por vírgula) que identificam a matéria do TEC. Os tópicos do edital vêm abaixo, um por linha, começando com <b>-</b>.</p>
+  <pre class="dica" style="background:var(--card2);padding:8px;border-radius:8px"># Direito Tributário | tributário, legislação tributária, código tributário
+- Simples Nacional
+- Obrigação tributária</pre>
+  <textarea id="edTxt" style="min-height:360px;font-family:ui-monospace,Consolas,monospace;font-size:13px"></textarea>
+  <div class="row" style="margin-top:8px"><button type="button" class="btn pri" id="bEdSalvar">Salvar edital</button><span class="dica" id="edInfo"></span></div>
+  <h2>Correções de matéria</h2>
+  <p class="dica">Matéria do TEC → matéria do edital escolhida por você.</p>
+  <div id="tabFix"></div>
+  <h2>Assuntos do TEC → tópicos do edital</h2>
+  <div id="tabAlias"></div>
+</section>
+
+<!-- ===================== DADOS ===================== -->
+<section id="aba-dados">
+  <h2>Importar da extensão</h2>
+  <p class="dica">Escolha o arquivo <b>tec-erros-AAAA-MM-DD.json</b> baixado no popup da extensão, ou cole o JSON (botão “Copiar JSON” do popup). Pode importar quantas vezes quiser: nada é duplicado.</p>
+  <div class="row"><input type="file" id="iArq" accept=".json,application/json"></div>
+  <textarea id="iTxt" placeholder="…ou cole o JSON aqui" style="margin-top:8px"></textarea>
+  <div class="row" style="margin-top:8px"><button type="button" class="btn pri" id="bImpTxt">Importar texto colado</button></div>
+  <h2>Sincronização automática</h2>
+  <p class="dica" id="syncInfo"></p>
+  <h2>Backup deste painel</h2>
+  <p class="dica">Guarda tudo (erros, status, edital, correções, cadernos e registros). Os dados deste painel ficam no navegador; faça backup de vez em quando.</p>
+  <div class="row">
+    <button type="button" class="btn" id="bBackup">⬇ Baixar backup</button>
+    <label class="btn" for="iBackup">⬆ Restaurar backup</label><input type="file" id="iBackup" accept=".json" style="display:none">
+  </div>
+  <h2>Removidas</h2>
+  <p class="dica" id="rmInfo"></p>
+  <div class="row">
+    <button type="button" class="btn" id="bRmLimpar">Esquecer as removidas (podem voltar na próxima importação)</button>
+    <button type="button" class="btn perigo" id="bApagar">Apagar tudo deste painel</button>
+  </div>
+</section>
+</main>
+
+<dialog id="dlg"><div id="dlgBody"></div></dialog>
+<div id="toast" role="status"></div>
+
+<script>
+'use strict';
+(function(){
+/* ================= Utilidades ================= */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sem=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ').trim();
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const pct=(a,b)=>b?Math.round(a/b*100)+'%':'—';
+function hojeISO(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+const dataBR=iso=>iso?String(iso).slice(0,10).split('-').reverse().join('/'):'';
+// Impressão digital do enunciado: sem acentos, minúsculo, só letras/números, 300 caracteres
+const fp=t=>sem(t).replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim().slice(0,300);
+function toast(m,ms){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),ms||2800)}
+
+/* ================= Edital padrão (edite na aba Edital) ================= */
+const EDITAL_PADRAO=`# Português | português, portugues, língua portuguesa, gramática, interpretação de texto, redação oficial
+# Direito Constitucional | constitucional
+# Direito Administrativo | administrativo, licitações, lei 8.112, improbidade
+# Direito Tributário | tributário, legislação tributária, código tributário, ctn
+# Direito Civil | direito civil, civil
+# Direito Processual Civil | processual civil, processo civil, cpc
+# Direito Penal | direito penal, penal
+# Direito Processual Penal | processual penal, processo penal
+# Direito Empresarial | empresarial, comercial
+# Direito do Trabalho | direito do trabalho, trabalhista
+# Contabilidade | contabilidade, contábil
+# Auditoria | auditoria
+# Economia | economia, microeconomia, macroeconomia
+# Administração Financeira e Orçamentária | administração financeira, orçamentária, afo, orçamento público
+# Raciocínio Lógico e Matemática | raciocínio lógico, lógica, matemática
+# Estatística | estatística
+# Informática | informática, tecnologia da informação, ti
+# Inglês | inglês, ingles, língua inglesa`;
+
+/* ================= Estado (localStorage) ================= */
+const CHAVE='tecCadernoErros_v1';
+function estadoVazio(){return{erros:{},rm:{ids:{},fps:{}},cads:{},reg:{},auto:true,log:[],edital:EDITAL_PADRAO,matFix:{},alias:{},ultSync:0}}
+let S=estadoVazio();
+let podeSalvar=true;
+try{const r=localStorage.getItem(CHAVE);if(r)S=Object.assign(estadoVazio(),JSON.parse(r))}catch(e){podeSalvar=false}
+function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(S))}catch(e){if(podeSalvar){podeSalvar=false;toast('Este navegador não deixou salvar. Use “Baixar backup” para não perder nada.',6000)}}}
+
+/* ================= Edital: matérias, palavras-chave e tópicos ================= */
+let ED=[];
+function lerEdital(){ED=[];let cur=null;
+  String(S.edital||'').split(/\r?\n/).forEach(l=>{const t=l.trim();if(!t)return;
+    if(t.startsWith('#')){const [nome,kw]=t.replace(/^#+\s*/,'').split('|');cur={nome:nome.trim(),kw:(kw||'').split(',').map(sem).filter(Boolean),top:[]};if(cur.nome)ED.push(cur)}
+    else if(/^[-•*]/.test(t)&&cur)cur.top.push(t.replace(/^[-•*]\s*/,'').trim())})}
+lerEdital();
+const edMat=nome=>ED.find(m=>sem(m.nome)===sem(nome));
+
+// Matéria do TEC → matéria do edital (correção manual > nome igual > palavra-chave)
+function matDe(tecMat){const k=sem(tecMat);if(!k)return 'Sem matéria';
+  if(S.matFix[k])return S.matFix[k];
+  const igual=ED.find(m=>sem(m.nome)===k);if(igual)return igual.nome;
+  let melhor=null,tam=0;  // palavra-chave mais longa que aparece no nome do TEC
+  ED.forEach(m=>m.kw.forEach(w=>{if(w&&new RegExp('(^|[^a-z0-9])'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-z0-9])').test(k)&&w.length>tam){melhor=m;tam=w.length}}));
+  return melhor?melhor.nome:tecMat}
+
+// Assunto do TEC → tópico do edital. Retorna {top, auto} ou {pend:true} ou null
+function topDe(e){const mat=matDe(e.mat),ass=e.ass||'';if(!ass)return null;
+  const key=sem(mat)+'|'+sem(ass);
+  if(Object.prototype.hasOwnProperty.call(S.alias,key))return{top:S.alias[key],manual:true};
+  const m=edMat(mat);if(!m||!m.top.length)return null;
+  const a=sem(ass);const t=m.top.find(x=>{const s=sem(x);return s===a||a.includes(s)||s.includes(a)});
+  return t?{top:t,auto:true}:{pend:true,key,mat,ass}}
+
+/* ================= Importação ================= */
+const CAMPOS=['mat','ass','cad','banca','orgao','ano','prova','enun','alts','marc','gab','com','prof','url'];
+const vazio=v=>v==null||v===''||(Array.isArray(v)&&!v.length);
+function somaV(x){return Object.values(x.vs||{}).reduce((a,b)=>a+b,0)||x.v||1}
+
+function importar(j,silencioso){
+  if(typeof j==='string')j=JSON.parse(j);
+  const lista=Array.isArray(j)?j:(j&&j.erros)||[];
+  if(!Array.isArray(lista))throw new Error('formato desconhecido');
+  const porFp={};Object.values(S.erros).forEach(x=>{porFp[fp(x.enun)]=x.id});
+  const r={novos:0,rep:0,com:0,ign:0,cad:0};
+  lista.forEach(e=>{
+    if(!e||!e.id||!e.enun)return;
+    const f=fp(e.enun);
+    if(S.rm.ids[e.id]||S.rm.fps[f]){r.ign++;return}
+    let x=S.erros[e.id];
+    if(!x&&porFp[f])x=S.erros[porFp[f]];          // mesmo texto com outro id
+    if(!x){
+      x=Object.assign({},e,{st:'novo',rep:[],imp:Date.now(),vs:{[e.id]:e.v||1},ds:(e.ds||[e.d]).filter(Boolean)});
+      x.v=somaV(x);S.erros[e.id]=x;porFp[f]=e.id;r.novos++;return}
+    const antes=somaV(x),antV=(x.vs||{})[e.id]||0;
+    x.vs=x.vs||{[x.id]:x.v||1};
+    if((e.v||1)>antV)x.vs[e.id]=e.v||1;
+    x.v=somaV(x);
+    // Campos: completa o que falta; resposta/gabarito mais recentes valem
+    const maisNovo=(e.t||0)>(x.t||0);
+    CAMPOS.forEach(k=>{if(vazio(e[k]))return;if(k==='com'&&!x.com)r.com++;if(vazio(x[k])||(maisNovo&&(k==='marc'||k==='gab'||k==='url')))x[k]=e[k]});
+    x.ds=[...new Set([...(x.ds||[]),...(e.ds||[e.d])].filter(Boolean))].sort();
+    if(x.v>antes){x.rep=x.rep||[];x.rep.push({d:e.d||hojeISO(),v:x.v});x.st='novo';r.rep++}
+    if(maisNovo){x.d=e.d;x.t=e.t}});
+  (Array.isArray(j)?[]:(j.cads||[])).forEach(c=>{if(!c||!c.id)return;const v=S.cads[c.id];if(!v||(c.res||0)>=(v.res||0)){if(!v||JSON.stringify(v)!==JSON.stringify(c))r.cad++;S.cads[c.id]=c}});
+  const auto=processarCads();
+  salvar();renderTudo();
+  if(!silencioso){
+    toast(r.novos+' novos · '+r.rep+' repetidos · '+r.com+' comentários novos'+(r.ign?' · '+r.ign+' removidos ignorados':'')+(auto?' · '+auto+' questões de cadernos registradas':''),5000)}
+  else if(r.novos||r.rep)toast('🔌 Sincronizado: '+r.novos+' novos, '+r.rep+' repetidos');
+  return r}
+
+/* ================= Cadernos: registrar só a diferença ================= */
+function registrar(c,res,ac,er,tipo){if(res<=0&&ac<=0&&er<=0)return;
+  S.log.push({id:uid(),d:hojeISO(),cid:c?c.id:'',cad:c?c.cad:'',mat:c?matDe(c.mat||c.cad):'',res,ac,er,tipo:tipo||'tec'})}
+// Cadernos acompanhados: em modo automático registra a diferença desde o último registro
+function processarCads(){let n=0;
+  Object.values(S.cads).forEach(c=>{const g=S.reg[c.id];if(!g||g.modo==='ignorar')return;
+    if((c.res||0)<(g.res||0)){Object.assign(g,{res:c.res,ac:c.ac,er:c.er});return} // caderno zerado no TEC: recomeça daqui
+    if(S.auto&&(c.res||0)>(g.res||0)){const d=diff(c);registrar(c,d.res,d.ac,d.er,'tec');n+=d.res;Object.assign(g,{res:c.res,ac:c.ac,er:c.er})}});
+  return n}
+const diff=c=>{const g=S.reg[c.id]||{res:0,ac:0,er:0};return{res:Math.max(0,(c.res||0)-(g.res||0)),ac:Math.max(0,(c.ac||0)-(g.ac||0)),er:Math.max(0,(c.er||0)-(g.er||0))}};
+
+/* ================= Ponte com a extensão (opcional) ================= */
+const SID=uid();
+window.addEventListener('message',ev=>{
+  if(ev.source!==window)return;const m=ev.data;if(!m||m.src!=='tec-bridge')return;
+  if(m.t==='ping'){window.postMessage({src:'tec-panel',t:'pong',sid:SID},'*');marcarSync(false)}
+  else if(m.t==='data'&&m.json){try{importar(m.json,true);S.ultSync=Date.now();salvar();marcarSync(true)}catch(e){console.warn('sync',e)}}});
+function marcarSync(dados){const s=$('sync');s.classList.add('on');
+  s.textContent='🔌 extensão conectada'+(S.ultSync?' · sincronizado '+new Date(S.ultSync).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}):'');
+  if(dados)renderDados()}
+
+/* ================= Abas ================= */
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id==='aba-'+b.dataset.aba));
+  renderTudo()}));
+
+/* ================= Aba Erros ================= */
+let limite=50;
+const F={mat:'',ass:'',banca:'',st:'',ord:'rec',busca:'',rep:false};
+const assDe=e=>{const t=topDe(e);return t&&t.top?t.top:(e.ass||'Sem assunto')};
+
+function opcoes(sel,lista,todos,val){sel.innerHTML='<option value="">'+todos+'</option>'+lista.map(([v,n])=>'<option value="'+esc(v)+'">'+esc(v)+' ('+n+')</option>').join('');sel.value=val;if(sel.value!==val)sel.value=''}
+function contar(arr,fn){const m={};arr.forEach(e=>{const k=fn(e);if(k)m[k]=(m[k]||0)+1});return Object.entries(m).sort((a,b)=>a[0].localeCompare(b[0],'pt'))}
+
+function filtrados(){const b=sem(F.busca);
+  let L=Object.values(S.erros).filter(e=>(!F.mat||matDe(e.mat)===F.mat)&&(!F.ass||assDe(e)===F.ass)&&(!F.banca||e.banca===F.banca)&&(!F.st||e.st===F.st)&&(!F.rep||(e.v||1)>=2)&&(!b||sem(e.enun+' '+e.com+' '+e.ass).includes(b)));
+  if(F.ord==='rep')L.sort((a,b)=>(b.v||1)-(a.v||1)||(b.t||0)-(a.t||0));
+  else if(F.ord==='ant')L.sort((a,b)=>(a.t||0)-(b.t||0));
+  else L.sort((a,b)=>(b.t||0)-(a.t||0));
+  return L}
+
+function renderErros(){
+  const todos=Object.values(S.erros);
+  opcoes($('fMat'),contar(todos,e=>matDe(e.mat)),'Todas as matérias',F.mat);
+  opcoes($('fAss'),contar(todos.filter(e=>!F.mat||matDe(e.mat)===F.mat),assDe),'Todos os assuntos',F.ass);
+  opcoes($('fBanca'),contar(todos,e=>e.banca),'Todas as bancas',F.banca);
+  // Assuntos pendentes de tópico
+  const pend=pendentesAlias();
+  $('avisoAlias').innerHTML=pend.length?'<div class="aviso">❓ '+pend.length+' assunto(s) do TEC ainda sem tópico do edital. <button type="button" class="btn sm" id="bAlias">Resolver agora</button></div>':'';
+  if(pend.length)$('bAlias').onclick=()=>perguntarAlias(pend[0]);
+  const L=filtrados(),n=s=>todos.filter(e=>e.st===s).length;
+  $('resumo').innerHTML='<div><b>'+todos.length+'</b>erros</div><div><b>'+todos.filter(e=>(e.v||1)>=2).length+'</b>repetidas</div><div><b>'+n('novo')+'</b>novos</div><div><b>'+n('rev')+'</b>revisados</div><div><b>'+n('card')+'</b>viraram card</div>'+(L.length!==todos.length?'<div><b>'+L.length+'</b>no filtro</div>':'');
+  if(!todos.length){$('lista').innerHTML='<div class="vazio">Nenhum erro ainda.<br>Importe o arquivo da extensão na aba <b>Importar / dados</b> ou abra esta página com a extensão instalada.</div>';return}
+  if(!L.length){$('lista').innerHTML='<div class="vazio">Nada com esses filtros.</div>';return}
+  $('lista').innerHTML=L.slice(0,limite).map(itemHTML).join('')+(L.length>limite?'<div class="row" style="justify-content:center"><button type="button" class="btn" id="bMais">Mostrar mais ('+(L.length-limite)+')</button></div>':'');
+  if(L.length>limite)$('bMais').onclick=()=>{limite+=50;renderErros()}}
+
+const ST_NOME={novo:'novo',rev:'revisado',card:'virou card'};
+function itemHTML(e){const v=e.v||1,t=topDe(e),mat=matDe(e.mat);
+  let tags='<span class="tag st-'+esc(e.st)+'">'+ST_NOME[e.st]+'</span>';
+  if(v>=2)tags+='<span class="tag rep">⚠ errei '+v+'×</span>';
+  tags+='<span class="tag mat" data-a="mat" title="Corrigir matéria">'+esc(mat)+' ✎</span>';
+  if(e.ass){if(t&&t.pend)tags+='<span class="tag pend" data-a="alias" title="Escolher tópico do edital">❓ '+esc(e.ass)+'</span>';
+    else if(t)tags+='<span class="tag top" data-a="alias" title="Assunto do TEC: '+esc(e.ass)+'">'+(t.top?'📌 '+esc(t.top):'— '+esc(e.ass)+' (fora do edital)')+'</span>';
+    else tags+='<span class="tag">'+esc(e.ass)+'</span>'}
+  [e.banca,e.ano,e.orgao].filter(Boolean).forEach(x=>tags+='<span class="tag">'+esc(x)+'</span>');
+  const alts=(e.alts||[]).map(a=>'<li class="'+(a.l===e.gab?'gab':a.l===e.marc?'marc':'')+'"><b>'+esc(a.l)+')</b>'+esc(a.t)+(a.l===e.marc?' ← minha':'')+(a.l===e.gab?' ✓':'')+'</li>').join('');
+  const datas=(e.ds||[e.d]).filter(Boolean).map(dataBR).join(', ');
+  return '<div class="item'+(v>=2?' rep':'')+'" data-id="'+esc(e.id)+'">'+
+    '<div class="meta">'+tags+'</div>'+
+    '<p class="enun'+(e.enun&&e.enun.length>500?' curto':'')+'">'+esc(e.enun)+'</p>'+
+    (e.enun&&e.enun.length>500?'<button type="button" class="btn sm" data-a="exp" style="margin-bottom:8px">Ver tudo</button>':'')+
+    (alts?'<ul class="alts">'+alts+'</ul>':'')+
+    '<div class="resp">Minha resposta: <span class="m">'+esc(nomeResp(e.marc,e)||'?')+'</span> · Gabarito: <span class="g">'+esc(nomeResp(e.gab,e)||'?')+'</span></div>'+
+    (e.com?'<details class="com"><summary>💬 Comentário'+(e.prof?' — '+esc(e.prof):'')+'</summary><div>'+esc(e.com)+'</div></details>':'<p class="dica">Sem comentário guardado (abra “Ver resolução” no TEC).</p>')+
+    '<div class="acoes">'+
+      (e.st!=='rev'?'<button type="button" class="btn sm" data-a="rev">✓ Revisada</button>':'')+
+      (e.st!=='card'?'<button type="button" class="btn sm" data-a="card">🃏 Virou card</button>':'')+
+      (e.st!=='novo'?'<button type="button" class="btn sm" data-a="novo">↺ Voltar a novo</button>':'')+
+      '<button type="button" class="btn sm" data-a="copiar">📋 Copiar</button>'+
+      '<button type="button" class="btn sm perigo" data-a="rm">Remover</button>'+
+      (e.url?'<a href="'+esc(e.url)+'" target="_blank" rel="noopener">abrir no TEC</a>':'')+
+      '<span class="dica">errei em: '+esc(datas)+(e.cad?' · '+esc(e.cad):'')+'</span>'+
+    '</div></div>'}
+// Questão Certo/Errado: sem alternativas ou com alternativas "Certo"/"Errado"
+const ehCE=e=>!(e.alts||[]).length||(e.alts||[]).every(a=>/^(certo|errado)$/i.test(a.t));
+const nomeResp=(l,e)=>ehCE(e)&&l==='C'?'Certo':ehCE(e)&&l==='E'?'Errado':l;
+
+// Texto simples da questão (formato: enunciado, alternativas, Gabarito, Comentário)
+function textoQuestao(e,i){return (i?i+'. ':'')+e.enun+'\n'+(e.alts||[]).filter(a=>!/^(certo|errado)$/i.test(a.t)).map(a=>a.l.toLowerCase()+') '+a.t).join('\n')+
+  '\nGabarito: '+nomeResp(e.gab,e)+(e.com?'\nComentário: '+e.com:'')}
+async function copiar(t,ok){try{await navigator.clipboard.writeText(t);toast(ok)}catch(_){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();toast(ok)}}
+
+$('lista').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const it=b.closest('.item'),x=S.erros[it.dataset.id];if(!x)return;const a=b.dataset.a;
+  if(a==='exp'){it.querySelector('.enun').classList.remove('curto');b.remove();return}
+  if(a==='rev'||a==='card'||a==='novo'){x.st=a;salvar();renderErros();return}
+  if(a==='copiar'){copiar(textoQuestao(x),'Questão copiada');return}
+  if(a==='rm'){if(!confirm('Remover esta questão? Ela não volta nas próximas importações.'))return;
+    Object.keys(x.vs||{[x.id]:1}).forEach(id=>S.rm.ids[id]=1);S.rm.ids[x.id]=1;S.rm.fps[fp(x.enun)]=1;delete S.erros[x.id];salvar();renderErros();toast('Removida');return}
+  if(a==='mat'){corrigirMat(x);return}
+  if(a==='alias'){const t=topDe(x);perguntarAlias({key:sem(matDe(x.mat))+'|'+sem(x.ass),mat:matDe(x.mat),ass:x.ass,atual:t&&!t.pend?t.top:undefined})}});
+
+[['fMat','mat'],['fAss','ass'],['fBanca','banca'],['fSt','st'],['fOrd','ord']].forEach(([id,k])=>$(id).addEventListener('change',ev=>{F[k]=ev.target.value;if(k==='mat')F.ass='';limite=50;renderErros()}));
+$('fBusca').addEventListener('input',ev=>{F.busca=ev.target.value;limite=50;clearTimeout(F.t);F.t=setTimeout(renderErros,200)});
+$('fRep').addEventListener('change',ev=>{F.rep=ev.target.checked;renderErros()});
+$('bCopiarFiltradas').addEventListener('click',()=>{const L=filtrados();if(!L.length)return;copiar(L.map((e,i)=>textoQuestao(e,i+1)).join('\n\n'),L.length+' questões copiadas')});
+
+/* ================= Diálogos: matéria e tópico ================= */
+function dialogo(html,aoAbrir){$('dlgBody').innerHTML=html;const d=$('dlg');if(!d.open)d.showModal();aoAbrir&&aoAbrir()}
+const fechar=()=>$('dlg').close();
+
+function corrigirMat(x){const k=sem(x.mat);
+  dialogo('<h3>Matéria desta questão</h3><p class="dica">No TEC: <b>'+esc(x.mat||'(vazio)')+'</b>. A escolha vale para todas as questões com essa matéria do TEC.</p>'+
+    '<select id="dMat">'+ED.map(m=>'<option>'+esc(m.nome)+'</option>').join('')+'<option value="__tec">Manter o nome do TEC</option></select>'+
+    '<div class="row"><button type="button" class="btn pri" id="dOk">Salvar</button><button type="button" class="btn" id="dX">Cancelar</button></div>',
+    ()=>{$('dMat').value=S.matFix[k]||(edMat(matDe(x.mat))?matDe(x.mat):'__tec');
+      $('dX').onclick=fechar;$('dOk').onclick=()=>{const v=$('dMat').value;if(v==='__tec')S.matFix[k]=x.mat;else S.matFix[k]=v;salvar();fechar();renderTudo()}})}
+
+function pendentesAlias(){const m=new Map();Object.values(S.erros).forEach(e=>{const t=topDe(e);if(t&&t.pend){const p=m.get(t.key)||Object.assign({n:0},t);p.n++;m.set(t.key,p)}});return [...m.values()]}
+
+function perguntarAlias(p){const m=edMat(p.mat);
+  if(!m){toast('A matéria “'+p.mat+'” não está no edital. Cadastre-a na aba Edital.');return}
+  const n=Object.values(S.erros).filter(e=>sem(matDe(e.mat))+'|'+sem(e.ass)===p.key).length;
+  dialogo('<h3>A qual tópico do edital isto corresponde?</h3><p>Assunto do TEC: <b>'+esc(p.ass)+'</b><br><span class="dica">Matéria: '+esc(p.mat)+' · '+n+' questão(ões). A resposta fica lembrada e vale para todas.</span></p>'+
+    '<select id="dTop">'+m.top.map(t=>'<option>'+esc(t)+'</option>').join('')+'<option value="__nenhum">Não pertence a nenhum tópico</option><option value="__novo">+ Novo tópico…</option></select>'+
+    '<input id="dNovo" placeholder="Nome do novo tópico" style="display:none">'+
+    '<div class="row"><button type="button" class="btn pri" id="dOk">Salvar</button><button type="button" class="btn" id="dPular">Agora não</button>'+(Object.prototype.hasOwnProperty.call(S.alias,p.key)?'<button type="button" class="btn" id="dDesf">Esquecer escolha</button>':'')+'</div>',
+    ()=>{if(p.atual!==undefined)$('dTop').value=p.atual===''?'__nenhum':p.atual;
+      $('dTop').onchange=()=>{$('dNovo').style.display=$('dTop').value==='__novo'?'block':'none'};
+      $('dPular').onclick=fechar;
+      if($('dDesf'))$('dDesf').onclick=()=>{delete S.alias[p.key];salvar();fechar();renderTudo()};
+      $('dOk').onclick=()=>{let v=$('dTop').value;
+        if(v==='__novo'){v=$('dNovo').value.trim();if(!v){$('dNovo').focus();return}addTopico(m.nome,v)}
+        S.alias[p.key]=v==='__nenhum'?'':v;salvar();fechar();renderTudo();
+        const prox=pendentesAlias()[0];if(prox)setTimeout(()=>perguntarAlias(prox),150)}})}
+
+// Acrescenta um tópico no texto do edital, logo abaixo da matéria
+function addTopico(mat,top){const L=String(S.edital).split(/\r?\n/);let i=L.findIndex(l=>l.trim().startsWith('#')&&sem(l.replace(/^#+/,'').split('|')[0])===sem(mat));
+  if(i<0)return;let j=i+1;while(j<L.length&&!L[j].trim().startsWith('#'))j++;while(j>i+1&&!L[j-1].trim())j--;L.splice(j,0,'- '+top);S.edital=L.join('\n');lerEdital()}
+
+/* ================= Aba Cadernos ================= */
+function renderCadernos(){$('cAuto').checked=!!S.auto;
+  const cs=Object.values(S.cads).sort((a,b)=>(b.t||0)-(a.t||0));
+  $('tabCads').innerHTML=cs.length?'<table><tr><th>Caderno</th><th>Matéria</th><th class="n">Resolvidas</th><th class="n">Certas</th><th class="n">Erradas</th><th class="n">%</th><th>Registro</th></tr>'+cs.map(c=>{const g=S.reg[c.id],d=diff(c);let acao;
+    if(!g)acao='<span class="dica">Caderno novo:</span><br><button type="button" class="btn sm pri" data-c="tudo" data-id="'+esc(c.id)+'">Registrar tudo ('+c.res+')</button> <button type="button" class="btn sm" data-c="daqui" data-id="'+esc(c.id)+'">Só acompanhar daqui</button> <button type="button" class="btn sm" data-c="ign" data-id="'+esc(c.id)+'">Ignorar</button>';
+    else if(g.modo==='ignorar')acao='<span class="dica">ignorado</span> <button type="button" class="btn sm" data-c="daqui" data-id="'+esc(c.id)+'">Acompanhar</button>';
+    else acao='<span class="dica">registrado até '+g.res+'</span>'+(d.res?' <button type="button" class="btn sm pri" data-c="dif" data-id="'+esc(c.id)+'">Registrar +'+d.res+'</button>':' ✓');
+    return '<tr><td>'+(c.url?'<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.cad||c.id)+'</a>':esc(c.cad||c.id))+'<br><span class="dica">'+c.tot+' questões · lido em '+dataBR(c.d)+'</span></td><td>'+esc(matDe(c.mat||c.cad))+'</td><td class="n">'+c.res+'</td><td class="n">'+c.ac+'</td><td class="n">'+c.er+'</td><td class="n">'+pct(c.ac,c.res)+'</td><td>'+acao+'</td></tr>'}).join('')+'</table>':'<p class="dica">Nenhum caderno ainda. A extensão lê “Questão X de Y (… Resolvidas, … Acertos e … Erros)” enquanto você resolve.</p>';
+  // Desempenho
+  const porMat={};let T={res:0,ac:0},T7={res:0,ac:0};const lim=new Date();lim.setDate(lim.getDate()-6);const lim7=isoDe(lim);
+  S.log.forEach(r=>{const m=porMat[r.mat||'Sem matéria']||(porMat[r.mat||'Sem matéria']={res:0,ac:0});m.res+=r.res;m.ac+=r.ac;T.res+=r.res;T.ac+=r.ac;if(r.d>=lim7){T7.res+=r.res;T7.ac+=r.ac}});
+  $('resDes').innerHTML='<div><b>'+T.res+'</b>questões · '+pct(T.ac,T.res)+' de acerto</div><div><b>'+T7.res+'</b>nos últimos 7 dias · '+pct(T7.ac,T7.res)+'</div>';
+  const ms=Object.entries(porMat).sort((a,b)=>b[1].res-a[1].res);
+  $('tabDes').innerHTML=ms.length?'<table><tr><th>Matéria</th><th class="n">Resolvidas</th><th class="n">Acertos</th><th class="n">Erros</th><th class="n">%</th></tr>'+ms.map(([n,v])=>'<tr><td>'+esc(n)+'</td><td class="n">'+v.res+'</td><td class="n">'+v.ac+'</td><td class="n">'+(v.res-v.ac)+'</td><td class="n">'+pct(v.ac,v.res)+'</td></tr>').join('')+'</table>':'<p class="dica">Nada registrado ainda.</p>';
+  const lg=S.log.slice().reverse().slice(0,100);
+  $('tabLog').innerHTML=lg.length?'<table><tr><th>Data</th><th>Origem</th><th>Matéria</th><th class="n">Resolvidas</th><th class="n">Acertos</th><th></th></tr>'+lg.map(r=>'<tr><td>'+dataBR(r.d)+'</td><td>'+(r.tipo==='manual'?'manual':esc(r.cad||'TEC'))+'</td><td>'+esc(r.mat)+'</td><td class="n">'+r.res+'</td><td class="n">'+r.ac+'</td><td><button type="button" class="btn sm perigo" data-log="'+esc(r.id)+'">Excluir</button></td></tr>').join('')+'</table>':'';
+  $('mMat').innerHTML=ED.map(m=>'<option>'+esc(m.nome)+'</option>').join('');if(!$('mData').value)$('mData').value=hojeISO()}
+function isoDe(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+
+$('tabCads').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const c=S.cads[b.dataset.id];if(!c)return;const a=b.dataset.c;
+  if(a==='tudo'){S.reg[c.id]={modo:'acomp',res:0,ac:0,er:0};const d=diff(c);registrar(c,d.res,d.ac,d.er,'tec');Object.assign(S.reg[c.id],{res:c.res,ac:c.ac,er:c.er});toast(d.res+' questões registradas')}
+  else if(a==='daqui'){S.reg[c.id]={modo:'acomp',res:c.res,ac:c.ac,er:c.er};toast('Acompanhando a partir de agora')}
+  else if(a==='ign'){S.reg[c.id]={modo:'ignorar',res:c.res,ac:c.ac,er:c.er}}
+  else if(a==='dif'){const d=diff(c);registrar(c,d.res,d.ac,d.er,'tec');Object.assign(S.reg[c.id],{res:c.res,ac:c.ac,er:c.er});toast('+'+d.res+' registradas')}
+  salvar();renderCadernos()});
+$('tabLog').addEventListener('click',e=>{const b=e.target.closest('[data-log]');if(!b||!confirm('Excluir este registro?'))return;S.log=S.log.filter(r=>r.id!==b.dataset.log);salvar();renderCadernos()});
+$('cAuto').addEventListener('change',e=>{S.auto=e.target.checked;if(S.auto){const n=processarCads();if(n)toast(n+' questões registradas')}salvar();renderCadernos()});
+$('bManual').addEventListener('click',()=>{const res=parseInt($('mRes').value,10)||0,ac=parseInt($('mAc').value,10)||0;
+  if(res<=0||ac>res){toast('Preencha resolvidas (e acertos ≤ resolvidas).');return}
+  if(!confirm('Estas questões foram feitas FORA do TEC? (As do TEC já entram pelos cadernos.)'))return;
+  S.log.push({id:uid(),d:$('mData').value||hojeISO(),mat:$('mMat').value,res,ac,er:res-ac,tipo:'manual'});$('mRes').value='';$('mAc').value='';salvar();renderCadernos();toast('Registrado')});
+
+/* ================= Aba Edital ================= */
+function renderEdital(){if(document.activeElement!==$('edTxt'))$('edTxt').value=S.edital;
+  $('edInfo').textContent=ED.length+' matérias · '+ED.reduce((a,m)=>a+m.top.length,0)+' tópicos';
+  const fx=Object.entries(S.matFix);
+  $('tabFix').innerHTML=fx.length?'<table>'+fx.map(([k,v])=>'<tr><td>'+esc(k)+'</td><td>→ '+esc(v)+'</td><td><button type="button" class="btn sm" data-fix="'+esc(k)+'">Desfazer</button></td></tr>').join('')+'</table>':'<p class="dica">Nenhuma. Clique na matéria de uma questão (✎) para corrigir.</p>';
+  const al=Object.entries(S.alias);
+  $('tabAlias').innerHTML=al.length?'<table>'+al.map(([k,v])=>{const [m,a]=k.split('|');return'<tr><td>'+esc(m)+'</td><td>'+esc(a)+'</td><td>→ '+(v?esc(v):'<i>nenhum tópico</i>')+'</td><td><button type="button" class="btn sm" data-al="'+esc(k)+'">Desfazer</button></td></tr>'}).join('')+'</table>':'<p class="dica">Nenhum ainda.</p>'}
+$('bEdSalvar').addEventListener('click',()=>{S.edital=$('edTxt').value;lerEdital();salvar();renderTudo();toast('Edital salvo')});
+$('tabFix').addEventListener('click',e=>{const b=e.target.closest('[data-fix]');if(!b)return;delete S.matFix[b.dataset.fix];salvar();renderTudo()});
+$('tabAlias').addEventListener('click',e=>{const b=e.target.closest('[data-al]');if(!b)return;delete S.alias[b.dataset.al];salvar();renderTudo()});
+
+/* ================= Aba Dados ================= */
+function renderDados(){
+  $('syncInfo').innerHTML=$('sync').classList.contains('on')?'✅ A extensão está conectada a esta página. Os erros chegam sozinhos'+(S.ultSync?' (última sincronização: '+new Date(S.ultSync).toLocaleString('pt-BR')+')':'')+'.':
+    'Para receber os dados sozinho: instale a extensão e, em <b>chrome://extensions › TEC Erros › Detalhes</b>, ligue <b>“Permitir acesso aos URLs de arquivo”</b>. Depois recarregue esta página. Sem isso, use o arquivo ou o JSON colado.';
+  $('rmInfo').textContent=Object.keys(S.rm.ids).length+' questão(ões) removidas de propósito ficam fora das próximas importações.'}
+$('iArq').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{importar(String(r.result));}catch(err){alert('Arquivo inválido: '+err.message)}e.target.value=''};r.readAsText(f,'UTF-8')});
+$('bImpTxt').addEventListener('click',()=>{const t=$('iTxt').value.trim();if(!t)return;try{importar(t);$('iTxt').value=''}catch(err){alert('JSON inválido: '+err.message)}});
+$('bBackup').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'tec-caderno-erros-backup',v:1,em:new Date().toISOString(),S})],{type:'application/json'}));a.download='caderno-de-erros-backup-'+hojeISO()+'.json';document.body.appendChild(a);a.click();a.remove()});
+$('iBackup').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(String(r.result));if(!j.S||!j.S.erros)throw new Error('não é um backup deste painel');
+    if(!confirm('Substituir os dados deste painel pelo backup?'))return;S=Object.assign(estadoVazio(),j.S);lerEdital();salvar();renderTudo();toast('Backup restaurado')}catch(err){alert('Backup inválido: '+err.message)}e.target.value=''};r.readAsText(f,'UTF-8')});
+$('bRmLimpar').addEventListener('click',()=>{if(!confirm('Esquecer a lista de removidas?'))return;S.rm={ids:{},fps:{}};salvar();renderDados()});
+$('bApagar').addEventListener('click',()=>{if(!confirm('Apagar TUDO deste painel (erros, edital, registros)?'))return;if(!confirm('Tem certeza? Não dá para desfazer.'))return;S=estadoVazio();lerEdital();salvar();renderTudo()});
+
+/* ================= Início ================= */
+function renderTudo(){renderErros();renderCadernos();renderEdital();renderDados()}
+renderTudo();
+})();
+</script>
+</body>
+</html>
