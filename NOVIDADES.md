@@ -1,3 +1,13 @@
+## Mori 8.4 — Imóveis Rurais e Súmulas
+
+Novo pacote pré-instalado com 4 trilhas e cards no feed:
+- Registro de Imóveis e Imóveis Rurais (livros, princípios, retificação, georreferenciamento, CCIR e Sigef)
+- Estatuto da Terra (conceitos, função social, arrendamento e parceria rural)
+- Súmulas do STF (civil, responsabilidade, ITCMD/ITBI e súmulas vinculantes)
+- Súmulas do STJ (imóveis e registro, bem de família, dano moral e ambiental)
+
+Quem já tem o app recebe o pacote automaticamente ao atualizar.
+
 ## Mori 8.3 — Protesto e Notas
 
 Novo pacote pré-instalado com 4 trilhas e cards no feed:

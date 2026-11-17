@@ -1,4 +1,4 @@
-MORI v8.3 — gerar o APK
+MORI v8.4 — gerar o APK
 1. Envie TODO o conteúdo desta pasta (inclusive .github) ao repositório do GitHub, substituindo os arquivos antigos.
 2. Aba Actions > "Gerar APK" > baixe o artefato Mori-apk. Para publicar em Releases: Actions > "Gerar APK" > Run workflow, escolha o branch, marque "publicar" e confirme.
 3. Instale por cima da versão anterior. Os dados são mantidos.

@@ -1,0 +1,484 @@
+# PACOTE rural-sumulas | Imóveis Rurais e Súmulas
+
+## DOC Registro de Imóveis e Imóveis Rurais | Registros Públicos
+
+### Matrícula, livros e princípios registrais
+- O RI guarda a **matrícula** de cada imóvel, onde se lançam **registros** (mutações reais) e **averbações** (alterações).
+- **Livros** do RI (art. 173 da LRP): 1 Protocolo; 2 **Registro Geral** (matrículas); 3 Registro Auxiliar; 4 Indicador Real; 5 Indicador Pessoal. Há ainda o cadastro especial de **aquisição de imóvel rural por estrangeiro** (Lei 5.709/1971, art. 10).
+- **Concentração**: a matrícula é o "currículo" do imóvel.
+- **Unitariedade matricial**: cada imóvel, uma matrícula; ela é aberta no primeiro ato de registro ou averbação.
+- **Continuidade** (arts. 176, 195 e 237 da LRP): o outorgante do título deve ser o titular inscrito, sem saltos. Ex.: averbar a construção antes de registrar a venda da casa.
+- **Especialidade objetiva** (imóvel bem descrito), **subjetiva** (partes qualificadas com CPF/CNPJ) e **do fato jurídico** (registra-se o fato, não o papel).
+- **Publicidade**: certidão da matrícula a qualquer pessoa, sem motivação (art. 17).
+
+### Retificação de registro (art. 213 da LRP)
+- **De ofício ou a requerimento**: erro na transposição do título, atualização de confrontação, nome de logradouro, inserção de coordenadas **sem alterar medidas**, mero cálculo matemático, dados pessoais das partes.
+- **Só a requerimento**: inserir ou alterar **medida perimetral** (com ou sem mudança de área), com planta, memorial, **ART** e anuência dos confrontantes.
+- Confrontante que não assinou é **notificado** para se manifestar em **15 dias**; silêncio = **anuência presumida**.
+- Impugnação fundamentada sem acordo: processo vai ao **juiz**; se a disputa for sobre propriedade, vias ordinárias.
+- Nessa retificação, só contam como confrontantes os das **divisas alcançadas** (§ 16).
+- Confrontantes podem alterar divisas por **escritura pública**, sem retificação, recolhendo o imposto se houver transferência e respeitando a **fração mínima** no rural (§ 9º).
+- Credor hipotecário **não** é confrontante (§ 10).
+
+### Imóvel rural: conceito e georreferenciamento
+- Legislação agrária usa o **critério da finalidade**: rural é o prédio rústico de área contínua destinado à exploração agrícola, pecuária, extrativa ou agroindustrial, **qualquer que seja a localização** (art. 4º do Estatuto da Terra e da Lei 8.629/1993).
+- Imóvel em área urbana com destinação rural paga **ITR**, não IPTU (STJ).
+- **Georreferenciamento** (Lei 10.267/2001): descrição com coordenadas do Sistema Geodésico Brasileiro, por profissional com ART. Obrigatório no desmembramento, parcelamento, remembramento e em **toda transferência** de imóvel rural, nos prazos do Decreto 4.449/2002.
+- Isenção de custos para imóveis de até **4 módulos fiscais**.
+- O **Incra certifica** que a poligonal não se sobrepõe a outra cadastrada.
+
+### CCIR, Sigef e políticas rurais
+- **CCIR**: prova o cadastro do imóvel no **SNCR** do Incra; é **requisito obrigatório** da matrícula rural.
+- **Sigef**: sistema do Incra que reúne os imóveis georreferenciados certificados, em mapa consultável. Não foi criado por lei específica.
+- **CNFP**: Cadastro Nacional de Florestas Públicas, base georreferenciada para gestão florestal.
+- Avaliação de imóveis rurais: **NBR 14653** da ABNT.
+- **Seguro rural**: subvenção econômica da Lei 10.823/2003.
+- Crédito rural: **Pronaf** (agricultura familiar; exige CAF) e **Pronamp** (médio produtor).
+
+## DOC Estatuto da Terra | Direito Agrário
+
+### Objetivos e conceitos (arts. 1º a 5º)
+- A **Lei 4.504/1964** regula imóveis rurais para executar a **reforma agrária** e promover a **política agrícola**, com normas administrativas, tributárias e civis.
+- **Imóvel rural**: prédio rústico de área contínua, em qualquer localização, destinado à exploração agrícola, pecuária, extrativa ou agroindustrial, por **planos públicos ou iniciativa privada**.
+- **Propriedade familiar**: explorada direta e pessoalmente pela família, absorvendo sua força de trabalho, com área máxima regional; admite **ajuda eventual de terceiros**.
+- **Módulo rural**: a área da propriedade familiar.
+- **Minifúndio**: área e possibilidades **inferiores** às da propriedade familiar.
+- **Latifúndio**: excede o limite legal ou, tendo área igual ou superior ao módulo, é mantido **inexplorado** ou mal explorado. **Não** é latifúndio o imóvel com exploração florestal racional ou **tombado** para preservação.
+- **Empresa rural**: explora o imóvel de forma econômica e racional.
+
+### Função social, terras públicas e parcelamento
+- A propriedade privada da terra tem **função social** (art. 12); a CF (art. 186) exige aproveitamento racional, preservação ambiental, respeito às relações de trabalho e bem-estar.
+- **Insuscetíveis de desapropriação** para reforma agrária: pequena e média propriedade (se o dono não tiver outra) e **propriedade produtiva** (art. 185 da CF).
+- Desapropriação para reforma agrária: **União**, em **títulos da dívida agrária** resgatáveis em até 20 anos.
+- Títulos da reforma agrária: **inegociáveis por 10 anos** (art. 189 da CF).
+- **Usucapião rural** (art. 191 da CF): até **50 ha**, 5 anos, produtiva e com moradia.
+- Terras devolutas e o **Incra** (representa a União na política agrária e discrimina devolutas federais).
+- É vedado criar imóvel rural menor que a **fração mínima de parcelamento** (art. 65; Lei 5.868/1972, art. 8º).
+
+### Arrendamento e parceria: regras comuns
+- **Arrendamento**: espécie de locação; o arrendatário paga o preço **haja lucro ou prejuízo**.
+- **Parceria**: as partes **partilham lucros e riscos**; o dono "entra com a terra", o parceiro com o trabalho.
+- Contrato pode ser **expresso ou tácito**, com **prova testemunhal** (art. 92, § 8º).
+- Venda ou ônus real sobre o imóvel **não interrompe** o contrato; o adquirente se sub-roga (§ 5º).
+- **Preferência** do arrendatário na compra: **30 dias** após a notificação; sem notificação, pode depositar o preço e haver o imóvel em **6 meses** do registro da venda.
+- O proprietário **não pode exigir**: serviço gratuito, **exclusividade na venda da colheita**, beneficiamento em seu estabelecimento, compras em seu armazém ou pagamento em "vales" (art. 93).
+- Vedado arrendar ou dar em parceria **terras públicas**, **salvo** exceções do art. 94 (segurança nacional, colonização pioneira, posse pacífica anterior).
+
+### Regras específicas (arts. 95 e 96)
+Arrendamento:
+- termina **após a colheita**; prorroga-se se ela atrasar por força maior;
+- prazo indeterminado presume **mínimo de 3 anos**;
+- preferência na **renovação**; sem notificação **6 meses** antes, renova-se automaticamente;
+- **subarrendamento** só com consentimento do proprietário;
+- indenização e **retenção** por benfeitorias necessárias e úteis;
+- preço máximo: **15%** do valor cadastral (até **30%** em arrendamento parcial de exploração intensiva).
+
+Parceria:
+- prazo mínimo de **3 anos** se não convencionado, garantida a colheita pendente;
+- preferência em novo contrato se o dono não for explorar diretamente;
+- dono assegura ao parceiro residente **moradia higiênica**, horta e criação de pequeno porte;
+- quota do proprietário: **20%** só com terra nua, **25%** terra preparada, **30%** com moradia, **40%** com benfeitorias básicas, **50%** com máquinas e insumos, **75%** na pecuária ultraextensiva.
+
+## DOC Súmulas do STF | Súmulas
+
+### Civil: imóveis, contratos e família
+- **149**: investigação de paternidade é **imprescritível**; petição de herança **não**.
+- **340**: bens **dominicais**, como os demais bens públicos, não se adquirem por **usucapião**.
+- **391**: o confinante certo deve ser **citado pessoalmente** na usucapião.
+- **377**: na **separação legal**, comunicam-se os bens adquiridos na constância do casamento.
+- **49**: a cláusula de **inalienabilidade** inclui a **incomunicabilidade**.
+- **413**: compromisso de compra e venda, ainda que de imóvel não loteado, dá direito à **execução compulsória**.
+- **167**: compromisso **não inscrito** não segue o DL 58/1937, salvo se o vendedor se obrigou a registrar.
+- **442**: a cláusula de vigência da locação contra o adquirente exige inscrição no **RI**, dispensado o RTD.
+- **489**: venda de automóvel não vale contra terceiro de boa-fé sem registro no **RTD**.
+- **415**: servidão de trânsito tornada permanente por obras é **aparente** e tem proteção possessória.
+
+### Responsabilidade, obrigações e transporte
+- **28**: banco responde por **cheque falso**, salvo culpa **exclusiva** do correntista.
+- **491**: indenizável a morte de **filho menor**, mesmo sem trabalho remunerado.
+- **492**: locadora de veículos responde **solidariamente** com o locatário perante terceiros.
+- **161**: no transporte, é inoperante a **cláusula de não indenizar**.
+- **187**: culpa de **terceiro** não afasta a responsabilidade do transportador pelo passageiro; cabe regresso.
+- **188**: a seguradora tem regresso contra o causador **até o que pagou**.
+- **150**: a execução prescreve no **mesmo prazo** da ação.
+- **154**: simples vistoria **não interrompe** a prescrição.
+- **335**: é válida a **cláusula de eleição de foro**.
+
+### Tributos sobre transmissões
+- **112**: ITCMD pela alíquota vigente na **abertura da sucessão**.
+- **114**: ITCMD não exigível antes da **homologação do cálculo**.
+- **331**: incide ITCMD no inventário por **morte presumida**.
+- **590**: na morte do promitente vendedor, ITCMD sobre o **saldo credor** da promessa.
+- **470**: ITBI não incide sobre construção feita pelo **promitente comprador**.
+- **656**: inconstitucional **ITBI progressivo** pelo valor venal.
+- **75**: imunidade da autarquia vendedora **não** alcança o ITBI, encargo do comprador.
+- **583**: promitente comprador de imóvel em nome de autarquia paga **IPTU**.
+- **SV 52**: imóvel de entidade imune alugado a terceiros segue **imune ao IPTU** se a renda for aplicada nas finalidades.
+
+### Súmulas vinculantes e outras
+- **SV 25**: é ilícita a **prisão civil do depositário infiel**, qualquer que seja o depósito.
+- **SV 21**: inconstitucional exigir **depósito ou arrolamento prévio** para recurso administrativo.
+- **SV 29**: taxa pode usar elementos da base de um imposto, sem **identidade integral**.
+- **SV 41**: iluminação pública **não** pode ser cobrada por **taxa**.
+- **SV 47**: honorários advocatícios têm natureza **alimentar** e são pagos por precatório ou RPV.
+- **SV 60**: pedidos de medicamentos seguem os **acordos interfederativos** do Tema 1.234.
+- **SV 61**: medicamento com registro na Anvisa, mas fora das listas do SUS, segue o **Tema 6**.
+- **654**: a irretroatividade da lei **não** pode ser invocada pelo ente que a editou.
+
+## DOC Súmulas do STJ | Súmulas
+
+### Imóveis, registro e compromisso de compra e venda
+- **84**: cabem **embargos de terceiro** com base em posse de compromisso **sem registro**.
+- **239**: a **adjudicação compulsória** não depende do registro do compromisso.
+- **76**: compromisso sem registro **não dispensa** a interpelação prévia para constituir em mora.
+- **308**: hipoteca da construtora com o banco **não vale** contra os adquirentes das unidades.
+- **375**: fraude à execução exige **registro da penhora** ou prova de **má-fé** do adquirente.
+- **260**: a **convenção de condomínio** aprovada vale entre os condôminos mesmo **sem registro**.
+- **449**: **vaga de garagem** com matrícula própria **não** é bem de família.
+- **193**: o direito de uso de **linha telefônica** pode ser usucapido.
+
+### Bem de família, fiança e família
+- **364**: bem de família protege também imóvel de **solteiros, separados e viúvos**.
+- **486**: é impenhorável o único imóvel **locado a terceiros** se a renda sustenta a família.
+- **549**: é válida a penhora do bem de família do **fiador de locação**.
+- **332**: fiança sem autorização do cônjuge é **ineficaz** por inteiro.
+- **214**: o fiador não responde por **aditamento** a que não anuiu.
+- **656**: vale a prorrogação automática da fiança; exoneração exige a **notificação** do art. 835 do CC.
+- **655**: união estável de **septuagenário** segue a separação obrigatória, comunicando-se os bens com **esforço comum**.
+- **197**: divórcio direto **sem prévia partilha**.
+- **301**: recusa ao **DNA** gera presunção relativa de paternidade.
+- **277**: alimentos da investigação procedente são devidos desde a **citação**.
+
+### Responsabilidade civil e dano moral
+- **37**: cumuláveis danos **material e moral** do mesmo fato; **387**: estético e moral também.
+- **227**: a **pessoa jurídica** pode sofrer dano moral.
+- **54**: juros de mora desde o **evento danoso** na responsabilidade extracontratual.
+- **362**: correção do dano moral desde o **arbitramento**.
+- **370**: apresentar antes **cheque pré-datado** gera dano moral; **388**: devolução indevida de cheque também.
+- **403**: uso comercial de **imagem** sem autorização dispensa prova do prejuízo.
+- **479**: bancos respondem **objetivamente** por fraudes de terceiros (**fortuito interno**).
+- **475**: endossatário por endosso translativo responde por **protesto indevido** de título com vício formal.
+- **642**: o direito à indenização por dano moral se **transmite** aos herdeiros.
+
+### Ambiental e seguros
+- **623**: obrigações ambientais são **propter rem**; cobra-se do dono atual ou dos anteriores.
+- **613**: não se aplica a teoria do **fato consumado** no direito ambiental.
+- **618**: há **inversão do ônus da prova** nas ações de degradação ambiental.
+- **629**: cabe cumular **obrigação de fazer ou não fazer** com indenização.
+- **652**: responsabilidade do Estado por **omissão na fiscalização** ambiental é solidária, de **execução subsidiária**.
+- **610**: **suicídio** não é coberto nos **2 primeiros anos** do seguro de vida, devolvida a reserva técnica.
+- **616**: sem comunicação prévia do atraso do prêmio, a indenização é **devida**.
+- **257**: a falta de pagamento do **DPVAT** não autoriza recusar a indenização.
+
+## TRILHA Registro de Imóveis e Imóveis Rurais | Registros Públicos
+
+FASE quiz Matrícula e princípios
+Q São livros do Registro de Imóveis: Protocolo, Registro Geral, Registro Auxiliar, Indicador Real e Indicador Pessoal.
+= Certo
+C: Art. 173 da LRP; há ainda o cadastro de aquisição de imóvel rural por estrangeiro.
+Q O Livro 3 do Registro de Imóveis é destinado aos testamentos.
+= Errado
+C: Livro 3 é o Registro Auxiliar.
+Q Para registrar a venda de uma casa cuja matrícula só descreve o terreno, deve-se antes averbar a construção. Isso decorre do princípio da:
+- publicidade
+* continuidade
+- rogação
+- prioridade
+C: A matrícula deve ter sequência lógica dos fatos.
+Q O princípio da especialidade objetiva exige:
+- qualificação completa das partes
+* descrição precisa do imóvel
+- que o título seja público
+- prova do pagamento do imposto
+C: A especialidade subjetiva trata das partes.
+Q A certidão de inteiro teor da matrícula pode ser pedida por qualquer pessoa, sem justificar o motivo.
+= Certo
+C: Art. 17 da LRP.
+
+FASE mem Siglas do mundo rural
+P CCIR = Certificado do cadastro do imóvel no Incra
+P Sigef = Sistema do Incra com imóveis georreferenciados
+P SNCR = Sistema Nacional de Cadastro Rural
+P CNFP = Cadastro Nacional de Florestas Públicas
+P Pronaf = Crédito para agricultura familiar
+P NBR 14653 = Norma da ABNT para avaliação de imóveis
+
+FASE quiz Retificação
+Q A inserção de medida perimetral que altere a área pode ser retificada de ofício pelo oficial.
+= Errado
+C: Só a requerimento, com planta, memorial, ART e confrontantes (art. 213, II).
+Q O confrontante notificado que não impugnar no prazo de 15 dias:
+- impede a retificação
+* tem sua anuência presumida
+- é intimado por edital
+- deve ser citado em juízo
+C: Art. 213, § 4º.
+Q Dois confrontantes podem alterar a divisa entre si por escritura pública, sem retificação, respeitada no imóvel rural a fração mínima de parcelamento.
+= Certo
+C: Art. 213, § 9º.
+Q O credor hipotecário do imóvel vizinho é considerado confrontante para fins de retificação.
+= Errado
+C: Art. 213, § 10, III.
+Q Impugnada a retificação e sem acordo, discutindo-se a propriedade, o juiz:
+- decide de plano
+* remete o interessado às vias ordinárias
+- determina nova notificação
+- devolve ao oficial para decidir
+C: Art. 213, § 6º.
+
+FASE quiz Imóvel rural
+Q Para a legislação agrária, imóvel rural é definido pelo zoneamento municipal, independentemente da destinação.
+= Errado
+C: Vale o critério da finalidade.
+Q Imóvel localizado em zona urbana, mas com destinação rural comprovada, sujeita-se ao:
+- IPTU
+* ITR
+- ITBI e IPTU
+- nenhum imposto
+C: Entendimento do STJ.
+Q O georreferenciamento nas matrículas de imóveis rurais é facultativo.
+= Errado
+C: É obrigatório nas transferências, nos prazos do Decreto 4.449/2002.
+Q O CCIR é dado obrigatório da matrícula de imóvel rural.
+= Certo
+C: Art. 176, § 1º, II, 3, a, da LRP.
+Q Cabe ao Incra, quanto ao memorial georreferenciado:
+* certificar que não há sobreposição com outra poligonal
+- aprovar o preço da venda
+- registrar o título
+- emitir a ART do profissional
+C: Art. 176, § 5º, da LRP.
+
+## TRILHA Estatuto da Terra | Direito Agrário
+
+FASE quiz Conceitos
+Q Minifúndio é o imóvel rural de área e possibilidades inferiores às da propriedade familiar.
+= Certo
+C: Art. 4º, IV, do Estatuto da Terra.
+Q Imóvel rural é o prédio rústico destinado à exploração agrícola exclusivamente por planos públicos de valorização.
+= Errado
+C: Por planos públicos ou por iniciativa privada.
+Q Não se considera latifúndio o imóvel:
+- de área superior ao módulo
+* tombado para preservação florestal
+- mantido inexplorado com fins especulativos
+- explorado de modo deficiente
+C: Art. 4º, parágrafo único, b.
+Q A propriedade familiar admite, eventualmente, trabalho com a ajuda de terceiros.
+= Certo
+C: Art. 4º, II.
+Q O módulo rural corresponde à área:
+* fixada para a propriedade familiar
+- mínima de qualquer loteamento
+- da reserva legal
+- máxima do latifúndio
+C: Art. 4º, III.
+
+FASE mem Números do Estatuto da Terra
+P 15% = Teto do preço do arrendamento
+P 3 anos = Prazo mínimo de arrendamento e de parceria
+P 6 meses = Antecedência para notificar sobre a renovação
+P 30 dias = Prazo para exercer a preferência após notificado
+P 20% = Quota máxima do dono que entra só com terra nua
+P 50 hectares = Limite da usucapião rural constitucional
+
+FASE quiz Arrendamento e parceria
+Q O contrato de arrendamento rural pode ser tácito e provado por testemunhas.
+= Certo
+C: Art. 92, § 8º.
+Q Vendido o imóvel arrendado, o contrato de arrendamento:
+- extingue-se automaticamente
+* continua, com o comprador sub-rogado
+- vale só se registrado no RTD
+- dura no máximo mais um ano
+C: Art. 92, § 5º.
+Q O proprietário pode exigir do arrendatário a exclusividade na venda da colheita.
+= Errado
+C: Vedado pelo art. 93, II, salvo até o limite de financiamento que concedeu.
+Q O arrendatário não notificado da venda pode haver o imóvel depositando o preço no prazo de:
+- 30 dias
+- 1 ano
+* 6 meses do registro da venda
+- 2 anos
+C: Art. 92, § 4º.
+Q É vedado, sem exceção, contrato de parceria em terras públicas.
+= Errado
+C: O art. 94 traz exceções.
+
+FASE quiz Regras específicas
+Q Na parceria sem prazo convencionado, o prazo mínimo é de três anos, garantida a colheita pendente.
+= Certo
+C: Art. 96, I.
+Q No arrendamento, o arrendatário que fez benfeitorias necessárias e úteis:
+* tem direito a indenização e retenção
+- só é indenizado se autorizadas
+- não tem direito a nada
+- pode cobrar só as voluptuárias
+C: Art. 95, VIII.
+Q O subarrendamento é livre, salvo cláusula proibitiva.
+= Errado
+C: Depende de consentimento expresso do proprietário.
+Q O proprietário deve assegurar ao parceiro que reside no imóvel área para horta e criação de pequenos animais.
+= Certo
+C: Art. 96, IV.
+Q São insuscetíveis de desapropriação para reforma agrária:
+- todos os imóveis rurais com CCIR
+* a propriedade produtiva
+- os latifúndios
+- os imóveis arrendados há mais de 5 anos
+C: Art. 185 da CF.
+
+## TRILHA Súmulas do STF | Súmulas
+
+FASE quiz Civil
+Q A ação de petição de herança é imprescritível, assim como a de investigação de paternidade.
+= Errado
+C: Súmula 149: só a investigação é imprescritível.
+Q Bens públicos dominicais podem ser adquiridos por usucapião.
+= Errado
+C: Súmula 340.
+Q No regime da separação legal de bens:
+- nada se comunica
+* comunicam-se os bens adquiridos na constância do casamento
+- comunicam-se só os herdados
+- vale a comunhão universal
+C: Súmula 377.
+Q A cláusula de inalienabilidade inclui a incomunicabilidade dos bens.
+= Certo
+C: Súmula 49.
+Q Para que a cláusula de vigência da locação valha contra o adquirente, a inscrição deve ser feita:
+- no RTD
+* no Registro de Imóveis
+- no RTD e no RI
+- em cartório de notas
+C: Súmula 442.
+
+FASE mem Súmulas vinculantes
+P SV 25 = Proibição da prisão do depositário infiel
+P SV 21 = Sem depósito prévio no recurso administrativo
+P SV 41 = Iluminação pública não pode ser taxa
+P SV 47 = Honorários advocatícios são verba alimentar
+P SV 52 = IPTU de imóvel imune alugado a terceiros
+P SV 29 = Taxa com elemento da base de imposto
+
+FASE quiz Responsabilidade e prescrição
+Q Pela Súmula 28, o banco responde pelo cheque falso, salvo culpa:
+* exclusiva do correntista
+- concorrente do correntista
+- de terceiro falsário
+- do beneficiário
+C: A culpa concorrente foi superada.
+Q A locadora de veículos responde solidariamente com o locatário pelos danos causados a terceiros.
+= Certo
+C: Súmula 492.
+Q No contrato de transporte, a cláusula de não indenizar é válida.
+= Errado
+C: Súmula 161.
+Q A simples vistoria interrompe a prescrição.
+= Errado
+C: Súmula 154.
+Q A execução prescreve:
+- em 5 anos sempre
+* no mesmo prazo da ação
+- em 10 anos
+- no dobro do prazo da ação
+C: Súmula 150.
+
+FASE quiz Tributos das transmissões
+Q O ITCMD é devido pela alíquota vigente:
+- na data do inventário
+* na abertura da sucessão
+- na homologação da partilha
+- no pagamento
+C: Súmula 112.
+Q É legítima a incidência de ITCMD no inventário por morte presumida.
+= Certo
+C: Súmula 331.
+Q O ITBI incide sobre a construção feita pelo promitente comprador depois da promessa.
+= Errado
+C: Súmula 470.
+Q É constitucional ITBI com alíquotas progressivas pelo valor venal do imóvel.
+= Errado
+C: Súmula 656.
+Q Na venda de imóvel por autarquia, o ITBI:
+* é devido, pois é encargo do comprador
+- não incide por imunidade
+- é pago pela autarquia
+- é substituído pelo IPTU
+C: Súmula 75.
+
+## TRILHA Súmulas do STJ | Súmulas
+
+FASE quiz Imóveis e registro
+Q Cabem embargos de terceiro fundados na posse de compromisso de compra e venda sem registro.
+= Certo
+C: Súmula 84.
+Q A adjudicação compulsória depende do registro do compromisso de compra e venda.
+= Errado
+C: Súmula 239.
+Q A hipoteca firmada entre construtora e banco, antes ou depois da promessa de compra e venda:
+- vale contra os adquirentes
+* não tem eficácia perante os adquirentes
+- vale só se registrada antes
+- obriga o adquirente a quitá-la
+C: Súmula 308.
+Q A convenção de condomínio aprovada, ainda que sem registro, regula as relações entre os condôminos.
+= Certo
+C: Súmula 260.
+Q O reconhecimento da fraude à execução depende:
+- só da citação do devedor
+* do registro da penhora ou da prova de má-fé do adquirente
+- da prova de insolvência
+- do registro do título do adquirente
+C: Súmula 375.
+
+FASE mem Números das súmulas do STJ
+P Súmula 84 = Embargos de terceiro com compromisso sem registro
+P Súmula 308 = Hipoteca da construtora ineficaz para adquirentes
+P Súmula 375 = Fraude à execução e registro da penhora
+P Súmula 549 = Penhora do bem de família do fiador
+P Súmula 623 = Obrigação ambiental propter rem
+P Súmula 479 = Fortuito interno em fraude bancária
+
+FASE quiz Bem de família e família
+Q A vaga de garagem com matrícula própria constitui bem de família.
+= Errado
+C: Súmula 449.
+Q É válida a penhora do bem de família do fiador em contrato de locação.
+= Certo
+C: Súmula 549.
+Q A fiança prestada sem autorização de um dos cônjuges implica:
+- nulidade só da metade
+* ineficácia total da garantia
+- validade plena
+- conversão em aval
+C: Súmula 332.
+Q Na união estável de septuagenário, os bens adquiridos na constância se comunicam se comprovado o esforço comum.
+= Certo
+C: Súmula 655.
+Q O divórcio direto depende de prévia partilha dos bens.
+= Errado
+C: Súmula 197.
+
+FASE quiz Dano moral e ambiental
+Q A correção monetária da indenização por dano moral incide desde:
+- o evento danoso
+- a citação
+* o arbitramento
+- o trânsito em julgado
+C: Súmula 362; os juros, na extracontratual, desde o evento (Súmula 54).
+Q A pessoa jurídica pode sofrer dano moral.
+= Certo
+C: Súmula 227.
+Q As obrigações ambientais podem ser cobradas do proprietário atual ou dos anteriores, à escolha do credor.
+= Certo
+C: Súmula 623.
+Q Aplica-se a teoria do fato consumado em matéria ambiental quando a ocupação é antiga.
+= Errado
+C: Súmula 613.
+Q A responsabilidade do Estado por omissão na fiscalização ambiental é:
+* solidária, de execução subsidiária
+- exclusiva do Estado
+- subjetiva e subsidiária
+- inexistente
+C: Súmula 652.
