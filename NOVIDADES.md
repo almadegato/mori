@@ -1,3 +1,10 @@
+## Mori 8.2 — Registros Públicos II
+
+Novo pacote **Registros Públicos e Notas II**, com 3 trilhas e cards no feed:
+- Registro Civil das Pessoas Naturais III (registro tardio, paternidade, socioafetividade, óbito, união estável)
+- Registro Civil de Pessoas Jurídicas (tricotomia registral, competência, meios de comunicação)
+- Registro de Títulos e Documentos (livros, registros facultativo e residual, competência, notificações)
+
 ## Mori 8.1 — trilhas de Registros Públicos
 
 Novo pacote **Registros Públicos e Notas**, com 4 trilhas (uma por material) e cards no feed:

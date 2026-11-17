@@ -1,0 +1,392 @@
+# PACOTE registros2 | Registros Públicos e Notas II
+
+## DOC Registro Civil das Pessoas Naturais III | Registros Públicos
+
+### Registro tardio e registro do indígena
+Passado o prazo do art. 50 da LRP, o nascimento segue o **registro tardio** (art. 46 da LRP; Provimento 28/2013 do CNJ), procedimento **extrajudicial**:
+- requerimento com dados do registrando e do parto e **duas testemunhas**;
+- **fotografia**, impressão digital quando possível e **entrevista** do registrando (se **maior de 12 anos**) e das testemunhas;
+- havendo **suspeita de fraude**, o oficial pede provas; persistindo, envia ao **juiz**. Sem suspeita, ele mesmo registra.
+- **Menor de 12 anos com DNV**: dispensa requerimento escrito, testemunhas e entrevistas.
+- **Competência**: só o RCPN da **residência do registrando** (sem residência fixa, onde ele estiver).
+- Fraude ou duplicidade descoberta depois: comunica-se ao juiz, que ouve o MP.
+
+**Indígena não integrado**: registro **facultativo**; a **Funai** faz o **RANI** (Registro Administrativo de Nascimento de Indígena). A Resolução Conjunta CNJ/CNMP 3/2012 prestigia o nome indígena e a etnia.
+
+### Paternidade presumida e reconhecimento voluntário
+**Presumida** (art. 1.597 do CC): basta a **certidão de casamento**; dispensa a presença do pai. Pode ser afastada por declaração escrita do marido de que estava **separado de fato** na concepção (Provimento 28); a **confissão de adultério** da mulher **não** afasta a presunção extrajudicialmente. Para o autor, só se estende à união estável **registrada**.
+
+**Reconhecimento voluntário** (art. 1.609 do CC): por escrito, no registro, por escritura pública ou particular, por testamento ou perante o juiz; pode ser **antes do nascimento** ou **após a morte** do filho que deixou descendentes.
+- Extrajudicial exige **consentimento do filho maior** ou da **mãe** do filho menor (Provimento 16/2012); recusa impede a via extrajudicial; falta da mãe vai ao juiz.
+- Pode ser feito em **qualquer RCPN** do país, que comunica o de origem.
+- O pai **relativamente incapaz** reconhece **sem assistência**.
+- O oficial faz triagem e envia ao juiz se suspeitar de fraude.
+
+### Investigação oficiosa, reprodução assistida e socioafetividade
+**Investigação oficiosa** (Lei 8.560/1992): registro sem pai, o oficial ouve a mãe e remete ao **juiz**, que ouve o suposto pai; se negar, autos ao **MP ou Defensoria**. A mãe (filho menor) ou o filho maior podem indicar o pai **depois**, em qualquer RCPN; não cabe se já houver ação.
+
+**Registros marítimo e militar**: traslado ao 1º Ofício do domicílio dos pais ou do DF.
+
+**Reprodução assistida** (Provimento 63/2017): registro no Livro A **sem ordem judicial**, com DNV, declaração do diretor da clínica e certidão de casamento/união; basta **um** dos cônjuges; o RCPN **não** pode exigir identificação do doador; casal homoafetivo sem distinção paterna/materna; na gestação por substituição, não consta a gestante; post mortem exige autorização específica do falecido.
+
+**Socioafetividade extrajudicial** (Provimentos 63/2017 e 83/2019):
+- só para filho **maior de 12 anos**, que consente;
+- reconhecedor **maior de 18**, com **diferença de 16 anos**;
+- vedado entre **irmãos** e **ascendentes**;
+- consentimento dos pais biológicos se o filho for menor;
+- documentos do vínculo e **parecer favorável do MP**;
+- **um só** ascendente socioafetivo pela via extrajudicial (multiparentalidade até três genitores);
+- **irrevogável** extrajudicialmente; ação judicial pendente impede.
+
+### Transgêneros, óbito e natimorto
+**Transgêneros** (Provimento 73/2018; ADI 4.275): alteração de prenome e gênero por declaração no RCPN, **sem cirurgia** nem ordem judicial, em qualquer cartório; mantêm-se os **sobrenomes**; desfazer exige decisão judicial ou do corregedor; atualizar o casamento depende do outro cônjuge.
+
+**Óbito** (Livro C; arts. 77 e seguintes):
+- registro **antes do sepultamento ou da cremação**, em regra em **24 horas**; impossível, no prazo de **15 dias**, ampliado para lugares distantes mais de 30 km;
+- competência: lugar do **falecimento** ou da **residência** do falecido;
+- **cremação**: vontade manifestada ou interesse da saúde pública e atestado de **dois médicos** ou **um legista**; **morte violenta** exige **autorização judicial**.
+
+**Natimorto**: registro no **Livro C-Auxiliar** (não nasceu com vida).
+
+**Morte presumida**: sem ausência, por sentença que fixa a data; com ausência, a sentença de ausência vai ao **Livro E**.
+
+### Casamento, união estável, emancipação e interdição
+- **Casamento**: habilitação e registro no **Livro B** (arts. 1.525 e seguintes do CC; arts. 67 a 76 da LRP).
+- **Conversão da união estável em casamento** (art. 226, § 3º, da CF; art. 1.726 do CC): pedido no RCPN.
+- **União estável** (Provimento 37/2014; **art. 94-A da LRP**, Lei 14.382/2022): registro **facultativo** e **declaratório** no Livro E, por **sentença**, **escritura** ou **termo declaratório** colhido pelo oficial (sem advogado).
+  - companheiro **casado** só se a separação estiver **formalizada e averbada**; mera separação de fato impede;
+  - com **causa suspensiva**, registra-se com advertência de **separação obrigatória** de bens.
+- **Emancipação** (escritura dos pais ou sentença): **Livro E** do 1º Ofício do domicílio do menor.
+- **Interdição** com nomeação do curador: **Livro E** do domicílio do interditando.
+
+## DOC Registro Civil de Pessoas Jurídicas | Registros Públicos
+
+### Atribuições e tricotomia registral
+O RCPJ (arts. **114 a 126 da LRP**) tem duas atribuições:
+- **registrar pessoas jurídicas** que não sejam da Junta Comercial nem da OAB;
+- **matricular** jornais e periódicos, oficinas impressoras, empresas de **radiodifusão** com serviço de notícias e **agências de notícias**.
+
+**Tricotomia registral**:
+- **Junta Comercial**: sociedades **empresárias** (inclusive **S.A.**) e empresário individual;
+- **OAB**: **sociedades de advogados**;
+- **RCPJ**: **sociedades simples**, **associações**, **fundações** privadas, organizações religiosas, **partidos políticos** e demais.
+
+Não se inscrevem no RCPJ: hipotecas, emancipações, cauções de títulos (são de outros registros), fundações de direito público.
+
+**Partidos políticos**: estatutos no RCPJ (art. 114, III), embora o art. 116 não tenha sido atualizado.
+
+Atividade exercida em **ofícios privativos** de RCPJ ou cumulada com o **RTD**.
+
+### Livros, competência e qualificação
+Livros (art. 116):
+- **Livro A**: registro de pessoas jurídicas (inclusive partidos);
+- **Livro B**: matrícula dos meios de comunicação.
+
+**Competência**: RCPJ da **sede**; **filial** registra-se no RCPJ do local da **filial**, com prova da inscrição na sede (arts. 998 a 1.000 do CC). Havendo vários RCPJs, escolha livre.
+
+O registro de pessoa jurídica é **constitutivo** (art. 45 do CC), inclusive para **fundações**. Requisitos do art. 46 do CC e do art. 120 da LRP; associações também o art. 54 do CC.
+
+**Qualificação registral**: atos com objeto **ilícito** ou contrários à ordem pública não se registram (ex.: fundação para manipular produtos químicos proibidos). O oficial pode **suscitar dúvida de ofício** (art. 115, parágrafo único).
+
+Firma reconhecida nos instrumentos particulares, dispensada na assinatura **ICP-Brasil**.
+
+### Nome, viabilidade e sistema eletrônico
+- O nome é protegido: **vedados nomes iguais ou semelhantes** com potencial de confusão no mesmo Estado (arts. 1.155, 1.163 e 1.166 do CC).
+- Registro de PJ ou filial depende de **consulta de viabilidade** do **endereço** (Prefeitura) e do **nome**, via **Redesim** (Lei 11.598/2009).
+- Cada estabelecimento tem **CNPJ** próprio.
+- Registro eletrônico: arts. 37 a 41 da Lei 11.977/2009 e **Provimento 48/2016** (RTD e RCPJ).
+- O RCPJ pode registrar e autenticar **livros contábeis** das PJs nele registradas.
+- Entes da Igreja Católica criados por ato canônico (como administrações apostólicas) registram seus atos de criação no RCPJ.
+
+### Matrícula dos meios de comunicação
+- Matrícula **obrigatória** no **Livro B**; **alterações** averbadas em **8 dias** (art. 122).
+- Sem matrícula: **multa** fixada em **sentença** por representação do oficial, com prazo não inferior a 30 dias para regularizar, agravada a cada atraso (art. 124).
+- É **clandestino** o periódico não matriculado ou cuja matrícula não traga o **nome e a qualificação do diretor ou redator e do proprietário** (art. 125).
+- Jornal em **língua estrangeira** pode ser matriculado.
+- Pela CF (art. 222), a empresa jornalística e de radiodifusão é de brasileiros **natos ou naturalizados há mais de 10 anos**, ou de PJ sob as leis brasileiras com sede no país; a exigência de diretor **nato** não procede.
+- Após a **ADPF 130** (não recepção da Lei de Imprensa), discute-se se a matrícula ainda é obrigatória.
+
+## DOC Registro de Títulos e Documentos | Registros Públicos
+
+### Atribuições, princípios e livros
+O RTD (arts. **127 a 166 da LRP**) tem duas funções: **registrar títulos e documentos** (competência **residual**) e fazer **notificações extrajudiciais** (art. 160).
+
+Princípios: legalidade, fé pública, **rogação**, publicidade, **qualificação**, continuidade e concentração. O oficial **recusa** título sem as formalidades legais (art. 156) e pode **suscitar dúvida** (inclusive por suspeita de **falsidade**).
+
+**Não há distribuição** prévia entre RTDs da mesma localidade (art. 131).
+
+Livros (art. 132):
+- **A**: protocolo;
+- **B**: registro **integral** (transcrição);
+- **C**: registro **resumido**;
+- **D**: indicador **pessoal** de A, B e C;
+- **E**: indicador **real** (cadastro de bens móveis **individualizáveis**, como celulares e veículos);
+- **F**: registro **facultativo**;
+- **G**: indicador pessoal do Livro F.
+
+### Registros obrigatórios, facultativos e residuais
+- **Obrigatórios**: os exigidos por lei (arts. 127 e 129), como instrumentos particulares para prova de obrigações, **penhor comum** de móveis, **caução de títulos** de crédito, parceria agrícola ou pecuária, alienação fiduciária e reserva de domínio de móveis, documentos **estrangeiros** para produzir efeitos e **constrições** sobre móveis e créditos.
+- **Facultativo** (art. 127, VII; **art. 127-A**): para **conservação** e prova de data. Publicidade **restrita**: acessam só o requerente, entes públicos autorizados ou quem tiver ordem judicial. **Não** pode servir como meio de **cobrança**, nem velada. Dispensa chancelar cada página: basta um termo.
+- **Residual** (art. 127, parágrafo único): o que não cabe em outra especialidade, inclusive conservação com **publicidade ampla** (ex.: atas de condomínio).
+
+Espécies de atos: registro integral (a certidão tem a **mesma força probante do original**, art. 161) ou resumido, averbação, anotação e notificação.
+
+### Documento estrangeiro, prazo e competência
+**Documento estrangeiro** para produzir efeitos no Brasil: **tradução juramentada** e registro de ambos no RTD (arts. 129, 6º, e 148); se público, também **apostila** ou legalização.
+- Para efeitos: registro **integral com tradução**.
+- Só conservação, integral: dispensa tradução se em caracteres latinos.
+- Registro **resumido**: exige tradução.
+
+**Prazo e eficácia** (desde **1º/1/2024**, Lei 14.382/2022): acabou o antigo prazo de **20 dias** da assinatura; a eficácia perante terceiros é **ex nunc**, a partir da **data do registro**.
+
+**Competência** (art. 130, nova redação): fim do registro duplo em todos os domicílios.
+- domicílio das partes, se o mesmo;
+- domicílio de **um dos devedores ou garantidores**, se diferentes;
+- de **uma das partes**, sem devedor ou garantidor;
+- registro facultativo: domicílio do **apresentante** (para o autor).
+
+### Notificações extrajudiciais
+- O oficial é obrigado, a pedido do apresentante, a **notificar** do registro ou da averbação os demais interessados no título e terceiros indicados (art. 160).
+- Pode **requisitar** notificações a oficiais de **outros municípios**.
+- Certifica o resultado e **anota** no registro.
+- Notificação de registro facultativo não equivale a **protesto**; o registrador deve evitar que pareça cobrança.
+
+## TRILHA Registro Civil das Pessoas Naturais III | Registros Públicos
+
+FASE quiz Registro tardio e paternidade
+Q O registro tardio de nascimento deve ser feito no RCPN:
+- do lugar do nascimento
+* da residência do registrando
+- de livre escolha do requerente
+- da capital do Estado
+C: Provimento 28/2013 do CNJ.
+Q No registro tardio, o oficial sempre envia o pedido ao juiz, ainda que não tenha suspeita de fraude.
+= Errado
+C: Só envia se, mesmo após pedir provas, persistir a suspeita.
+Q Registrando menor de 12 anos que apresenta DNV dispensa, no registro tardio:
+* requerimento escrito, testemunhas e entrevistas
+- apenas a fotografia
+- nenhuma formalidade
+- só a DNV
+C: Art. 7º do Provimento 28/2013.
+Q A confissão escrita de adultério pela mulher afasta extrajudicialmente a presunção de paternidade do marido.
+= Errado
+C: Só a declaração do marido de separação de fato na concepção é admitida pelo CNJ.
+Q O reconhecimento extrajudicial de paternidade de filho maior exige o consentimento:
+* do próprio filho
+- da mãe do filho
+- do Ministério Público
+- do juiz corregedor
+C: Se o filho for menor, consente a mãe (Provimento 16/2012).
+
+FASE mem Livros e atos do RCPN III
+P Livro C = Óbito
+P Livro C-Auxiliar = Natimorto
+P Livro E = Emancipação, interdição e união estável
+P RANI = Registro administrativo de nascimento do indígena pela Funai
+P Termo declaratório = União estável declarada perante o oficial
+P Provimento 73/2018 = Alteração de prenome e gênero de pessoa trans
+
+FASE quiz Socioafetividade e reprodução assistida
+Q O reconhecimento extrajudicial de parentalidade socioafetiva é admitido para filho:
+- de qualquer idade
+- menor de 12 anos, com consentimento dos pais
+* maior de 12 anos
+- apenas maior de 18 anos
+C: Art. 10 do Provimento 63/2017, com a redação do Provimento 83/2019.
+Q Entre o reconhecedor socioafetivo e o filho deve haver diferença mínima de:
+- 10 anos
+* 16 anos
+- 18 anos
+- 21 anos
+C: Requisito tomado por analogia das regras de adoção.
+Q Pela via extrajudicial, podem ser incluídos um pai e uma mãe socioafetivos, chegando a quatro genitores.
+= Errado
+C: Só um ascendente socioafetivo pela via extrajudicial; mais, só judicialmente.
+Q Na reprodução assistida heteróloga, o RCPN pode exigir a identificação do doador do material genético.
+= Errado
+C: O Provimento 63/2017 veda essa exigência.
+Q A pessoa trans pode alterar prenome e gênero no RCPN sem cirurgia e sem ordem judicial, mantendo os sobrenomes.
+= Certo
+C: Provimento 73/2018 e ADI 4.275.
+
+FASE quiz Óbito, união estável e emancipação
+Q A cremação de quem teve morte violenta exige:
+- só a certidão de óbito
+- atestado de dois médicos
+* autorização judicial
+- declaração da família
+C: Art. 77, § 2º, da LRP.
+Q O natimorto é registrado no Livro C.
+= Errado
+C: No Livro C-Auxiliar.
+Q O registro da união estável no RCPN é:
+* facultativo e declaratório
+- obrigatório e constitutivo
+- vedado se não houver escritura
+- exclusivo do Tabelionato de Notas
+C: Art. 94-A da LRP e Provimento 37/2014.
+Q Companheiro casado e apenas separado de fato pode registrar união estável no RCPN.
+= Errado
+C: Exige separação formalizada e averbada (art. 94-A, § 1º).
+Q A emancipação por escritura pública dos pais é registrada no Livro E do 1º Ofício do domicílio do menor.
+= Certo
+C: Art. 5º, parágrafo único, do CC e arts. 89 a 91 da LRP.
+
+## TRILHA Registro Civil de Pessoas Jurídicas | Registros Públicos
+
+FASE quiz O que se registra no RCPJ
+Q Inscrevem-se no registro civil de pessoas jurídicas as sociedades anônimas.
+= Errado
+C: A S.A. é sempre empresária e se registra na Junta Comercial.
+Q Inscrevem-se no RCPJ os atos constitutivos e estatutos dos partidos políticos.
+= Certo
+C: Art. 114, III, da LRP.
+Q As sociedades de advogados são registradas:
+- no RCPJ
+- na Junta Comercial
+* na OAB
+- no RTD
+C: É a terceira ponta da tricotomia registral.
+Q Inscrevem-se no RCPJ as emancipações.
+= Errado
+C: São registradas no Livro E do RCPN.
+Q O registro da fundação no RCPJ tem efeito meramente declarativo.
+= Errado
+C: O registro das pessoas jurídicas de direito privado é constitutivo (art. 45 do CC).
+
+FASE mem Tricotomia registral e livros
+P Junta Comercial = Sociedades empresárias, inclusive S.A.
+P OAB = Sociedades de advogados
+P RCPJ = Sociedades simples, associações, fundações e partidos
+P Livro A do RCPJ = Registro de pessoas jurídicas
+P Livro B do RCPJ = Matrícula de jornais, gráficas e radiodifusão
+P Redesim = Consulta de viabilidade de nome e endereço
+
+FASE quiz Competência e qualificação
+Q Sociedade simples com sede numa comarca abre filial em outra do mesmo Estado. Deve:
+- registrar a filial só no RCPJ da sede
+- registrar a filial só no RCPJ da filial, sem interação com a sede
+* inscrever a filial na sede e levar a inscrição ao RCPJ da filial, com prova da inscrição originária
+- dispensar registro da filial
+C: Arts. 998 a 1.000 do CC.
+Q É possível registrar pessoas jurídicas com denominações semelhantes e com potencial de confusão no mesmo Estado, desde que não idênticas.
+= Errado
+C: Nomes iguais ou semelhantes são vedados.
+Q O pedido de registro de fundação destinada a manipular produtos químicos de uso não autorizado no Brasil:
+- deve ser registrado, pois a pesquisa científica é finalidade válida
+* não deve ser registrado, por configurar atividade ilícita
+- deve ser enviado à Junta Comercial
+- depende só de parecer do MP
+C: A qualificação registral barra objeto ilícito.
+Q O oficial do RCPJ pode suscitar dúvida de ofício quando vê ilegalidade no ato constitutivo.
+= Certo
+C: Art. 115, parágrafo único, da LRP.
+Q O RCPJ pode autenticar livros contábeis das pessoas jurídicas nele registradas.
+= Certo
+C: Inclusive livros obrigatórios.
+
+FASE quiz Meios de comunicação
+Q Alterações nas declarações da matrícula de publicação periódica devem ser averbadas em:
+- 30 dias
+- 1 ano
+* 8 dias, sob pena de multa
+- a qualquer tempo
+C: Art. 122 da LRP.
+Q As empresas de radiodifusão devem ser matriculadas na Junta Comercial.
+= Errado
+C: A matrícula é no RCPJ (Livro B).
+Q É clandestino o jornal não matriculado ou cuja matrícula não traga o nome e a qualificação do diretor ou redator e do proprietário.
+= Certo
+C: Art. 125 da LRP.
+Q A multa pela falta de matrícula é aplicada:
+- pelo próprio oficial
+* pelo juiz, em sentença, mediante representação do oficial
+- pela Anatel
+- pelo Ministério Público
+C: Art. 124, que também fixa prazo para regularizar.
+Q O RCPJ não comporta matrícula de jornais publicados em língua estrangeira.
+= Errado
+C: Não há vedação na LRP.
+
+## TRILHA Registro de Títulos e Documentos | Registros Públicos
+
+FASE quiz Atribuições e livros
+Q As duas atribuições principais do RTD são:
+* registrar títulos e documentos e fazer notificações extrajudiciais
+- registrar imóveis e protestar títulos
+- registrar pessoas jurídicas e jornais
+- lavrar escrituras e procurações
+C: Arts. 127 a 166 da LRP.
+Q Havendo mais de um RTD na mesma localidade, os títulos são previamente distribuídos entre eles.
+= Errado
+C: Não há distribuição prévia (art. 131).
+Q O livro do RTD destinado ao registro facultativo para conservação é o:
+- Livro B
+- Livro C
+- Livro E
+* Livro F
+C: O Livro G é o indicador pessoal do F.
+Q A certidão do registro integral no RTD tem a mesma força probante do documento original.
+= Certo
+C: Art. 161 da LRP.
+Q O Livro E do RTD é:
+- o protocolo
+* o indicador real, para bens móveis individualizáveis
+- o registro resumido
+- o registro facultativo
+C: Não é matrícula no sentido do Registro de Imóveis.
+
+FASE mem Livros do RTD
+P Livro A do RTD = Protocolo
+P Livro B do RTD = Registro integral
+P Livro C do RTD = Registro resumido
+P Livro D do RTD = Indicador pessoal
+P Livro F do RTD = Registro facultativo
+P Livro G do RTD = Indicador pessoal do registro facultativo
+
+FASE quiz Espécies de registro
+Q O registro facultativo para conservação pode ser usado como meio de cobrança.
+= Errado
+C: Art. 127-A da LRP veda, inclusive de forma velada.
+Q O conteúdo do registro facultativo é acessível:
+- a qualquer pessoa, sem motivo
+* ao requerente, a entes públicos autorizados ou por ordem judicial
+- apenas ao oficial
+- a credores do requerente
+C: Publicidade restrita (art. 127-A, § 1º).
+Q Registro de documento sem hipótese específica nem atribuição de outra especialidade é chamado de:
+- facultativo
+- obrigatório
+* residual
+- provisório
+C: Art. 127, parágrafo único.
+Q Documento estrangeiro, para produzir efeitos no Brasil, deve ser registrado no RTD com tradução juramentada.
+= Certo
+C: Arts. 129, 6º, e 148 da LRP; se público, também apostila ou legalização.
+Q O registro resumido de documento estrangeiro dispensa tradução.
+= Errado
+C: O oficial precisa interpretar o título; só o integral para conservação a dispensa.
+
+FASE quiz Prazo, competência e notificação
+Q Desde 1º/1/2024, o registro no RTD produz efeitos perante terceiros:
+- desde a assinatura, se feito em 20 dias
+* a partir da data do registro
+- desde o protocolo, retroativamente
+- 30 dias após o registro
+C: Art. 130, § 1º, da LRP (Lei 14.382/2022).
+Q Após a Lei 14.382/2022, partes com domicílios diferentes devem registrar o mesmo título em todos os RTDs dos domicílios.
+= Errado
+C: Basta um registro, no domicílio de um dos devedores ou garantidores.
+Q Não havendo devedor nem garantidor, o título é registrado no RTD:
+- da capital
+* do domicílio de uma das partes
+- do lugar da assinatura
+- de qualquer cidade
+C: Art. 130, III.
+Q O oficial do RTD é obrigado, a pedido do apresentante, a notificar do registro os interessados e terceiros indicados.
+= Certo
+C: Art. 160 da LRP, podendo requisitar oficiais de outros municípios.
+Q Suspeitando da falsidade do documento apresentado, o oficial do RTD pode suscitar dúvida.
+= Certo
+C: Art. 156, parágrafo único, da LRP.
