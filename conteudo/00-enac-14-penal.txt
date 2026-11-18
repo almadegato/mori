@@ -1,0 +1,145 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Direito Penal | Direito Penal
+
+FASE quiz Lei penal no tempo e no espaço
+### Tempo e lugar do crime
+- **Tempo do crime**: teoria da **atividade**: momento da ação ou omissão, ainda que outro seja o do resultado (art. 4º).
+- **Lugar do crime**: teoria da **ubiquidade**: onde ocorreu a ação ou omissão, no todo ou em parte, ou onde se produziu ou deveria produzir-se o resultado (art. 6º).
+- Lei penal mais benéfica **retroage**; a mais grave não. **Abolitio criminis** faz cessar a execução e os efeitos penais.
+- **Territorialidade** temperada (art. 5º).
+- **Extraterritorialidade incondicionada** (art. 7º, I): crimes contra a vida ou a liberdade do **Presidente**; contra o **patrimônio ou a fé pública** da União, estados, DF, municípios, empresas públicas, SEM, autarquias e fundações; contra a **administração pública** por quem está a seu serviço; **genocídio** por brasileiro ou domiciliado no Brasil.
+- **Condicionada**: tratados, crimes por brasileiro, em aeronave ou embarcação brasileira privada não julgados no exterior.
+
+### Teoria do crime
+- **Conceito analítico** (tripartido): fato **típico**, **ilícito** e **culpável**.
+- **Exclusão da conduta**: coação **física** irresistível, movimentos reflexos, sonambulismo e hipnose.
+- **Desistência voluntária** e **arrependimento eficaz**: o agente responde só pelos atos já praticados (art. 15).
+- **Arrependimento posterior** (art. 16): crime **sem violência ou grave ameaça**; reparação do dano ou restituição **até o recebimento da denúncia**; redução de **1/3 a 2/3**.
+Q Quanto ao tempo do crime, o Código Penal adota a teoria da:
+* atividade
+- ubiquidade
+- resultado
+- mista
+C: Art. 4º.
+Q Quanto ao lugar do crime, adota-se a teoria da ubiquidade.
+= Certo
+C: Art. 6º.
+Q Crime contra o patrimônio de autarquia federal cometido no exterior sujeita-se à lei brasileira de forma incondicionada.
+= Certo
+C: Art. 7º, I, b.
+Q No arrependimento posterior, a reparação do dano deve ocorrer até:
+- a sentença
+* o recebimento da denúncia
+- o trânsito em julgado
+- o inquérito
+C: Art. 16; redução de 1/3 a 2/3.
+Q Na desistência voluntária, o agente responde pela tentativa do crime pretendido.
+= Errado
+C: Responde só pelos atos já praticados (art. 15).
+Q A coação física irresistível exclui a conduta.
+= Certo
+C: Não há vontade; a coação moral irresistível exclui a culpabilidade.
+
+FASE quiz Penas e extinção da punibilidade
+### Penas
+- Regimes (art. 33): pena **superior a 8 anos**, **fechado**; **mais de 4 até 8**, **semiaberto** (não reincidente); **até 4**, **aberto** (não reincidente).
+- No concurso de **causas de aumento** da parte especial, o juiz pode aplicar uma só, prevalecendo **a que mais aumente** (art. 68, parágrafo único).
+- Crime continuado: fração pelo número de crimes, de **1/6** (dois) a **2/3** (sete ou mais) (Súmula 659 do STJ).
+- **Efeitos da condenação** (art. 92): perda do cargo quando a pena for igual ou superior a **1 ano** com abuso de poder ou violação de dever, ou superior a **4 anos** nos demais casos; efeito **não automático**, deve ser motivado.
+
+### Prescrição e perdão
+- Prazos (art. 109): pena máxima **acima de 12 anos**, **20 anos**; de 8 a 12, **16**; de 4 a 8, **12**; de 2 a 4, **8**; de 1 a 2, **4**; **menos de 1 ano**, **3 anos**.
+- Reduzidos à **metade** se o agente tinha **menos de 21** anos ao tempo do crime ou **mais de 70** na sentença.
+- **Imprescritíveis**: **racismo** e ação de **grupos armados** contra a ordem constitucional.
+- **Perdão do ofendido**: só na **ação privada**; ato **bilateral** (depende de aceitação); concedido a um, aproveita a todos.
+Q Pena superior a 8 anos começa em regime:
+* fechado
+- semiaberto
+- aberto
+- domiciliar
+C: Art. 33, § 2º, a.
+Q Concorrendo causas de aumento da parte especial, o juiz que aplicar só uma deve escolher a que mais aumente.
+= Certo
+C: Art. 68, parágrafo único.
+Q O crime cuja pena máxima é superior a 12 anos prescreve em:
+- 12 anos
+- 16 anos
+* 20 anos
+- 30 anos
+C: Art. 109, I.
+Q O perdão do ofendido é ato unilateral, que produz efeitos sem aceitação.
+= Errado
+C: É bilateral (art. 106, III).
+Q São imprescritíveis o racismo e a ação de grupos armados contra a ordem constitucional.
+= Certo
+C: Art. 5º, XLII e XLIV, da CF.
+
+FASE mem Tabela da prescrição
+P Pena máxima acima de 12 anos = Prescreve em 20 anos
+P Pena de 8 a 12 anos = 16 anos
+P Pena de 4 a 8 anos = 12 anos
+P Pena de 2 a 4 anos = 8 anos
+P Pena de 1 a 2 anos = 4 anos
+P Pena inferior a 1 ano = 3 anos
+
+FASE quiz Crimes do cotidiano cartorário
+### Fé pública e Administração
+- **Falsificação de documento público** (art. 297): falsificar ou alterar documento público verdadeiro (escrituras e certidões de cartório são documentos públicos).
+- **Falsidade ideológica** (art. 299): **omitir** declaração devida ou inserir declaração falsa em documento verdadeiro; funcionário público que se prevalece do cargo: pena aumentada da **sexta parte**; também se a falsificação for de assentamento de registro civil.
+- **Uso de documento falso** (art. 304): pena do crime de falsificação correspondente.
+- Notários, registradores e escreventes são **funcionários públicos** para fins penais (art. 327).
+- **Denunciação caluniosa** (art. 339): dar causa a investigação ou processo contra alguém, **sabendo-o inocente**.
+- **Favorecimento pessoal** (ajudar autor de crime a escapar da autoridade) e **real** (assegurar o proveito do crime).
+
+### Lavagem de dinheiro (Lei 9.613/1998)
+- **Agentes obrigados**: pessoas físicas ou jurídicas como bancos, seguradoras, transporte e guarda de valores, **juntas comerciais e registros públicos**.
+- Deveres: identificar clientes, manter registros, comunicar operações à **UIF (COAF)**, **sem dar ciência a ninguém**, nem ao envolvido.
+- Sanções administrativas: advertência, multa, inabilitação de administrador por até **10 anos** e cassação.
+- Colaboração premiada (Lei 12.850/2013): redução, substituição ou perdão judicial conforme a eficácia.
+Q O tabelião que omite em escritura declaração que dela devia constar comete:
+- falsificação de documento público
+* falsidade ideológica, com aumento por ser funcionário público
+- prevaricação
+- uso de documento falso
+C: Art. 299, parágrafo único.
+Q Escrevente de cartório é considerado funcionário público para fins penais.
+= Certo
+C: Art. 327 do CP.
+Q Os registros públicos são agentes obrigados pela Lei de Lavagem de Dinheiro.
+= Certo
+C: Art. 9º da Lei 9.613/1998.
+Q Na comunicação ao COAF, o registrador pode avisar o cliente para que ele se explique.
+= Errado
+C: É vedado dar ciência da comunicação a qualquer pessoa.
+Q Dar causa a investigação contra alguém que se sabe inocente é:
+* denunciação caluniosa
+- calúnia
+- falsa comunicação de crime
+- favorecimento pessoal
+C: Art. 339.
+
+FASE boss Chefe: Penal
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) Sobre os agentes obrigados pela Lei nº 9.613/1998 (lavagem de dinheiro), suas obrigações e responsabilidade, é correto afirmar que:
+- a multa só cabe em caso de culpa do agente obrigado;
+- a inabilitação temporária de administrador é limitada a 8 anos;
+- o agente deve abster-se de dar ciência da comunicação ao COAF, exceto à pessoa a quem a informação se refere;
+- a lei prevê o dever de abster-se de realizar operação com indícios de lavagem;
+* os agentes obrigados podem ser pessoas físicas ou jurídicas, entre elas seguradoras, empresas de transporte e guarda de valores, juntas comerciais e registros públicos.
+C: Art. 9º. A inabilitação vai até 10 anos, e não se dá ciência da comunicação a ninguém, nem ao próprio envolvido (art. 11, II).
+Q (ENAC 2025.2) Daniel, agente público, prevalecendo-se do cargo, omitiu em escritura pública declaração que dela devia constar, para alterar a verdade sobre fato juridicamente relevante. Ele responde por:
+- falsificação de documento público simples com aumento;
+- falsificação de documento público qualificada;
+* falsidade ideológica simples, com causa de aumento de pena;
+- falsificação de documento público simples;
+- falsidade ideológica simples, sem aumento.
+C: Omitir declaração devida é falsidade ideológica (art. 299). Funcionário público que se prevalece do cargo tem pena aumentada da sexta parte (parágrafo único).
+Q (ENAC 2026.1) Em roubo com concurso de agentes, restrição de liberdade e arma de fogo, o juiz aplicou só uma majorante, com base no art. 68, parágrafo único, do CP, escolhendo a de 1/3, a mais benéfica. Segundo o CP e a Terceira Seção do STJ, a decisão é:
+* incorreta, pois, aplicada só uma causa de aumento, deve incidir a mais gravosa, no caso a de 2/3 da arma de fogo;
+- correta, pela discricionariedade do juiz;
+- incorreta, pois todas devem ser cumuladas;
+- correta, pelo favor rei;
+- correta, salvo na extorsão.
+C: O art. 68, parágrafo único, permite limitar-se a um só aumento, prevalecendo, todavia, a causa que mais aumente.

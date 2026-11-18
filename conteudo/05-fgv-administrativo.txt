@@ -182,13 +182,13 @@ Q As estatais devem motivar a dispensa de seus empregados, sem necessidade de pr
 = Certo
 C: Tema 1.022 do STF.
 
-FASE mem Temas do STF no Administrativo
-P Tema 897 = Ressarcimento por improbidade dolosa é imprescritível
-P Tema 576 = Agente político responde por improbidade e crime de responsabilidade
-P Tema 1.019 do STJ = Desapropriação indireta prescreve em 10 anos
-P Tema 532 = Delegação de poder de polícia a estatal (BHTrans)
-P Tema 1.118 = Ônus da prova da falha na fiscalização é do empregado
-P Tema 483 = Divulgação nominal de remunerações
+FASE mem Teses do Administrativo
+P Ressarcimento por improbidade dolosa = Imprescritível
+P Agente político = Responde por improbidade e por crime de responsabilidade
+P Desapropriação indireta = Prescreve em 10 anos
+P Poder de polícia por estatal = Possível por lei, capital majoritariamente público
+P Falha na fiscalização da terceirizada = Ônus da prova é do empregado
+P Remuneração de servidores = Divulgação nominal é legítima
 
 FASE quiz Responsabilidade do Estado e agências
 Q Pela teoria da dupla garantia (Tema 940), a vítima de dano causado por agente público deve ajuizar a ação contra:

@@ -1,0 +1,359 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Direito Administrativo | Direito Administrativo
+
+FASE quiz Princípios e organização
+### Princípios
+- **Supremacia** do interesse público e **indisponibilidade** do interesse público: base do regime jurídico-administrativo.
+- **Expressos** (art. 37 da CF, **LIMPE**): legalidade (a Administração só faz o que a lei permite), impessoalidade, moralidade, publicidade e eficiência.
+- Implícitos: razoabilidade, proporcionalidade, segurança jurídica, autotutela, continuidade, motivação.
+
+### Organização administrativa
+- **Desconcentração**: distribuição interna de competências entre **órgãos** da mesma pessoa (há hierarquia). **Descentralização**: transferência a **outra pessoa** (há **controle finalístico**, ou tutela, sem hierarquia).
+- **Órgãos** não têm personalidade jurídica (teoria do órgão, de Gierke).
+- **Autarquias**: criadas **por lei**, direito público, atividades típicas do Estado.
+- **Fundações públicas**: criação **autorizada** por lei; as de direito público são espécie de autarquia.
+- **Empresas públicas** (capital todo público, qualquer forma societária) e **sociedades de economia mista** (S/A, maioria do voto público): criação autorizada por lei e registro dos atos; regime de direito privado, com concurso e licitação.
+- **Agências reguladoras**: autarquias em regime especial, com dirigentes de mandato fixo.
+Q A autarquia é criada:
+* diretamente por lei específica
+- por decreto do chefe do Executivo
+- por registro na Junta Comercial
+- por lei que apenas autoriza a criação
+C: Art. 37, XIX, da CF.
+Q A relação entre a Administração direta e a autarquia é de hierarquia.
+= Errado
+C: É de controle finalístico (tutela), sem hierarquia.
+Q A criação de órgãos dentro de um ministério é exemplo de desconcentração.
+= Certo
+C: Distribuição interna na mesma pessoa jurídica.
+Q A sociedade de economia mista deve ser constituída sob a forma de:
+- sociedade limitada
+* sociedade anônima
+- qualquer forma
+- fundação
+C: Lei 13.303/2016.
+Q Os órgãos públicos têm personalidade jurídica própria.
+= Errado
+C: Integram a pessoa jurídica a que pertencem.
+
+FASE quiz Atos administrativos
+### Elementos e atributos
+- **Elementos** (requisitos de validade): **competência**, **finalidade**, **forma**, **motivo** e **objeto**. Competência, finalidade e forma são em regra **vinculados**; motivo e objeto podem ser **discricionários** (mérito).
+- **Atributos**: **presunção de legitimidade e veracidade**, **imperatividade** (impõe obrigações), **autoexecutoriedade** (executa sem juiz) e **tipicidade**.
+- **Teoria dos motivos determinantes**: o motivo declarado vincula a validade do ato.
+- **Anulação**: ato ilegal; pela Administração ou pelo Judiciário; efeitos **ex tunc**. A Administração decai em **5 anos** do direito de anular atos favoráveis aos destinatários de boa-fé (art. 54 da Lei 9.784).
+- **Revogação**: ato válido, por conveniência e oportunidade; só pela Administração; efeitos **ex nunc**; não alcança atos vinculados nem os que geraram direito adquirido.
+- **Convalidação**: corrige vícios sanáveis (competência não exclusiva e forma não essencial).
+- Súmula 473 do STF: a Administração anula seus atos ilegais e revoga os inconvenientes (autotutela).
+- **Espécies**: normativos (decretos, regulamentos), ordinatórios, negociais (licença, autorização, permissão), enunciativos (certidões, pareceres) e punitivos.
+Q São elementos do ato administrativo:
+* competência, finalidade, forma, motivo e objeto
+- legalidade, moralidade e eficiência
+- presunção, imperatividade e autoexecutoriedade
+- sujeito, objeto e causa
+C: Os três últimos itens da terceira alternativa são atributos.
+Q A revogação do ato administrativo produz efeitos retroativos.
+= Errado
+C: Efeitos ex nunc; a anulação é que retroage.
+Q A Administração decai do direito de anular atos favoráveis a destinatários de boa-fé em:
+- 2 anos
+* 5 anos
+- 10 anos
+- nunca
+C: Art. 54 da Lei 9.784/1999.
+Q O Judiciário pode revogar ato administrativo por inconveniência.
+= Errado
+C: O Judiciário só anula atos ilegais (no controle externo).
+Q O atributo que permite à Administração executar suas decisões sem recorrer ao Judiciário é a:
+- imperatividade
+* autoexecutoriedade
+- tipicidade
+- presunção de legitimidade
+C: Ex.: apreensão de mercadoria estragada.
+
+FASE mem Atos e seus atributos
+P Presunção de legitimidade = Ato vale até prova em contrário
+P Imperatividade = Impõe obrigação independentemente de concordância
+P Autoexecutoriedade = Executa sem ordem judicial
+P Anulação = Ato ilegal, efeitos retroativos
+P Revogação = Ato válido inconveniente, efeitos para o futuro
+P Convalidação = Corrige vício de competência ou forma sanável
+
+FASE quiz Poder de polícia e concessões
+### Poder de polícia
+- **Ciclos**: **ordem** de polícia (a lei), **consentimento** (licença, autorização), **fiscalização** e **sanção**.
+- Delegação a **estatal de direito privado** (STF, Tema 532): possível **por lei**, se o capital for majoritariamente público e ela prestar exclusivamente serviço público próprio do Estado em regime não concorrencial; **não** alcança a **ordem de polícia**.
+- Atributos: discricionariedade, autoexecutoriedade e coercibilidade.
+
+### Concessão de serviço público (Lei 8.987/1995)
+Formas de extinção (art. 35):
+- **advento do termo**;
+- **encampação**: retomada por **interesse público**, com **lei autorizativa** e **prévia indenização**;
+- **caducidade**: por **inadimplemento** da concessionária, com processo administrativo e ampla defesa;
+- **rescisão**: por iniciativa da **concessionária**, por **ação judicial**, em caso de descumprimento pelo poder concedente;
+- **anulação**: ilegalidade;
+- **falência** ou extinção da empresa, ou falecimento ou incapacidade do titular individual.
+- Tarifa de água em condomínio com hidrômetro único: lícita a franquia mínima por economia; ilegal tratar o condomínio como **economia única** (STJ, Tema 414).
+Q A fase do poder de polícia que corresponde à edição da lei é a:
+* ordem de polícia
+- consentimento
+- fiscalização
+- sanção
+C: Ciclo de polícia.
+Q A ordem de polícia pode ser delegada a empresa estatal de direito privado.
+= Errado
+C: STF, Tema 532: delegáveis só consentimento, fiscalização e sanção.
+Q A extinção da concessão por interesse público, com lei autorizativa e prévia indenização, é a:
+- caducidade
+* encampação
+- rescisão
+- reversão
+C: Art. 37 da Lei 8.987/1995.
+Q A caducidade decorre do inadimplemento da concessionária.
+= Certo
+C: Art. 38, após processo administrativo.
+Q A concessionária que deseja extinguir o contrato por culpa do poder concedente deve:
+- paralisar o serviço
+* propor ação judicial (rescisão)
+- declarar unilateralmente a caducidade
+- pedir encampação
+C: Art. 39; o serviço não pode ser interrompido até o trânsito.
+
+FASE mem Extinção da concessão
+P Advento do termo = Fim do prazo contratual
+P Encampação = Interesse público, lei autorizativa e prévia indenização
+P Caducidade = Inadimplemento da concessionária
+P Rescisão = Iniciativa da concessionária, por ação judicial
+P Anulação = Ilegalidade do contrato
+P Reversão = Bens vinculados voltam ao poder concedente
+
+FASE quiz Bens públicos
+### Classificação e regime
+- **Uso comum do povo** (praças, ruas, rios), **uso especial** (prédios de repartições, como a sede de autarquia) e **dominicais** (patrimônio disponível) (art. 99 do CC).
+- Uso comum e especial são **inalienáveis enquanto conservarem a qualificação**; os dominicais podem ser alienados, observada a lei.
+- Todos são **imprescritíveis** (não se usucapem, Súmula 340 do STF) e **impenhoráveis**.
+- O uso comum pode ser **gratuito ou retribuído**, conforme a lei (art. 103).
+- **Domínio eminente**: poder político sobre todos os bens do território; **domínio público**: propriedade do Estado sobre os seus bens.
+
+### Uso privativo por particulares
+- **Autorização de uso**: ato **unilateral, discricionário e precário**, no **interesse do particular** (ex.: fechar rua para festa).
+- **Permissão de uso**: ato unilateral, discricionário e precário, com **interesse coletivo** (ex.: banca de jornal).
+- **Concessão de uso**: **contrato** administrativo, com **licitação**, prazo e mais estabilidade.
+- **Concessão de direito real de uso** e **CUEM** (uso especial para moradia).
+Q A sede de uma autarquia é bem público de uso:
+- comum do povo
+* especial
+- dominical
+- privado
+C: Art. 99, II, do CC.
+Q Bens dominicais podem ser adquiridos por usucapião.
+= Errado
+C: Súmula 340 do STF; todos os bens públicos são imprescritíveis.
+Q O uso comum dos bens públicos pode ser gratuito ou retribuído, conforme a lei.
+= Certo
+C: Art. 103 do CC.
+Q O instrumento que tem natureza contratual e exige licitação é a:
+- autorização de uso
+- permissão de uso
+* concessão de uso
+- licença
+C: Autorização e permissão são atos unilaterais e precários.
+Q A autorização de uso atende predominantemente ao interesse do particular.
+= Certo
+C: Na permissão predomina o interesse coletivo.
+
+FASE quiz Responsabilidade civil do Estado
+### Responsabilidade objetiva
+- Fases: **irresponsabilidade**, teorias civilistas (culpa), **culpa do serviço** (falta do serviço) e **risco administrativo**.
+- Art. 37, § 6º, da CF: pessoas de direito público e de direito privado **prestadoras de serviço público** respondem **objetivamente** pelos danos que seus agentes causarem; **regresso** contra o agente em caso de **dolo ou culpa**.
+- Elementos: **conduta** do agente, **dano** e **nexo causal**.
+- **Excludentes**: **culpa exclusiva da vítima**, **caso fortuito ou força maior** e **fato exclusivo de terceiro**. Culpa concorrente atenua.
+- **Risco integral** (sem excludentes): dano nuclear, ambiental.
+- A vítima não pode processar o agente diretamente: a ação é contra o Estado (STF, **dupla garantia**, Tema 940).
+- **Notários e registradores**: o Estado responde **objetiva e diretamente**, com dever de regresso nos casos de dolo ou culpa, sob pena de improbidade (Tema 777).
+- Prescrição contra a Fazenda: **5 anos** (Decreto 20.910/1932).
+Q A responsabilidade das concessionárias de serviço público pelos danos a usuários e não usuários é objetiva.
+= Certo
+C: Art. 37, § 6º, da CF.
+Q A vítima pode escolher processar diretamente o servidor causador do dano, em vez do Estado.
+= Errado
+C: STF, Tema 940: a ação é contra o Estado, que tem regresso.
+Q É causa excludente da responsabilidade do Estado:
+* a culpa exclusiva da vítima
+- a culpa concorrente
+- a ausência de culpa do agente
+- a legalidade do ato
+C: Culpa concorrente só reduz a indenização.
+Q A pretensão de indenização contra a Fazenda Pública prescreve em:
+- 3 anos
+* 5 anos
+- 10 anos
+- 20 anos
+C: Decreto 20.910/1932.
+Q Pelos danos causados por tabelião culpado, o Estado responde objetivamente e deve exercer o regresso.
+= Certo
+C: STF, Tema 777.
+
+FASE quiz Desapropriação
+### Modalidades e procedimento
+- Legislar sobre desapropriação: **União**.
+- **Utilidade ou necessidade pública** (DL 3.365/1941): declaração por qualquer ente; **executar** podem também concessionárias e delegatários autorizados.
+- **Interesse social para reforma agrária**: só a **União**, com **títulos da dívida agrária**; a pequena e média propriedade (se o dono não tiver outra) e a **produtiva** são insuscetíveis.
+- **Urbanística** (sanção): **Município**, com títulos da dívida pública.
+- **Confisco** (art. 243): culturas ilegais de psicotrópicos e trabalho escravo, **sem indenização**.
+- **Imissão provisória**: alegada urgência e **depósito**; deve ser pedida em **120 dias** da alegação. Registra-se no RI.
+- Complemento da indenização ao final: se o ente estiver **em mora com precatórios**, paga-se por **depósito judicial direto** (STF, Tema 865).
+- **Desapropriação indireta** (apossamento sem processo): prescrição de **10 anos** (STJ, Tema 1.019).
+Q Compete privativamente à União desapropriar por interesse social para fins de reforma agrária.
+= Certo
+C: Art. 184 da CF.
+Q A imissão provisória na posse, alegada a urgência, deve ser requerida em:
+- 30 dias
+- 60 dias
+* 120 dias
+- 1 ano
+C: Art. 15, § 2º, do DL 3.365/1941.
+Q A propriedade produtiva pode ser desapropriada para reforma agrária mediante pagamento em dinheiro.
+= Errado
+C: É insuscetível de desapropriação para reforma agrária (art. 185, II).
+Q A desapropriação de terras com cultivo ilegal de psicotrópicos ocorre:
+* sem qualquer indenização
+- com indenização em títulos
+- com indenização prévia em dinheiro
+- só por decisão do Congresso
+C: Art. 243 da CF.
+Q A pretensão na desapropriação indireta prescreve em:
+- 5 anos
+* 10 anos
+- 15 anos
+- 20 anos
+C: STJ, Tema 1.019.
+
+FASE quiz Improbidade e anticorrupção
+### Improbidade após a Lei 14.230/2021
+- Só há improbidade **dolosa** (dolo específico); a mera ilegalidade ou a culpa não bastam.
+- Tipos: **enriquecimento ilícito** (art. 9º), **prejuízo ao erário** (art. 10) e **violação a princípios** (art. 11, rol taxativo).
+- Sanções: art. 9º: perda da função, suspensão dos direitos políticos **até 14 anos**, proibição de contratar **até 14 anos**; art. 10: suspensão **até 12 anos**, proibição **até 12 anos**; art. 11: **multa até 24 vezes** a remuneração e proibição de contratar **até 4 anos**, **sem perda da função** nem suspensão de direitos políticos.
+- **ANPC**: exige oitiva do ente lesado, **aprovação** pelo órgão do MP que aprecia arquivamentos (se antes da ação) e **homologação judicial**.
+- Prescrição: **8 anos**; intercorrente, 4 anos.
+- Notários e registradores podem responder por improbidade.
+
+### Lei Anticorrupção e mandado de segurança
+- **Lei 12.846/2013**: responsabilidade **objetiva** da pessoa jurídica; sanções consideram gravidade, vantagem, **consumação**, grau de lesão, **efeito negativo**, situação econômica do **infrator**, **cooperação**, programa de integridade e **valor dos contratos** com o ente lesado. Há **acordo de leniência**.
+- **Mandado de segurança**: da sentença cabe **apelação**; o reexame necessário só ocorre quando **concedida** a segurança.
+Q Após a Lei 14.230/2021, admite-se improbidade culposa.
+= Errado
+C: Só a modalidade dolosa.
+Q No ato de improbidade que atenta contra princípios, a multa civil vai até:
+- o valor do dano
+- 12 vezes a remuneração
+* 24 vezes a remuneração
+- 50 vezes a remuneração
+C: Art. 12, III.
+Q A condenação por violação a princípios não inclui a perda da função pública.
+= Certo
+C: Art. 12, III, após a Lei 14.230.
+Q O acordo de não persecução civil firmado antes da ação depende de homologação judicial.
+= Certo
+C: Art. 17-B, § 1º, III.
+Q A responsabilidade da pessoa jurídica na Lei Anticorrupção é:
+* objetiva
+- subjetiva
+- só penal
+- solidária com o Estado
+C: Lei 12.846/2013, arts. 1º e 2º.
+Q Sentença que denega mandado de segurança está sujeita ao reexame necessário.
+= Errado
+C: Só a que concede a segurança (art. 14, § 1º).
+
+FASE mem Números do Administrativo
+P Anulação de ato favorável de boa-fé = Decadência em 5 anos
+P Pedido de imissão provisória = 120 dias da urgência
+P Prescrição contra a Fazenda Pública = 5 anos
+P Desapropriação indireta = 10 anos
+P Prescrição da improbidade = 8 anos
+P Proibição de contratar por violação a princípios = Até 4 anos
+
+FASE boss Chefe: Administrativo
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) José, servidor federal, divorciou-se de Maria por escritura pública, que fixou pensão alimentícia a ela. Morto José, a União negou a Maria a pensão por morte da Lei 8.112/1990, pois a lei fala em alimentos "estabelecidos judicialmente". Segundo o STJ, a Maria:
+- não assiste razão, pois os beneficiários são os herdeiros civis;
+- não assiste razão, pois os direitos após o divórcio extrajudicial são de direito privado;
+* assiste razão, pois o direito à pensão também se aplica quando os alimentos foram fixados em escritura de divórcio extrajudicial;
+- assiste razão em parte, se houve ratificação judicial do divórcio antes da morte;
+- assiste razão em parte, se houver ratificação judicial a qualquer tempo.
+C: Para o STJ, a escritura de divórcio tem a mesma eficácia da sentença; os alimentos nela fixados geram direito à pensão por morte.
+Q (ENAC 2025.1) Sobre a tarifa progressiva de água e esgoto em condomínio com várias economias e hidrômetro único, analise: I. É lícito cobrar parcela fixa (tarifa mínima) por economia e parcela variável só se o consumo real exceder a franquia somada. II. É lícito considerar o condomínio uma única economia, usando só o consumo global. III. É ilegal metodologia híbrida que dispense cada economia da tarifa mínima. Pela jurisprudência atual do STJ, está correto o que se afirma em:
+- I, apenas;
+- II, apenas;
+* I e III, apenas;
+- II e III, apenas;
+- I, II e III.
+C: STJ, Tema 414 revisado: é ilegal tratar o condomínio como economia única (item II).
+Q (ENAC 2025.1) João, registrador, dolosamente revelou fato sigiloso de que soube no cargo, gerando benefício por informação privilegiada, sem prejuízo ao erário. O MP ofereceu acordo de não persecução civil antes de ajuizar ação de improbidade. É correto afirmar que:
+- sem acordo, a condenação pode incluir perda da função e multa de até 12 remunerações;
+* o acordo antes da ação depende, cumulativamente, da oitiva do ente lesado, da aprovação pelo órgão do MP que aprecia arquivamentos de inquéritos civis e de homologação judicial;
+- sem acordo, a condenação pode incluir perda da função e proibição de contratar por até 8 anos;
+- o acordo pode ser feito sem advogado e dispensa homologação judicial na fase pré-processual;
+- João deve impetrar mandado de segurança, pois sem prejuízo ao erário não há improbidade.
+C: Art. 17-B, § 1º, da Lei 8.429/1992. No art. 11 (violação a princípios) não há perda da função; a multa vai até 24 remunerações e a proibição de contratar até 4 anos.
+Q (ENAC 2025.2) Prefeito contratou sem licitação, em emergência, sem superfaturamento nem enriquecimento ilícito, mas descumprindo formalidades da dispensa. À luz do ordenamento atual:
+- pode ser condenado por improbidade culposa;
+* não há improbidade, pois se exige dolo, afastada a modalidade culposa;
+- responde objetivamente;
+- só responde se houver culpa grave com dano expressivo;
+- a mera violação a princípios basta, sem culpa ou dolo.
+C: Após a Lei 14.230/2021, só há improbidade dolosa (dolo específico), e a mera ilegalidade sem dolo não basta.
+Q (ENAC 2025.2) João, tabelião, causou culposamente danos morais e materiais a uma usuária. Segundo o STF, o Estado Alfa:
+- responde subjetiva e subsidiariamente;
+* responde direta, primária e objetivamente, com dever de regresso contra João, que agiu com culpa, sob pena de improbidade;
+- não responde; o cartório responde objetivamente;
+- responde objetiva, mas subsidiariamente;
+- responde objetivamente, sem improbidade por omissão no regresso.
+C: STF, Tema 777. O cartório não tem personalidade jurídica.
+Q (ENAC 2025.2) Em 2025, Maria foi designada substituta não concursada para responder por um Registro de Imóveis. Segundo o STF, Maria:
+* está sujeita ao teto remuneratório constitucional, pois não se equipara aos titulares de serventias;
+- está sujeita ao teto por se equiparar à magistratura;
+- não está sujeita ao teto, por não se equiparar a titulares nem a agentes públicos;
+- não está sujeita ao teto, pois cabe ao CNJ dispor sobre serventias;
+- não está sujeita ao teto, pois é paga por emolumentos.
+C: STF, Tema 779.
+
+FASE prova ENAC real 2
+Q (ENAC 2025.2) O Município desapropriou imóvel com depósito inicial de R$ 500 mil; ao final, a indenização foi fixada em R$ 1,5 milhão. O Município está em mora com seus precatórios. A diferença deve ser paga mediante:
+- títulos da dívida pública resgatáveis em dez anos;
+- depósito pessoal direto em 30 dias do trânsito;
+* depósito judicial direto à expropriada, em respeito à natureza prévia da indenização;
+- precatório, para dívidas contraídas após a liminar;
+- precatório, em ordem cronológica.
+C: STF, Tema 865: se o ente não estiver em dia com os precatórios, a complementação da indenização se faz por depósito judicial direto.
+Q (ENAC 2026.1) Lucas, agente da equipe de fiscalização de um tabelionato, dolosamente negou publicidade a atos oficiais sem razão para sigilo, por amizade com o titular, com lesividade relevante. Ele praticou ato de improbidade que:
+* atenta contra os princípios da Administração; entre as sanções, multa de até 24 vezes a remuneração;
+- causa prejuízo ao erário, com multa de até 24 remunerações;
+- atenta contra princípios, com perda da função;
+- importa enriquecimento ilícito, com suspensão dos direitos políticos por até 12 anos;
+- causa prejuízo ao erário, com suspensão de direitos políticos.
+C: Art. 11, IV, e art. 12, III, da Lei 8.429/1992: no art. 11 não há perda da função nem suspensão de direitos políticos; a proibição de contratar vai até 4 anos.
+Q (ENAC 2026.1) Caio impetrou mandado de segurança contra ato do Registro de Imóveis, e a sentença foi de improcedência. Pela Lei nº 12.016/2009, cabe:
+- recurso inominado, sem reexame;
+- apelação, com reexame necessário em qualquer caso;
+* apelação, não se aplicando o duplo grau obrigatório, por se tratar de sentença de improcedência;
+- apelação, com reexame por ser improcedência;
+- recurso inominado, sem reexame.
+C: Art. 14: da sentença cabe apelação; o reexame necessário só existe quando concedida a segurança (§ 1º).
+Q (ENAC 2026.1) Em frente ao tabelionato há uma praça pública; ao lado, a sede do Detran (autarquia estadual). Pelo Código Civil:
+* a praça é bem de uso comum do povo, imprescritível e inalienável enquanto conservar a qualificação, com uso gratuito ou retribuído conforme a lei; a sede do Detran é bem de uso especial, imprescritível e inalienável enquanto conservar a qualificação;
+- a praça é de uso especial e o Detran de uso comum;
+- a praça é dominical e o Detran inalienável em qualquer caso;
+- a praça é de uso especial de uso gratuito;
+- a praça é de uso comum de uso sempre gratuito, e o Detran inalienável em qualquer caso.
+C: Arts. 99 a 103 do CC.
+Q (ENAC 2026.1) Investigação apontou atos lesivos de uma empresa contra o Estado Beta. Pela Lei nº 12.846/2013, na aplicação das sanções administrativas consideram-se, entre outros:
+- investimentos em pesquisa e efeitos negativos;
+- investimentos em pesquisa e consumação;
+* o valor dos contratos mantidos com o ente lesado e os efeitos negativos produzidos pelas infrações;
+- situação econômica do Estado e cooperação;
+- consumação e situação econômica do Estado.
+C: Art. 7º: gravidade, vantagem, consumação, grau de lesão, efeito negativo, situação econômica do infrator, cooperação, programa de integridade e valor dos contratos.

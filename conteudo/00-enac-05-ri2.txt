@@ -1,0 +1,360 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Notarial e Registral · Registro de Imóveis II | Direito Notarial e Registral
+
+FASE quiz Parcelamento do solo
+### Loteamento e desmembramento (Lei 6.766/1979)
+- **Loteamento**: lotes com **abertura de novas vias** ou prolongamento das existentes. **Desmembramento**: aproveita o sistema viário existente.
+- Lote mínimo: **125 m²** e frente de **5 m** (salvo urbanização específica ou interesse social).
+- Faixa **não edificável** de **15 m** de cada lado ao longo de rodovias (redutível por lei municipal até 5 m) e das **ferrovias**.
+- **ZHIS** (interesse social): infraestrutura mínima com **vias, escoamento pluvial, água potável, esgotamento sanitário e energia**.
+- Aprovado o projeto, o loteador o submete ao registro em **180 dias**, sob pena de **caducidade** da aprovação (art. 18).
+- Documentos do art. 18: título de propriedade, histórico vintenário, **certidões negativas de tributos** sobre o imóvel, de **ações reais por 10 anos** e de **ações penais por crimes contra o patrimônio e contra a Administração Pública**, cronograma e garantia das obras, contrato-padrão.
+- O oficial publica **edital** por 3 dias, com **15 dias** para impugnação.
+- Registrado o loteamento, as **vias, praças e áreas públicas** passam ao domínio do Município.
+- O contrato de compromisso de lote é **irretratável** e, registrado, gera direito real oponível a terceiros.
+
+### Incorporação e patrimônio de afetação (Lei 4.591/1964)
+- Incorporador só negocia unidades após **registrar o memorial** de incorporação no RI.
+- **Patrimônio de afetação**: terreno, acessões e direitos da incorporação ficam **apartados** do patrimônio do incorporador; responde só pelas dívidas da própria incorporação. Constitui-se por **averbação**, e ônus reais para garantir o terreno ou a obra **não impedem** a afetação.
+- Seus bens só podem ser dados em garantia real em crédito destinado **integralmente à obra**; os recursos pagam as despesas da incorporação.
+- Excluem-se: recursos que **excedam** o necessário à conclusão (computado o financiamento da obra) e, na **empreitada ou administração**, o preço da **fração ideal** de terreno de cada unidade vendida.
+- A **comissão de representantes** dos adquirentes **fiscaliza**; quem administra é o incorporador.
+Q O loteador deve submeter o loteamento aprovado ao registro em:
+- 90 dias
+* 180 dias
+- 1 ano
+- 2 anos
+C: Art. 18 da Lei 6.766/1979, sob pena de caducidade.
+Q O lote mínimo, em regra, é de:
+* 125 m² com 5 m de frente
+- 250 m² com 10 m de frente
+- 360 m² com 12 m de frente
+- 100 m² com 4 m de frente
+C: Art. 4º, II.
+Q No registro de loteamento exige-se certidão de ações reais referentes ao imóvel pelo período de:
+- 5 anos
+* 10 anos
+- 15 anos
+- 20 anos
+C: Art. 18, III.
+Q O patrimônio de afetação é constituído por averbação no Registro de Imóveis.
+= Certo
+C: Art. 31-B da Lei 4.591/1964.
+Q A existência de hipoteca para garantir a obrigação de construir impede a constituição do patrimônio de afetação.
+= Errado
+C: Art. 31-A, § 5º.
+Q Quem administra o patrimônio de afetação é:
+- a comissão de representantes
+* o incorporador, fiscalizado pela comissão
+- o banco financiador
+- o oficial do RI
+C: A comissão fiscaliza.
+
+FASE mem Números do parcelamento
+P Lote mínimo = 125 m² e 5 m de frente
+P Faixa não edificável ao lado de rodovias e ferrovias = 15 m de cada lado
+P Prazo para registrar o loteamento aprovado = 180 dias
+P Certidão de ações reais no loteamento = 10 anos
+P Impugnação ao edital do loteamento = 15 dias
+P ZHIS = Vias, drenagem, água, esgoto e energia obrigatórios
+
+FASE quiz Condomínio, multipropriedade e laje
+### Condomínio edilício
+- Instituído por ato entre vivos ou testamento **registrado** no RI; a **convenção** exige assinatura de **2/3** das frações ideais e é registrada no **Livro 3**; vale entre os condôminos mesmo **sem registro** (Súmula 260 do STJ).
+- **Alteração da convenção** e **mudança de destinação** do edifício ou da unidade: **2/3 dos votos** (art. 1.351, Lei 14.405/2022).
+- Obras **voluptuárias**: 2/3; **úteis**: maioria dos condôminos.
+- Multa ao condômino que descumpre deveres: até **5 vezes** a contribuição; ao **antissocial**: até **10 vezes**.
+- Lei 4.591: seguro do edifício em **120 dias** do habite-se; destruído mais de **2/3**, a reconstrução depende de votos de **metade mais uma** das frações; a maioria pode pedir a **adjudicação** das frações da minoria, até **liminarmente**, e o RI averba que resultou de liminar.
+- Síndico pode ser pessoa jurídica; destituição por **2/3** (Lei 4.591) ou maioria absoluta (CC), conforme o caso.
+- **Vaga de garagem** com matrícula própria não é bem de família; não se aliena a estranhos, salvo autorização na convenção.
+
+### Multipropriedade e laje
+- **Multipropriedade** (CC, arts. 1.358-B a 1.358-U): **direito real**; fração de tempo mínima de **7 dias**; instituída por ato registrado no RI, com a duração das frações. Há a matrícula do imóvel e **uma matrícula para cada fração de tempo**. A venda da fração **não depende** de anuência dos demais e não há preferência legal, salvo no instrumento.
+- **Laje** (art. 1.510-A): direito real sobre a superfície superior ou inferior da construção-base, com **matrícula própria**; na venda, preferem os titulares das **lajes ascendentes** e depois das descendentes, a mais próxima primeiro.
+Q A alteração da convenção de condomínio depende de:
+* 2/3 dos votos dos condôminos
+- unanimidade
+- maioria simples
+- 3/4 dos votos
+C: Art. 1.351 do CC.
+Q A convenção de condomínio aprovada vale entre os condôminos mesmo sem registro.
+= Certo
+C: Súmula 260 do STJ.
+Q A fração de tempo mínima na multipropriedade é de:
+- 1 dia
+* 7 dias
+- 15 dias
+- 30 dias
+C: Art. 1.358-E do CC.
+Q Na multipropriedade, cada fração de tempo tem matrícula própria.
+= Certo
+C: Art. 176, § 10, da LRP.
+Q Na venda da construção-base, entre o titular da laje de cima e o do subsolo, prefere:
+- o do subsolo
+* o da laje superior (ascendente)
+- quem pagar mais
+- quem o dono escolher
+C: Art. 1.510-D, § 2º.
+Q O condômino antissocial pode ser multado em até:
+- 2 vezes a contribuição
+- 5 vezes a contribuição
+* 10 vezes a contribuição
+- 20 vezes a contribuição
+C: Art. 1.337, parágrafo único, do CC.
+
+FASE mem Quóruns e números do condomínio
+P Assinatura da convenção = 2/3 das frações ideais
+P Alteração da convenção ou da destinação = 2/3 dos votos
+P Obras voluptuárias = 2/3 dos condôminos
+P Obras úteis = Maioria dos condôminos
+P Multa do condômino antissocial = Até 10 vezes a contribuição
+P Seguro do edifício após o habite-se = 120 dias
+
+FASE quiz Alienação fiduciária e hipoteca
+### Alienação fiduciária de imóvel (Lei 9.514/1997)
+- Transfere ao credor a **propriedade resolúvel**; o devedor fica com a posse direta. Constitui-se pelo **registro** do contrato.
+- Pode ter por objeto, além da propriedade plena: **bens enfitêuticos** (laudêmio se houver consolidação), **propriedade superficiária**, direito real de uso alienável, uso especial para moradia e as **pertenças**.
+- Mora: o devedor é intimado pelo **oficial do RI** para purgar em **15 dias**; não purgada, **consolida-se** a propriedade no credor (com ITBI) e seguem os **leilões**.
+- A execução extrajudicial é **constitucional** (STF, Tema 982).
+- Lei 14.711/2023: **alienação fiduciária da propriedade superveniente** (sucessiva) e **extensão** da garantia para novas operações com o mesmo credor.
+- Credor fiduciário **não é contribuinte do IPTU** antes de consolidar a propriedade e se imitir na posse (STJ, Tema 1.158).
+- **Portabilidade**: a nova instituição informa ao credor original as condições oferecidas (juros, CET, prazo, sistema, prestações); o mutuário pode desistir sem custos.
+
+### Hipoteca
+- Pode garantir dívida futura; abrange as **acessões, melhoramentos e construções**; é **indivisível**.
+- **Perempção**: vale até **30 anos** do contrato.
+- Hipoteca da construtora com o banco **não vale** contra os adquirentes das unidades (Súmula 308 do STJ).
+- **Remição** pelo credor da segunda hipoteca: deposita o devido ao primeiro e cita o devedor para remir em 5 dias; se o devedor quiser remir, o credor é notificado para receber, e o depósito do autor fica sem efeito. Na execução, não se remi antes da primeira praça nem depois da arrematação.
+- Execução **extrajudicial** da hipoteca foi admitida pela Lei 14.711/2023.
+Q Não purgada a mora no prazo, na alienação fiduciária de imóvel:
+* consolida-se a propriedade no credor fiduciário
+- o contrato é anulado
+- o juiz decreta a penhora
+- o devedor perde só a posse
+C: Lei 9.514/1997, art. 26.
+Q O devedor fiduciante intimado tem para purgar a mora:
+- 5 dias
+* 15 dias
+- 30 dias
+- 60 dias
+C: Art. 26, § 1º.
+Q A execução extrajudicial da alienação fiduciária de imóvel é constitucional.
+= Certo
+C: STF, Tema 982.
+Q O credor fiduciário responde pelo IPTU desde o registro do contrato.
+= Errado
+C: Só após consolidar a propriedade e se imitir na posse (Tema 1.158).
+Q A hipoteca firmada entre construtora e banco vale contra o adquirente que pagou a unidade.
+= Errado
+C: Súmula 308 do STJ.
+Q A hipoteca perime após:
+- 10 anos
+- 20 anos
+* 30 anos
+- 50 anos
+C: Art. 1.485 do CC.
+
+FASE quiz Imóveis rurais
+### Imóvel rural e georreferenciamento
+- Legislação agrária usa o **critério da finalidade**: rural é o prédio rústico destinado à exploração agrícola, pecuária, extrativa ou agroindustrial, **qualquer que seja a localização**. Em área urbana com destinação rural, incide **ITR**.
+- Matrícula rural exige código do imóvel e dados do **CCIR** (cadastro no **SNCR** do Incra).
+- **Georreferenciamento** (Lei 10.267/2001): memorial com coordenadas do Sistema Geodésico Brasileiro, por profissional com **ART**, **certificado pelo Incra** (sem sobreposição; consultável no **Sigef**). Obrigatório no desmembramento, parcelamento, remembramento e em toda transferência, nos prazos do Decreto 4.449/2002.
+- **Isenção de custos** do georreferenciamento até **4 módulos fiscais**; dispensada a anuência dos confrontantes, basta declaração do requerente.
+- Não se cria imóvel rural menor que a **fração mínima de parcelamento**.
+- Aquisição por **estrangeiro**: cadastro especial no RI.
+
+### Estatuto da Terra e regularização na Amazônia
+- **Arrendamento** (aluguel da terra): preço máximo de **15%** do valor cadastral (30% na exploração intensiva parcial); prazo mínimo de **3 anos**; renovação automática sem notificação **6 meses** antes; **preferência** na compra em 30 dias da notificação.
+- **Parceria**: partilha de lucros e riscos; prazo mínimo de **3 anos**; quota do proprietário de **20%** (só terra nua) a **75%**.
+- Reforma agrária: título de domínio e **CDRU** têm cláusulas resolutivas, são outorgados após **medição e demarcação** e são **inegociáveis por 10 anos**.
+- **Lei 11.952/2009** (Amazônia Legal): ocupante **brasileiro nato ou naturalizado**, **sem imóvel rural** em qualquer parte do país, praticando **cultura efetiva** (exploração agropecuária, extrativa, florestal, pesqueira, de turismo ou similar), com ocupação anterior a 22/07/2008.
+Q Para a legislação agrária, imóvel rural se define pela localização fora do perímetro urbano.
+= Errado
+C: Vale o critério da destinação (finalidade).
+Q A isenção de custos do georreferenciamento alcança imóveis de até:
+- 2 módulos fiscais
+* 4 módulos fiscais
+- 15 módulos fiscais
+- 100 hectares
+C: Art. 176, § 3º, da LRP.
+Q Quem certifica que o memorial georreferenciado não se sobrepõe a outros é:
+* o Incra
+- o oficial do RI
+- o município
+- o IBGE
+C: Art. 176, § 5º.
+Q O título da reforma agrária é inegociável pelo prazo de:
+- 5 anos
+* 10 anos
+- 15 anos
+- 20 anos
+C: Art. 189 da CF e Lei 8.629/1993.
+Q No arrendamento rural por prazo indeterminado, presume-se o prazo mínimo de:
+- 1 ano
+* 3 anos
+- 5 anos
+- 10 anos
+C: Art. 95, II, do Estatuto da Terra.
+Q Para regularizar ocupação na Amazônia Legal pela Lei 11.952/2009, o ocupante não pode ser proprietário de imóvel rural em qualquer parte do país.
+= Certo
+C: Art. 5º.
+
+FASE mem Números do mundo rural
+P Isenção de custos do georreferenciamento = Até 4 módulos fiscais
+P Inegociabilidade do título da reforma agrária = 10 anos
+P Preço máximo do arrendamento = 15% do valor cadastral
+P Prazo mínimo de arrendamento e de parceria = 3 anos
+P Notificação para não renovar o arrendamento = 6 meses antes
+P Usucapião especial rural = 5 anos, até 50 hectares
+
+FASE quiz Regularização fundiária urbana
+### Reurb (Lei 13.465/2017)
+- **Reurb-S**: núcleos ocupados predominantemente por **baixa renda**, declarados pelo Município. **Reurb-E**: demais casos.
+- Admitida em áreas **públicas ou privadas**; dispensa título individualizado e **não exige ZEIS**.
+- Termina com a **Certidão de Regularização Fundiária (CRF)**; o registro do projeto e a **constituição de direitos reais** aos beneficiários podem ser feitos em **ato único**.
+- **Legitimação fundiária**: forma **originária** de aquisição, conferida por ato do poder público.
+- Na Reurb-S, os atos registrais são **isentos de custas e emolumentos**.
+- **Usucapião especial coletiva** (Estatuto da Cidade, art. 10): 5 anos, frações iguais salvo acordo; forma **condomínio especial indivisível**, extinguível por **2/3** dos condôminos em caso de urbanização posterior.
+- Município pode pedir abertura de matrícula de área pública sem registro anterior, com planta, memorial e intimação dos confrontantes.
+Q A Reurb pode alcançar núcleos urbanos informais situados em áreas públicas.
+= Certo
+C: Lei 13.465/2017.
+Q A legitimação fundiária é forma de aquisição:
+* originária da propriedade
+- derivada, dependente do título anterior
+- só da posse
+- por usucapião judicial
+C: Lei 13.465/2017, art. 23.
+Q Na Reurb-S, os atos de registro são gratuitos.
+= Certo
+C: Isenção de custas e emolumentos.
+Q A instituição de ZEIS é requisito da Reurb.
+= Errado
+C: Não é requisito.
+Q O condomínio da usucapião coletiva pode ser extinto, após urbanização, por deliberação de:
+- maioria simples
+* 2/3 dos condôminos
+- unanimidade
+- maioria absoluta
+C: Art. 10, § 4º, do Estatuto da Cidade.
+
+FASE boss Chefe: Registro de Imóveis II
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) A incorporadora Alfa, cujo terreno tinha ônus real para garantir a obrigação de construir o empreendimento, quis submeter a incorporação ao patrimônio de afetação. Pela Lei nº 4.591/1964, esse patrimônio de afetação:
+- será administrado pela comissão de representantes, com fiscalização da incorporadora;
+- abrange o preço da fração ideal de terreno de cada unidade vendida, na construção por empreitada;
+- deve corresponder a cada unidade, formando um patrimônio separado por unidade;
+- não abrange os recursos que excederem o necessário para a obra, sem computar o financiamento da construção;
+* pode ser constituído por averbação no registro de imóveis, o que não é impedido pelos ônus reais que garantem a obrigação de construir.
+C: A afetação se constitui por averbação, e ônus reais para garantir a aquisição do terreno ou a obrigação de construir não a impedem (art. 31-A e 31-B). Quem administra é o incorporador.
+Q (ENAC 2025.1) Foi requerido o remembramento de imóveis rurais cuja área somada equivale a cinco módulos fiscais. Pela Lei nº 6.015/1973, o oficial concluiu corretamente que:
+- há isenção de custos ao proprietário, considerando a área;
+- basta a indicação do código de cada imóvel no Incra;
+* cabe ao Incra certificar que a poligonal do memorial descritivo atende ao seu cadastro e às exigências técnicas;
+- exige-se a anuência dos confrontantes, não bastando declaração do requerente;
+- exige-se memorial descritivo, dispensado o georreferenciamento.
+C: No desmembramento, parcelamento ou remembramento rural exige-se memorial georreferenciado certificado pelo Incra (sem sobreposição). A isenção vale até 4 módulos fiscais, e basta a declaração do requerente de que respeitou as confrontações (art. 176, §§ 3º a 5º e 13).
+Q (ENAC 2025.1) Mário, estudando a Lei nº 11.952/2009 (regularização fundiária na Amazônia Legal), encontrou o conceito: "exploração agropecuária, agroindustrial, extrativa, florestal, pesqueira, de turismo ou outra atividade similar que envolva a exploração do solo". Trata-se do conceito de:
+- ordenamento territorial urbano;
+- exploração indireta;
+- ocupação indireta;
+- exploração direta;
+* cultura efetiva.
+C: Art. 2º, III, da Lei 11.952/2009.
+Q (ENAC 2025.1) Pela Lei nº 6.766/1979, a infraestrutura básica dos parcelamentos em zonas habitacionais declaradas de interesse social (ZHIS) consistirá, no mínimo, de:
+- água potável, esgotamento sanitário e energia, facultativas as vias e o escoamento pluvial;
+- vias e escoamento pluvial, facultativos água, esgoto e energia;
+- vias, escoamento pluvial e água potável, facultativos esgoto e energia;
+- escoamento pluvial, água, esgoto e energia, facultativas as vias;
+* vias de circulação, escoamento das águas pluviais, rede de água potável e soluções para esgotamento sanitário e energia elétrica domiciliar.
+C: Art. 2º, § 6º, da Lei 6.766/1979: nas ZHIS os quatro itens são obrigatórios.
+Q (ENAC 2025.1) Sobre o patrimônio de afetação na incorporação (Lei nº 4.591/1964): I. Não se comunica com os demais bens do incorporador e só responde pelas dívidas da incorporação respectiva. II. Seus bens só podem ser dados em garantia real em operação de crédito destinada integralmente à obra e à entrega das unidades. III. Seus recursos financeiros pagam ou reembolsam as despesas da incorporação. Está correto o que se afirma em:
+- I, apenas;
+- II, apenas;
+- III, apenas;
+- I e III, apenas;
+* I, II e III.
+C: Art. 31-A, §§ 1º, 3º e 6º.
+Q (ENAC 2025.1) Michelle arrematou uma casa em leilão judicial e, antes de registrar a carta de arrematação, recebeu proposta de três pessoas para comprar o imóvel e explorá-lo em multipropriedade. O oficial deve orientar que será necessário:
+* registrar na matrícula a carta de arrematação, a escritura de compra e venda e a convenção de multipropriedade, abrindo uma matrícula para cada fração de tempo;
+- registrar a carta e a escritura e, se quiserem, a convenção no RTD;
+- registrar carta, escritura e convenção, sem matrícula própria para as frações de tempo;
+- abrir nova matrícula para a arrematação, por ser aquisição originária, e outra para cada fração;
+- abrir nova matrícula para a arrematação e registrar a convenção no RTD.
+C: Na multipropriedade há a matrícula do imóvel e uma matrícula para cada fração de tempo (art. 176, § 10, LRP). A arrematação é registrada na matrícula existente.
+
+FASE prova ENAC real 2
+Q (ENAC 2025.2) João vai submeter loteamento ao registro. Pela Lei nº 6.766/1979, entre os documentos, estão certidões negativas de:
+- tributos sobre o imóvel, ações reais por 5 anos e ações penais por crimes ambientais e contra a Administração;
+* tributos federais, estaduais e municipais sobre o imóvel, ações reais referentes ao imóvel por 10 anos e ações penais por crimes contra o patrimônio e contra a Administração Pública;
+- tributos, ações reais por 10 anos e ações penais por crimes ambientais;
+- ações reais por 5 anos e ações penais ambientais e contra a Administração;
+- ações reais por 10 anos e ações penais ambientais.
+C: Art. 18, III, da Lei 6.766/1979.
+Q (ENAC 2025.2) Pela Lei nº 4.591/1964, sobre o síndico do condomínio, é correto afirmar que:
+- pode ser condômino ou pessoa física estranha, mas não pessoa jurídica;
+* pode ser destituído na forma da convenção ou, no silêncio, pelo voto de dois terços dos condôminos presentes em assembleia especialmente convocada;
+- seus atos podem ser sustados pela maioria absoluta em recurso à assembleia;
+- a convenção pode prever subsíndicos com mandato de até 2 anos, vedada a reeleição;
+- deve guardar a documentação por 10 anos.
+C: Art. 22, § 5º. O síndico pode ser pessoa jurídica, o mandato de subsíndico admite reeleição e a guarda de documentos é de 5 anos.
+Q (ENAC 2025.2) Pela Lei nº 9.514/1997, além da propriedade plena, a alienação fiduciária pode ter por objeto, entre outros:
+- bens enfitêuticos, sem laudêmio mesmo na consolidação; propriedade superficiária; pertenças;
+* bens enfitêuticos, com laudêmio se houver consolidação do domínio útil no fiduciário; propriedade superficiária; e bens que, não sendo partes integrantes, servem de modo duradouro ao imóvel;
+- bens enfitêuticos com laudêmio e pertenças, mas não a propriedade superficiária;
+- propriedade superficiária e pertenças, mas não bens enfitêuticos;
+- só a propriedade superficiária.
+C: Art. 22, § 1º (também direito de uso especial para moradia, direito real de uso alienável e direitos da imissão provisória na posse).
+Q (ENAC 2025.2) O credor de segunda hipoteca, antes do vencimento, requereu a remição, depositando o devido ao primeiro credor e pedindo a citação do devedor para remir em 5 dias. Pela Lei nº 6.015/1973, é correto afirmar que:
+- se o primeiro credor estiver executando, a remição pode ocorrer antes da primeira praça ou após a arrematação;
+- se o devedor não remir, o juiz julga a remição por decisão interlocutória;
+* se o devedor comparecer e quiser remir, notifica-se o credor para receber o preço, ficando sem efeito o depósito do autor;
+- cabe agravo interno com efeito suspensivo;
+- exige-se a remição mesmo que o credor assine com o vendedor a escritura de venda do imóvel.
+C: Art. 269 da LRP. Na execução, a remição não se faz antes da primeira praça nem depois do auto de arrematação; o pedido é julgado por sentença.
+Q (ENAC 2025.2) João vai desmembrar imóvel rural e perguntou ao oficial sobre documentos e custos. Na sistemática da Lei nº 10.267/2001:
+- há isenção de custos se o imóvel for produtivo;
+- bastam o código do imóvel e os dados do CCIR;
+- basta o certificado posicional do Incra;
+* há isenção de custos se a soma das áreas dos imóveis rurais de João não exceder quatro módulos fiscais;
+- basta memorial georreferenciado se a área exceder quatro módulos.
+C: O memorial georreferenciado com ART e certificação do Incra é exigido; a isenção de custos vale até 4 módulos fiscais (art. 176, § 3º, LRP).
+Q (ENAC 2026.1) João e Maria receberam concessão de direito real de uso (CDRU) de lote em assentamento da reforma agrária e querem negociá-la. É correto afirmar que a concessão:
+- foi gratuita e a disposição depende das condicionantes legais;
+* contém cláusula resolutiva e foi outorgada após a medição e a demarcação topográfica do imóvel;
+- foi outorgada na implantação do assentamento como antecedente do título de domínio;
+- é inegociável por 20 anos;
+- é a única forma de acesso ao imóvel da reforma agrária.
+C: Lei 8.629/1993, art. 18: título de domínio e CDRU têm cláusulas resolutivas, são outorgados após medição e demarcação e são inegociáveis por 10 anos.
+
+FASE prova ENAC real 3
+Q (ENAC 2026.1) Sinistro destruiu mais de 2/3 de um edifício segurado 100 dias após o habite-se. A assembleia, por votos que representam metade mais uma das frações ideais, decidiu reconstruir; a maioria pediu em juízo a adjudicação das frações da minoria, depositando os valores da avaliação. É correto afirmar que:
+- o prazo legal do seguro não foi observado;
+- o quórum é inválido pela dimensão do sinistro;
+- a adjudicação só produz efeitos após o trânsito em julgado;
+* a adjudicação, se autorizada liminarmente, deve ser averbada pelo oficial do RI com a indicação de que resultou de liminar;
+- a adjudicação não cabe, pela indissolubilidade do condomínio.
+C: Lei 4.591/1964: seguro em 120 dias do habite-se (art. 13); destruição acima de 2/3 com quórum de metade mais uma das frações (art. 14); o juiz pode autorizar liminarmente a adjudicação (art. 15, § 2º).
+Q (ENAC 2026.1) Movimentos pedem a Reurb de núcleo urbano informal em área pública, ocupado há décadas por população de baixa renda. É correto afirmar que:
+- a Reurb não é admitida em área pública;
+- exige justo título e ausência de ação possessória;
+* o registro do projeto e a constituição de direito real em nome dos beneficiários podem ser feitos em ato único;
+- exige título cartorial individualizado e documentos de cada beneficiário;
+- exige Zona Especial de Interesse Social instituída.
+C: Lei 13.465/2017: a Reurb alcança áreas públicas, dispensa título individualizado e ZEIS, e o registro da CRF e a titulação podem ocorrer em ato único.
+Q (ENAC 2026.1) Sobre a portabilidade (transferência) de financiamento imobiliário com garantia real, pela Lei nº 9.514/1997, é correto afirmar que:
+* a nova instituição deve informar à credora original, por escrito ou, se solicitado, eletronicamente, as condições oferecidas ao mutuário, inclusive juros, custo efetivo total, prazo, sistema de pagamento e valor das prestações;
+- o mutuário pode desistir enquanto não pedidos os recursos, arcando com os custos das diligências;
+- a credora original tem até 15 dias úteis para pedir os recursos;
+- a credora original pode exigir ressarcimento do custo de originação, repassável ao mutuário;
+- a desistência é informada à proponente, que tem até 5 dias úteis para transmiti-la.
+C: Lei 9.514/1997, arts. 33-A a 33-F. O mutuário desiste sem custo, e o ressarcimento do custo de originação não pode ser repassado a ele.
+Q (ENAC 2026.1) Pela Lei nº 11.952/2009 (regularização fundiária na Amazônia Legal), o ocupante e seu cônjuge ou companheiro devem, entre outros requisitos:
+* ser brasileiros natos ou naturalizados, não ser proprietários de imóvel rural em qualquer parte do território nacional e praticar cultura efetiva;
+- ser brasileiros natos, não ter imóvel rural no estado e praticar cultura efetiva;
+- não ter imóvel rural no país e praticar exploração direta;
+- não ter imóvel rural no estado e praticar cultura efetiva;
+- ser brasileiros e praticar exploração direta.
+C: Art. 5º (também ocupação mansa e pacífica anterior a 22/07/2008 e não ter sido beneficiado pela reforma agrária).

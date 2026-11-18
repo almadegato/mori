@@ -1,0 +1,462 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Notarial e Registral · Registro Civil das Pessoas Naturais | Direito Notarial e Registral
+
+FASE quiz Atribuições e livros
+### O que se registra no RCPN
+- **Art. 29 da LRP**: nascimentos, casamentos, óbitos, **emancipações**, interdições, sentenças declaratórias de **ausência** e de morte presumida, opções de nacionalidade, sentenças e termos de **união estável**, entre outros.
+- **Livros**: **A** nascimento; **B** casamento; **B-Auxiliar** casamento religioso com efeitos civis; **C** óbito; **C-Auxiliar** **natimortos**; **D** proclamas; **E** demais atos, só no **1º Ofício** (ou 1ª subdivisão) da comarca: emancipação, interdição, ausência, união estável, traslados de assentos estrangeiros.
+- Averbam-se sentenças de separação, divórcio, nulidade e anulação de casamento, reconhecimento de filho, alteração de nome etc. Antes de averbadas, as sentenças **não valem contra terceiros**; o oficial comunica a averbação ao juiz em **48 horas**.
+- **Gratuidade universal**: registro de nascimento, assento de óbito e a **primeira certidão** de cada. Pobres: também as demais certidões, sem menção à pobreza.
+- **Unidades interligadas** nas maternidades registram e emitem a certidão antes da alta.
+- O RCPN é também **Ofício da Cidadania**: pode emitir documentos (CPF, RG) por convênio.
+Q O natimorto é registrado no Livro:
+- A
+- C
+* C-Auxiliar
+- E
+C: Art. 33 da LRP.
+Q A emancipação é registrada no Livro E do 1º Ofício da comarca.
+= Certo
+C: Assim como interdição, ausência e união estável.
+Q O registro de nascimento é gratuito só para quem comprovar pobreza.
+= Errado
+C: Nascimento, óbito e primeira certidão são gratuitos para todos (art. 30).
+Q Averbada a sentença de nulidade do casamento, o oficial comunica ao juiz em:
+- 24 horas
+* 48 horas
+- 5 dias
+- 15 dias
+C: Art. 100, § 4º.
+Q A certidão emitida dentro da maternidade, logo após o nascimento, é impressa por:
+* unidade interligada
+- sucursal do cartório
+- posto avançado
+- consórcio de cartórios
+C: Sucursal é vedada.
+
+FASE mem Livros do Registro Civil
+P Livro A = Nascimento
+P Livro B = Casamento
+P Livro B-Auxiliar = Casamento religioso com efeitos civis
+P Livro C = Óbito
+P Livro C-Auxiliar = Natimorto
+P Livro E (1º Ofício) = Emancipação, interdição, ausência, união estável, traslados
+
+FASE quiz Nascimento
+### Registro de nascimento
+- **Prazo**: **15 dias**, ampliado em até **3 meses** para lugares distantes mais de 30 km da sede; faltando ou impedido um dos pais, o outro declarante tem o prazo **prorrogado por 45 dias** (arts. 50 e 52).
+- **Declarantes**: pai ou mãe, **isoladamente ou em conjunto**; na falta, parente, administrador do hospital, médico ou parteira.
+- **Local**: lugar do parto ou da residência dos pais.
+- **Naturalidade**: município do **nascimento** ou da **residência da mãe** na data do nascimento, à escolha do declarante.
+- **DNV** é obrigatória; o **nome do pai** nela não prova paternidade. Divergência de nome entre DNV e registro: **prevalece o escolhido no registro**, sem retificar a DNV.
+- Se duvidar da declaração, o oficial pode **ir à casa** do recém-nascido ou exigir atestado médico ou de parteira.
+- **Registro tardio**: feito direto no cartório; havendo dúvida, o oficial submete ao juiz.
+- **Filho de estrangeiros com um deles a serviço de seu país**: registro no **Livro E**, com a observação de que **não é brasileiro**.
+Q O prazo geral para o registro de nascimento é de:
+- 5 dias
+* 15 dias
+- 30 dias
+- 60 dias
+C: Art. 50, ampliado para lugares distantes.
+Q A naturalidade pode ser do município de residência do pai.
+= Errado
+C: Do nascimento ou da residência da mãe (art. 54, § 4º).
+Q A mãe pode declarar o nascimento sozinha, mesmo havendo pai.
+= Certo
+C: Pai ou mãe, isoladamente ou em conjunto (art. 52).
+Q Divergindo o nome do bebê na DNV e no pedido do declarante:
+* prevalece o escolhido no registro, sem retificar a DNV
+- prevalece o da DNV
+- é preciso retificar a DNV
+- o registro fica suspenso
+C: Lei 6.015/1973, art. 54.
+Q Filho de diplomata estrangeiro a serviço de seu país, nascido no Brasil, é registrado no Livro E, como não brasileiro.
+= Certo
+C: Art. 12, I, a, da CF.
+
+FASE quiz Filiação
+### Reconhecimento de filhos
+- **Reconhecimento voluntário** é **irrevogável**; pode ser feito no registro, por escritura, testamento ou diretamente no RCPN. Filho **maior** precisa consentir; reconhecimento de filho **menor** feito no cartório depende de **anuência da mãe**.
+- **Socioafetivo** extrajudicial (Código Nacional de Normas): filho com **12 anos ou mais** (consentimento dele se menor de 18), **diferença de 16 anos** entre pretenso pai ou mãe e filho, **parecer do MP**, processado em **qualquer RCPN**; só **um** ascendente socioafetivo pela via extrajudicial.
+- **Multiparentalidade** admitida (STF, Tema 622).
+
+### Reprodução assistida
+- Documentos: DNV; **declaração do diretor técnico da clínica**, com firma reconhecida, indicando a reprodução assistida (heteróloga, se for o caso) e o nome dos beneficiários; certidão de casamento ou de união estável, se houver.
+- Casados ou em união estável: **basta um** comparecer; do contrário, **ambos**.
+- **Gestação por substituição**: o nome da parturiente **não consta** do registro; apresenta-se o termo de compromisso dela.
+- Casais homoafetivos: o registro não distingue ascendência paterna e materna.
+- É **vedado exigir autorização judicial**; o anonimato do doador é preservado.
+Q O reconhecimento voluntário de filho pode ser revogado por quem o fez.
+= Errado
+C: É irrevogável; só se desconstitui judicialmente.
+Q O reconhecimento socioafetivo extrajudicial exige diferença de idade mínima de:
+- 10 anos
+- 15 anos
+* 16 anos
+- 18 anos
+C: Código Nacional de Normas.
+Q O reconhecimento socioafetivo no cartório só é admitido para filhos com pelo menos:
+- 6 anos
+* 12 anos
+- 16 anos
+- 18 anos
+C: Abaixo disso, a via é judicial.
+Q Na gestação por substituição, o nome da gestante consta do registro como mãe.
+= Errado
+C: Não consta; registram-se os beneficiários.
+Q Pais não casados nem em união estável, em reprodução assistida, devem comparecer:
+* ambos
+- só a mãe
+- só o pai
+- nenhum, basta a clínica
+C: Se casados ou em união estável, basta um.
+Q O reconhecimento de filho maior depende do consentimento dele.
+= Certo
+C: Art. 1.614 do CC.
+
+FASE mem Números da filiação e do nascimento
+P Prazo do registro de nascimento = 15 dias
+P Lugar distante mais de 30 km = Prazo ampliado em até 3 meses
+P Prorrogação quando falta um dos pais = 45 dias
+P Idade mínima para socioafetivo no cartório = 12 anos
+P Diferença mínima no socioafetivo = 16 anos
+P Pais casados em reprodução assistida = Basta um comparecer
+
+FASE quiz Nome
+### Alteração de nome (Lei 14.382/2022)
+- **Prenome**: após a maioridade, alteração **imotivada** direto no cartório, **uma única vez**; desfazer exige sentença (art. 56). O oficial pode recusar se suspeitar de fraude ou má-fé.
+- **Sobrenome** (art. 57), direto no cartório: incluir sobrenomes familiares; incluir ou excluir sobrenome do **cônjuge**; excluir sobrenome do ex-cônjuge após o divórcio; incluir sobrenome do **padrasto ou madrasta**, com concordância deles e sem prejuízo dos apelidos de família; alterar por mudança do sobrenome dos pais.
+- **Pessoa trans**: alteração de **prenome e sexo** direto no cartório, para maiores de 18, **sem cirurgia, laudo ou ação judicial** (STF, ADI 4.275).
+- Menor: alteração do prenome nos 15 dias após o registro, por oposição dos pais; depois, via judicial.
+- **Natimorto**: os pais podem dar nome a ele.
+- Princípio da **imutabilidade relativa** do nome; agnome (Filho, Júnior) diferencia homônimos.
+Q Após a maioridade, a alteração imotivada do prenome no cartório pode ser feita:
+* uma única vez
+- duas vezes
+- sem limite
+- só com autorização judicial
+C: Art. 56 da LRP.
+Q A inclusão do sobrenome do padrasto exige a concordância dele.
+= Certo
+C: Art. 57, § 8º.
+Q A pessoa trans precisa de cirurgia ou laudo para alterar prenome e sexo no cartório.
+= Errado
+C: STF, ADI 4.275.
+Q A inclusão do sobrenome do padrasto obriga excluir o do pai biológico.
+= Errado
+C: Preservam-se os apelidos de família.
+Q Os pais podem atribuir nome ao filho natimorto.
+= Certo
+C: Registro no Livro C-Auxiliar, sem CPF.
+
+FASE quiz Casamento e união estável
+### Habilitação e celebração
+- Requerimento dos nubentes (ou procurador) com documentos; **edital de proclamas** por **15 dias** (hoje também eletrônico), **dispensável em urgência**.
+- O oficial tem o **dever** de esclarecer os nubentes sobre invalidades e regimes de bens.
+- **Impugnação** (oficial, MP ou terceiro): a habilitação vai ao **juiz**. Oposição de impedimentos e causas suspensivas: **escrita e assinada**, com provas.
+- Certificado de habilitação vale **90 dias**.
+- Celebração na sede do cartório, **portas abertas**, **2 testemunhas**; em **edifício particular**, portas abertas e **4 testemunhas** (também 4 se nubente não souber ou não puder escrever).
+- **Nuncupativo** (moléstia grave, iminente risco de vida): **6 testemunhas**.
+- **Religioso com efeitos civis**: registro em **90 dias** da celebração.
+- Separação obrigatória: maiores de **70 anos** (afastável por escritura, STF Tema 1.236) e outras hipóteses do art. 1.641.
+
+### União estável no RCPN
+- Registro no **Livro E** de: sentenças, **termos declaratórios** feitos no RCPN e escrituras públicas de reconhecimento e dissolução (art. 94-A).
+- **Alteração do regime** de bens da união estável registrada: no RCPN, pelos companheiros pessoalmente ou por procuração pública, com efeitos **para o futuro**.
+- **Conversão** da união estável em casamento: requerida ao oficial do RCPN.
+- Sentença estrangeira de **divórcio consensual puro** é averbada **sem homologação** do STJ.
+Q O edital de proclamas fica publicado por:
+- 10 dias
+* 15 dias
+- 30 dias
+- 90 dias
+C: Art. 1.527 do CC; dispensável em urgência.
+Q A eficácia da habilitação para o casamento é de:
+- 30 dias
+- 60 dias
+* 90 dias
+- 1 ano
+C: Art. 1.532 do CC.
+Q O casamento celebrado em casa particular exige:
+- 2 testemunhas
+* 4 testemunhas, com portas abertas
+- 6 testemunhas
+- autorização judicial
+C: Art. 1.534, §§ 1º e 2º.
+Q O casamento nuncupativo exige seis testemunhas.
+= Certo
+C: Art. 1.540 do CC.
+Q Os companheiros podem fazer termo declaratório de união estável no próprio RCPN.
+= Certo
+C: Art. 94-A da LRP.
+Q A alteração do regime de bens da união estável registrada produz efeitos:
+- retroativos à data do início da união
+* para o futuro, respeitados direitos de terceiros
+- só após homologação
+- só para bens imóveis
+C: Efeitos ex nunc.
+
+FASE mem Prazos e testemunhas do casamento
+P Edital de proclamas = 15 dias
+P Validade da habilitação = 90 dias
+P Registro do casamento religioso = 90 dias da celebração
+P Casamento no cartório = 2 testemunhas
+P Casamento em edifício particular = 4 testemunhas
+P Casamento nuncupativo = 6 testemunhas
+
+FASE quiz Óbito, natimorto e ausência
+### Óbito e natimorto
+- Óbito registrado à vista de **atestado médico** (ou de duas testemunhas, sem médico); nenhum **sepultamento** sem certidão do assento.
+- **Nascido vivo que morre logo**: registram-se **nascimento (Livro A) e óbito (Livro C)**, com nome. **Natimorto**: **Livro C-Auxiliar**, com nome se os pais quiserem, **sem CPF**.
+- **Morte presumida sem ausência** (art. 7º do CC): perigo de vida ou desaparecido em campanha; só depois de **esgotadas as buscas**; a **sentença** fixa a data provável do falecimento.
+
+### Ausência
+- Declarada a ausência, nomeia-se **curador**; **sucessão provisória** após **1 ano** da arrecadação (ou **3 anos** se deixou procurador); **sucessão definitiva** **10 anos** após o trânsito da provisória.
+- Sucessão definitiva direta: ausente com **80 anos** e **5 anos** sem notícias (art. 38).
+- Pode haver procedimento de ausência mesmo **sem bens**, se houver outro interesse jurídico.
+Q Bebê que nasce com vida e morre minutos depois tem registrados:
+* nascimento no Livro A e óbito no Livro C
+- só o óbito no Livro C-Auxiliar
+- só o nascimento
+- natimorto no Livro C-Auxiliar
+C: Natimorto é só quem nasce sem vida.
+Q A morte presumida sem decretação de ausência só pode ser requerida depois de esgotadas as buscas, e a sentença fixa a data provável do falecimento.
+= Certo
+C: Art. 7º, parágrafo único, do CC.
+Q A sucessão provisória pode ser aberta após decorrido da arrecadação:
+- 6 meses
+* 1 ano
+- 5 anos
+- 10 anos
+C: Art. 26; 3 anos se o ausente deixou procurador.
+Q Cabe sucessão definitiva direta se o ausente tem 80 anos e as últimas notícias datam de:
+- 1 ano
+- 3 anos
+* 5 anos
+- 10 anos
+C: Art. 38 do CC.
+Q Não se gera CPF para o natimorto.
+= Certo
+C: Código Nacional de Normas.
+
+FASE quiz Estrangeiros e retificações
+### Traslados e atos estrangeiros
+- Assentos de brasileiros lavrados no exterior são **trasladados** no **Livro E** do **1º Ofício do domicílio** do registrado ou, sem domicílio no Brasil, do **1º Ofício do DF**.
+- Exigem **legalização consular ou apostila** (se o país for parte da Convenção) e **tradução juramentada**.
+- No traslado de casamento: certidão estrangeira, certidão de nascimento do **cônjuge brasileiro** e requerimento de **um dos cônjuges**. Omissão do **regime de bens** não impede o traslado; averba-se depois **sem autorização judicial**, com a denominação da lei de origem.
+- Sentença estrangeira de **divórcio consensual puro** produz efeitos **sem homologação**; demais sentenças estrangeiras precisam de homologação do STJ.
+
+### Retificação
+- **Administrativa** (art. 110): erros que não exijam indagação, constatáveis por documentos (ex.: regime de bens omitido mas comprovado na habilitação), sem juiz nem MP.
+- **Judicial** (art. 109): restauração, suprimento ou retificação que exija prova; impugnação → prova em **10 dias**, manifestações em **3 dias**, decisão em **5 dias**; sem impugnação, decisão em **5 dias**; recurso: **apelação** com ambos os efeitos; mandado para outra jurisdição vai **por ofício** com "cumpra-se".
+Q Brasileiro sem domicílio no Brasil, casado no exterior, tem o casamento trasladado no:
+- cartório de sua naturalidade
+* 1º Ofício do RCPN do Distrito Federal
+- consulado
+- cartório escolhido livremente
+C: Livro E.
+Q A omissão do regime de bens na certidão estrangeira impede o traslado do casamento.
+= Errado
+C: O regime pode ser averbado depois, sem autorização judicial.
+Q A sentença estrangeira de divórcio consensual puro depende de homologação do STJ para ser averbada.
+= Errado
+C: Art. 961, § 5º, do CPC.
+Q Erro que não exige indagação, comprovável por documento, é corrigido:
+* administrativamente pelo oficial, sem juiz nem MP
+- só por ação judicial
+- por escritura pública
+- pelo Ministério Público
+C: Art. 110 da LRP.
+Q Da sentença na retificação judicial do registro civil cabe:
+- agravo de instrumento
+* apelação com efeitos devolutivo e suspensivo
+- recurso inominado
+- embargos
+C: Art. 109, § 3º.
+
+FASE boss Chefe: Registro Civil
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) Pedro nasceu na casa dos avós maternos. Quinze dias depois, a mãe, Maria, pediu o registro do nascimento, mas o oficial duvidou da declaração, pois não lhe foi apresentado nenhum documento oficial que comprovasse o fato. Na sistemática da Lei nº 6.015/1973, é correto afirmar que:
+* o oficial pode ir à casa de Pedro verificar a sua existência e realizar o registro;
+- a declaração não pode ser feita por Maria, salvo se comprovada a falta ou o impedimento do pai;
+- como foi ultrapassado o prazo legal, Maria deve solicitar o registro judicialmente;
+- é vedado o registro desacompanhado de atestado médico com as características físicas de Pedro;
+- o oficial deve submeter os fatos ao Ministério Público e depois ao juiz.
+C: Se duvidar da declaração, o oficial pode ir à casa do recém-nascido verificar sua existência ou exigir atestado médico ou de parteira (art. 52, § 1º, LRP). Pai ou mãe podem declarar, isoladamente.
+Q (ENAC 2025.1) Joana, brasileira, casou-se na Ásia com estrangeiro, conforme a lei local. Pediu o traslado do casamento com a certidão estrangeira legalizada e traduzida, sua certidão de nascimento e requerimento só por ela assinado. A certidão estrangeira não menciona o regime de bens, e não foi apresentada a certidão de nascimento do marido. O oficial observou corretamente que o traslado:
+- não pode ser feito, pela omissão do regime de bens;
+- não pode ser feito, pois o requerimento não foi assinado também pelo marido;
+* pode ser feito, sendo facultada a averbação posterior do regime de bens sem autorização judicial;
+- não pode ser feito, por falta da certidão de nascimento do cônjuge estrangeiro;
+- pode ser feito, mas depende de autorização judicial e da lei estrangeira anexada.
+C: A omissão do regime de bens não impede o traslado; ele pode ser averbado depois, sem autorização judicial. Basta a certidão de nascimento do cônjuge brasileiro e requerimento de um dos cônjuges (Res. CNJ 155/2012).
+Q (ENAC 2025.1) Óvulos de Maria foram fecundados com sêmen de João e implantados no útero de Joana, que assinou termo de compromisso de cessão temporária do útero. Maria e João não são casados nem vivem em união estável. Sobre o registro de Pedro, nascido desse procedimento, é correto afirmar que:
+- deve ser averbado no registro o nome de Joana;
+* tanto Maria como João precisam comparecer ao ato de registro;
+- deve ser reconhecido o parentesco entre Joana e Pedro;
+- o registro deve ser antecedido de autorização judicial;
+- os documentos, após o registro, devem ser arquivados pelo juiz.
+C: Só um dos pais pode comparecer sozinho se forem casados ou viverem em união estável; não sendo o caso, ambos comparecem. O nome da gestante não consta do registro, não há autorização judicial e os documentos ficam no cartório.
+Q (ENAC 2025.1) Ana obteve sentença de anulação do casamento, da qual Pedro apelou. Pela Lei nº 6.015/1973, sobre a averbação da decisão, é correto afirmar que:
+- a sentença pode ser averbada se o recurso não tiver efeito suspensivo;
+- o oficial que não averbar no momento oportuno perderá a delegação;
+- a sentença produz efeitos contra terceiros desde o trânsito em julgado;
+* feita a averbação, o oficial deve comunicá-la em 48 horas ao juízo que expediu o documento;
+- dispensa-se a carta de sentença, bastando cópia autenticada por advogado.
+C: A averbação exige trânsito em julgado; antes dela a sentença não produz efeitos contra terceiros, e o oficial comunica a averbação ao juiz em 48 horas (art. 100 da LRP).
+Q (ENAC 2025.1) José e Maria buscaram informações sobre a habilitação para o casamento. Pelo Código Civil, é correto afirmar que:
+- o edital fica afixado por 10 dias, vedada a dispensa da publicação em caso de urgência;
+- impedimentos e causas suspensivas podem ser opostos por escrito ou oralmente;
+- o oficial só esclarece os nubentes sobre invalidades e regimes de bens se houver requerimento;
+* havendo impugnação do oficial, do Ministério Público ou de terceiro, a habilitação será submetida ao juiz;
+- a habilitação vale por 120 dias, contados do requerimento.
+C: Art. 1.526, parágrafo único. O edital corre por 15 dias e pode ser dispensado na urgência; a oposição é escrita e assinada; esclarecer os nubentes é dever do oficial; a habilitação vale 90 dias da extração do certificado.
+Q (ENAC 2025.1) Pela Lei nº 6.015/1973, serão registrados no Registro Civil das Pessoas Naturais, além dos nascimentos:
+- as emancipações e os casamentos, mas não os óbitos;
+- as emancipações e os óbitos, mas não os casamentos;
+- os casamentos e os óbitos, mas não as emancipações;
+- os óbitos, mas não os casamentos e as emancipações;
+* os casamentos, os óbitos e as emancipações.
+C: Art. 29 da LRP (também interdições, ausências, opções de nacionalidade e sentenças de união estável).
+
+FASE prova ENAC real 2
+Q (ENAC 2025.1) Pela Lei nº 6.015/1973, sobre divergências entre a Declaração de Nascido Vivo (DNV) e o registro, é correto afirmar que a divergência:
+* parcial entre o nome do recém-nascido na DNV e o escolhido perante o registrador não é motivo para retificar a DNV, prevalecendo o nome escolhido no registro;
+- parcial entre o nome na DNV e o escolhido no registro não é motivo para retificar a DNV, prevalecendo o da DNV;
+- total entre o nome do pai na DNV e o verificado pelo registrador não é motivo para retificar a DNV, prevalecendo o da DNV;
+- parcial entre o nome na DNV e o escolhido no registro é motivo para retificar a DNV;
+- total entre o nome do pai na DNV e o verificado pelo registrador é motivo para retificar a DNV.
+C: Prevalece o nome escolhido no registro, e o nome do pai na DNV não prova paternidade; essas divergências não exigem retificação da DNV.
+Q (ENAC 2025.1) Pela Lei nº 6.015/1973, sobre o pedido judicial de restauração, suprimento ou retificação de assento no Registro Civil, é correto afirmar que:
+* julgado procedente o pedido, o juiz manda expedir mandado para lavrar, restaurar ou retificar o assento, indicando com precisão os fatos a corrigir;
+- havendo impugnação, a prova é produzida em 10 dias, ouvidos em 5 dias os interessados, o MP e o oficial, e o juiz decide em 10 dias;
+- a cumprir em outra jurisdição, o mandado vai por carta rogatória;
+- sem impugnação, o juiz decide de plano em 10 dias;
+- da decisão cabe agravo de instrumento com ambos os efeitos.
+C: Art. 109, § 4º. Prazos: prova em 10 dias, manifestações em 3 dias, decisão em 5; outra jurisdição: ofício com "cumpra-se"; recurso: apelação com ambos os efeitos.
+Q (ENAC 2025.1) O filho de Manoela nasceu com vida, com 30 semanas, e faleceu logo após. Ela pediu o registro, dando-lhe o nome de Felipe, e dias depois o companheiro foi ao cartório declarar a paternidade. O oficial deverá:
+* registrar o nascimento e o óbito nos Livros A e C, admitindo o nome, e averbar a paternidade declarada depois, com anuência da mãe;
+- registrar nascimento e óbito no Livro C-Auxiliar, com nome, e averbar a paternidade com anuência da mãe;
+- registrar nos Livros A e C, com nome, e averbar a paternidade sem anuência da mãe;
+- registrar nos Livros A e C-Auxiliar e registrar a paternidade sem anuência da mãe;
+- registrar só o óbito no Livro C-Auxiliar, sem nome, por ser natimorto.
+C: Quem nasce com vida e morre logo tem nascimento (Livro A) e óbito (Livro C); o C-Auxiliar é do natimorto. O reconhecimento posterior de filho menor é averbado com anuência da mãe.
+Q (ENAC 2025.1) Ava, brasileira registrada no 4º RCPN do Rio de Janeiro, casou-se e morreu no Egito, onde morava, e os atos foram lavrados pela autoridade local. Para trasladar os assentos, o viúvo deve apresentar, além da certidão de nascimento de Ava:
+* requerimento ao 1º Ofício do RCPN do Distrito Federal, com as certidões de casamento e óbito legalizadas por autoridade consular brasileira e traduzidas por tradutor juramentado;
+- requerimento ao 4º Ofício do RJ, com as certidões legalizadas e traduzidas;
+- requerimento ao 1º Ofício do DF, com tradução e apostila, dispensada a legalização;
+- requerimento ao 4º Ofício do RJ, com tradução e apostila;
+- requerimento ao 4º Ofício do RJ, com legalização e firma atestada por oficial brasileiro.
+C: Sem domicílio no Brasil, o traslado vai ao 1º Ofício do DF (Livro E). O Egito não é parte da Convenção da Apostila, por isso a legalização consular.
+Q (ENAC 2025.2) Poucas horas após o nascimento, a criança foi registrada pelos pais dentro da maternidade, e mãe e filho saíram do hospital com a certidão. Essa certidão foi impressa por um(a):
+* unidade interligada;
+- sucursal do cartório de registro civil;
+- posto avançado do cartório;
+- consórcio dos registradores civis da cidade;
+- posto de expedição do sistema interligado regido pela ICP-Brasil.
+C: As unidades interligadas nas maternidades conectam o estabelecimento de saúde ao RCPN e emitem a certidão (Código Nacional de Normas). Sucursal é vedada.
+Q (ENAC 2025.2) Maria, brasileira, divorciou-se do marido alemão no exterior por sentença de divórcio consensual puro. Pelo Código Nacional de Normas (Provimento nº 149/2023), a averbação dessa sentença:
+* pode ser feita diretamente no assento de casamento, independentemente de prévia homologação;
+- depende de exequatur do STF ou do STJ;
+- depende de homologação pelo STJ e de cumprimento na Justiça Federal;
+- depende de homologação pelo STJ;
+- pode ser feita, e Maria pode retomar o nome de solteira só manifestando isso na averbação.
+C: Divórcio consensual puro (sem partilha, guarda ou alimentos) estrangeiro produz efeitos sem homologação (art. 961, § 5º, CPC) e é averbado direto no RCPN.
+
+FASE prova ENAC real 3
+Q (ENAC 2025.2) Pedro, companheiro de Antônia há 15 anos, quer adotar Maria, de 10 anos, filha de Antônia e de Inácio, pai que está em lugar incerto e nunca teve contato com a criança. Preenchidos os requisitos, essa adoção:
+- pode ser requerida diretamente ao oficial do RCPN;
+- gera averbação da troca do nome de Inácio pelo de Pedro, sem cancelar o registro original;
+- deve ir ao Ministério Público pelo oficial e, se o parecer for negativo, ao juiz;
+- gera averbação das novas informações, citando nas certidões os dados do processo;
+* gera um novo registro de nascimento, que pode ser lavrado no cartório da residência de Pedro, se for outra circunscrição.
+C: Adoção é sempre judicial; a sentença cancela o registro original e gera novo registro, que pode ser lavrado no cartório da residência do adotante (art. 47 do ECA). Nada consta nas certidões sobre a adoção.
+Q (ENAC 2025.2) A criança X, filha de Pedro e João, casal homoafetivo em união estável, nasceu de reprodução assistida em clínica. Sobre o assento de nascimento, é correto afirmar que:
+- indicará ascendência paterna e materna;
+- exige o comparecimento de Pedro e de João;
+- preserva a ascendência biológica em relação à parturiente e ao doador;
+- terá averbado o nome da gestante por substituição, omitido nas certidões;
+* exige declaração, com firma reconhecida, do diretor técnico da clínica, indicando que X foi gerada por reprodução assistida heteróloga e o nome dos beneficiários.
+C: Código Nacional de Normas. Sendo casados ou em união estável, basta um comparecer; o registro não distingue ascendência paterna e materna e não identifica doador nem gestante.
+Q (ENAC 2025.2) Uma pessoa maior de idade quer mudar o prenome que lhe causa desconforto desde a infância, embora não o exponha ao ridículo. O oficial do RCPN informou corretamente que:
+- não estão preenchidos os requisitos para a alteração administrativa;
+- deve pedir ao juiz, com instrução probatória se necessário;
+* o prenome pode ser alterado sem decisão judicial, mas fica vedada nova alteração extrajudicial;
+- pode alterar, mas não pode escolher nome idêntico ao de outra pessoa da família, mesmo com agnome;
+- pode alterar extrajudicialmente mesmo com processo judicial em curso, que perderá o objeto.
+C: Após a maioridade, a alteração imotivada do prenome se faz direto no cartório, uma única vez; desfazê-la exige sentença (art. 56 da LRP, Lei 14.382/2022).
+Q (ENAC 2025.2) Ana e Pedro vivem em união estável e querem formalizá-la no plano extrajudicial. O oficial do RCPN informou corretamente que:
+- devem converter a união estável em casamento;
+* podem firmar termo declaratório de reconhecimento da união estável perante o oficial do RCPN, que será registrado;
+- basta a prole comum para o registro, sem outra formalidade;
+- devem fazer escritura no tabelionato de notas, que será registrada;
+- o registro exige documentos da data de início para valer contra terceiros.
+C: Pela Lei 14.382/2022, registram-se no Livro E o termo declaratório feito no RCPN, a escritura pública ou a sentença (art. 94-A da LRP).
+Q (ENAC 2025.2) Maria quer reconhecer a maternidade socioafetiva de Joana, de 13 anos, filha registral de Pedro e Antônia. Uma conhecida disse: I. uma vez feito, o reconhecimento não pode ser revogado por Maria; II. Maria deve ser pelo menos 15 anos mais velha que Joana; III. o pedido pode ser processado em RCPN diverso daquele do assento. É correto o que consta em:
+- I, apenas;
+- II, apenas;
+* I e III, apenas;
+- II e III, apenas;
+- I, II e III.
+C: O reconhecimento é irrevogável (só se desfaz judicialmente) e pode ser feito em qualquer RCPN. A diferença mínima de idade é de 16 anos.
+Q (ENAC 2025.2) O médico constatou que o filho de Maria e João nasceu morto. O casal disse ao cartório que queria "registrar o nascimento". O oficial informou corretamente que:
+- deve ser feito apenas o assento de óbito;
+- não pode ser feito nenhum registro;
+- o enterro depende de autorização judicial;
+- devem ser feitos dois assentos, de nascimento e de óbito;
+* podem atribuir nome ao natimorto, e não será gerado CPF.
+C: O natimorto é registrado no Livro C-Auxiliar, com os elementos que couberem, inclusive o nome se os pais quiserem, sem emissão de CPF. Nascimento e óbito separados são para quem nasceu vivo.
+
+FASE prova ENAC real 4
+Q (ENAC 2025.2) Luana e Lucas querem casar fora da sede do cartório, em um local de forte vínculo sentimental. Pelo Código Civil, o casamento:
+- pode ser fora da sede, só em prédio público, com portas abertas ou fechadas e duas testemunhas;
+- pode ser fora da sede, só em prédio público, com portas abertas e quatro testemunhas;
+* pode ser fora da sede, em prédio particular, que ficará de portas abertas durante o ato, com quatro testemunhas;
+- depende de autorização judicial;
+- não pode ocorrer fora da sede do cartório.
+C: Art. 1.534: na sede, a portas abertas, com 2 testemunhas; em edifício particular, portas abertas e 4 testemunhas (também 4 se um nubente não souber ou não puder escrever).
+Q (ENAC 2025.2) José perdeu o pai e, no mesmo mês, nasceu seu filho. Pela Lei nº 6.015/1973, José:
+- paga pelo nascimento; o óbito é gratuito só se for hipossuficiente;
+- o nascimento é gratuito só se for hipossuficiente; paga o óbito;
+* não paga emolumentos pelo registro de nascimento nem pelo assento de óbito, qualquer que seja sua situação econômica;
+- não paga nenhum dos dois, desde que hipossuficiente;
+- paga os dois registros.
+C: Art. 30 da LRP: registro de nascimento, assento de óbito e a primeira certidão de cada um são gratuitos para todos.
+Q (ENAC 2026.1) Maria, brasileira, casou-se com espanhol no Bahrein e pediu o traslado no RCPN do domicílio do casal. A certidão estrangeira não menciona o regime de bens. O oficial esclareceu corretamente que:
+- o traslado é possível, mas a averbação posterior do regime exige autorização judicial;
+- casamento e regime são indissociáveis, sem traslado de um sem o outro;
+- a omissão atrai a comunhão parcial, salvo pacto posterior;
+* o traslado é possível, e o regime, quando averbado, deve observar o nomen juris de origem, ainda que não corresponda aos regimes brasileiros;
+- o traslado só é admitido se justificada a omissão, exigida autorização judicial para averbar o regime.
+C: A omissão do regime não impede o traslado; o regime pode ser averbado depois, sem autorização judicial, com a denominação da lei estrangeira (normas do CNJ sobre traslado).
+Q (ENAC 2026.1) O assento de casamento foi lavrado sem o regime de bens por equívoco, embora a habilitação contenha elementos seguros sobre o regime adotado. Trata-se de:
+- retificação só judicial;
+- suprimento parcial só judicial;
+- suprimento parcial extrajudicial;
+- restauração parcial judicial;
+* retificação de assento, que pode ser feita na via extrajudicial.
+C: Erro que não exige indagação, comprovável por documentos do próprio cartório, admite retificação administrativa (art. 110 da LRP).
+Q (ENAC 2026.1) Rudolf, austríaco, é adido militar na Embaixada da Áustria; a esposa, da Tanzânia, deu à luz no Brasil. Rudolf foi registrar o filho. O oficial deve:
+- recusar o registro, pois a criança não é brasileira;
+- recusar, por turismo obstétrico;
+- lavrar no Livro A com a observação;
+* lavrar o registro no Livro E, com a observação de que a criança não tem nacionalidade brasileira;
+- lavrar no Livro A atribuindo nacionalidade brasileira.
+C: Filho de estrangeiros com um deles a serviço de seu país não é brasileiro nato (art. 12, I, a, CF); o registro vai ao Livro E do 1º Ofício, com essa observação.
+Q (ENAC 2026.1) Matheus nasceu no Município Alfa; a mãe reside em Beta e o pai em Sigma. Pela Lei nº 6.015/1973, a naturalidade:
+* poderá ser dos Municípios Alfa ou Beta, cabendo a opção ao declarante no ato do registro;
+- Alfa, Beta ou Sigma, à escolha do declarante;
+- Alfa, Beta ou Sigma, à escolha da mãe;
+- será de Beta;
+- será de Alfa.
+C: Art. 54, § 4º: município do nascimento ou de residência da mãe na data do nascimento.
+
+Q (ENAC 2026.1) Bianca, 28 anos, criada pelo padrasto Jonas, pediu ao RCPN a inclusão do sobrenome dele, com a concordância expressa de Jonas. O requerimento:
+* comporta deferimento direto pelo oficial, dispensada a via judicial, com a anuência do padrasto e preservados os sobrenomes de família originais;
+- depende de procedimento com oitiva do MP;
+- está precluso, pois só valeria no primeiro ano após a maioridade;
+- exige excluir o sobrenome do pai biológico;
+- exige ação judicial.
+C: Art. 57, § 8º, da LRP (Lei 14.382/2022): averba-se o nome de família do padrasto ou madrasta, com concordância deles, sem prejuízo dos apelidos de família.

@@ -1,0 +1,540 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Direito Civil | Direito Civil
+
+FASE quiz Pessoas e capacidade
+### Capacidade e emancipação
+- **Absolutamente incapazes**: só os **menores de 16 anos** (art. 3º, após o Estatuto da Pessoa com Deficiência).
+- **Relativamente incapazes**: maiores de 16 e menores de 18; ébrios habituais e viciados em tóxico; quem, por causa transitória ou permanente, não puder exprimir a vontade; pródigos.
+- Deficiência **não** afeta a capacidade civil. **Curatela** é medida extraordinária, restrita a atos **patrimoniais e negociais**. **Tomada de decisão apoiada**: a pessoa escolhe **2 apoiadores** que a **auxiliam**, sem representá-la.
+- **Emancipação**: **voluntária** (pais, por **instrumento público**, sem homologação, menor com **16 anos**); **judicial** (tutelado); **legal**: casamento, **emprego público efetivo**, **colação de grau em curso superior**, estabelecimento civil ou comercial ou **relação de emprego** com **economia própria**, aos 16 anos.
+
+### Ausência e morte presumida
+- Ausência: curador; **sucessão provisória** após **1 ano** da arrecadação (**3 anos** se deixou procurador); **definitiva** **10 anos** após o trânsito da provisória, ou direto se o ausente tem **80 anos** e **5 anos** sem notícias.
+- **Morte presumida sem ausência** (art. 7º): perigo de vida ou desaparecido em campanha ou prisioneiro não encontrado em **2 anos** após a guerra; só após **esgotadas as buscas**; a sentença fixa a data provável.
+- **Comoriência**: morte simultânea presumida quando não se sabe quem morreu primeiro.
+Q Pessoa com deficiência mental moderada pode ser declarada absolutamente incapaz.
+= Errado
+C: Só os menores de 16 anos são absolutamente incapazes.
+Q A emancipação voluntária concedida pelos pais exige:
+* instrumento público, sem homologação judicial, para o menor com 16 anos
+- sentença judicial
+- instrumento particular com firma reconhecida
+- menor com 14 anos
+C: Art. 5º, parágrafo único, I.
+Q A colação de grau em curso superior faz cessar a incapacidade do menor.
+= Certo
+C: Art. 5º, parágrafo único, IV.
+Q Na tomada de decisão apoiada, os apoiadores representam a pessoa e decidem por ela.
+= Errado
+C: Auxiliam; a decisão é da pessoa apoiada (art. 1.783-A).
+Q A sucessão definitiva pode ser requerida diretamente se o ausente tem 80 anos e não há notícias dele há:
+- 1 ano
+* 5 anos
+- 10 anos
+- 2 anos
+C: Art. 38.
+
+FASE mem Idades e prazos da pessoa
+P Absolutamente incapaz = Menor de 16 anos
+P Emancipação voluntária = A partir de 16 anos, por instrumento público
+P Sucessão provisória = 1 ano da arrecadação (3 com procurador)
+P Sucessão definitiva = 10 anos após a provisória
+P Definitiva direta = Ausente com 80 anos e 5 sem notícias
+P Desaparecido em guerra = 2 anos após o fim da guerra
+
+FASE quiz Pessoa jurídica e desconsideração
+### Desconsideração da personalidade
+- **Teoria maior** (art. 50): **abuso** da personalidade por **desvio de finalidade** (uso doloso para lesar credores) ou **confusão patrimonial**.
+- **Confusão patrimonial**: ausência de separação de fato, como **cumprimento repetitivo** pela sociedade de obrigações do **sócio ou administrador** (ou vice-versa) e transferência de ativos sem contraprestação.
+- **Grupo econômico**, por si só, **não** autoriza a desconsideração (§ 4º). A mera expansão do objeto social não é desvio.
+- **Inversa**: atinge a sociedade por dívida do sócio (§ 3º).
+- **Teoria menor** (CDC e ambiental): basta a personalidade ser **obstáculo** ao ressarcimento.
+- A insolvência não é requisito da teoria maior.
+- **Associações**: sem fins econômicos; **fundações**: dotação por **escritura ou testamento**, fiscalizadas pelo **MP**; organizações religiosas têm liberdade de organização.
+- Lei de Liberdade Econômica (13.874/2019): presunção de boa-fé, intervenção **mínima** e excepcional nos contratos, sociedade limitada **unipessoal**.
+Q A desconsideração prevista no Código Civil exige abuso por desvio de finalidade ou confusão patrimonial.
+= Certo
+C: Art. 50 (teoria maior).
+Q A simples existência de grupo econômico autoriza atingir o patrimônio das demais sociedades do grupo.
+= Errado
+C: Art. 50, § 4º.
+Q O cumprimento repetitivo, pela sociedade, de obrigações pessoais do administrador caracteriza:
+* confusão patrimonial
+- desvio de finalidade
+- fraude à execução
+- abuso de direito apenas
+C: Art. 50, § 2º, I.
+Q A desconsideração inversa atinge os bens da sociedade por dívidas do sócio.
+= Certo
+C: Art. 50, § 3º.
+Q A fundação é fiscalizada pelo:
+- Tribunal de Contas
+* Ministério Público
+- Junta Comercial
+- RCPJ
+C: Art. 66 do CC.
+
+FASE quiz Negócio jurídico
+### Defeitos e invalidade
+- **Anuláveis** (prazo decadencial de **4 anos**): **erro**, **dolo**, **coação** (conta da cessação), **estado de perigo** (necessidade de salvar-se, com dolo de aproveitamento), **lesão** (premente necessidade ou inexperiência, prestação desproporcional) e **fraude contra credores**.
+- **Nulos**: agente absolutamente incapaz, objeto ilícito ou impossível, forma não observada, fraude à lei imperativa e **simulação**. Na simulação, **subsiste o negócio dissimulado** se válido na substância e na forma.
+- **Conversão** (art. 170): o negócio nulo vale como outro cujos requisitos contenha, se as partes o quisessem.
+- Nulidade não convalesce pelo tempo e pode ser alegada por qualquer interessado ou pelo MP.
+- **Forma**: escritura para imóveis acima de **30 salários mínimos** (art. 108); doação por escritura ou instrumento particular; **verbal** só para móveis de **pequeno valor**, com tradição imediata (art. 541).
+- Venda de **ascendente a descendente** sem consentimento dos outros descendentes e do cônjuge: **anulável** em **2 anos**.
+- Venda de bem de **menor sob tutela** sem autorização judicial: **nula**.
+Q O negócio celebrado sob coação é:
+- nulo
+* anulável, em 4 anos contados da cessação da coação
+- inexistente
+- válido, se houve proveito
+C: Arts. 171 e 178.
+Q Na simulação, subsiste o negócio dissimulado, se válido na substância e na forma.
+= Certo
+C: Art. 167.
+Q Doação verbal de grande quantia em dinheiro é válida se houver tradição imediata.
+= Errado
+C: Verbal só para bens móveis de pequeno valor (art. 541).
+Q O negócio nulo pode ser convertido em outro se contiver os requisitos deste e as partes o quisessem.
+= Certo
+C: Art. 170.
+Q A venda de ascendente a descendente, sem o consentimento dos demais descendentes, é:
+* anulável
+- nula
+- válida
+- inexistente
+C: Art. 496; prazo de 2 anos.
+
+FASE quiz Posse e propriedade
+### Posse
+- **Justa** (não violenta, clandestina nem precária) ou **injusta**; de **boa-fé** ou **má-fé**; **direta** e **indireta** (desdobramento).
+- Benfeitorias: possuidor de **boa-fé** tem indenização das **necessárias e úteis**, com **retenção**, e pode levantar as voluptuárias; de **má-fé**, só as **necessárias**, sem retenção.
+- Atos de mera **permissão ou tolerância** não induzem posse.
+- Ente público pode intervir na possessória entre particulares alegando o domínio (Súmula 637 do STJ).
+
+### Usucapião e direitos reais
+- **Extraordinária**: **15 anos** (10 com moradia ou obras produtivas), sem título nem boa-fé.
+- **Ordinária**: **10 anos**, justo título e boa-fé (**5** se adquirido onerosamente com registro cancelado e moradia ou investimento).
+- **Especial urbana**: **5 anos**, até **250 m²**, moradia, sem outro imóvel. **Especial rural**: **5 anos**, até **50 ha**, produtiva. **Familiar**: **2 anos**, ex-cônjuge que abandonou o lar, até 250 m².
+- **Coletiva** (Estatuto da Cidade): 5 anos, núcleo informal.
+- Bens públicos não se usucapem; **servidão aparente** pode ser usucapida.
+- **Promessa de compra e venda** registrada gera **direito real** do promitente comprador; sem registro, só direito obrigacional, não oponível ao terceiro que registrou.
+- Direitos reais: propriedade, superfície, servidões, usufruto, uso, habitação, direito do promitente comprador, penhor, hipoteca, anticrese, CUEM, concessão de direito real de uso, **laje** e propriedade fiduciária.
+Q O possuidor de má-fé tem direito de retenção pelas benfeitorias necessárias.
+= Errado
+C: Só indenização das necessárias, sem retenção (art. 1.220).
+Q A usucapião especial urbana exige posse de:
+- 2 anos
+* 5 anos, área até 250 m², para moradia
+- 10 anos
+- 15 anos
+C: Art. 183 da CF.
+Q A usucapião familiar se consuma em:
+* 2 anos
+- 5 anos
+- 10 anos
+- 1 ano
+C: Art. 1.240-A.
+Q A promessa de compra e venda não registrada é oponível ao terceiro de boa-fé que registrou sua compra.
+= Errado
+C: Gera apenas direito obrigacional.
+Q A servidão aparente pode ser adquirida por usucapião.
+= Certo
+C: Art. 1.379.
+
+FASE mem Prazos de usucapião
+P Extraordinária = 15 anos, ou 10 com moradia ou obras
+P Ordinária = 10 anos, com justo título e boa-fé
+P Especial urbana = 5 anos, até 250 m²
+P Especial rural = 5 anos, até 50 hectares
+P Familiar = 2 anos, até 250 m²
+P Ordinária com registro cancelado = 5 anos
+
+FASE quiz Obrigações
+### Transmissão
+- **Cessão de crédito**: eficaz perante o devedor só depois de **notificado** (art. 290); a citação na ação do cessionário supre a notificação. O cessionário de crédito hipotecário pode **averbar** a cessão.
+- **Assunção de dívida**: depende do **consentimento expresso** do credor; o **silêncio é recusa** (art. 299). Exceção: adquirente de **imóvel hipotecado** que assume a dívida; o credor notificado que não impugnar em **30 dias** consente (art. 303).
+
+### Adimplemento e inadimplemento
+- Lugar: em regra o **domicílio do devedor** (dívida quesível); designados dois ou mais lugares, **cabe ao credor escolher**.
+- Pagamento ao **credor putativo**, de boa-fé, é válido.
+- **Solidariedade não se presume**: resulta da lei ou da vontade.
+- **Obrigação indivisível**: o devedor paga a todos juntos ou a um, dando este **caução de ratificação**.
+- **Cláusula penal** não pode exceder o valor da obrigação principal; o juiz a reduz se excessiva.
+- **Mora**: juros desde a citação nas obrigações contratuais ilíquidas; na responsabilidade extracontratual, desde o **evento danoso** (Súmula 54 do STJ).
+- **Adimplemento substancial**: impede a resolução, mas não dispensa o pagamento do saldo.
+Q Na assunção de dívida, o silêncio do credor notificado é, em regra, interpretado como:
+- concordância
+* recusa
+- novação
+- remissão
+C: Art. 299, parágrafo único.
+Q O adquirente de imóvel hipotecado que assume a dívida tem o assentimento presumido se o credor, notificado, não impugnar em:
+- 15 dias
+* 30 dias
+- 60 dias
+- 90 dias
+C: Art. 303.
+Q A cessão de crédito é eficaz perante o devedor independentemente de notificação.
+= Errado
+C: Art. 290.
+Q Designados dois ou mais lugares de pagamento, a escolha cabe:
+* ao credor
+- ao devedor
+- ao juiz
+- ao primeiro lugar indicado
+C: Art. 327, parágrafo único.
+Q A solidariedade passiva presume-se nos contratos empresariais.
+= Errado
+C: Art. 265.
+
+FASE quiz Contratos
+### Contratos em espécie
+- **Doação**: universal (de todos os bens sem reserva) é **nula**; **inoficiosa** é nula no excesso; revogável por **ingratidão** ou inexecução do encargo. Doação a descendente **adianta a legítima**.
+- **Retrovenda**: o vendedor recobra o imóvel em até **3 anos**. **Preempção**: preferência se o comprador quiser vender. **Venda a contento**: só se aperfeiçoa com a aprovação do comprador.
+- **Constituição de renda** em favor de pessoa que morre em **30 dias** de moléstia preexistente é **nula** (art. 808).
+- **Seguro de vida**: não cobre **suicídio** nos **2 primeiros anos** (Súmula 610 do STJ); sem aviso prévio do atraso do prêmio, a indenização é devida.
+- **Fiança**: sem outorga do cônjuge é **totalmente ineficaz** (Súmula 332); o fiador não responde por aditamento a que não anuiu; vale a prorrogação automática, com exoneração por notificação (art. 835); é penhorável o bem de família do **fiador de locação** (Súmula 549).
+- **Locação**: o locador tem **penhor legal** sobre bens do inquilino; a Lei 8.245 admite o CC supletivamente.
+- **Minha Casa, Minha Vida** e imóveis na planta: prazo de entrega não vinculado ao financiamento; **tolerância de 180 dias** válida (Tema 996).
+- **Exceção do contrato não cumprido**: nos contratos bilaterais, ninguém exige a prestação do outro antes de cumprir a sua.
+Q A doação de todos os bens, sem reserva do necessário à subsistência do doador, é nula.
+= Certo
+C: Art. 548.
+Q O prazo máximo para o vendedor exercer o direito de retrato é de:
+- 1 ano
+* 3 anos
+- 5 anos
+- 10 anos
+C: Art. 505.
+Q O seguro de vida não cobre o suicídio nos dois primeiros anos de vigência do contrato.
+= Certo
+C: Art. 798 e Súmula 610 do STJ.
+Q A fiança prestada sem outorga do cônjuge, quando exigida, é:
+- válida
+- nula só quanto à meação
+* totalmente ineficaz
+- anulável pelo fiador
+C: Súmula 332 do STJ.
+Q É nula a constituição de renda em favor de pessoa que vem a falecer, nos 30 dias seguintes, de moléstia que já sofria.
+= Certo
+C: Art. 808.
+
+FASE mem Prazos dos negócios e contratos
+P Anulação por erro, dolo, lesão ou coação = 4 anos
+P Venda de ascendente a descendente = Anulação em 2 anos
+P Retrovenda = Até 3 anos
+P Suicídio no seguro de vida = Sem cobertura nos 2 primeiros anos
+P Tolerância na entrega do imóvel = 180 dias
+P Renda a pessoa enferma = Nula se morrer em 30 dias
+
+FASE quiz Responsabilidade civil
+### Regras e súmulas
+- Regra: responsabilidade **subjetiva** (art. 186); **objetiva** nos casos da lei ou na **atividade de risco** (art. 927, parágrafo único). Abuso de direito é ato ilícito (art. 187).
+- Pais respondem **objetivamente** pelos filhos menores sob sua autoridade; empregador, pelos empregados.
+- Indenização mede-se pela **extensão do dano**; culpa concorrente reduz.
+- **Súmulas**: material e moral cumuláveis (37); estético e moral também (387); **pessoa jurídica** sofre dano moral (227); juros desde o **evento danoso** na extracontratual (54); correção do dano moral desde o **arbitramento** (362); o direito à indenização por dano moral **transmite-se** aos herdeiros (642); bancos respondem por **fortuito interno** em fraudes (479).
+- **STF**: indenizável a morte de **filho menor**, mesmo sem trabalho (491); locadora de veículos responde solidariamente (492); no transporte, é inoperante a **cláusula de não indenizar** (161) e a culpa de terceiro não exime o transportador (187).
+- **Transporte de cortesia**: só dolo ou culpa grave (Súmula 145 do STJ).
+- Prescrição da reparação civil: **3 anos** (art. 206, § 3º, V).
+Q Os pais respondem objetivamente pelos danos causados pelos filhos menores sob sua autoridade.
+= Certo
+C: Arts. 932, I, e 933.
+Q A correção monetária do dano moral incide desde:
+- o evento danoso
+- a citação
+* o arbitramento
+- o trânsito em julgado
+C: Súmula 362 do STJ.
+Q A pessoa jurídica não pode sofrer dano moral.
+= Errado
+C: Súmula 227 do STJ.
+Q No contrato de transporte, a cláusula de não indenizar é:
+* inoperante
+- válida se escrita
+- válida no transporte gratuito
+- válida para bagagens
+C: Súmula 161 do STF.
+Q A pretensão de reparação civil prescreve, em regra, em:
+- 1 ano
+* 3 anos
+- 5 anos
+- 10 anos
+C: Art. 206, § 3º, V.
+
+FASE quiz Família
+### Casamento e regimes
+- **Impedimentos** (art. 1.521, geram **nulidade**): ascendentes e descendentes; afins em linha reta; adotante e cônjuge do adotado; **irmãos** e colaterais até o **3º grau**; pessoas **casadas**; cônjuge sobrevivente com o condenado por homicídio ou tentativa contra o consorte.
+- **Causas suspensivas** (art. 1.523): viúvo com filho do falecido sem inventário e partilha; viúva até **10 meses**; divorciado sem partilha; tutor ou curador com o tutelado. Consequência: **separação obrigatória**.
+- Regime legal: **comunhão parcial**. **Separação obrigatória** também para maiores de **70 anos** (afastável por escritura, STF Tema 1.236); comunicam-se os aquestos com **esforço comum** (Súmula 377 do STF, como lida pelo STJ).
+- **Pacto antenupcial**: escritura pública, ineficaz se não seguir o casamento; registro no Livro 3 do RI para valer contra terceiros.
+- **Mudança de regime no casamento**: **autorização judicial**, pedido motivado de ambos, ressalvados terceiros. Na **união estável**, por escritura ou no RCPN, com efeitos **para o futuro**.
+- **Outorga conjugal** (art. 1.647) para alienar imóveis, prestar fiança ou aval, salvo na **separação absoluta** (convencional); a separação obrigatória **não** dispensa.
+- Inalienabilidade imposta a bem doado ou deixado inclui a **incomunicabilidade** (Súmula 49 do STF).
+Q O casamento entre irmãos é:
+* nulo, por impedimento
+- anulável
+- válido com autorização judicial
+- só irregular
+C: Art. 1.521, IV.
+Q A causa suspensiva do casamento impõe:
+- nulidade
+- anulabilidade
+* o regime da separação obrigatória
+- a comunhão universal
+C: Art. 1.641, I.
+Q A alteração do regime de bens no casamento depende de autorização judicial.
+= Certo
+C: Art. 1.639, § 2º.
+Q No regime da separação obrigatória, o cônjuge pode prestar fiança sem outorga do outro.
+= Errado
+C: Só a separação absoluta (convencional) dispensa a outorga.
+Q O pacto antenupcial pode ser feito por instrumento particular.
+= Errado
+C: Exige escritura pública (art. 1.653).
+
+FASE mem Regimes e outorga
+P Regime legal supletivo = Comunhão parcial
+P Maiores de 70 anos = Separação obrigatória, afastável por escritura
+P Causas suspensivas = Separação obrigatória
+P Mudança de regime no casamento = Autorização judicial
+P Mudança na união estável = Escritura ou RCPN, efeitos para o futuro
+P Dispensa de outorga para alienar imóvel = Só na separação absoluta
+
+FASE quiz Sucessões
+### Vocação hereditária
+- **Herdeiros necessários**: descendentes, ascendentes e cônjuge; a **legítima** é **metade** da herança.
+- Ordem (art. 1.829): **descendentes** (em concorrência com o cônjuge, conforme o regime); **ascendentes** com o cônjuge; **cônjuge**; **colaterais até o 4º grau**.
+- Entre colaterais: **irmãos**; na falta, **sobrinhos** (por cabeça, direito próprio); depois, **tios**. Irmão bilateral recebe o **dobro** do unilateral.
+- **Representação** na linha transversal só para filhos de irmãos quando concorrem com irmãos do falecido.
+- **Exclusão por indignidade**: homicídio doloso ou tentativa contra o autor da herança, cônjuge, companheiro, ascendente ou descendente; acusação caluniosa ou crime contra a honra; violência ou fraude contra a liberdade de testar. Ação em **4 anos** da abertura da sucessão.
+- **Petição de herança**: prescreve em **10 anos**; investigação de paternidade é **imprescritível** (Súmula 149 do STF).
+
+### Atos sobre a herança
+- **Cessão de direitos hereditários**: por **escritura pública**; cessão de **bem singular** é **ineficaz** (o STJ a trata como condicional à partilha); a **preferência** tanto por tanto dos coerdeiros vale só na cessão a **estranho**.
+- **Renúncia**: escritura pública ou termo judicial; não se renuncia em parte.
+- **Colação**: só **descendentes** (e cônjuge) colacionam doações recebidas.
+- Testamento posterior sem cláusula revogatória **mantém** o anterior no que for compatível.
+- **Saisine**: herança transmitida no momento da morte.
+Q Morto sem testamento quem deixa apenas sobrinhos, filhos de irmãos já falecidos, a herança se divide:
+- por estirpe
+* por cabeça, pois herdam por direito próprio
+- metade para cada estirpe
+- entre sobrinhos e tios
+C: Art. 1.843, § 1º.
+Q O irmão bilateral herda o dobro do irmão unilateral.
+= Certo
+C: Art. 1.841.
+Q A ação de petição de herança é imprescritível.
+= Errado
+C: Prescreve em 10 anos; a investigação de paternidade é imprescritível.
+Q A cessão de direitos hereditários a um coerdeiro exige respeitar a preferência dos demais coerdeiros.
+= Errado
+C: A preferência existe na cessão a estranho (art. 1.794).
+Q A ação de exclusão por indignidade deve ser proposta em:
+- 2 anos
+* 4 anos da abertura da sucessão
+- 10 anos
+- 1 ano
+C: Art. 1.815, § 1º.
+
+FASE mem Sucessões em números
+P Legítima dos herdeiros necessários = Metade da herança
+P Colaterais que herdam = Até o 4º grau
+P Irmão bilateral = Recebe o dobro do unilateral
+P Exclusão por indignidade = Ação em 4 anos
+P Petição de herança = Prescreve em 10 anos
+P Investigação de paternidade = Imprescritível
+
+FASE boss Chefe: Civil
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) Caio e João, adolescentes, estudaram a emancipação. Pelo Código Civil, caso se emancipem, cessará para eles a incapacidade pelo(a):
+- estabelecimento civil ou comercial, desde que o menor com 14 anos tenha economia própria;
+- concessão de qualquer dos pais, por instrumento particular, sem homologação;
+- exercício de emprego privado efetivo;
+- colação de grau no ensino médio;
+* casamento.
+C: Art. 5º do CC: concessão dos pais por instrumento público (16 anos), casamento, emprego público efetivo, colação de grau em curso superior e economia própria com 16 anos.
+Q (ENAC 2025.1) Renato vai comprar a casa de Vanderléia e assumir a dívida garantida por hipoteca que grava o imóvel. Notificaram o credor com prova da situação financeira de Renato e, passados mais de 30 dias, ele não respondeu. Diante do silêncio do credor:
+* presume-se o seu assentimento, e a venda com assunção da dívida produz efeitos normalmente;
+- não há transferência da dívida, só alienação do imóvel;
+- Renato e Vanderléia ficam solidariamente responsáveis;
+- o contrato vale, mas é inoponível ao credor;
+- o acordo é "contrato de gaveta" nulo.
+C: Exceção do art. 303 do CC: o adquirente de imóvel hipotecado pode assumir a dívida; se o credor notificado não impugnar em 30 dias, presume-se o assentimento. Na regra geral (art. 299), o silêncio é recusa.
+Q (ENAC 2025.1) A construtora Alpha vai lançar empreendimento em multipropriedade e consultou assessoria sobre a constituição do regime. Pelo Código Civil, é correto afirmar que:
+* o ato de instituição deve prever expressamente o regime e ser registrado no registro de imóveis, com a individualização das frações de tempo;
+- pode ser instituída sem registro, por instrumento particular com duas testemunhas;
+- é direito pessoal de uso, previsto na convenção averbada;
+- exige o registro do contrato entre adquirentes e construtora para validar a divisão;
+- o multiproprietário pode alienar sua fração, mas deve garantir preferência aos demais.
+C: A multipropriedade é direito real, instituída por ato entre vivos ou testamento registrado no RI, com a duração de cada fração (art. 1.358-F). A alienação independe de anuência e não há preferência legal (art. 1.358-L).
+Q (ENAC 2025.1) João, 35 anos, tem esquizofrenia moderada, com momentos de lucidez. O irmão pediu sua interdição total como absolutamente incapaz; João, pela Defensoria, quer a tomada de decisão apoiada. É correto afirmar que:
+- João pode ser declarado absolutamente incapaz se a perícia comprovar que não pode exercer os atos da vida civil;
+* a declaração de incapacidade absoluta não é possível, pois, mesmo com algum comprometimento do discernimento, seria hipótese de incapacidade relativa;
+- a tomada de decisão apoiada só serve a relativamente capazes sem comprometimento de discernimento;
+- os apoiadores decidirão em nome de João, sem sua manifestação;
+- a curatela é a única medida para questões patrimoniais.
+C: Após o Estatuto da Pessoa com Deficiência, só os menores de 16 anos são absolutamente incapazes (art. 3º do CC). Na tomada de decisão apoiada, os apoiadores auxiliam, não representam.
+Q (ENAC 2025.2) Caio, menor de 16 anos, fez testamento. Maria, plenamente capaz, também testou e, anos depois, perdeu totalmente o discernimento. Pelo Código Civil:
+- o testamento de Caio é inválido, mas a capacidade superveniente o validará; o de Maria permanece válido;
+* o testamento de Caio é inválido, e a capacidade superveniente não o validará; o de Maria permanece válido;
+- o de Caio é inválido e não se valida; o de Maria será invalidado;
+- o de Caio se valida com a capacidade; o de Maria será invalidado.
+C: Art. 1.861: a incapacidade superveniente não invalida o testamento, nem o do incapaz se valida com a capacidade posterior. Podem testar os maiores de 16 anos.
+Q (ENAC 2025.2) João vai passar 12 meses no Chile e quer dar procuração a advogado para alienar, hipotecar e transigir sobre seus bens. Pelo Código Civil, é correto afirmar que, para:
+- hipotecar e transigir exigem-se poderes especiais; para alienar, bastam poderes gerais;
+- transigir exigem-se poderes especiais; para alienar e hipotecar, gerais;
+- alienar exigem-se poderes especiais; para hipotecar e transigir, gerais;
+- alienar e transigir exigem-se poderes especiais; para hipotecar, gerais;
+* alienar, hipotecar e transigir, exige-se procuração com poderes especiais e expressos.
+C: Art. 661, § 1º, do CC: atos que exorbitam a administração ordinária exigem poderes especiais e expressos.
+
+FASE prova ENAC real 2
+Q (ENAC 2025.2) João, com 17 anos, colou grau em curso superior de economia. Caio, com 16, criou estabelecimento comercial com economia própria. Pelo Código Civil, a incapacidade de:
+- João cessou se tiver economia própria; a de Caio, aos 18;
+* João cessou com a colação de grau; a de Caio cessou com o estabelecimento que lhe deu economia própria;
+- João cessará aos 18; a de Caio cessou;
+- João cessou; a de Caio, aos 18;
+- ambos, só aos 18 anos.
+C: Art. 5º, parágrafo único, IV e V, do CC.
+Q (ENAC 2025.2) Camila vai à Suíça por dois anos e meio e não quer se desfazer em definitivo do imóvel, mas encontrou interessado que não quer alugá-lo nem que ela possa retomá-lo indefinidamente. O registrador sugeriu, corretamente:
+- venda a contento em favor do interessado;
+- mandato em causa própria em favor de Camila;
+* direito de retrato (retrovenda) em favor de Camila;
+- mandato em causa própria em favor do interessado;
+- direito de preempção em favor de Camila.
+C: Na retrovenda, o vendedor pode recobrar o imóvel em prazo de até 3 anos, restituindo preço e despesas (art. 505 do CC). A preempção só dá preferência se o comprador quiser vender.
+Q (ENAC 2025.2) Em contrato do Minha Casa, Minha Vida: 12.1 entrega em 365 dias do habite-se ou do financiamento, o que ocorrer primeiro; 12.2 tolerância de 180 dias; 15.4 após o atraso, segue a correção pelo IPCA, salvo se este for mais gravoso que o índice setorial, que então será adotado. São válidas:
+- apenas 12.2;
+- apenas 15.4;
+- 12.1 e 12.2;
+* 12.2 e 15.4;
+- 12.1, 12.2 e 15.4.
+C: STJ, Tema 996: o prazo de entrega não pode ser vinculado ao financiamento; a tolerância de 180 dias é válida; após o atraso, aplica-se o índice menos gravoso ao consumidor.
+Q (ENAC 2025.2) João, de 80 anos, casou-se com Cleuza em 2021 sem pacto. Em 2024, prestou fiança em locação para seu filho exclusivo; Cleuza assinou só como testemunha. A outorga uxória é:
+- dispensada pelo regime de bens;
+* necessária, não foi suprida, e sua ausência causa a ineficácia total da garantia;
+- necessária, e sua falta gera nulidade integral;
+- necessária, e a falta só afeta a meação de Cleuza;
+- necessária, mas suprida pela assinatura como testemunha.
+C: A separação obrigatória não é a "separação absoluta" que dispensa a outorga (art. 1.647). Fiança sem outorga é totalmente ineficaz (Súmula 332 do STJ).
+Q (ENAC 2025.2) Herdeiros querem ceder a um coerdeiro direitos hereditários sobre valores de um fundo de investimento, havendo outros sete herdeiros. O tabelião recusou: seria vedado ceder bem singular do espólio, e haveria preferência dos demais coerdeiros. À luz do CC e do STJ:
+* nenhuma das ressalvas se sustenta;
+- ambas estão corretas;
+- só a segunda não se sustenta, pois não há preferência entre coerdeiros;
+- só a segunda não se sustenta, por serem bens móveis divisíveis;
+- só a primeira não se sustenta, por ser negócio condicional.
+C: A cessão de bem singular é ineficaz, não proibida, e o STJ a trata como negócio condicional à partilha. A preferência tanto por tanto só existe na cessão a estranho (art. 1.794), e aqui o cessionário é coerdeiro.
+Q (ENAC 2025.2) Serafim, com 79 anos, desapareceu há mais de seis anos sem deixar bens. Os herdeiros querem sucedê-lo num contrato de locação não residencial e pediram diretamente a sucessão definitiva. À luz do STJ:
+- não é possível pular as fases, nem há interesse sem bens arrecadáveis;
+- é possível ir direto à definitiva, mas não há interesse sem bens;
+- é possível ir direto, mas o interesse depende de haver bens;
+- não é possível se ele tinha menos de 80 anos ao desaparecer;
+* é possível ir direto à sucessão definitiva, pois ele já teria 85 anos e as últimas notícias datam de mais de 5 anos; e não é necessário haver bens para justificar o procedimento de ausência.
+C: Art. 38 do CC (80 anos de idade e 5 anos sem notícias). O STJ admite a ausência sem bens quando há outro interesse jurídico, como suceder em contrato.
+
+FASE prova ENAC real 3
+Q (ENAC 2025.2) Joana doou a uma amiga R$ 100.000,00 (mais de 100 salários mínimos), sem forma escrita. Morta Joana, os herdeiros querem reaver o valor; a amiga disse que pretendia devolvê-lo. São viáveis: i) colação; ii) nulidade da doação sem possibilidade de conversão; iii) conversão em mútuo gratuito, computado como crédito do espólio.
+- i, apenas;
+- ii, apenas;
+* iii, apenas;
+- i e ii, apenas;
+- i, ii e iii.
+C: Colação só se aplica a descendentes e cônjuge. A doação verbal de valor alto é nula (art. 541), mas o negócio nulo pode ser convertido em outro cujos requisitos contenha, se as partes o quisessem (art. 170): aqui, mútuo.
+Q (ENAC 2025.2) Pedro, 15 anos, jogador profissional com salário próprio, assinou novo contrato no dia seguinte ao 16º aniversário, sem assistência dos pais. O negócio é:
+- válido, porque o pai participou das tratativas;
+* existente, válido e eficaz, porque Pedro já não era incapaz: emancipou-se ao completar 16 anos por ter economia própria decorrente da relação de emprego;
+- inválido, pois a emancipação exigiria autorização judicial e registro;
+- inválido, pois exigiria registro;
+- inválido, pois exigiria autorização judicial.
+C: Art. 5º, parágrafo único, V: a emancipação legal pela relação de emprego com economia própria opera automaticamente aos 16 anos.
+Q (ENAC 2025.2) Considere: i) oferecimento em hipoteca; ii) constituição de servidão; iii) usucapião. As servidões aparentes, contínuas ou descontínuas:
+- podem ser objeto apenas de ii;
+* podem ser objeto apenas de iii;
+- podem ser objeto apenas de i e ii;
+- podem ser objeto apenas de i e iii;
+- não podem ser objeto desses atos.
+C: A servidão aparente pode ser usucapida (art. 1.379 do CC). A servidão não está no rol de bens hipotecáveis e não se constitui servidão sobre servidão.
+Q (ENAC 2025.2) Helena deixou dois testamentos sucessivos, sem cláusula revogatória. No primeiro, o testamenteiro Antônio renunciava à vintena; o segundo nada diz sobre isso. Antônio:
+- faz jus à remuneração, pois o segundo testamento revoga integralmente o primeiro;
+* não faz jus à remuneração, pois o silêncio do testador não revoga, nem parcialmente, a renúncia à vintena do testamento anterior;
+- faz jus, pela revogação parcial;
+- não faz jus, pois os dois testamentos se anulam;
+- faz jus, pois a renúncia é ato do testamenteiro.
+C: Sem cláusula revogatória, o testamento anterior subsiste em tudo que não for contrário ao posterior (art. 1.970, parágrafo único, do CC).
+Q (ENAC 2026.1) Rodolfo, 17 anos, fez testamento marítimo perante o comandante, com dois amigos como testemunhas, durante breve parada do navio em um porto da rota. Sobreviveu e morreu 180 dias após o desembarque. O testamento:
+- caducou, pois o testador não morreu nos 120 dias seguintes ao desembarque;
+* carece de validade, pois foi feito com o navio atracado em porto onde ele poderia desembarcar e testar na forma ordinária;
+- depende de confirmação judicial, por serem amigos as testemunhas;
+- é nulo pela incapacidade relativa do testador;
+- é plenamente eficaz.
+C: Art. 1.892 do CC. Além disso, caducaria por ele não ter morrido na viagem nem nos 90 dias após o desembarque (art. 1.891). Maiores de 16 anos podem testar.
+Q (ENAC 2026.1) Carlos transferiu imóvel a Helena, que se obrigou a pagar renda mensal a Ana, terceira, gravemente enferma, que morreu 20 dias depois da moléstia que já tinha. Não houve garantia. A constituição de renda:
+* é negócio nulo, por ter sido estipulada em favor de pessoa que faleceu nos 30 dias seguintes de moléstia preexistente;
+- é anulável pela falta de garantia real;
+- produz efeitos até a morte de Ana;
+- é válida, pois a escritura supre vícios;
+- condiciona a transferência ao pagamento integral.
+C: Art. 808 do CC.
+
+FASE prova ENAC real 4
+Q (ENAC 2026.1) Paulo, solteiro e sem herdeiros necessários, morreu sem testamento. Restam três sobrinhos: Ana e Beatriz (filhas do irmão pré-morto José) e Mathias (filho do irmão pré-morto Pedro). A partilha:
+- dará metade a Mathias e metade a Ana e Beatriz, por estirpe;
+* será em três quotas iguais, pois os sobrinhos sucedem por direito próprio e herdam por cabeça;
+- será herança jacente;
+- dará quota maior a Mathias;
+- chamará os tios em concorrência.
+C: Sem irmãos vivos, os sobrinhos herdam por cabeça (art. 1.843, § 1º, do CC). A representação só ocorre quando concorrem com irmãos do falecido (art. 1.853).
+Q (ENAC 2026.1) Comunidade ocupa há mais de 5 anos núcleo urbano informal, sem oposição, e ninguém tem outro imóvel. Sobre a usucapião especial coletiva urbana (Estatuto da Cidade), o oficial deve orientar que ela:
+- veda a soma de posses;
+- impõe frações proporcionais à área ocupada, sem acordo em contrário;
+- exige maioria absoluta, desobrigando ausentes;
+* forma condomínio especial indivisível, que admite extinção por deliberação de pelo menos 2/3 dos condôminos em caso de urbanização posterior;
+- exige 10 anos de posse.
+C: Art. 10 da Lei 10.257/2001: 5 anos, soma de posses permitida, frações iguais salvo acordo escrito, deliberações pela maioria dos presentes obrigando todos.
+Q (ENAC 2026.1) Mário transferiu dolosamente todos os seus imóveis à Delta Ltda., de que é sócio administrador, com confusão patrimonial. O credor pediu a constrição dos bens da Delta e também da Gama S/A, só porque é do mesmo grupo econômico. O incidente de desconsideração:
+- deve ser rejeitado, por falta de previsão legal;
+- legitima a constrição de ambas;
+* comporta acolhimento apenas em face da Delta Ltda., pois a mera existência de grupo econômico não basta para atingir a Gama S/A;
+- exige incidentes separados;
+- autoriza execução direta contra a coligada.
+C: Desconsideração inversa cabe com abuso (desvio ou confusão patrimonial); a simples existência de grupo econômico não autoriza a desconsideração (art. 50, § 4º, do CC).
+Q (ENAC 2026.1) Jonathan, dono da construção-base, vai vendê-la. Há duas lajes: a superior (Luciano) e a do subsolo (Lucas). Ambos querem comprar, tanto por tanto. O impasse se resolve:
+- pela livre escolha de Jonathan;
+- por condomínio entre os dois;
+- com preferência para Lucas, do subsolo;
+* com preferência para Luciano, pois a lei dá prioridade ao titular da laje ascendente (superior);
+- pelo Judiciário.
+C: Art. 1.510-D, § 2º: preferem, sucessivamente, as lajes ascendentes e as descendentes, com prioridade para a mais próxima da unidade alienada.
+Q (ENAC 2026.1) Na escritura de venda de imóvel de menor impúbere, representado pelo tutor, não houve autorização judicial prévia. O negócio é:
+- inexistente;
+- nulo, por ser o vendedor absolutamente incapaz, mesmo representado;
+- anulável, por vício sanável;
+* nulo, pois a alienação de bem de incapaz depende de autorização judicial;
+- válido, pela representação do tutor.
+C: Imóveis do tutelado só se vendem com vantagem manifesta, avaliação judicial e aprovação do juiz (art. 1.750 do CC). O tabelião deve exigir o alvará.
+Q (ENAC 2026.1) Carlos e Helena, com mais de 70 anos, iniciaram união estável em 2018 com separação de bens, imposta à época. Em 2025, por escritura, mudaram para comunhão universal. Carlos morreu em 2026. A alteração do regime:
+- exigia autorização judicial;
+- é inválida, pela ordem pública da separação obrigatória;
+- é válida, mas depende de homologação;
+- é válida e retroage;
+* por escritura pública é válida, respeitados os direitos de terceiros, e produz efeitos prospectivos.
+C: STF, Tema 1.236 (2024): a separação obrigatória dos maiores de 70 pode ser afastada por manifestação das partes; a mudança de regime vale para o futuro (ex nunc).
+
+Q (ENAC 2026.1) Roberto prometeu vender imóvel a Ana por escritura pública irretratável, sem registro; dois meses depois, vendeu-o a Carlos, que registrou. Ana ajuizou ação. A promessa irretratável:
+- por escritura confere direito real mesmo sem registro;
+- sem registro não produz qualquer efeito;
+- confere direito real se o instrumento for público;
+* não registrada gera apenas direito obrigacional entre as partes, não oponível a terceiro adquirente de boa-fé que registrou seu título;
+- sem registro impede a venda a terceiros, sob pena de nulidade.
+C: Direito real do promitente comprador só surge com o registro (arts. 1.417 e 1.418 do CC). Sem ele, Ana tem perdas e danos contra Roberto.
+Q (ENAC 2026.1) A empresa locatária de loja em shopping ajuizou reintegração de posse, pois o locador tomou penhor sobre seu estoque para garantir aluguéis. Alegou que: i) a Lei 8.245 afasta o Código Civil; ii) já havia fiança, e o penhor legal seria dupla garantia vedada pelo art. 37. O réu invocou a liberdade contratual em shopping. Os pedidos:
+- procedem pelos dois argumentos;
+- procedem pelo primeiro;
+- procedem pelo segundo;
+* improcedem, independentemente de se tratar de locação em shopping center;
+- improcedem só se houver cláusula específica em shopping.
+C: O CC se aplica supletivamente às locações, e o penhor legal do locador (art. 1.467, II) decorre da lei, não sendo garantia contratual sujeita à vedação de dupla garantia do art. 37.

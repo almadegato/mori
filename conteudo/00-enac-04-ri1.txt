@@ -1,0 +1,375 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Notarial e Registral · Registro de Imóveis I | Direito Notarial e Registral
+
+FASE quiz Princípios registrais
+### Sistema e princípios
+- No Brasil, a propriedade imobiliária se transmite **pelo registro** do título (art. 1.245 do CC): sistema de **título + modo**, com registro **constitutivo** nos atos entre vivos.
+- **Rogação**: o registro depende de pedido do interessado, salvo exceções legais de ofício.
+- **Prioridade**: o primeiro título **prenotado** prevalece; o número de ordem no Protocolo define a preferência.
+- **Continuidade**: o outorgante deve ser o titular inscrito; exige-se o registro do título anterior (arts. 195 e 237 da LRP).
+- **Especialidade objetiva** (imóvel descrito com precisão), **subjetiva** (partes qualificadas, com CPF/CNPJ) e **do fato jurídico**.
+- **Legalidade**: o oficial **qualifica** o título e só registra o que estiver conforme a lei.
+- **Concentração**: tudo que interessa ao imóvel deve constar da matrícula.
+- **Unitariedade matricial**: cada imóvel tem **uma matrícula** e cada matrícula, um imóvel.
+- **Presunção relativa** de veracidade e **fé pública**; **publicidade**: certidão a qualquer pessoa, sem motivo (art. 17).
+
+### Livros e atos
+- Livros (art. 173): **1 Protocolo**, **2 Registro Geral** (matrículas), **3 Registro Auxiliar**, **4 Indicador Real**, **5 Indicador Pessoal**; há ainda o cadastro de **aquisição de imóvel rural por estrangeiro**.
+- **Registro** (art. 167, I): atos que criam, transferem ou extinguem direitos reais e outros listados (compra e venda, hipoteca, penhora, usufruto, servidão, loteamento, incorporação, imissão provisória na posse em desapropriação etc.).
+- **Averbação** (art. 167, II): alterações e ocorrências que afetam o registro (construção, casamento, cancelamentos, indisponibilidade, mudança de nome).
+- Livro 3: convenção de condomínio, pacto antenupcial, cédulas de crédito e outros atos não atribuídos ao Livro 2.
+- **Registro Torrens**: só para imóveis **rurais**, por procedimento **judicial**, com presunção absoluta.
+Q No Brasil, a transmissão da propriedade imóvel entre vivos ocorre com:
+- a assinatura da escritura
+* o registro do título no Registro de Imóveis
+- o pagamento do preço
+- a imissão na posse
+C: Art. 1.245 do CC.
+Q O princípio que exige que o outorgante seja o titular inscrito é o da:
+* continuidade
+- prioridade
+- especialidade objetiva
+- rogação
+C: Arts. 195 e 237 da LRP.
+Q O Livro 3 do Registro de Imóveis destina-se aos testamentos.
+= Errado
+C: Livro 3 é o Registro Auxiliar.
+Q A convenção de condomínio e o pacto antenupcial são registrados no Livro 3.
+= Certo
+C: Registro Auxiliar, além dos atos na matrícula quando cabíveis.
+Q A certidão da matrícula pode ser pedida por qualquer pessoa, sem informar o motivo.
+= Certo
+C: Art. 17 da LRP.
+Q O Registro Torrens aplica-se a imóveis urbanos e rurais, por requerimento direto ao oficial.
+= Errado
+C: Só imóveis rurais, por procedimento judicial.
+
+FASE mem Princípios e seu conteúdo
+P Prioridade = Prevalece o título prenotado primeiro
+P Continuidade = Outorgante deve ser o titular inscrito
+P Especialidade objetiva = Imóvel descrito com precisão
+P Especialidade subjetiva = Partes qualificadas com precisão
+P Concentração = Tudo que interessa ao imóvel na matrícula
+P Unitariedade matricial = Um imóvel, uma matrícula
+
+FASE quiz Processo de registro
+### Protocolo, prazos e exigências
+- Todo título apresentado recebe **prenotação** no Livro 1, que assegura a **prioridade**.
+- Prazo (art. 188, Lei 14.382/2022): registro ou **nota devolutiva** em **10 dias** do protocolo. Em **5 dias**: compra e venda **sem cláusulas especiais**, averbação de **construção**, **cancelamento de garantias**, títulos eletrônicos do **Serp** e títulos que **reingressam** com as exigências cumpridas.
+- Exigências: por escrito, **de uma só vez**, de forma clara e objetiva, com fundamento legal (art. 198).
+- A prenotação **cessa em 20 dias** se o título não for registrado por omissão do interessado em cumprir as exigências (art. 205).
+- O oficial verifica o recolhimento de tributos (ITBI, ITCMD). Exigir **certidões negativas** como condição de registro é **sanção política** inconstitucional (STF).
+- **Indisponibilidade** (CNIB) superveniente **não susta** o registro de título prenotado antes, assegurada a prioridade, salvo previsão em contrário na ordem judicial.
+- **Registro eletrônico**: títulos chegam pelo **SREI**, operado pelo **ONR**; o oficial verifica remessas na abertura, no encerramento e **ao menos de hora em hora**.
+
+### Matrícula
+- Aberta no **primeiro registro ou averbação** após a lei, à vista do título e do registro anterior (art. 176, § 1º, I).
+- Requisitos: número de ordem, data, identificação do imóvel (se **rural**: código do imóvel, dados do **CCIR**, denominação; se urbano: logradouro, número, designação cadastral), proprietário e número do registro anterior.
+- Recebe o **Código Nacional de Matrícula (CNM)**.
+- Imóvel em **duas circunscrições**: matrícula em **ambas**, com remissões recíprocas.
+- Fusão de matrículas de imóveis contíguos do mesmo dono (unificação) e desdobramento são possíveis.
+- Entes públicos podem abrir matrícula de imóvel **sem registro anterior** cujo domínio lhes foi assegurado por lei, com **planta, memorial e intimação dos confrontantes** (arts. 195-A e 195-B).
+Q A compra e venda sem cláusulas especiais deve ser registrada, se não houver exigências, em:
+- 10 dias
+* 5 dias
+- 15 dias
+- 30 dias
+C: Art. 188, § 1º, da LRP.
+Q O prazo geral para registro ou nota devolutiva é de 10 dias do protocolo.
+= Certo
+C: Art. 188, caput.
+Q O oficial pode apresentar as exigências em etapas, conforme analisa o título.
+= Errado
+C: Devem ser feitas de uma só vez (art. 198).
+Q Os efeitos da prenotação cessam, se o interessado não cumprir as exigências, em:
+* 20 dias
+- 30 dias
+- 60 dias
+- 10 dias
+C: Art. 205 da LRP.
+Q Ordem de indisponibilidade superveniente impede o registro de título prenotado antes dela, em qualquer caso.
+= Errado
+C: Prevalece a prioridade da prenotação, salvo previsão em contrário na ordem.
+Q Exigir certidão negativa de débitos como condição para registrar título é sanção política vedada.
+= Certo
+C: STF (ADI 173 e 394).
+
+FASE mem Prazos do Registro de Imóveis
+P Registro ou nota devolutiva (regra) = 10 dias do protocolo
+P Compra e venda simples, construção, cancelamento de garantia = 5 dias
+P Eficácia da prenotação sem cumprir exigências = 20 dias
+P Impugnação da dúvida pelo interessado = 15 dias, perante o juízo
+P Parecer do MP na dúvida = 10 dias
+P Sentença na dúvida sem diligências = Juiz decide em 15 dias
+
+FASE quiz Dúvida registral
+### Procedimento de dúvida (arts. 198 a 204)
+- Não se conformando com a exigência, o apresentante pede que o título e a declaração de dúvida sejam remetidos ao **juiz competente**.
+- O oficial **anota a dúvida no Protocolo** (à margem da prenotação), **certifica** no título, dá **ciência** ao apresentante e remete ao juízo.
+- O interessado **impugna em 15 dias**; ouve-se o **MP em 10 dias**; sem diligências, o juiz decide em **15 dias**.
+- **Natureza administrativa**: a decisão **não faz coisa julgada** e não impede ação contenciosa (art. 204).
+- Recurso: **apelação**, com efeitos **devolutivo e suspensivo**, pelo interessado, MP e terceiro prejudicado.
+- Julgada **procedente** (exigência mantida): documentos restituídos à parte, e o oficial **cancela a prenotação**. **Improcedente**: o oficial registra, consignando no protocolo.
+- A prenotação fica prorrogada enquanto durar a dúvida.
+- Impugnação injustificada na usucapião e na adjudicação extrajudicial: o oficial a rejeita, e cabe dúvida.
+Q A decisão no procedimento de dúvida tem natureza:
+* administrativa, sem coisa julgada material
+- jurisdicional contenciosa
+- de jurisdição voluntária com coisa julgada
+- legislativa
+C: Art. 204 da LRP.
+Q Da sentença na dúvida cabe:
+- agravo de instrumento
+- recurso inominado
+* apelação, com efeitos devolutivo e suspensivo
+- recurso ordinário
+C: Art. 202.
+Q Julgada procedente a dúvida, o oficial cancela a prenotação.
+= Certo
+C: A exigência é mantida e os documentos voltam à parte (art. 203, I).
+Q Na dúvida, o Ministério Público é ouvido no prazo de:
+- 5 dias
+* 10 dias
+- 15 dias
+- 30 dias
+C: Art. 200.
+Q O terceiro prejudicado pode apelar da sentença da dúvida.
+= Certo
+C: Art. 202.
+
+FASE quiz Retificação e cancelamento
+### Retificação (art. 213)
+- **De ofício ou a requerimento**: erro na transposição do título; atualização de confrontação; nome de logradouro; inserção de coordenadas **sem alterar medidas**; mero cálculo matemático; dados de qualificação das partes.
+- **Só a requerimento**: inserir ou alterar **medida perimetral** (com ou sem mudança de área), com planta, memorial, **ART** e anuência dos confrontantes.
+- Confrontante que não assinou: notificado para se manifestar em **15 dias**; silêncio = **anuência presumida**. Impugnação fundamentada sem acordo: vai ao **juiz**; se for disputa de propriedade, **vias ordinárias**.
+- Contam como confrontantes só os das **divisas alcançadas**; credor hipotecário **não** é confrontante.
+- Confrontantes podem alterar divisas por **escritura pública**, sem retificação, respeitada a **fração mínima** no rural.
+- Imóvel rural que avançou sobre **área pública**: o ente pode pedir a retificação **administrativa**; o oficial retifica e cientifica o proprietário em **5 dias** (Lei 6.739/1979).
+
+### Cancelamento (art. 250)
+- Feito por **decisão judicial transitada** que o determine, por **requerimento unânime** das partes do ato, ou a requerimento do interessado com documento hábil (ex.: quitação da hipoteca).
+- Sentença de paternidade posterior **não** cancela o registro da partilha: o caminho é a **petição de herança**.
+Q Inserir medida perimetral que altere a área pode ser feito de ofício pelo oficial.
+= Errado
+C: Só a requerimento, com planta, memorial, ART e confrontantes (art. 213, II).
+Q O confrontante notificado que não impugna no prazo de 15 dias:
+* tem a anuência presumida
+- impede a retificação
+- é citado judicialmente
+- deve ser notificado de novo
+C: Art. 213, § 4º.
+Q O credor hipotecário do imóvel vizinho é considerado confrontante na retificação.
+= Errado
+C: Art. 213, § 10, III.
+Q O cancelamento de registro pode ser feito a requerimento unânime das partes que participaram do ato.
+= Certo
+C: Art. 250, II.
+Q Registrada a partilha, filho reconhecido depois pede ao RI o cancelamento do registro. O oficial deve:
+- cancelar o registro
+- refazer a partilha
+* devolver o requerimento, pois o ato foi regularmente registrado
+- bloquear a matrícula de ofício
+C: Cabe petição de herança; cancelamento exige decisão que o determine.
+
+FASE quiz Usucapião extrajudicial
+### Usucapião no RI (art. 216-A)
+- Pedido ao RI da **situação do imóvel**, com **advogado**, instruído com: **ata notarial** do tabelião (tempo de posse do requerente e antecessores); **planta e memorial** com ART, assinados pelos titulares do imóvel e dos confinantes; **certidões negativas** dos distribuidores; justo título ou outros documentos.
+- O pedido é **autuado**, com a prenotação **prorrogada** até o acolhimento ou a rejeição.
+- Titular que não assinou a planta é **notificado** para manifestar em **15 dias**; o **silêncio é concordância**.
+- Ciência à **União, ao estado, ao DF e ao município**, pessoalmente, pelo **RTD** ou pelo correio com AR, para se manifestarem em **15 dias**; publicação de **edital** pelo oficial do RI, com 15 dias para terceiros.
+- Imóvel em **condomínio edilício**: basta notificar o **síndico**.
+- **Impugnação justificada**: autos ao juízo (o requerente emenda a inicial); **injustificada**: não admitida, cabendo dúvida.
+- A **rejeição** do pedido **não impede** a ação judicial.
+Q A ata notarial da usucapião extrajudicial é lavrada pelo:
+* tabelião de notas
+- oficial de Registro de Imóveis
+- juiz
+- oficial de RTD
+C: Art. 216-A, I.
+Q Na usucapião extrajudicial, o silêncio do titular notificado é interpretado como:
+- discordância
+* concordância
+- desistência
+- impugnação
+C: Após a Lei 13.465/2017.
+Q A rejeição da usucapião extrajudicial impede o ajuizamento da ação judicial.
+= Errado
+C: Art. 216-A, § 9º.
+Q Os entes públicos são cientificados para se manifestar em:
+- 5 dias
+* 15 dias
+- 30 dias
+- 60 dias
+C: Art. 216-A, § 3º.
+Q Sendo o confinante um condomínio edilício, basta notificar o síndico.
+= Certo
+C: Art. 216-A, § 11.
+Q Diante de impugnação injustificada, o oficial a rejeita, cabendo ao interessado suscitar dúvida.
+= Certo
+C: Art. 216-A, § 10, na redação da Lei 14.382/2022.
+
+FASE quiz Adjudicação compulsória extrajudicial
+### Adjudicação compulsória no RI (art. 216-B)
+- Para quem tem promessa de compra e venda (ou cessão) e não recebe a escritura definitiva.
+- **Legitimados**: promitente comprador, cessionários, promitentes cessionários e sucessores, e também o **promitente vendedor**, **representados por advogado**.
+- Pedido ao **RI da situação do imóvel**, com: instrumento da promessa; **prova do inadimplemento**: não celebração do título em **15 dias** da notificação feita pelo **oficial do RI** (pode delegar ao RTD); **ata notarial** do tabelião; **certidões dos distribuidores** da comarca do imóvel e do domicílio do requerente mostrando inexistência de litígio sobre o contrato; comprovante do **ITBI**; procuração com poderes específicos.
+- **Dispensa** o registro prévio da promessa (Súmula 239 do STJ, mesma lógica).
+- Processo judicial pendente não impede a via extrajudicial se estiver **suspenso por 90 dias úteis** (Código Nacional de Normas).
+- **Ata notarial** atesta identificação do imóvel, partes, pagamento do preço e o inadimplemento.
+Q Pode requerer a adjudicação compulsória extrajudicial também o promitente vendedor.
+= Certo
+C: Art. 216-B, § 1º.
+Q O prazo para o promitente vendedor outorgar a escritura após notificado é de:
+- 5 dias
+* 15 dias
+- 30 dias
+- 60 dias
+C: Art. 216-B, § 1º, II.
+Q A adjudicação compulsória extrajudicial exige o prévio registro da promessa.
+= Errado
+C: O registro da promessa não é requisito.
+Q Na adjudicação compulsória extrajudicial, exige-se comprovante de pagamento do:
+- IPTU
+* ITBI
+- ITCMD
+- ITR
+C: Art. 216-B, § 1º, V.
+Q A adjudicação compulsória extrajudicial pode ser requerida sem advogado.
+= Errado
+C: Os legitimados atuam representados por advogado.
+
+FASE mem Usucapião e adjudicação no cartório
+P Silêncio do titular notificado na usucapião = Concordância
+P Manifestação dos entes públicos na usucapião = 15 dias após a ciência
+P Confinante em condomínio edilício = Basta notificar o síndico
+P Prazo do vendedor notificado na adjudicação = 15 dias para outorgar a escritura
+P Processo judicial pendente na adjudicação = Suspenso por 90 dias úteis
+P Ata notarial nos dois procedimentos = Lavrada pelo tabelião de notas
+
+FASE boss Chefe: Registro de Imóveis I
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) O Município Alfa constatou que o domínio de um imóvel urbano lhe fora assegurado por lei, mas o imóvel não tinha registro. O prefeito pediu ao Registro de Imóveis a abertura de matrícula. Pela Lei nº 6.015/1973, o oficial concluiu corretamente que:
+- a abertura pressupõe sentença em ação de discriminação;
+- a abertura só é possível para bem de uso comum ou de uso especial;
+- deve ser suscitada dúvida ao juiz, que ouvirá os interessados;
+* a abertura pressupõe planta e memorial descritivo e a prova de intimação dos confrontantes, com as respostas, se houver;
+- a abertura depende de processo de notificação com prazo mínimo de 60 dias para os confrontantes.
+C: Entes públicos podem pedir a abertura de matrícula de imóvel sem registro anterior cujo domínio lhes foi assegurado por lei, com planta, memorial e intimação dos confrontantes (arts. 195-A e 195-B da LRP).
+Q (ENAC 2025.1) Ana apresentou a registro escritura pública de compra e venda sem cláusulas especiais, devidamente protocolizada. Pela Lei nº 6.015/1973, o oficial deve:
+- emitir nota devolutiva em 15 dias do protocolo se houver vícios sanáveis;
+* registrar em 5 dias do protocolo, se não houver exigências nem falta de pagamento de emolumentos;
+- indicar as exigências de uma só vez, a serem cumpridas em 30 dias do protocolo;
+- exigir a digitalização do título em 5 dias para análise só digital;
+- registrar e emitir nota devolutiva em 10 dias, se não houver exigências.
+C: Regra: registro ou nota devolutiva em 10 dias. Em 5 dias: compra e venda sem cláusulas especiais, averbação de construção, cancelamento de garantias, títulos eletrônicos do Serp e títulos que reingressam com as exigências cumpridas (art. 188).
+Q (ENAC 2025.1) João, novo funcionário de um tabelionato, foi orientado sobre a conservação de livros e documentos. Pela Lei nº 6.015/1973, é correto afirmar que:
+- criado um cartório e enquanto não instalado, os registros continuam no de origem, devendo ser repetidos em 180 dias no novo;
+- diligências judiciais que exijam livros ou fichas são feitas na sede do juízo;
+- os papéis são arquivados por processos racionais, exigida a microfilmagem;
+- os livros só saem do cartório com autorização administrativa do CNJ;
+* os oficiais devem manter em segurança, permanentemente, os livros e documentos, e respondem pela sua ordem e conservação.
+C: Art. 24 da LRP. Livros só saem com autorização judicial, diligências são feitas no próprio cartório, a microfilmagem é facultativa e não é preciso repetir registros no novo cartório.
+Q (ENAC 2025.1) Matheus, por advogado, pediu o reconhecimento extrajudicial de usucapião. Pela Lei nº 6.015/1973, é correto afirmar que:
+- se faltar a assinatura de titular de direito na planta, ele é notificado para consentir em 30 dias, e o silêncio vale como discordância;
+- havendo impugnação, justificada ou não, o oficial remete os autos ao juízo;
+* o oficial dará ciência à União, ao estado, ao DF e ao município, pessoalmente, pelo RTD ou pelo correio com AR, para se manifestarem em 15 dias;
+- se o confinante for condomínio edilício, notificam-se todos os condôminos e o síndico;
+- a rejeição do pedido extrajudicial impede a ação judicial com o mesmo fundamento.
+C: Art. 216-A, § 3º. O titular notificado tem 15 dias e o silêncio é concordância; no condomínio basta notificar o síndico; a rejeição não impede a ação.
+Q (ENAC 2025.1) Júlia pediu o registro da partilha judicial que lhe atribuiu a fração de André sobre um imóvel; o título foi prenotado em 03/07/2024 e, em 05/07/2024, chegou pela CNIB ordem de indisponibilidade dos bens de André. Para orientar o registrador, o CNJ:
+- estabeleceu que a prioridade garante a preferência dos títulos prenotados sobre a indisponibilidade superveniente, sem ressalvas;
+- estabeleceu que a indisponibilidade superveniente impede o registro, ainda que prenotado antes, salvo previsão em contrário na ordem;
+* estabeleceu que a superveniência da ordem de indisponibilidade não sustará o registro dos títulos prenotados antes, assegurada a prioridade destes, salvo previsão em contrário na ordem judicial;
+- nada dispôs, mas o STJ consolidou que decisão posterior não impede os efeitos da coisa julgada anterior;
+- nada dispôs, cabendo aos códigos estaduais.
+C: Normas da CNIB no Código Nacional de Normas: a prenotação anterior garante a prioridade, salvo determinação expressa em contrário na própria ordem.
+Q (ENAC 2025.2) João comprou imóvel situado na circunscrição X por escritura pública, mas mora em outro estado e quer fazer o registro de forma eletrônica. À luz da sistemática vigente, é correto afirmar que:
+- é vedado o registro dessa forma, pois a escritura original deve ser arquivada no RI;
+- os emolumentos devem ser pagos em até 30 dias após a conclusão do registro eletrônico, sob pena de perda da prioridade;
+- o título deve ser enviado pelo Sistema de Registro Eletrônico de Imóveis, com valor de protocolo definido pelo ente privado gestor;
+* há um sistema com essa função, e o oficial do RI deve verificar, na abertura e no encerramento do expediente e, no máximo, a cada uma hora, se há remessa de título para prenotação;
+- não há sistema nacional de registro de imóveis que permita esse ato.
+C: O SREI, operado pelo ONR, recebe títulos eletrônicos; o oficial checa remessas na abertura, no encerramento e ao menos de hora em hora (Código Nacional de Normas).
+
+FASE prova ENAC real 2
+Q (ENAC 2025.2) Maria quitou promessa de compra e venda, e a promitente vendedora se recusa a outorgar a escritura. Se Maria optar pela adjudicação compulsória extrajudicial:
+- deve iniciá-la no tabelionato de notas de sua residência;
+- deve instruí-la com notificação prévia da vendedora feita pelo RTD;
+- não pode ter havido, em hipótese alguma, direito de arrependimento;
+- o tabelião não pode instaurar conciliação ou mediação;
+* pode fazê-lo mesmo com processo judicial pendente, se demonstrar a suspensão dele por, no mínimo, 90 dias úteis.
+C: O pedido vai ao RI da situação do imóvel (art. 216-B da LRP); a notificação é feita pelo próprio oficial do RI no procedimento. O Código Nacional de Normas admite a via extrajudicial com o processo judicial suspenso por 90 dias úteis.
+Q (ENAC 2025.2) João soube que a adjudicação compulsória pode ser feita extrajudicialmente no RI da situação do imóvel. Pela Lei nº 6.015/1973, o pedido deve ser instruído, entre outros, com:
+- ata notarial lavrada pelo oficial de Registro de Imóveis;
+- prova do inadimplemento: não celebração do título em 30 dias da notificação pelo oficial do RI;
+* certidões dos distribuidores forenses da comarca do imóvel e do domicílio do requerente que demonstrem a inexistência de litígio sobre a promessa;
+- comprovante de pagamento do IPTU e do ITBI;
+- procuração com poderes gerais.
+C: Art. 216-B, § 1º: ata notarial é do tabelião de notas; o prazo após a notificação é de 15 dias; exige-se ITBI (não IPTU) e procuração com poderes específicos.
+Q (ENAC 2025.2) Sobre o procedimento de dúvida na Lei nº 6.015/1973, é correto afirmar que:
+* julgada procedente a dúvida, com trânsito em julgado, os documentos são restituídos à parte, e o oficial consigna a decisão no protocolo e cancela a prenotação;
+- sem diligências, o juiz decide em 10 dias;
+- da sentença cabe recurso ordinário;
+- impugnada a dúvida, ouve-se o oficial em 10 dias;
+- a decisão tem natureza judicial e impede nova ação.
+C: Art. 203, I. Sem diligências, o juiz decide em 15 dias; cabe apelação (com efeitos devolutivo e suspensivo); o MP é ouvido em 10 dias; a decisão é administrativa e não impede processo contencioso.
+Q (ENAC 2026.1) Uma empresa abriu matrícula de imóvel rural que avançou sobre área pública municipal, por descrição divergente do registro anterior. O Município Alfa pediu a retificação. É correto afirmar que a retificação:
+* pode ser feita pela via administrativa, cabendo ao oficial, se a acolher, dar ciência à empresa em 5 dias da retificação;
+- exige ação judicial contra a empresa;
+- exige pedido ao juízo de registros públicos com área georreferenciada;
+- exige processo no RI com oitiva da empresa em 15 dias e remessa ao juízo;
+- exige provimento judicial prévio, cabendo dúvida.
+C: Lei 6.739/1979, art. 8º-A: o ente prejudicado pode pedir ao RI a retificação quando a alteração da área importar transferência de terra pública; o oficial retifica e cientifica o proprietário.
+Q (ENAC 2026.1) Registrada a escritura de inventário de Roberto, sentença transitada em julgado reconheceu a paternidade de Adriano, que não constou da partilha. Ele pediu ao RI o cancelamento do registro da escritura. O registrador deve:
+- averbar o cancelamento;
+- devolver e bloquear a matrícula;
+- refazer a partilha;
+* devolver o requerimento, uma vez que o ato foi regularmente registrado;
+- devolver e pedir bloqueio ao juízo.
+C: O cancelamento de registro exige decisão judicial que o determine ou requerimento de todos os interessados (art. 250 da LRP). A sentença de paternidade não anula a partilha; o caminho é a petição de herança.
+Q (ENAC 2026.1) O Município apresentou ao RI mandado judicial de imissão provisória na posse em desapropriação. O oficial deve:
+* registrar no Livro 2, embora esse ato não transfira propriedade;
+- averbar, pois não transfere propriedade;
+- registrar, por haver transferência de propriedade;
+- registrar no Livro 3;
+- devolver, exigindo título definitivo.
+C: Art. 167, I, 36, da LRP: registra-se a imissão provisória na posse concedida a ente público.
+
+FASE prova ENAC real 3
+Q (ENAC 2026.1) Escritura de venda feita sem indisponibilidade foi prenotada seis meses depois; durante a prenotação, entrou na CNIB ordem de indisponibilidade de todo o patrimônio da vendedora, ainda não averbada. O registrador deve:
+- recusar o registro, pela indisponibilidade vigente na qualificação;
+* registrar o título, considerando a prioridade decorrente da prenotação, com comunicação à autoridade competente;
+- averbar a indisponibilidade e suspender o registro;
+- cancelar a prenotação;
+- registrar, pois não havia indisponibilidade na lavratura.
+C: A prenotação anterior garante a prioridade do título sobre a indisponibilidade superveniente, salvo ordem judicial em contrário (normas da CNIB no Código Nacional de Normas).
+Q (ENAC 2026.1) Na usucapião extrajudicial, um confrontante impugnou por escrito com documentos de possível sobreposição de áreas, e a conciliação falhou. O registrador deve:
+- registrar a área incontroversa e suspender o resto;
+- remeter imediatamente ao juízo;
+- prosseguir, desconsiderando a impugnação;
+- indeferir de plano;
+* analisar a impugnação, refutando-a se injustificada ou encaminhando o caso ao Judiciário se fundamentada.
+C: Art. 216-A, § 10: impugnação injustificada não é admitida (cabe dúvida); a justificada leva os autos ao juízo competente.
+Q (ENAC 2026.1) Pelo Código Nacional de Normas (prevenção à lavagem), o oficial de RI deve analisar com especial atenção, comunicando à Unidade de Inteligência Financeira se suspeitas:
+- doações a terceiros sem vínculo familiar de imóvel com valor venal a partir de R$ 50.000,00;
+- aquisição de imóveis por pessoas jurídicas de direito privado incompatível com suas finalidades;
+- empréstimos hipotecários entre particulares e bancos, comunicando à polícia;
+* o registro de negócios celebrados por sociedades que tenham sido dissolvidas e regressado à atividade;
+- transmissões sucessivas anormais, comunicando à polícia e ao MP.
+C: A comunicação é sempre à UIF (COAF). A doação suspeita é a de imóvel de valor venal a partir de R$ 100.000,00, e a aquisição incompatível com as finalidades é a de fundações e associações.
+Q (ENAC 2026.1) O pedido de usucapião extrajudicial de Maria foi rejeitado fundamentadamente. A rejeição:
+- não impede a ação, se houver fatos novos;
+- impede a ação, mas permite novo pedido no cartório;
+- impede a ação, por decisão de mérito;
+- impede a ação, por vedação legal;
+* não impedirá a interessada de ajuizar ação de usucapião.
+C: Art. 216-A, § 9º, da LRP.
+Q (ENAC 2026.1) Pela Lei nº 6.015/1973, é(são) legitimado(s) a requerer a adjudicação compulsória extrajudicial:
+- o promitente comprador, cessionários e sucessores, e o promitente vendedor, sem advogado;
+* o promitente comprador ou qualquer dos seus cessionários ou promitentes cessionários, ou seus sucessores, bem como o promitente vendedor, representados por advogado;
+- só o promitente comprador e cessionários, com advogado;
+- promitentes comprador ou vendedor, sem advogado;
+- só o promitente vendedor, com advogado.
+C: Art. 216-B, § 1º.

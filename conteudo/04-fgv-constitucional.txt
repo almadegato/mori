@@ -135,13 +135,13 @@ Q O candidato aprovado dentro do número de vagas do edital tem direito subjetiv
 = Certo
 C: Tema 161 do STF.
 
-FASE mem Súmulas vinculantes
-P SV 10 = Reserva de plenário em decisão que afasta lei
-P SV 13 = Nepotismo
-P SV 18 = Dissolução do vínculo não afasta inelegibilidade reflexa
-P SV 43 = Vedado provimento em outra carreira sem concurso
-P SV 44 = Exame psicotécnico só por lei
-P SV 3 = Contraditório no TCU, salvo registro inicial de aposentadoria
+FASE mem Regras vinculantes
+P Órgão fracionário que afasta lei = Viola a reserva de plenário
+P Parente até o 3º grau em cargo de confiança = Nepotismo vedado
+P Dissolução do casamento no mandato = Não afasta a inelegibilidade reflexa
+P Provimento em outra carreira sem concurso = Inconstitucional
+P Exame psicotécnico = Só se previsto em lei
+P Contraditório no TCU = Obrigatório, salvo registro inicial de aposentadoria
 
 FASE quiz Controle e nacionalidade
 Q Exigem pertinência temática para ADI:
@@ -189,10 +189,10 @@ Q O decreto de intervenção federal deve ser submetido ao Congresso em:
 - 5 dias
 C: Art. 36, § 1º, salvo quando dispensada a apreciação.
 
-FASE mem Temas do STF
-P Tema 280 = Ingresso em domicílio sem mandado com fundadas razões
-P Tema 484 = TJ controla lei municipal com parâmetro de reprodução obrigatória
-P Tema 899 = Ressarcimento por decisão de TC prescreve em 5 anos
-P Tema 642 = Município executa multa do TCE
-P Tema 1.031 = Afastado o marco temporal indígena
-P Tema 967 = Município não proíbe transporte por aplicativo
+FASE mem Teses do STF
+P Ingresso em domicílio sem mandado = Só com fundadas razões de flagrante
+P TJ julgando lei municipal = Parâmetro: norma da CF de reprodução obrigatória
+P Ressarcimento por decisão de Tribunal de Contas = Prescreve em 5 anos
+P Multa do TCE a agente municipal = Executada pelo Município
+P Marco temporal indígena = Afastado pelo STF
+P Proibir transporte por aplicativo = Município não pode

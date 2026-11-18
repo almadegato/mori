@@ -132,12 +132,12 @@ Q O endossatário por endosso-mandato responde por protesto indevido em qualquer
 C: Súmula 476: só se extrapolar os poderes de mandatário.
 
 FASE mem Prazos empresariais
-P 10 anos = Vigência da marca, prorrogável
-P 20 anos = Vigência da patente de invenção, do depósito
-P 15 anos = Vigência do modelo de utilidade
-P 12 meses = Prioridade unionista para patentes
-P 30 dias = Arquivamento na Junta com efeito retroativo
-P 6 meses = Execução do cheque após o prazo de apresentação
+P Vigência da marca = 10 anos, prorrogável
+P Patente de invenção = 20 anos do depósito
+P Modelo de utilidade = 15 anos do depósito
+P Prioridade unionista de patente = 12 meses
+P Arquivamento na Junta com efeito retroativo = 30 dias
+P Execução do cheque = 6 meses após o prazo de apresentação
 
 FASE quiz Recuperação, sociedades e títulos
 Q Com o deferimento da recuperação judicial, as execuções fiscais:
@@ -182,10 +182,10 @@ Q O adequado tratamento tributário do ato cooperativo equivale à imunidade de 
 = Errado
 C: Incidem sobre negócios com terceiros (RE 599.362).
 
-FASE mem Súmulas empresariais
-P Súmula 143 do STJ = Perdas e danos por uso de marca em 5 anos
-P Súmula 475 do STJ = Endossatário translativo responde por protesto indevido
-P Súmula 503 do STJ = Monitória de cheque em 5 anos
-P Súmula 370 do STJ = Cheque pré-datado antecipado gera dano moral
-P Súmula 480 do STJ = Juízo da recuperação não decide sobre bens fora do plano
-P Súmula 262 do STJ = IR sobre aplicações financeiras das cooperativas
+FASE mem Regras empresariais
+P Perdas e danos por uso indevido de marca = Prescreve em 5 anos
+P Endossatário translativo e protesto indevido = Responde, com regresso contra endossantes
+P Monitória de cheque prescrito = 5 anos do dia seguinte ao da emissão
+P Cheque pré-datado apresentado antes = Gera dano moral
+P Bens fora do plano de recuperação = Juízo da recuperação não decide sobre eles
+P Aplicações financeiras das cooperativas = Incide imposto de renda

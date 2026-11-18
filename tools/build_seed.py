@@ -7,18 +7,25 @@ Formato dos arquivos:
   ### <titulo do card>
   texto (paragrafos, linhas "- " viram lista, "▸ " vira subtitulo, **negrito**)
   ## TRILHA <titulo> | <materia>
-  FASE quiz|mem <titulo da fase>
+  FASE quiz|mem|boss|prova <titulo da fase>
+  ### <titulo do card>   (dentro de uma fase, antes das questoes: card de licao, liberado no
+                          feed quando a fase e concluida; corpo igual ao dos cards de DOC)
   Q <enunciado>          (alternativas: "- errada" / "* correta"; ou "= Certo|Errado")
   C: <comentario>
-  P <dispositivo> = <conteudo>   (pares do jogo da memoria)
+  P <item> = <resposta>  (pares do jogo da memoria: prazos, quoruns, competencias...)
+  FASE boss sem questoes = chefe montado com 10 questoes das fases de perguntas anteriores.
+  FASE prova = questoes reais de provas (4 vidas).
 
-Blocos DOC/TRILHA com o mesmo titulo dentro do pacote sao mesclados.
+Blocos DOC/TRILHA com o mesmo titulo dentro do pacote sao mesclados; arquivos com o mesmo
+id de PACOTE viram um pacote so. Pacotes listados em RETIRED sao removidos dos aparelhos.
 Uso: python3 tools/build_seed.py   (atualiza index.html e app/src/main/assets/index.html)
 """
-import glob, html, json, os, re, shutil, sys
+import glob, hashlib, html, json, os, random, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VERSION = 1
+# pacotes antigos cujo conteudo foi incorporado as trilhas do ENAC
+RETIRED = ['registros', 'registros2', 'protesto-notas', 'rural-sumulas']
 
 
 def inline(s):
@@ -61,7 +68,17 @@ def render(lines):
 def parse(path):
     pack, docs, trails = None, {}, {}
     cur = None  # ('doc', obj) | ('trail', obj)
-    card = phase = q = None
+    card = phase = q = lesson = None
+
+    def end_lesson():
+        nonlocal lesson
+        if lesson:
+            body = lesson['lines']
+            while body and not body[-1].strip():
+                body.pop()
+            words = len(re.sub(r'\*\*', '', ' '.join(body)).split())
+            cur[1].setdefault('lessons', []).append({'t': lesson['t'], 'h': render(body), 'wc': words, 'ph': lesson['ph']})
+            lesson = None
 
     def end_card():
         nonlocal card
@@ -85,13 +102,13 @@ def parse(path):
             pid, title = [x.strip() for x in ln[9:].split('|', 1)]
             pack = {'id': pid, 'title': title}
         elif ln.startswith('## DOC ') or ln.startswith('## TRILHA '):
-            end_card(); end_q() if phase else None
+            end_card(); end_lesson(); end_q() if phase else None
             kind = 'doc' if ln.startswith('## DOC ') else 'trail'
             title, subj = [x.strip() for x in ln.split(' ', 2)[2].split('|', 1)]
             store = docs if kind == 'doc' else trails
             obj = store.setdefault(title, {'title': title, 'subj': subj, 'cards': [], 'fases': []})
             cur, phase = (kind, obj), None
-        elif ln.startswith('### '):
+        elif ln.startswith('### ') and not (cur and cur[0] == 'trail'):
             end_card()
             card = {'t': ln[4:].strip(), 'lines': []}
         elif cur and cur[0] == 'doc':
@@ -99,12 +116,27 @@ def parse(path):
                 card['lines'].append(ln)
         elif cur and cur[0] == 'trail':
             t = ln.strip()
+            directive = t.startswith(('FASE ', 'Q ', 'P ', '### ', 'C: ', '= ', '* ')) or (t.startswith('- ') and q is not None)
+            if lesson is not None and not directive:
+                lesson['lines'].append(ln)
+                continue
             if not t:
+                continue
+            if lesson is not None:
+                end_lesson()
+            if t.startswith('### '):
+                end_q()
+                if phase is None:
+                    sys.exit('%s: card de licao fora de fase: %s' % (path, t))
+                lesson = {'t': t[4:].strip(), 'lines': [], 'ph': len(cur[1]['fases']) - 1}
                 continue
             if t.startswith('FASE '):
                 end_q()
                 _, tipo, titulo = t.split(' ', 2)
-                phase = {'tipo': 'memoria' if tipo == 'mem' else 'quiz', 'titulo': titulo, 'questoes': [], 'pares': []}
+                tp = {'mem': 'memoria', 'boss': 'chefe', 'prova': 'prova', 'quiz': 'quiz'}.get(tipo)
+                if not tp:
+                    sys.exit('%s: tipo de fase desconhecido: %s' % (path, t))
+                phase = {'tipo': tp, 'titulo': titulo, 'questoes': [], 'pares': []}
                 cur[1]['fases'].append(phase)
             elif t.startswith('Q '):
                 end_q()
@@ -122,17 +154,28 @@ def parse(path):
                 phase['pares'].append({'artigo': a, 'conteudo': b})
             else:
                 sys.exit('%s: linha nao reconhecida: %s' % (path, t))
-    end_card(); end_q() if phase else None
+    end_card(); end_lesson(); end_q() if phase else None
     if not pack:
         sys.exit(path + ': falta a linha # PACOTE')
 
     def key(s):
         s = re.sub(r'[^a-z0-9]+', '-', s.lower().encode('ascii', 'ignore').decode()).strip('-')
+        if pack['id'] == 'enac' and len(s) > 40:  # titulos longos: evita colisao sem mudar as chaves antigas
+            s = s[:32] + '-' + hashlib.md5(s.encode()).hexdigest()[:7]
         return pack['id'] + '-' + s[:40]
 
-    pack['docs'] = [{'key': key(d['title']), 'title': d['title'], 'subj': d['subj'], 'cards': d['cards']} for d in docs.values()]
+    lesson_trails = [t for t in trails.values() if t.get('lessons')]
+    pack['docs'] = [dict({'key': key(d['title']), 'title': d['title'], 'subj': d['subj'], 'cards': d['cards']}, **({'trail': ''} if lesson_trails else {})) for d in docs.values()]
+    pack['docs'] += [{'key': key(t['title']), 'title': t['title'], 'subj': t['subj'], 'cards': t['lessons'], 'trail': key(t['title'])} for t in lesson_trails]
     pack['trails'] = [{'key': key(t['title']), 'titulo': t['title'], 'subj': t['subj'], 'fases': t['fases']} for t in trails.values()]
     for t in pack['trails']:
+        rnd = random.Random(t['key'])
+        for i, f in enumerate(t['fases']):
+            if f['tipo'] == 'chefe' and not f['questoes']:
+                pool = [q for g in t['fases'][:i] if g['tipo'] == 'quiz' for q in g['questoes']]
+                f['questoes'] = rnd.sample(pool, min(10, len(pool)))
+            if f['tipo'] in ('chefe', 'prova') and not f['questoes']:
+                sys.exit('%s: fase sem questoes em %s' % (path, t['titulo']))
         for f in t['fases']:
             if f['tipo'] == 'quiz' and not f['questoes']:
                 sys.exit('%s: fase de perguntas vazia em %s' % (path, t['titulo']))
@@ -142,8 +185,24 @@ def parse(path):
 
 
 def main():
-    packs = [parse(p) for p in sorted(glob.glob(os.path.join(ROOT, 'conteudo', '*.txt')))]
-    data = json.dumps({'v': VERSION, 'packs': packs}, ensure_ascii=False, separators=(',', ':'))
+    packs = []
+    for p in [parse(p) for p in sorted(glob.glob(os.path.join(ROOT, 'conteudo', '*.txt')))]:
+        same = next((x for x in packs if x['id'] == p['id']), None)
+        if same:
+            same['docs'] += p['docs']
+            same['trails'] += p['trails']
+        else:
+            packs.append(p)
+    bad = [p['id'] for p in packs if p['id'] in RETIRED]
+    if bad:
+        sys.exit('pacotes aposentados ainda em conteudo/: %s' % bad)
+    for p in packs:
+        keys = [d['key'] for d in p['docs']] + [t['key'] for t in p['trails']]
+        dup = {k for k in keys if keys.count(k) > 1 and keys.count(k) != 2}
+        if dup:
+            sys.exit('chaves repetidas no pacote %s: %s' % (p['id'], dup))
+        p['rev'] = hashlib.md5(json.dumps(p, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:10]
+    data = json.dumps({'v': VERSION, 'packs': packs, 'retired': RETIRED}, ensure_ascii=False, separators=(',', ':'))
     data = data.replace('</', '<\\/')
     tag = '<script type="application/json" id="seedData">' + data + '</script>'
     idx = os.path.join(ROOT, 'index.html')
@@ -157,6 +216,8 @@ def main():
     shutil.copyfile(idx, os.path.join(ROOT, 'app', 'src', 'main', 'assets', 'index.html'))
     n = lambda k: sum(len(d[k]) for p in packs for d in (p['docs'] if k == 'cards' else []))
     cards = sum(len(d['cards']) for p in packs for d in p['docs'])
+    for p in packs:
+        print('  %-14s %3d docs %4d cards %3d trilhas %4d questoes' % (p['id'], len(p['docs']), sum(len(d['cards']) for d in p['docs']), len(p['trails']), sum(len(f['questoes']) for t in p['trails'] for f in t['fases'] if f['tipo'] != 'chefe')))
     qs = sum(len(f['questoes']) for p in packs for t in p['trails'] for f in t['fases'])
     pairs = sum(len(f['pares']) for p in packs for t in p['trails'] for f in t['fases'])
     trails = sum(len(p['trails']) for p in packs)

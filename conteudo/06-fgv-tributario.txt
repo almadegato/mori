@@ -138,13 +138,13 @@ Q A Fazenda pode substituir a CDA para alterar o sujeito passivo até a sentenç
 = Errado
 C: Súmula 392: só para erro material ou formal.
 
-FASE mem Súmulas do crédito
-P Súmula 436 do STJ = Declaração do débito constitui o crédito
-P Súmula 555 do STJ = Sem declaração, decadência pelo art. 173, I
-P Súmula 622 do STJ = Notificação do auto encerra a decadência
-P Súmula 653 do STJ = Pedido de parcelamento interrompe a prescrição
-P SV 8 = Prescrição e decadência exigem lei complementar
-P Tema 1.184 do STF = Extinção de execução fiscal de baixo valor
+FASE mem Regras do crédito
+P Declaração do débito pelo contribuinte = Constitui o crédito
+P Sem declaração nem pagamento = Decadência do 1º dia do exercício seguinte
+P Notificação do auto de infração = Encerra a contagem da decadência
+P Pedido de parcelamento = Interrompe a prescrição
+P Prescrição e decadência tributárias = Matéria de lei complementar
+P Execução fiscal de baixo valor = Pode ser extinta por falta de interesse
 
 FASE quiz Responsabilidade e imunidades
 Q Na arrematação em hasta pública, os créditos tributários do imóvel:
@@ -187,9 +187,9 @@ Q Na repetição de indébito de tributos federais, aplica-se:
 C: Art. 39, § 4º, da Lei 9.250/1995.
 
 FASE mem Reforma tributária e taxas
-P IBS = Substitui ICMS e ISS, competência compartilhada
+P IBS = Substitui ICMS e ISS; competência compartilhada
 P CBS = Substitui PIS e COFINS
 P Imposto Seletivo = Bens prejudiciais à saúde ou ao meio ambiente
-P 2033 = Extinção do ICMS e do ISS
-P SV 41 = Iluminação pública não pode ser remunerada por taxa
-P SV 19 = Taxa de coleta de lixo domiciliar é válida
+P Extinção do ICMS e do ISS = 2033
+P Iluminação pública = Não pode ser cobrada por taxa
+P Coleta de lixo domiciliar = Pode ser cobrada por taxa

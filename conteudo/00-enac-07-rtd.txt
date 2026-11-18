@@ -1,0 +1,243 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Notarial e Registral · RTD, RCPJ, Serp e apostila | Direito Notarial e Registral
+
+FASE quiz Registro de Títulos e Documentos
+### Atribuições do RTD
+- Registra (art. 127 da LRP), entre outros: **instrumentos particulares** para prova das obrigações convencionais de **qualquer valor**; penhor comum sobre coisas móveis; caução de títulos de crédito; contratos de penhor de animais; compra e venda em prestações com **reserva de domínio**; contratos de parceria agrícola ou pecuária; **notificações** extrajudiciais.
+- **Competência residual**: faz quaisquer registros **não atribuídos expressamente** a outro ofício.
+- Registro para **eficácia contra terceiros** (art. 129) e registro **facultativo para conservação**.
+- **Conservação** (art. 127-A): vai ao **Livro F**, não produz efeitos contra terceiros nem serve para cobrar dívidas; o acesso ao conteúdo é **restrito ao requerente**, salvo requisição da autoridade tributária ou ordem judicial.
+- Livros: **A** protocolo; **B** trasladação integral; **C** inscrição por extratos; **D** indicador pessoal; **F** registro para conservação.
+- **Documento em língua estrangeira**: pode ser registrado no original **só para conservação**, se em caracteres comuns; para valer contra terceiros, registra-se a **tradução juramentada** (art. 148).
+- O RTD também faz **notificações**, inclusive as da usucapião e da adjudicação compulsória por delegação do RI.
+- **Alienação fiduciária de veículo**: vale contra terceiros pela anotação no **certificado do Detran** (Súmula 92 do STJ); o registro no RTD não é exigível (STF, ADI 4.333).
+Q Ao RTD cabem os registros não atribuídos expressamente a outro ofício.
+= Certo
+C: Competência residual (art. 127, parágrafo único).
+Q O registro de documento apenas para conservação produz efeitos contra terceiros.
+= Errado
+C: Art. 127-A: não produz efeitos contra terceiros.
+Q O registro facultativo para conservação é feito no Livro:
+- A
+- B
+- C
+* F
+C: Incluído pela Lei 14.382/2022.
+Q Contrato em língua estrangeira, sem tradução, pode ser registrado no RTD:
+* só para conservação, se em caracteres comuns, sem eficácia contra terceiros
+- com plena eficácia
+- só com autorização judicial
+- nunca
+C: Art. 148 da LRP.
+Q A alienação fiduciária de veículo é oponível a terceiro de boa-fé pela anotação no certificado de registro do veículo.
+= Certo
+C: Súmula 92 do STJ.
+Q O instrumento particular só pode ser registrado no RTD se o valor da obrigação superar 30 salários mínimos.
+= Errado
+C: Obrigações de qualquer valor.
+
+FASE quiz Pessoas jurídicas
+### Registro Civil das Pessoas Jurídicas
+- Registra atos constitutivos de **associações, fundações, organizações religiosas, sociedades simples** e partidos políticos (art. 114 da LRP); a personalidade começa com o registro (art. 45 do CC).
+- Faz a **matrícula** de jornais, periódicos, oficinas impressoras, empresas de radiodifusão e agências de notícias (art. 122).
+- **Não registra** pessoa jurídica com objeto ou fim **ilícito**, contrário aos bons costumes ou à ordem pública (art. 115); havendo dúvida, suscita ao juiz.
+- Atos constitutivos devem ser **visados por advogado**, sob pena de nulidade (Lei 8.906, art. 1º, § 2º), salvo ME e EPP.
+- **Partido político**: adquire personalidade no **RCPJ do Distrito Federal** e depois registra o estatuto no **TSE** (Lei 9.096/1995).
+- **Cooperativa**: sociedade simples por lei, mas arquiva os atos na **Junta Comercial**.
+- **Sociedade simples** (inclusive limitada sem elemento de empresa): RCPJ. Apresentado o ato em **30 dias**, o registro retroage à data da constituição.
+- **Fundação**: dotação por escritura ou testamento; fiscalização pelo **Ministério Público**.
+Q O partido político adquire personalidade jurídica com o registro:
+- no TSE
+* no RCPJ da Capital Federal
+- no RCPJ da sede regional
+- na Junta Comercial
+C: Lei 9.096/1995, art. 8º.
+Q A cooperativa arquiva seus atos constitutivos na Junta Comercial.
+= Certo
+C: Embora seja sociedade simples por força de lei.
+Q O RCPJ pode registrar associação cujo objeto seja ilícito, cabendo ao MP impugnar depois.
+= Errado
+C: Art. 115: o registro é negado.
+Q A matrícula de jornais e oficinas impressoras é feita no:
+* Registro Civil das Pessoas Jurídicas
+- Registro de Títulos e Documentos
+- Junta Comercial
+- Registro de Imóveis
+C: Art. 122 da LRP.
+Q Atos constitutivos de associação só se registram visados por advogado.
+= Certo
+C: Estatuto da Advocacia, art. 1º, § 2º.
+Q Apresentado o contrato da sociedade simples em 30 dias, os efeitos do registro:
+- valem só a partir do registro
+* retroagem à data da constituição
+- dependem de homologação
+- valem só para terceiros
+C: Art. 1.151, § 2º, do CC.
+
+FASE mem Onde se registra
+P Associação e fundação = Registro Civil das Pessoas Jurídicas
+P Partido político = RCPJ do Distrito Federal e depois o TSE
+P Cooperativa = Junta Comercial
+P Sociedade simples = RCPJ, retroage se apresentada em 30 dias
+P Jornal e oficina impressora = Matrícula no RCPJ
+P Alienação fiduciária de veículo = Anotação no certificado do Detran
+
+FASE quiz Serp e centrais
+### Sistema Eletrônico dos Registros Públicos (Lei 14.382/2022)
+- Objetivos: **registro eletrônico** de atos e negócios, **interconexão** das serventias, **interoperabilidade**, **atendimento remoto** pela internet, intercâmbio de documentos, consulta a **indisponibilidades** e **restrições** (inclusive judiciais), protestos, entre outros, em rol **não taxativo**.
+- Operado pelo **ONSERP**, **pessoa jurídica de direito privado sem fins lucrativos**.
+- Custeio: **FIC-ONSERP**, fundo **subvencionado pelos oficiais** de registro.
+- **Adesão obrigatória** para os oficiais, inclusive **interinos**, que devem implantá-lo e mantê-lo.
+- Extratos eletrônicos: o registro pode ser feito a partir de extrato do título enviado eletronicamente.
+
+### As centrais
+- **ONR / SREI**: registro eletrônico de imóveis.
+- **CNIB**: Central Nacional de Indisponibilidade de Bens.
+- **CENPROT**: central do protesto, com consulta gratuita.
+- **CENSEC**: central notarial (RCTO, CESDI, CEP, CNSIP).
+- **e-Notariado**: atos notariais eletrônicos.
+- **CRC / ON-RCPN**: central do registro civil.
+Q O Operador Nacional do Serp é pessoa jurídica de direito:
+- público
+* privado, sem fins lucrativos
+- privado, com fins lucrativos
+- internacional
+C: Lei 14.382/2022.
+Q A adesão ao Serp é facultativa para os registradores de imóveis.
+= Errado
+C: É obrigatória para todos os oficiais, inclusive interinos.
+Q O Serp é custeado por fundo subvencionado:
+* pelos oficiais dos registros públicos
+- pela União
+- pelos tribunais
+- pelos usuários diretamente
+C: FIC-ONSERP.
+Q A consulta pelo Serp não abrange indisponibilidades decretadas pelo Judiciário.
+= Errado
+C: Inclui indisponibilidades e restrições de origem legal, convencional ou processual.
+Q A central de indisponibilidade de bens é a:
+- CENSEC
+- CENPROT
+* CNIB
+- CRC
+C: Central Nacional de Indisponibilidade de Bens.
+
+FASE mem Siglas das centrais
+P ONSERP = Operador do Serp, direito privado sem fins lucrativos
+P FIC-ONSERP = Fundo que custeia o Serp, pago pelos oficiais
+P ONR = Operador do registro eletrônico de imóveis (SREI)
+P CNIB = Central de indisponibilidade de bens
+P CENPROT = Central do protesto, consulta gratuita
+P CENSEC = Central notarial: testamentos, escrituras, sinal público
+
+FASE quiz Apostila e documentos estrangeiros
+### Apostila (Resolução CNJ 228/2016)
+- Aplica a **Convenção da Apostila** (Haia, 1961): a apostila substitui a **legalização consular** entre países que são partes.
+- O **CNJ** é a autoridade coordenadora; apostilam os **cartórios** autorizados.
+- **Não se exige apostila** se o país de destino **dispensa** a legalização por lei, tratado ou acordo.
+- Documento **particular** é apostilado após reconhecimento de firma (a apostila recai sobre a assinatura pública).
+- País **não signatário** da Convenção: segue a **legalização consular**.
+- Documentos estrangeiros no Brasil: apostilados (ou legalizados) e com **tradução juramentada** para produzir efeitos.
+
+### Garantias sobre móveis
+- **Busca e apreensão extrajudicial** (Decreto-lei 911/1969, alterado pela Lei 14.711/2023): processada no **RTD**, que notifica o devedor fiduciante para pagar ou entregar o bem; podem ser incluídos na dívida **emolumentos, despesas postais e de remoção** do bem.
+- **Penhor comum** de coisa móvel: registro no **RTD** para valer contra terceiros.
+- **Penhor rural e cédulas** de crédito rural, industrial: registro no **Livro 3 do RI**.
+Q A apostila substitui a legalização consular entre os países que aderiram à Convenção da Haia.
+= Certo
+C: Resolução CNJ 228/2016.
+Q Não se exige a apostila quando:
+* a lei ou tratado do país de destino dispensa a legalização
+- o documento for particular
+- o interessado for brasileiro nato
+- o documento tiver mais de 5 anos
+C: Resolução CNJ 228/2016.
+Q Para país que não é parte da Convenção da Apostila, o documento segue a legalização consular.
+= Certo
+C: A apostila só vale entre países signatários.
+Q A busca e apreensão extrajudicial de bem com alienação fiduciária é processada no:
+- Registro de Imóveis
+* Registro de Títulos e Documentos
+- tabelionato de protesto
+- Detran
+C: Lei 14.711/2023.
+Q O penhor rural é registrado no Livro 3 do Registro de Imóveis.
+= Certo
+C: Art. 167, I, 15, e art. 178 da LRP.
+
+FASE boss Chefe: RTD, RCPJ e Serp
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) Ana, aprovada em concurso, tornou-se delegatária de uma serventia de registro de imóveis e foi questionada sobre o Sistema Eletrônico dos Registros Públicos (Serp). Com base na Lei nº 14.382/2022, ela respondeu corretamente que:
+- como a sua adesão ao Serp é facultativa, irá analisar a conveniência, ou não, de aderir;
+* o custeio do Serp é realizado por fundo específico, subvencionado pelos oficiais dos registros públicos;
+- como o Serp é um sistema de dados, ela deve encaminhar as informações da serventia, mas não precisa aderir a ele;
+- a adesão ao Serp somente é obrigatória para os delegatários do registro civil das pessoas naturais;
+- o custeio do Serp é feito por repasses dos fundos do Poder Judiciário de cada estado, na proporção da população.
+C: A adesão ao Serp é obrigatória para os oficiais de registro, e o sistema é custeado pelo fundo FIC-ONSERP, subvencionado pelos próprios oficiais (Lei 14.382/2022, arts. 4º e 5º).
+Q (ENAC 2025.1) Maria quer que documentos brasileiros produzam efeitos no país Alfa, parte da Convenção da Apostila, onde vai morar. À luz da Resolução CNJ nº 228/2016, é correto afirmar que:
+- a aposição da apostila é regida por normas do Ministério das Relações Exteriores;
+- a apostila segue numeração serial própria em cada ente federativo;
+* não se exige apostila se a legislação de Alfa afastar ou dispensar a legalização diplomática ou consular;
+- a aposição da apostila é competência da Corregedoria Nacional, que pode delegá-la a órgãos privados;
+- a apostila pela Corregedoria estadual depende de aceite prévio do consulado de Alfa.
+C: Se a lei, tratado ou acordo do país de destino dispensar a legalização, não se exige apostila. O CNJ é a autoridade coordenadora; apostilam os cartórios autorizados.
+Q (ENAC 2025.1) Sobre a conciliação e a mediação nos serviços notariais e de registro (Provimento nº 149/2023), analise: I. Os procedimentos serão fiscalizados pela CGJ e pelo juiz coordenador do Cejusc da jurisdição da serventia. II. O Nupemec manterá cadastro de conciliadores e mediadores habilitados, com dados de atuação (número de causas, sucesso ou insucesso, matéria). III. Os dados serão classificados pelo Nupemec e publicados ao menos anualmente. Está correto o que se afirma em:
+- I, apenas;
+- II, apenas;
+- III, apenas;
+- I e III, apenas;
+* I, II e III.
+C: As três regras constam do Código Nacional de Normas (antigo Provimento 67/2018).
+Q (ENAC 2025.1) Uma palestra tratou de três temas: I. registro público eletrônico dos atos e negócios jurídicos; II. interconexão das serventias; III. atendimento remoto aos usuários de todas as serventias pela internet. Pela Lei nº 14.382/2022, o Serp tem por objetivo viabilizar:
+- só o atendimento remoto;
+- só o registro eletrônico;
+- a interconexão e o atendimento remoto, mas não o registro eletrônico;
+- o registro eletrônico e a interconexão, mas não o atendimento remoto;
+* o registro eletrônico, a interconexão das serventias e o atendimento remoto pela internet.
+C: Todos são objetivos do Serp (art. 3º), ao lado da interoperabilidade, do intercâmbio de documentos e da consulta centralizada.
+Q (ENAC 2025.1) José assinou confissão de dívida particular, e Felipe a levou ao Registro de Títulos e Documentos apenas para preservar sua existência. Depois, um banco pediu ao RTD informações sobre o documento para avaliar o endividamento de José. O registro será feito no Livro:
+- F, e o banco poderá obter cópia integral com requerimento justificado;
+* F, e o banco não poderá acessar seu conteúdo, sequer com requerimento justificado;
+- B, e o banco poderá obter certidão resumida com requerimento justificado;
+- E, e o banco não poderá obter certidão;
+- B, e o banco poderá obter certidão resumida sem justificar.
+C: O registro facultativo só para conservação vai ao Livro F, não produz efeitos contra terceiros e o acesso é restrito ao requerente, salvo autoridade tributária ou ordem judicial (art. 127-A da LRP).
+Q (ENAC 2025.2) João e Maria, capazes, divergem sobre um direito indisponível, mas que admite transação, e pediram mediação a um tabelionato de notas de circunscrição diversa da sua residência. O tabelião informou corretamente que:
+- é obrigatório que sejam assistidos por advogado;
+- não são suscetíveis de mediação cartorária os direitos indisponíveis;
+- serão intimados, em até 30 dias, da data e da hora da sessão;
+- devem pagar no ato emolumentos de uma sessão de até 120 minutos;
+* obtendo-se êxito, o cartório encaminhará o termo e os documentos ao juízo competente para homologação.
+C: Direitos indisponíveis mas transigíveis podem ser mediados em cartório, mas o acordo depende de homologação judicial. A assistência por advogado é facultativa.
+
+FASE prova ENAC real 2
+Q (ENAC 2025.2) Sobre o Serp: Maria disse que os serviços do Serp estão em rol taxativo na lei; Antônia, que a consulta pelo Serp não alcança determinações judiciais, mesmo com reflexos registrais; Augusta, que o Serp tem operador nacional, pessoa jurídica de direito privado. Está certo:
+- todas;
+- apenas Maria;
+* apenas Augusta;
+- apenas Maria e Antônia;
+- apenas Augusta e Antônia.
+C: O ONSERP é pessoa jurídica de direito privado sem fins lucrativos. A consulta abrange indisponibilidades e restrições judiciais, e o rol de serviços não é fechado.
+Q (ENAC 2026.1) João assumiu interinamente uma serventia de registro, afastado o titular pela CGJ. Sobre a adesão ao Serp, respondeu corretamente que:
+- por atuar como longa manus da CGJ, as informações irão ao Serp pela CGJ;
+* deve obrigatoriamente aderir ao Serp, apesar da natureza do seu vínculo, promovendo sua implantação e funcionamento adequado;
+- como interino não pode aderir, e as informações vão em quadro especial;
+- o ato de delegação definirá a forma de relacionamento com o Serp;
+- o vínculo com o Serp fica com o titular ou com a CGJ.
+C: O dever de aderir e implantar o Serp alcança todos os responsáveis pelas serventias de registro, inclusive interinos.
+Q (ENAC 2026.1) Apresentou-se ao RTD contrato estrangeiro apostilado, em língua estrangeira, sem tradução juramentada, pedindo registro imediato. Pela Lei nº 6.015/1973, o registro:
+- só com autorização judicial;
+- pode ser feito sem tradução, com efeitos contra terceiros;
+- deve ser recusado;
+- pode ser feito se o registrador conhecer o idioma;
+* pode ser feito de imediato, apenas para conservação, desde que em caracteres comuns, sem eficácia perante terceiros.
+C: Art. 148 da LRP: para valer contra terceiros, é preciso registrar a tradução juramentada.
+Q (ENAC 2026.1) Um grupo apresentou ao RCPJ de um município do interior o estatuto de partido político em formação. O registro:
+- deve ser feito no TSE, não no RCPJ;
+* deve ser feito exclusivamente no Registro Civil das Pessoas Jurídicas do Distrito Federal;
+- depende de autorização prévia do TSE;
+- só após deferimento no TSE;
+- no RCPJ da sede, depois no TSE.
+C: Lei 9.096/1995, art. 8º: o partido adquire personalidade jurídica no RCPJ da Capital Federal e depois registra o estatuto no TSE.

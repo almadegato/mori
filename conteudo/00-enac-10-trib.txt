@@ -1,0 +1,292 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Direito Tributário | Direito Tributário
+
+FASE quiz Espécies tributárias
+### Espécies
+- Teoria **pentapartida** (STF): **impostos**, **taxas**, **contribuições de melhoria**, **empréstimos compulsórios** e **contribuições especiais**.
+- **Imposto**: fato gerador independe de atividade estatal; receita, em regra, não vinculada.
+- **Taxa**: exercício do **poder de polícia** ou **serviço público específico e divisível**; não pode ter base de cálculo própria de imposto (pode usar elementos, sem identidade integral, SV 29).
+- Coleta de **lixo domiciliar** pode ser cobrada por taxa (SV 19); **iluminação pública** não (SV 41): custeio por contribuição municipal (art. 149-A).
+- **Emolumentos** e **custas judiciais** têm natureza de **taxa**.
+- **Contribuição de melhoria**: obra pública que valoriza o imóvel; limite total do custo da obra e individual da valorização.
+- **Empréstimo compulsório**: só a União, por **lei complementar** (calamidade, guerra, investimento urgente).
+- Incide **ISS** sobre serviços notariais e de registro (ADI 3.089); cartórios não têm imunidade recíproca.
+- Anuidades de conselhos profissionais são **contribuições**; suspender o exercício profissional por inadimplência é sanção política inconstitucional.
+Q A taxa de coleta de lixo domiciliar é constitucional.
+= Certo
+C: Súmula Vinculante 19.
+Q O serviço de iluminação pública pode ser remunerado por taxa.
+= Errado
+C: Súmula Vinculante 41; usa-se a contribuição do art. 149-A.
+Q O empréstimo compulsório é instituído:
+* pela União, por lei complementar
+- por qualquer ente, por lei ordinária
+- pela União, por medida provisória
+- pelos estados, por lei complementar
+C: Art. 148 da CF.
+Q Os emolumentos dos cartórios têm natureza de taxa.
+= Certo
+C: STF.
+Q Os serviços notariais, por serem delegação pública, são imunes ao ISS.
+= Errado
+C: STF, ADI 3.089: incide ISS.
+
+FASE quiz Competência e limitações
+### Competência tributária
+- **Indelegável**, **facultativa**, **incaducável** e **irrenunciável**; já a **capacidade tributária ativa** (arrecadar e fiscalizar) pode ser delegada.
+- **Anterioridade anual** (exercício seguinte) e **nonagesimal** (90 dias): a **revogação de benefício** que aumente a carga indiretamente também as observa.
+- Exceções importantes: II, IE, IOF, IPI (só a nonagesimal), empréstimo compulsório de guerra/calamidade; IR e base do IPTU/IPVA não seguem a nonagesimal.
+
+### Imunidades
+- **Recíproca** (entes, autarquias e fundações); **templos**; **partidos, sindicatos de trabalhadores, entidades de educação e assistência sem fins lucrativos**; **livros, jornais e o papel** (inclui livro eletrônico).
+- Imóvel de entidade imune **alugado** a terceiros continua imune ao IPTU se a renda for aplicada nas finalidades (SV 52).
+- **ITBI** não incide na **integralização de capital** com imóvel, até o **valor das quotas** integralizadas; o excedente é tributável (Tema 796). A imunidade **não** vale se a atividade preponderante da adquirente for imobiliária.
+- A imunidade de **autarquia vendedora** não alcança o ITBI, encargo do comprador (Súmula 75 do STF).
+- Imunidade é **constitucional**; **isenção** é dispensa **legal** do pagamento (exclusão do crédito).
+Q A capacidade tributária ativa pode ser delegada a outra pessoa jurídica de direito público.
+= Certo
+C: A competência é que é indelegável (art. 7º do CTN).
+Q A revogação de benefício fiscal que aumenta a carga tributária deve observar as anterioridades anual e nonagesimal.
+= Certo
+C: Jurisprudência do STF.
+Q Na integralização de capital com imóvel de valor superior às quotas, o ITBI:
+- não incide em nenhuma parte
+- incide sobre todo o valor
+* incide sobre o valor que exceder as quotas integralizadas
+- incide pela metade
+C: STF, Tema 796.
+Q A imunidade recíproca beneficia os titulares de cartório.
+= Errado
+C: Atividade exercida em caráter privado e lucrativo.
+Q Imóvel de entidade beneficente alugado a terceiros segue imune ao IPTU se a renda for aplicada nas finalidades da entidade.
+= Certo
+C: Súmula Vinculante 52.
+
+FASE quiz Crédito tributário
+### Suspensão, extinção e exclusão
+- **Suspensão** (art. 151): **mo**ratória, **de**pósito integral, **re**clamações e recursos administrativos, **co**ncessão de liminar em MS, outra tutela, **pa**rcelamento (**MODERECOPA**). O depósito só suspende se **integral e em dinheiro** (Súmula 112 do STJ).
+- **Extinção** (art. 156): pagamento, compensação, **transação**, **remissão**, prescrição e decadência, conversão do depósito em renda, homologação do pagamento antecipado, consignação, decisão definitiva, **dação de imóveis**.
+- **Exclusão** (art. 175): **isenção** e **anistia** (perdão de penalidades, para infrações anteriores à lei).
+- **Decadência** do direito de lançar: **5 anos** (art. 173, I, ou art. 150, § 4º, no lançamento por homologação com pagamento). **Prescrição** da cobrança: **5 anos** da constituição definitiva.
+- A **declaração** do contribuinte constitui o crédito (Súmula 436 do STJ); a notificação do auto de infração encerra a decadência.
+- **Interrompem** a prescrição: despacho que ordena a citação, protesto judicial, ato de constituição em mora e **reconhecimento do débito** pelo devedor (como o pedido de parcelamento).
+- IPTU: prescrição conta do dia seguinte ao **vencimento**; o **parcelamento de ofício**, sem adesão, não interrompe (Tema 980).
+Q O parcelamento suspende a exigibilidade do crédito tributário.
+= Certo
+C: Art. 151, VI, do CTN.
+Q A isenção e a anistia são causas de:
+- extinção do crédito
+* exclusão do crédito
+- suspensão do crédito
+- nulidade do lançamento
+C: Art. 175 do CTN.
+Q O depósito do montante parcial suspende a exigibilidade do crédito.
+= Errado
+C: Só o depósito integral e em dinheiro (Súmula 112 do STJ).
+Q A prescrição da ação de cobrança do crédito tributário é de:
+- 3 anos
+* 5 anos
+- 10 anos
+- 20 anos
+C: Art. 174 do CTN.
+Q O parcelamento automático oferecido pelo município, sem adesão do contribuinte, interrompe a prescrição do IPTU.
+= Errado
+C: STJ, Tema 980.
+
+FASE mem Suspensão, extinção e exclusão
+P Moratória, depósito integral, parcelamento = Suspendem a exigibilidade
+P Isenção e anistia = Excluem o crédito
+P Remissão e transação = Extinguem o crédito
+P Decadência para lançar = 5 anos
+P Prescrição para cobrar = 5 anos da constituição definitiva
+P Anterioridade nonagesimal = 90 dias da publicação
+
+FASE quiz Impostos sobre transmissões
+### ITBI e ITCMD
+- **ITBI**: Município da **situação do imóvel**; transmissão **onerosa inter vivos**. Fato gerador: **registro** da transmissão (STF, Tema 1.124). Base: **valor de mercado** da transação, que se presume o declarado pelo contribuinte; só pode ser afastado em **processo administrativo**; o município **não pode** usar valor de referência unilateral e a base não se vincula ao IPTU (STJ, Tema 1.113).
+- ITBI progressivo pelo valor venal é inconstitucional (Súmula 656 do STF); não incide sobre construção feita pelo **promitente comprador** (Súmula 470).
+- **ITCMD**: imóveis, Estado da **situação**; móveis, Estado do **domicílio** do falecido ou do doador. Alíquota vigente na **abertura da sucessão** (Súmula 112 do STF). A EC 132/2023 tornou o ITCMD **progressivo**.
+- Contribuinte do ITCMD: qualquer das partes, conforme a lei (art. 42 do CTN). Fato gerador na doação de imóvel: transmissão, não a escritura.
+- **VGBL e PGBL** pagos aos beneficiários: **não incide ITCMD** (STF, Tema 1.214).
+- **Arrolamento sumário**: a partilha é homologada **sem prévio** pagamento do ITCMD, exigida a prova dos tributos dos bens e rendas do espólio (Tema 1.074).
+- O **tabelião** responde **solidariamente** pelos tributos devidos sobre os atos praticados por ele ou perante ele, nos casos de omissão, quando não for possível exigir do contribuinte (art. 134, VI, do CTN).
+Q O fato gerador do ITBI ocorre com:
+- a assinatura da escritura
+* o registro da transmissão no RI
+- o pagamento do preço
+- a promessa de compra e venda
+C: STF, Tema 1.124.
+Q O município pode exigir ITBI sobre valor de referência fixado unilateralmente por decreto.
+= Errado
+C: STJ, Tema 1.113.
+Q O ITCMD sobre bens imóveis é devido ao Estado:
+* da situação do imóvel
+- do domicílio do herdeiro
+- do domicílio do falecido
+- onde se processa o inventário
+C: Art. 155, § 1º, I, da CF.
+Q Incide ITCMD sobre os valores de VGBL pagos aos beneficiários na morte do titular.
+= Errado
+C: STF, Tema 1.214.
+Q O ITCMD é devido pela alíquota vigente ao tempo da abertura da sucessão.
+= Certo
+C: Súmula 112 do STF.
+Q No arrolamento sumário, a homologação da partilha depende do prévio recolhimento do ITCMD.
+= Errado
+C: STJ, Tema 1.074.
+
+FASE mem Teses sobre transmissões
+P Fato gerador do ITBI = Registro da transmissão
+P Base do ITBI = Valor de mercado declarado, não o venal do IPTU
+P Integralização acima das quotas = ITBI sobre o excedente
+P VGBL e PGBL na morte = Não incide ITCMD
+P Alíquota do ITCMD = A vigente na abertura da sucessão
+P Arrolamento sumário = Partilha sem prévio ITCMD
+
+FASE quiz IPTU, ITR e responsabilidade
+### Propriedade e responsabilidade
+- **IPTU**: progressividade pelo valor permitida após a EC 29/2000; promitente comprador de imóvel de autarquia é contribuinte (Súmula 583).
+- **Credor fiduciário** só é contribuinte do IPTU após **consolidar a propriedade e se imitir na posse** (STJ, Tema 1.158).
+- **Arrematação**: os débitos tributários anteriores **sub-rogam-se no preço**; é inválida cláusula do edital que os atribua ao arrematante (STJ, Tema 1.134).
+- **ITR**: da União; o Município recebe **50%** ou **100%** se optar, por convênio, por fiscalizar e cobrar. Imóvel em mais de um município: enquadrado onde fica a **sede**. **Pequenas glebas** exploradas pelo proprietário sem outro imóvel são **imunes** (100 ha na Amazônia Ocidental e no Pantanal; 50 ha no Polígono das Secas e na Amazônia Oriental; 30 ha nos demais municípios).
+- Imóvel em zona urbana com destinação rural paga **ITR**.
+- **Imposto de renda do registrador** (pessoa física, livro-caixa): deduz remuneração de empregados e encargos, emolumentos pagos a terceiros e despesas de custeio; **não** deduz depreciação nem locomoção (Lei 8.134/1990).
+
+### Reforma tributária (EC 132/2023)
+- **IBS** (estados e municípios, competência compartilhada) substitui **ICMS e ISS**; **CBS** (União) substitui **PIS e Cofins**; **Imposto Seletivo** sobre bens prejudiciais à saúde ou ao meio ambiente.
+- Transição de 2026 a **2033**, quando se extinguem ICMS e ISS.
+- IPVA passa a alcançar embarcações e aeronaves; ITCMD progressivo; base do IPTU atualizável por decreto conforme lei.
+Q O credor fiduciário é contribuinte do IPTU desde a celebração do contrato.
+= Errado
+C: Só após consolidação e imissão na posse (Tema 1.158).
+Q Na arrematação judicial, os débitos de IPTU anteriores:
+* sub-rogam-se no preço da arrematação
+- passam ao arrematante, se previsto no edital
+- extinguem-se
+- ficam com o exequente
+C: STJ, Tema 1.134 (art. 130, parágrafo único, do CTN).
+Q O município que firma convênio para fiscalizar e cobrar o ITR fica com:
+- 50% do imposto
+* 100% do imposto dos imóveis nele situados
+- 25%
+- nada
+C: Art. 158, II, da CF.
+Q O registrador tributado como pessoa física pode deduzir no livro-caixa as despesas de locomoção.
+= Errado
+C: Lei 8.134/1990, art. 6º, § 1º.
+Q A CBS, de competência da União, substitui o PIS e a Cofins.
+= Certo
+C: EC 132/2023.
+Q O ICMS e o ISS serão extintos em:
+- 2027
+- 2030
+* 2033
+- 2040
+C: Fim da transição da EC 132/2023.
+
+FASE mem Quem cobra cada tributo
+P ITBI = Município da situação do imóvel
+P ITCMD sobre imóvel = Estado da situação do imóvel
+P ITCMD sobre móveis = Estado do domicílio do falecido ou doador
+P ITR = União, com 50% ou 100% ao Município
+P IBS = Estados e municípios, de forma compartilhada
+P CBS = União
+
+FASE boss Chefe: Tributário
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) Uma lei municipal incluiu os serviços de registros públicos, cartorários e notariais na lista de serviços tributados pelo ISS. Essa norma é:
+- inconstitucional, pois o ISS é de competência estadual;
+- constitucional, pois a CF prevê expressamente a cobrança sobre cartórios;
+- inconstitucional, pois definir os serviços tributáveis é privativo da União;
+* constitucional, pois os serviços são prestados pelos titulares, em caráter privado, e não se beneficiam de imunidade tributária;
+- inconstitucional, pois a delegação do poder público basta para afastar a tributação.
+C: STF, ADI 3.089: incide ISS sobre serviços notariais e registrais, exercidos em caráter privado e com intuito lucrativo, sem imunidade recíproca.
+Q (ENAC 2025.1) Lei do Estado Alfa fixa o fato gerador do ITCMD sobre doação de imóvel na lavratura da escritura pública e define o doador como contribuinte. José doou imóvel ao primo e discorda das duas regras. À luz da jurisprudência dos Tribunais Superiores, é correto afirmar que:
+- José não poderia ser contribuinte, pois a CF define o donatário como contribuinte;
+- José não poderia ser contribuinte, pois o CTN define o donatário como contribuinte;
+- o fato gerador pode ser a escritura, mas José não pode ser contribuinte;
+* o fato gerador não pode ser fixado na escritura, mas José pode ser indicado como contribuinte;
+- nem o fato gerador pode ser a escritura nem José pode ser contribuinte.
+C: A transmissão de imóvel ocorre com o registro, não com a escritura. O contribuinte do ITCMD pode ser qualquer das partes, como dispuser a lei (art. 42 do CTN).
+Q (ENAC 2025.1) Maria vai integralizar quotas de R$ 500.000,00 de uma sociedade varejista com imóvel de valor declarado de R$ 600.000,00. Sobre a transmissão, à luz do STF e das regras do ITBI:
+- poderá incidir ITBI sobre R$ 500.000,00;
+- poderá incidir ITBI sobre R$ 600.000,00;
+* poderá incidir ITBI sobre R$ 100.000,00;
+- poderá incidir ITBI sobre R$ 50.000,00;
+- não poderá incidir ITBI, por imunidade.
+C: STF, Tema 796: a imunidade na integralização de capital alcança só o valor das quotas integralizadas; o excedente é tributável.
+Q (ENAC 2025.1) Mateus, registrador, tem a receita da serventia tributada como pessoa física. Pela Lei nº 8.134/1990, ele pode deduzir: I. encargos previdenciários da remuneração paga a empregados; II. quotas de depreciação de instalações; III. despesas de locomoção e transporte. Pode deduzir o que consta em:
+* I, apenas;
+- II, apenas;
+- III, apenas;
+- I e II, apenas;
+- II e III, apenas.
+C: No livro-caixa deduzem-se remuneração de empregados e encargos, emolumentos pagos a terceiros e despesas de custeio. Depreciação e locomoção estão excluídas (art. 6º).
+Q (ENAC 2025.1) O Município Alfa (RS) quer fiscalizar e arrecadar o ITR. Jorgina tem imóvel rural de 40 ha: 80% em Alfa e 20% no vizinho Município Beta, onde fica a sede do imóvel. Pela CF e pela Lei nº 9.393/1996, o Município Alfa:
+- poderá cobrar o ITR com convênio, ficando com 100%;
+- sem convênio, ficará com 50%;
+- poderá cobrar com convênio, ficando com 80%;
+- não terá direito a nada, por ser pequena gleba rural;
+* não terá direito a nenhum valor desse ITR, ainda que tenha firmado convênio com a União.
+C: Imóvel em mais de um município é enquadrado onde fica a sede (Beta). O Município fica com 50% do ITR dos imóveis nele situados, ou 100% se optar por fiscalizar e cobrar.
+Q (ENAC 2025.2) Na lavratura de escritura de compra e venda, o Fisco municipal recusou o valor declarado (R$ 750 mil) e exigiu ITBI sobre valor de referência de tabela em decreto (R$ 1,02 milhão). É correto afirmar que:
+- o município pode fixar previamente o valor de referência, se previsto em lei;
+* o valor declarado presume-se compatível com o de mercado, só podendo ser afastado pelo Fisco em regular processo administrativo;
+- usar valor de referência é lançamento por homologação;
+- o município pode usar valor unilateral, salvo laudo do contribuinte;
+- a base do ITBI é o valor venal do IPTU.
+C: STJ, Tema 1.113: a base do ITBI é o valor de mercado da transação, não se vincula ao IPTU, e o município não pode arbitrar previamente valor de referência.
+
+FASE prova ENAC real 2
+Q (ENAC 2025.2) No arrolamento sumário consensual, o juiz condicionou a homologação da partilha ao prévio recolhimento do ITCMD. É correto afirmar que:
+- o pagamento prévio é dispensado se houver isenção administrativa;
+- a guia do ITCMD é obrigatória para homologar;
+* a homologação e o formal não se subordinam ao recolhimento prévio do ITCMD, mas exige-se prova do pagamento dos tributos sobre os bens e as rendas do espólio;
+- o ITCMD deve ser apurado pelo juízo com oitiva da Fazenda;
+- exige-se quitação simultânea do ITCMD e dos demais tributos.
+C: STJ, Tema 1.074 (art. 659, § 2º, CPC).
+Q (ENAC 2025.2) Lei do Estado Alfa, publicada em dezembro de 2024, revogou benefício de redução de base de cálculo do ICMS sobre insumos agrícolas com efeitos imediatos. É correto afirmar que:
+* a revogação deve observar a anterioridade anual e nonagesimal, pois implica aumento indireto de carga tributária;
+- o ICMS não se sujeita à anterioridade;
+- a anterioridade não se aplica à extinção de benefício;
+- o ICMS só se submete à nonagesimal;
+- o ICMS só se submete à anterioridade geral.
+C: Para o STF, a revogação de benefício que aumente indiretamente o tributo atrai as duas anterioridades (art. 150, III, b e c).
+Q (ENAC 2025.2) O IPTU de 2017 venceu em cota única em 31/03/2017, com parcelamento automático previsto em lei. O contribuinte nada pagou, e a execução fiscal veio em março de 2023. É correto afirmar que:
+- a prescrição começa no dia seguinte à cota única, ainda que o contribuinte opte pelo parcelamento;
+- a prescrição começou em janeiro de 2017, com o envio do carnê;
+- o parcelamento automático é moratória de ofício que suspende a prescrição;
+- o parcelamento automático interrompe a prescrição;
+* a prescrição começa no dia seguinte ao vencimento da cota única, e sem adesão expressa ao parcelamento não há causa suspensiva.
+C: STJ, Tema 980: o parcelamento de ofício, sem anuência do contribuinte, não interrompe nem suspende a prescrição. No caso, o crédito já estava prescrito.
+Q (ENAC 2026.1) Imóvel arrematado em leilão cujo edital atribuía ao arrematante os débitos tributários anteriores. Na qualificação da carta de arrematação, apareceram débitos pretéritos de taxa de incêndio. A solução adequada é:
+- registrar só se Maria provar que desconhecia os débitos;
+- registrar após o município concordar com a sub-rogação;
+- exigir o pagamento, pela cláusula do edital;
+- exigir o pagamento, por serem débitos propter rem;
+* admitir o registro independentemente da quitação, pois o crédito se sub-roga no preço da arrematação, sendo inválida a atribuição ao arrematante por previsão no edital.
+C: STJ, Tema 1.134 (art. 130, parágrafo único, do CTN).
+Q (ENAC 2026.1) Sócio integralizou capital de R$ 1.000.000,00 com imóvel avaliado em R$ 1.600.000,00. Na qualificação do registro, o oficial deverá:
+- reconhecer a imunidade só se o imóvel for o único bem;
+- exigir ITBI sobre todo o valor;
+* reconhecer a imunidade na parcela destinada à integralização, admitindo ITBI sobre o excedente;
+- exigir ITBI sobre todo o valor, por não haver imunidade;
+- reconhecer a imunidade sobre todo o valor.
+C: STF, Tema 796 (art. 156, § 2º, I, CF).
+Q (ENAC 2026.1) No inventário extrajudicial, os herdeiros informaram que os valores de VGBL e PGBL do falecido foram pagos diretamente aos beneficiários. À luz da CF e do STF:
+- não incide ITCMD só abaixo do limite de isenção;
+- incide se recebidos por herdeiros necessários;
+* não incide ITCMD sobre os valores pagos aos beneficiários de VGBL ou PGBL, pois não integram a herança nem configuram transmissão causa mortis;
+- incide só sobre o VGBL;
+- incide sobre ambos.
+C: STF, Tema 1.214.
+
+Q (ENAC 2026.1) Após o registro de compra com alienação fiduciária, o município quis incluir o banco credor fiduciário na execução de IPTU anterior. Pela jurisprudência do STJ, o credor fiduciário:
+- responde sempre que o fiduciante estiver inadimplente;
+- responde solidariamente;
+- responde subsidiariamente;
+- nunca pode ser sujeito passivo, nem após a consolidação;
+* não pode ser sujeito passivo do IPTU antes de consolidada a propriedade e a imissão na posse, pois não tem posse com ânimo de dono.
+C: STJ, Tema 1.158.

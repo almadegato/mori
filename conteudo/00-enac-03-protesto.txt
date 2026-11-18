@@ -1,0 +1,312 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Notarial e Registral · Tabelionato de Protesto | Direito Notarial e Registral
+
+FASE quiz Conceito e efeitos
+### O que é o protesto
+**Lei 9.492/1997, art. 1º**: ato **formal e solene** que prova a inadimplência e o descumprimento de obrigação originada em **títulos e outros documentos de dívida**, incluídas as **CDAs** de todos os entes, autarquias e fundações.
+- Protesto por falta de **pagamento**, de **aceite** ou de **devolução**.
+- Funções: **probatória**, **conservatória** de direitos e **informativa**.
+- **Necessário**: conserva o direito de ação cambial contra **coobrigados** (endossantes e avalistas). **Facultativo**: contra o devedor principal, só prova a inadimplência.
+- **Comum** ou **especial para fins falimentares** (só contra quem se sujeita à falência).
+- Interrompe a **prescrição** (art. 202, III, do CC).
+- Protesto de **CDA** é constitucional (STF, ADI 5.135): não é sanção política.
+- **Sentença** transitada pode ser protestada após o prazo de pagamento voluntário (art. 517 do CPC).
+
+### Atribuições e competência
+- Compete **privativamente** ao tabelião de protesto: protocolar, intimar, acolher devolução ou aceite, **receber o pagamento**, lavrar e registrar o protesto ou acatar a desistência, averbar e dar certidões (art. 3º da LP; art. 11 da Lei 8.935).
+- Competência territorial: **lugar do pagamento** indicado no título; **cheque**: lugar do pagamento ou **domicílio do emitente**, com prova da apresentação ao banco (art. 6º).
+- Onde houver **mais de um** tabelionato, é obrigatória a **distribuição prévia** (art. 7º).
+- Atendimento ao público de no mínimo **6 horas** diárias (art. 4º).
+Q O protesto contra os endossantes, para conservar o direito de regresso, é chamado de:
+* necessário
+- facultativo
+- especial
+- comum
+C: Contra o devedor principal o protesto é facultativo.
+Q A certidão de dívida ativa pode ser levada a protesto.
+= Certo
+C: Art. 1º, parágrafo único, da Lei 9.492/1997; STF, ADI 5.135.
+Q O protesto interrompe a prescrição.
+= Certo
+C: Art. 202, III, do CC.
+Q A distribuição prévia dos títulos é obrigatória:
+- em todos os municípios
+* onde houver mais de um tabelionato de protesto
+- só nas capitais
+- só para cheques
+C: Art. 7º da Lei 9.492/1997.
+Q O cheque pode ser protestado no lugar do pagamento ou no domicílio do emitente.
+= Certo
+C: Art. 6º, com prova da apresentação ao banco.
+Q Receber o pagamento do título apresentado a protesto é atribuição privativa do tabelião de protesto.
+= Certo
+C: Art. 11 da Lei 8.935/1994.
+
+FASE quiz Protocolo e qualificação
+### Protocolo e exame do título
+- **Protocolo** em até **24 horas** da apresentação, em ordem cronológica (art. 5º).
+- O tabelião examina só os **caracteres formais**; título com vício formal tem o protesto **negado** (não se suscita dúvida). Não investiga **prescrição** nem **caducidade** (art. 9º).
+- O **apresentante** responde pelos dados fornecidos ("senhor do protesto").
+- **Duplicata** pode ser apresentada por **indicações** (meio magnético), ficando o título com o apresentante; a **duplicata escritural** (Lei 13.775/2018) é apresentada eletronicamente.
+- **Moeda estrangeira**: título emitido no exterior exige **tradução juramentada**; o pagamento é em **reais**, com conversão pelo apresentante **na data da apresentação** (art. 10).
+- Títulos com correção: o apresentante indica o valor, com demonstrativo (art. 11).
+- **Unitariedade**: não há dois protestos da mesma dívida.
+
+### Intimação
+- Feita no **endereço fornecido pelo apresentante**, por portador do tabelião ou qualquer meio que assegure o recebimento; a Lei 14.711/2023 admitiu meio **eletrônico** e **aplicativo de mensagens**.
+- Conteúdo (art. 14, § 2º): **nome e endereço do devedor**, **identificação do título**, **prazo limite** para cumprimento no tabelionato, **número do protocolo** e **valor a pagar**.
+- **Edital** (art. 15): devedor desconhecido, localização **incerta ou ignorada**, residente **fora da competência territorial** do tabelionato, ou ninguém se dispuser a receber a intimação.
+Q O tabelião de protesto deve verificar se o título está prescrito antes de protestá-lo.
+= Errado
+C: Art. 9º: examina só os caracteres formais.
+Q Diante de vício formal do título, o tabelião deve:
+- suscitar dúvida ao juiz
+* negar o protesto
+- lavrar com ressalva
+- intimar o credor para corrigir em 30 dias
+C: Art. 9º, parágrafo único.
+Q No título em moeda estrangeira emitido no exterior, o pagamento é feito em:
+- moeda estrangeira
+* reais, com conversão na data da apresentação
+- reais, com conversão na data do pagamento
+- dólar, se houver acordo
+C: Art. 10 da Lei 9.492/1997.
+Q A intimação deve conter o número do protocolo e o valor a ser pago.
+= Certo
+C: Art. 14, § 2º (também nome e endereço do devedor, identificação do título e prazo).
+Q Devedor residente fora da competência territorial do tabelionato é intimado:
+- por carta precatória a outro tabelião
+* por edital
+- pessoalmente pelo tabelião, onde estiver
+- pelo credor
+C: Art. 15 da Lei 9.492/1997.
+Q O título deve ser protocolado em até:
+* 24 horas da apresentação
+- 3 dias úteis
+- 5 dias
+- 48 horas
+C: Art. 5º.
+
+FASE mem Prazos do protesto
+P Protocolo do título = 24 horas da apresentação
+P Registro do protesto = 3 dias úteis da protocolização
+P Atendimento mínimo ao público = 6 horas por dia
+P Repasse do pagamento ao credor = 1º dia útil seguinte
+P Lavratura após revogada a sustação = Até o 1º dia útil seguinte, sem nova intimação
+P Benefícios da ME suspensos por cheque sem fundos = 1 ano
+
+FASE quiz Prazo, pagamento e desistência
+### O tríduo e o pagamento
+- **Registro** do protesto em **3 dias úteis** da protocolização, **excluído o dia do protocolo** e **incluído o do vencimento** (art. 12). Ex.: protocolo na terça (19) → registro até a sexta (22).
+- Dia não útil: sem expediente bancário normal.
+- **Pagamento** no tabelionato (valor + emolumentos + despesas), repassado ao credor no **1º dia útil seguinte**; em cheque, a quitação depende da compensação (art. 19).
+- Sem pagamento, desistência ou sustação, o protesto **deve** ser lavrado.
+- Depois de lavrado o protesto, o cartório **não recebe** o pagamento: o devedor paga ao credor.
+- **Desistência**: o apresentante retira o título **antes da lavratura**, pagando emolumentos e despesas (art. 16).
+
+### Sustação judicial
+- O título sustado fica **no tabelionato, à disposição do juízo**; só pode ser **pago, protestado ou retirado com autorização judicial** (art. 17).
+- **Revogada** a sustação: protesta-se até o **1º dia útil seguinte**, **sem nova intimação**.
+- **Tornada definitiva**: o título vai ao juízo, salvo determinação de entrega a uma das partes.
+- Os **mandados de sustação** são conservados com os documentos **até a solução definitiva** do juízo.
+Q Protocolado o título na terça, dia 19, o protesto deve ser registrado até:
+- segunda, dia 25
+* sexta, dia 22
+- quinta, dia 21
+- quarta, dia 27
+C: Exclui-se o dia do protocolo: quarta, quinta e sexta.
+Q Lavrado o protesto, o devedor pode pagar a dívida no próprio cartório.
+= Errado
+C: Depois do protesto, paga-se ao credor e pede-se o cancelamento.
+Q A desistência do protesto pelo apresentante é possível:
+* antes da lavratura, pagando emolumentos e despesas
+- a qualquer tempo
+- só com anuência do devedor
+- só por ordem judicial
+C: Art. 16.
+Q Sustado o protesto judicialmente, o documento de dívida:
+- é entregue ao devedor
+- é inutilizado
+* permanece no tabelionato, à disposição do juízo
+- é enviado ao juízo imediatamente
+C: Art. 17.
+Q Revogada a sustação, o devedor precisa ser intimado de novo.
+= Errado
+C: Lavra-se o protesto até o 1º dia útil seguinte, sem nova intimação.
+Q O valor pago no tabelionato é repassado ao credor:
+- no mesmo dia
+* no primeiro dia útil seguinte
+- em 5 dias úteis
+- após 30 dias
+C: Art. 19.
+
+FASE quiz Cancelamento e retificação
+### Cancelamento e retificação
+- **Cancelamento** (art. 26), a pedido de qualquer interessado, com o **título protestado** ou **carta de anuência** do credor (firma reconhecida); por **ordem judicial**; ou com documento que prove a extinção.
+- Pago o débito, o **ônus de pedir o cancelamento é do devedor** (STJ, REsp repetitivo 1.339.436).
+- **ME e EPP** (LC 123, art. 73): cancelamento fundado no pagamento **sem anuência** do credor, salvo impossibilidade de apresentar o título; pagamento em cheque comum (quitação após compensação); sem acréscimos aos emolumentos além de **correio e edital**; cheque sem fundos suspende os benefícios por **1 ano**; a condição se prova por documento da **Junta ou do RCPJ**.
+- **Retificação de erro material** (art. 25): de ofício ou a pedido, **sob responsabilidade do tabelião**, com o instrumento expedido e a prova do erro, **sem emolumentos**.
+- **Renegociação** (Lei 14.711/2023): o tabelião pode adotar medidas de incentivo à **renegociação** de dívidas protestadas e não canceladas.
+
+### Certidões, centrais e arquivos
+- Certidão de protesto **não cancelado** a qualquer pessoa, por **pedido escrito**; protesto cancelado só aparece a pedido do devedor ou por ordem judicial (art. 27 e 31).
+- **CENPROT** (art. 41-A): central nacional obrigatória, com **consulta gratuita** a protestos e devedores, duplicata escritural, recepção de títulos e anuência eletrônica.
+- Arquivos (art. 35): intimações e editais de protestados, **1 ano**; de pagos ou retirados, **6 meses**; demais casos (ex.: pedidos de retirada), **30 dias**. Livro de protocolo, **3 anos**; registros de protesto, **10 anos** (art. 36).
+Q Pago o título diretamente ao credor, o ônus de pedir o cancelamento do protesto é, em regra:
+* do devedor
+- do credor
+- do tabelião
+- do banco
+C: STJ, repetitivo.
+Q O cancelamento pode ser pedido com carta de anuência do credor com firma reconhecida.
+= Certo
+C: Art. 26, § 1º.
+Q A retificação de erro material no protesto é feita sob responsabilidade do tabelião e sem cobrança de emolumentos.
+= Certo
+C: Art. 25.
+Q A consulta à CENPROT sobre protestos de um devedor é:
+- paga, conforme tabela do CNJ
+* gratuita, pela internet
+- restrita aos bancos
+- feita só presencialmente
+C: Art. 41-A, III.
+Q O livro de registro de protestos deve ser conservado por no mínimo:
+- 3 anos
+- 5 anos
+* 10 anos
+- 1 ano
+C: Art. 36; o de protocolo, 3 anos.
+Q Para a microempresa, o cancelamento do protesto fundado no pagamento dispensa a anuência do credor, salvo se impossível apresentar o título.
+= Certo
+C: Art. 73 da LC 123/2006.
+
+FASE mem Arquivamento no protesto
+P Intimações e editais de títulos protestados = 1 ano
+P Intimações e editais de pagos ou retirados = 6 meses
+P Pedidos de retirada e demais casos = 30 dias
+P Livro de protocolo = 3 anos
+P Livro de registro de protestos = 10 anos
+P Mandados de sustação = Até a solução definitiva do juízo
+
+FASE quiz Dano moral e responsabilidade
+### Protesto indevido
+- Protesto indevido gera **dano moral presumido**; o mero **apontamento** não.
+- Não há dano quando a dívida existe e só o **valor** foi excessivo.
+- A **prescrição do título** não cancela, por si, o protesto de dívida ainda exigível.
+- Responde por protesto indevido o **endossatário translativo** que recebe título com vício formal, com regresso contra os endossantes (Súmula 475 do STJ).
+- O tabelião responde **solidariamente** com o apresentante só por vício **formal** que devia barrar.
+- Para requerer **falência**, a notificação do protesto deve identificar **quem a recebeu** (Súmula 361 do STJ); o protesto comum serve.
+- **Emolumentos**: em regra pagos pelo apresentante; podem ser **postergados** e cobrados do devedor (bancos, concessionárias, credores de sentença etc.).
+- Tabelião recebendo **pagamento em espécie** de valor elevado (ex.: título ao portador) comunica à **UIF**, independentemente de indício.
+Q O simples apontamento irregular do título gera dano moral.
+= Errado
+C: O dano decorre da lavratura indevida.
+Q Responde pelo protesto indevido o endossatário que recebe por endosso translativo título com vício formal.
+= Certo
+C: Súmula 475 do STJ.
+Q Para instruir pedido de falência, a notificação do protesto deve identificar:
+* a pessoa que a recebeu
+- o advogado do credor
+- o juiz competente
+- a data do vencimento
+C: Súmula 361 do STJ.
+Q A prescrição da execução do título autoriza, por si, o cancelamento do protesto.
+= Errado
+C: Se a dívida ainda é exigível por outra via, o protesto subsiste.
+Q O tabelião responde solidariamente pelo protesto indevido quando o vício era:
+- material
+* formal, que ele deveria ter barrado
+- desconhecido de todos
+- de cálculo do credor
+C: Vício material é do apresentante.
+
+FASE boss Chefe: protesto
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) Pedro foi intimado pelo tabelião de protesto, como devedor de documento de dívida apresentado por João. Entendendo que a dívida não existia, obteve em juízo a sustação provisória do protesto. À luz da Lei nº 9.492/1997, é correto afirmar que:
+- João pode retirar do Tabelionato de Protesto o documento de dívida;
+* caso Pedro decida pagar o documento de dívida, será necessária a autorização judicial;
+- revogada a ordem de sustação, há necessidade de nova intimação de Pedro;
+- o documento de dívida deve ser encaminhado ao juízo que determinou a sustação provisória;
+- o documento de dívida será arquivado no tabelionato caso a sustação se torne definitiva.
+C: Sustado judicialmente, o título só pode ser pago, protestado ou retirado com autorização judicial (art. 17, § 1º). Revogada a ordem, protesta-se sem nova intimação; tornada definitiva, o título vai ao juízo se não houver determinação de entrega.
+Q (ENAC 2025.1) O Município Alfa levou a protesto certidões de dívida ativa (CDA) de IPTU, o que gerou reação de associações de contribuintes. À luz da sistemática vigente, é correto afirmar que:
+- o protesto só é admitido se a execução fiscal estiver suspensa por falta de bens;
+- a Fazenda pode protestar títulos, mas não a CDA, que tem disciplina própria;
+- o protesto de CDA é desproporcional e configura sanção política;
+- o protesto se dirige aos títulos cambiais, que diferem da CDA na origem e na finalidade;
+* o protesto é meio extrajudicial hábil para cobrar crédito público em CDA, o que não é afastado por o devedor não participar da formação do título.
+C: A Lei 9.492/1997 inclui a CDA entre os títulos protestáveis, e o STF (ADI 5.135) declarou o protesto de CDA constitucional e legítimo.
+Q (ENAC 2025.1) Vencidas e não pagas duplicatas aceitas por uma empresa com filiais em todo o país, o credor pediu protesto especial para fins falimentares. Esse protesto deverá ser:
+- lavrado e registrado em qualquer comarca onde haja filial, irrelevante o valor;
+* lavrado no tabelionato da comarca do principal estabelecimento do devedor e registrado em livro único, sendo irrelevante o valor dos títulos;
+- lavrado na comarca do principal estabelecimento e registrado só na CENPROT;
+- lavrado na comarca do principal estabelecimento, no Livro 2, se o valor passar de 40 salários mínimos;
+- lavrado pela CENPROT, se o valor passar de 40 salários mínimos.
+C: Todos os protestos, inclusive os especiais, vão para um livro único (art. 23 da LP). O piso de 40 salários mínimos é requisito do pedido de falência, não do protesto.
+Q (ENAC 2025.1) Ernestina, microempresária individual, aceitou duplicata e não a pagou, e o credor a apresentou a protesto. Considerando o tratamento da LC nº 123/2006, é correto afirmar que:
+- pagando com cheque, a devedora deve usar cheque administrativo;
+- a devedora não precisa provar a condição de microempresária, bastando o NIRE;
+- se o cheque do pagamento voltar sem fundos, os benefícios ficam suspensos por 5 anos;
+- não incidem acréscimos sobre os emolumentos, exceto os fundos do Tribunal, correio e edital;
+* o cancelamento do protesto, fundado no pagamento, será feito sem declaração de anuência do credor, salvo se impossível apresentar o título original protestado.
+C: Art. 73 da LC 123. O pagamento pode ser em cheque comum (quitação condicionada); a condição de ME/EPP é provada por documento da Junta ou do RCPJ; a suspensão é de 1 ano; só se admitem despesas de correio e edital.
+Q (ENAC 2025.2) Antes de pedir um empréstimo, João quis saber se há títulos protestados em seu nome, em quais tabelionatos e por quais valores, consultando a CENPROT. É correto concluir que a CENPROT:
+* deve disponibilizar gratuitamente, pela internet, o serviço que João deseja;
+- é colegiado administrativo deliberativo, sem essa finalidade;
+- presta o serviço mediante cobrança limitada a valor do CNJ;
+- localiza protestos, mas não informa o valor;
+- tem dados completos só dos tabelionatos aderentes.
+C: A central nacional deve oferecer consulta gratuita sobre devedores, protestos, seus dados e os tabelionatos (art. 41-A, III, da Lei 9.492/1997).
+Q (ENAC 2025.2) O tabelião de protesto recebeu R$ 50.000,00 em espécie no pagamento de título ao portador protestado. Sobre a comunicação à unidade de inteligência financeira (COAF), ela:
+- não deve ser feita, pelo valor;
+- só se o devedor for pessoa física;
+* deve ser feita, quer o devedor seja pessoa física, quer jurídica;
+- só se houver operações similares nos últimos 12 meses;
+- só se houver indício de lavagem e devedor pessoa física.
+C: O pagamento em espécie de título ao portador nesse patamar é de comunicação obrigatória, independentemente de indício e da natureza do devedor (normas de prevenção à lavagem nas serventias).
+
+FASE prova ENAC real 2
+Q (ENAC 2025.2) Três títulos foram apresentados para protesto de natureza: I. facultativa; II. comum; III. necessária. É correto afirmar que:
+* em III, o que se busca é assegurar o direito de ação;
+- em I e II, o objetivo é comprovar a falta de devolução do título;
+- em II, o protesto pode ser feito para qualquer fim previsto na lei;
+- em I, II e III, o protesto serve ao pedido de falência;
+- em I e II, o protesto comprova a impontualidade, desde que o não pagamento no vencimento não gere mora.
+C: O protesto necessário conserva o direito de ação cambial contra endossantes e avalistas; o facultativo (contra o devedor principal) apenas prova o inadimplemento.
+Q (ENAC 2025.2) Matheus apresentou a protesto título em moeda estrangeira, vencido há vários anos. Pela Lei nº 9.492/1997:
+* o título pode ser protestado com tradução de tradutor público juramentado, e o pagamento será em moeda nacional, cabendo ao apresentante a conversão na data da apresentação;
+- não se admite protesto de título em moeda estrangeira, salvo com tradução de profissional idôneo;
+- admitido o protesto, o pagamento será na moeda estrangeira indicada;
+- não se admite o protesto, mesmo com tradução juramentada;
+- cabe ao tabelião investigar a prescrição.
+C: Art. 10 da Lei 9.492/1997. O tabelião não investiga prescrição nem caducidade (art. 9º).
+Q (ENAC 2026.1) Pedro obteve tutela judicial sumária que determinou a imediata sustação do protesto de documento de dívida. É correto afirmar que o documento:
+- deve ser inutilizado;
+- deve ser entregue a Pedro, se pedir;
+- deve ser encaminhado ao juízo;
+* deve permanecer no tabelionato, à disposição do respectivo juízo;
+- pode ser retirado pelo apresentante.
+C: Art. 17 da Lei 9.492/1997: sustado o protesto, o título fica à disposição do juízo e só sai com autorização judicial.
+Q (ENAC 2026.1) Após o protesto, o credor identificou erro material comprovável por documento e cogitou pedir retificação. É correto afirmar que:
+- a averbação é possível sem autorização judicial, recolhidos os emolumentos;
+* a averbação da retificação pode ser realizada, sempre sob responsabilidade do tabelião de protesto;
+- o protesto é ato jurídico perfeito e insuscetível de alteração;
+- a averbação não depende da apresentação do instrumento expedido;
+- a alteração depende de autorização judicial.
+C: Art. 25 da Lei 9.492/1997: retificação de ofício ou a requerimento, sob responsabilidade do tabelião, com o instrumento e a prova do erro, sem emolumentos.
+Q (ENAC 2026.1) Protocolizado o documento de dívida, o tabelião expedirá a intimação ao devedor. Pela Lei nº 9.492/1997, ela deve conter:
+- nome e endereço de credor e devedor, prazo e valor;
+- nome e endereço de credor e devedor, prazo e protocolo;
+- identificação do título, valor e multa;
+- prazo, protocolo, valor e multa;
+* nome e endereço do devedor, elementos de identificação do título, prazo limite para cumprimento no tabelionato, número do protocolo e valor a ser pago.
+C: Art. 14, § 2º. Não há multa nem exigência do endereço do credor.
+Q (ENAC 2026.1) No tabelionato de protesto havia solicitações de retirada de documentos e mandados judiciais de sustação. Pela Lei nº 9.492/1997, quanto ao arquivamento:
+* as solicitações de retirada devem ser arquivadas por no mínimo 30 dias; os mandados de sustação, conservados com os documentos até solução definitiva pelo juízo;
+- os mandados até a solução definitiva; as retiradas não precisam ser arquivadas;
+- retiradas por 30 dias; mandados por 10 anos;
+- mandados por 10 anos; retiradas sem arquivamento;
+- retiradas por 30 dias; mandados sem arquivamento.
+C: Art. 35: intimações e editais de protestados, 1 ano; de pagos ou retirados, 6 meses; demais casos, 30 dias. Livros de protocolo, 3 anos; registros de protesto, 10 anos (art. 36).

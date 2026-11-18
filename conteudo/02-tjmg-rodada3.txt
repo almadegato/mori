@@ -87,13 +87,13 @@ Q O credor fiduciário pode retirar do estabelecimento, durante o stay period, b
 = Errado
 C: Não se sujeita à recuperação, mas não retira bens de capital essenciais durante a suspensão (art. 49, § 3º).
 
-FASE mem Números da recuperação
-P 60 dias = Prazo improrrogável para apresentar o plano
-P 30 dias = Prazo para objeção de credor ao plano
-P 150 dias = Limite para a assembleia, contado do deferimento
-P 180 dias = Prazo do stay period
-P Mais de 1/3 = Adesão mínima na classe que rejeitou, no cram down
-P 2 anos = Período de supervisão após a concessão
+FASE mem Prazos e quóruns da recuperação
+P Apresentação do plano = 60 dias, improrrogáveis
+P Objeção de credor ao plano = 30 dias
+P Assembleia de credores = Até 150 dias do deferimento
+P Stay period = 180 dias
+P Cram down na classe que rejeitou = Adesão de mais de 1/3
+P Fiscalização após a concessão = Até 2 anos
 
 FASE quiz Plano e concessão
 Q Nas classes de garantia real e de quirografários, a aprovação do plano exige:
@@ -194,12 +194,12 @@ Q Decretada a falência, o falido:
 C: Arts. 102 e 103.
 
 FASE mem Ordem e institutos
-P Art. 83, I = Trabalhistas até 150 salários mínimos
-P Art. 84 = Créditos extraconcursais
-P Art. 129 = Ineficácia objetiva, sem prova de fraude
-P Art. 130 = Revocatória com prova de conluio e prejuízo
-P Art. 141, II = Alienação sem sucessão do arrematante
-P Tema 637 do STJ = Honorários equiparados aos trabalhistas
+P Créditos trabalhistas na falência = Prioridade até 150 salários mínimos por credor
+P Créditos extraconcursais = Pagos antes dos concursais
+P Ineficácia objetiva = Declarada sem prova de fraude
+P Ação revocatória = Exige conluio fraudulento e prejuízo à massa
+P Arrematante de bens da falida = Não sucede nas obrigações do devedor
+P Honorários advocatícios na falência = Equiparados aos créditos trabalhistas
 
 FASE quiz Créditos e realização do ativo
 Q As multas tributárias, na falência, classificam-se:
@@ -300,13 +300,13 @@ Q A multa de mora nos contratos de crédito ao consumidor não pode superar:
 - o valor dos juros remuneratórios
 C: Art. 52, § 1º, do CDC.
 
-FASE mem Súmulas bancárias
-P Súmula 297 = CDC aplicável às instituições financeiras
-P Súmula 472 = Comissão de permanência não cumulável
-P Súmula 566 = Tarifa de cadastro no início do relacionamento
-P Tema 958 = Tarifa de avaliação e registro, se provado o serviço
-P Tema 972 = Seguro imposto pelo banco é venda casada
-P Súmula 597 = Carência acima de 24 horas na emergência é abusiva
+FASE mem Regras bancárias
+P CDC e instituições financeiras = O CDC se aplica
+P Comissão de permanência = Não se cumula com outros encargos de mora
+P Tarifa de cadastro = Válida só no início do relacionamento
+P Tarifa de avaliação do bem = Válida se o serviço foi prestado
+P Seguro imposto pelo banco = Venda casada
+P Carência em plano de saúde na emergência = Máximo de 24 horas
 
 FASE quiz Tarifas e repetição
 Q A cobrança de serviços de terceiros sem especificação do serviço prestado é:
@@ -412,13 +412,13 @@ Q Homologada a delimitação consensual das questões de fato e de direito, ela:
 - depende de concordância do MP
 C: Art. 357, § 2º.
 
-FASE mem Artigos do CPC
-P Art. 357, § 1º = Estabilidade do saneamento após 5 dias
-P Art. 373, § 1º = Distribuição dinâmica do ônus da prova
-P Art. 10 = Vedação à decisão surpresa
-P Art. 278 = Nulidade alegada na primeira oportunidade
-P Art. 282, § 1º = Sem prejuízo, o ato não se repete
-P Tema 1198 = Emenda da inicial diante de litigância abusiva
+FASE mem Prazos e regras da prova
+P Pedido de ajuste do saneamento = 5 dias; depois a decisão se estabiliza
+P Ônus da prova = Pode ser distribuído de forma dinâmica
+P Fundamento não debatido pelas partes = Juiz não decide sem ouvi-las
+P Momento de alegar nulidade = Primeira oportunidade de falar nos autos
+P Ato nulo sem prejuízo = Não se repete
+P Litigância abusiva = Juiz pode exigir emenda da inicial
 
 FASE quiz Nulidade e litispendência
 Q O juiz que suprime, sem decisão, prova deferida no saneamento e julga contra a parte por falta dela:
@@ -531,13 +531,13 @@ Q A EC 132/2023 colocou a simplicidade acima da justiça tributária no art. 145
 = Errado
 C: Simplicidade e justiça tributária figuram lado a lado.
 
-FASE mem Precedentes e dispositivos
-P Tema 201 do STF = Restituição do ICMS-ST quando a base efetiva é menor
-P Súmula 431 do STJ = Pauta fiscal é ilegal
-P Art. 150, § 7º, da CF = Substituição para frente com restituição assegurada
-P Art. 148 do CTN = Arbitramento com processo regular
-P ADI 2446 = Constitucionalidade da norma do art. 116, parágrafo único
-P Art. 167 do CC = Subsiste o negócio dissimulado, se válido
+FASE mem Regras da praticidade
+P ICMS-ST com base efetiva menor = Restituição da diferença
+P Pauta fiscal = Ilegal
+P Substituição tributária para frente = Válida, com restituição se o fato não ocorrer
+P Arbitramento da base de cálculo = Exige processo regular com contraditório
+P Norma geral antielisão do CTN = Constitucional; depende de procedimento em lei
+P Negócio simulado = Nulo; subsiste o dissimulado, se válido
 
 FASE quiz Planejamento tributário
 Q Pelo Tema 201, o contribuinte substituído tem direito à restituição quando:
@@ -658,13 +658,13 @@ Q O prazo de impugnação e recurso no processo administrativo fiscal, nas norma
 - 10 dias úteis
 C: Art. 208-D do CTN.
 
-FASE mem Partilha e transação
-P 25% = Parcela do ICMS e do IBS dos Municípios
-P 65% = Mínimo do ICMS municipal pelo valor adicionado
-P 80% = Parcela do IBS municipal pela população
-P 120 meses = Prazo máximo da transação federal (regra geral)
-P 70% = Desconto máximo na transação para pessoa natural, ME e EPP
-P ADI 1145 = Custas judiciais são taxas
+FASE mem Percentuais e transação
+P Parcela do ICMS e do IBS dos municípios = 25%
+P ICMS municipal pelo valor adicionado = Mínimo de 65%
+P IBS municipal pela população = 80%
+P Prazo máximo da transação federal (regra geral) = 120 meses
+P Desconto máximo para pessoa natural, ME e EPP = 70%
+P Custas judiciais = Natureza de taxa
 
 FASE quiz Consenso e federalismo
 Q Na transação da Lei 13.988/2020, é vedado:
@@ -756,13 +756,13 @@ Q O pacto antenupcial pode ser feito por instrumento particular.
 = Errado
 C: Exige escritura pública, sob pena de nulidade (art. 1.653).
 
-FASE mem Temas e artigos da família
-P Tema 1.236 do STF = Separação do maior de 70 anos afastável por escritura
-P Tema 1.053 do STF = Separação judicial deixou de existir como figura autônoma
-P Art. 1.725 do CC = Comunhão parcial na união estável sem contrato
-P Art. 1.653 do CC = Pacto antenupcial por escritura pública
-P Art. 1.571, § 2º, do CC = Divorciado pode manter o nome de casado
-P Art. 1.639, § 2º, do CC = Alteração do regime por autorização judicial
+FASE mem Regras da família
+P Separação obrigatória do maior de 70 anos = Pode ser afastada por escritura pública
+P Separação judicial = Não subsiste como figura autônoma
+P União estável sem contrato escrito = Comunhão parcial de bens
+P Pacto antenupcial = Escritura pública, eficaz se seguir o casamento
+P Nome após o divórcio = Pode ser mantido o nome de casado
+P Mudança de regime no casamento = Autorização judicial, pedido motivado de ambos
 
 FASE quiz Regimes e divórcio
 Q Para o maior de 70 anos afastar a separação obrigatória na união estável, basta contrato escrito.
@@ -873,13 +873,13 @@ Q Concorrendo apenas com ascendentes de primeiro grau (pai e mãe), o cônjuge r
 - toda a herança
 C: Art. 1.837: 1/3 com ambos os pais; metade se houver um só ascendente ou se maior o grau.
 
-FASE mem Sucessões em pares
-P Art. 1.845 do CC = Herdeiros necessários: descendentes, ascendentes e cônjuge
-P Art. 1.846 do CC = Metade da herança é a legítima
-P Art. 544 do CC = Doação a descendente adianta a legítima
-P Art. 549 do CC = Doação inoficiosa: nula no excesso
-P Art. 2.018 do CC = Partilha em vida sem prejuízo da legítima
-P Art. 1.784 do CC = Saisine: transmissão imediata da herança
+FASE mem Regras da sucessão
+P Herdeiros necessários = Descendentes, ascendentes e cônjuge
+P Legítima = Metade da herança
+P Doação a descendente = Adiantamento da legítima
+P Doação inoficiosa = Nula na parte que excede a disponível
+P Partilha em vida = Válida se não prejudicar a legítima
+P Saisine = Herança transmitida no momento da morte
 
 FASE quiz Legítima e planejamento
 Q Havendo herdeiros necessários, o testador pode dispor:

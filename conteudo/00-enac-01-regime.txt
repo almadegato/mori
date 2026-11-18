@@ -1,0 +1,446 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Notarial e Registral · Regime jurídico | Direito Notarial e Registral
+
+FASE quiz Base constitucional
+### O que são os serviços notariais e de registro
+**Art. 236 da CF**: exercidos em **caráter privado, por delegação do Poder Público**. A lei regula a atividade, a responsabilidade civil e criminal e a **fiscalização pelo Poder Judiciário**.
+- Legislar sobre **registros públicos** é competência **privativa da União** (art. 22, XXV).
+- Finalidade (art. 1º da Lei 8.935/1994): garantir **publicidade, autenticidade, segurança e eficácia** dos atos jurídicos (mnemônico **PASE**).
+- Notário e registrador são **profissionais do direito dotados de fé pública** (art. 3º). A fé pública gera presunção **relativa** (juris tantum) de veracidade.
+- A delegação é dada a **pessoa natural**, aprovada em concurso, nunca a pessoa jurídica.
+- Cada serviço funciona **em um só local**, vedada a **sucursal**.
+
+### Quem fiscaliza
+- **Poder Judiciário** dos estados: corregedorias e juízes corregedores fazem correições ordinárias e extraordinárias e julgam a dúvida.
+- **CNJ** (art. 103-B, § 4º, III, CF): controla serventias e órgãos prestadores de serviços notariais e de registro, sem prejuízo da competência disciplinar dos tribunais, podendo **avocar** processos.
+- O **Código Nacional de Normas** do Foro Extrajudicial (**Provimento CNJ 149/2023**) reúne as normas nacionais da atividade.
+- Titulares (art. 5º da Lei 8.935): tabeliães de notas; tabeliães e oficiais de registro de contratos marítimos; tabeliães de protesto; oficiais de registro de imóveis; de títulos e documentos e civis das pessoas jurídicas; civis das pessoas naturais e de interdições e tutelas; de distribuição.
+Q Os serviços notariais e de registro são exercidos em caráter privado, por delegação do Poder Público.
+= Certo
+C: Art. 236 da CF.
+Q Legislar sobre registros públicos compete:
+* privativamente à União
+- concorrentemente à União e aos estados
+- aos estados, com normas gerais da União
+- ao CNJ
+C: Art. 22, XXV, da CF. O CNJ edita provimentos, não leis.
+Q A fé pública do notário gera presunção absoluta de veracidade dos atos.
+= Errado
+C: A presunção é relativa e pode ser afastada por prova em contrário.
+Q A delegação notarial pode ser outorgada a uma sociedade de advogados aprovada em concurso.
+= Errado
+C: A delegação é personalíssima, outorgada a pessoa natural.
+Q É permitido ao registrador instalar sucursal da serventia em outro bairro.
+= Errado
+C: Cada serviço funciona em um só local, vedada a instalação de sucursal (art. 43 da Lei 8.935).
+Q O CNJ pode avocar processos disciplinares em curso contra serventias extrajudiciais.
+= Certo
+C: Art. 103-B, § 4º, III, da CF.
+
+FASE quiz Ingresso e concurso
+### Concurso de ingresso e de remoção
+- Ingresso por **concurso público de provas e títulos**; nenhuma serventia pode ficar vaga por mais de **6 meses** sem abertura de concurso (art. 236, § 3º, CF).
+- Concurso realizado pelo **Poder Judiciário**, com participação da OAB, do MP, de um notário e de um registrador (art. 15).
+- Vagas: **2/3 por provimento** (ingresso) e **1/3 por remoção** (art. 16).
+- **Remoção**: só concorrem titulares com **mais de 2 anos** de exercício na atividade (art. 17).
+- Requisitos (art. 14): concurso, **nacionalidade brasileira** (nato ou naturalizado), capacidade civil, quitação eleitoral e militar, **diploma de bacharel em direito** e conduta condigna.
+- Não bacharel pode concorrer se tiver **10 anos** de exercício em serviço notarial ou de registro até a primeira publicação do edital (art. 15, § 2º).
+- Permuta ou remoção sem concurso é **inconstitucional** (STF), e a regra do concurso é **autoaplicável** desde 1988.
+Q Uma serventia pode ficar vaga por até um ano sem abertura de concurso.
+= Errado
+C: O limite constitucional é de 6 meses.
+Q A divisão das vagas nos concursos é:
+- metade por provimento e metade por remoção
+* 2/3 por provimento e 1/3 por remoção
+- 1/3 por provimento e 2/3 por remoção
+- toda por provimento
+C: Art. 16 da Lei 8.935/1994.
+Q Pode concorrer à remoção o titular que exerce a atividade há mais de:
+- 1 ano
+* 2 anos
+- 3 anos
+- 5 anos
+C: Art. 17 da Lei 8.935/1994.
+Q Brasileiro naturalizado não pode ser titular de serventia.
+= Errado
+C: Exige-se nacionalidade brasileira, nata ou naturalizada.
+Q O candidato não bacharel em direito pode concorrer se comprovar, até a primeira publicação do edital:
+- 5 anos de exercício na atividade
+* 10 anos de exercício em serviço notarial ou de registro
+- 3 anos de atividade jurídica
+- 2 anos como substituto
+C: Art. 15, § 2º.
+Q Lei estadual pode permitir a permuta de serventias entre titulares sem concurso.
+= Errado
+C: STF: ingresso e remoção dependem sempre de concurso.
+
+FASE mem Números do regime jurídico
+P Serventia vaga sem concurso = No máximo 6 meses
+P Vagas por provimento = 2/3
+P Vagas por remoção = 1/3
+P Tempo mínimo para concorrer à remoção = Mais de 2 anos de exercício
+P Não bacharel no concurso = 10 anos de exercício na atividade
+P Prescrição da reparação civil contra o delegatário = 3 anos da lavratura do ato
+
+FASE quiz Prepostos e interinos
+### Escreventes, substitutos e gestão
+- O titular contrata **escreventes**, entre eles os **substitutos**, e **auxiliares**, como empregados regidos pela **CLT** (art. 20).
+- Escreventes praticam **só os atos que o titular autorizar**; os substitutos podem praticar todos os atos, e **um** deles responde pelo serviço nas ausências e impedimentos do titular.
+- Os substitutos praticam, ao mesmo tempo que o titular, todos os atos, **exceto lavrar testamentos** nos tabelionatos de notas (art. 20, § 4º). Testamento é lavrado pelo **tabelião** ou pelo **substituto que responde** na sua ausência ou impedimento.
+- O **gerenciamento administrativo e financeiro** é responsabilidade **exclusiva do titular**, inclusive despesas de custeio, investimento e pessoal (art. 21).
+- STF (ADI 1.183): é inconstitucional usar o substituto em substituições ininterruptas por mais de **6 meses**.
+
+### O interino da serventia vaga
+- Extinta a delegação, a CGJ designa interino: em regra, o **substituto mais antigo** da serventia vaga; não sendo possível, delegatário de outra serventia.
+- Não pode ser interino: **cônjuge, companheiro ou parente até o 3º grau** do antigo titular ou de magistrado do tribunal; e quem foi condenado, com **trânsito em julgado ou por órgão colegiado**, por improbidade ou por crimes da lógica da **Ficha Limpa** (fé pública, Administração, eleitorais com pena privativa etc.), excluídos os **culposos**.
+- O interino é **preposto do Estado**, de confiança: pode ser afastado por decisão motivada, sem processo disciplinar.
+- Sujeita-se ao **teto remuneratório** (STF, Tema 779); o excedente vai ao tribunal.
+- Interino deve **aderir ao Serp** e cumprir todos os deveres da serventia.
+Q Os escreventes de cartório são servidores públicos estatutários.
+= Errado
+C: São empregados do titular, regidos pela legislação do trabalho (art. 20).
+Q O gerenciamento administrativo e financeiro da serventia cabe:
+* exclusivamente ao titular
+- ao tribunal de justiça
+- ao substituto mais antigo
+- ao CNJ
+C: Art. 21 da Lei 8.935/1994.
+Q O escrevente pode praticar:
+- qualquer ato da serventia
+* somente os atos que o titular autorizar
+- apenas reconhecimento de firma
+- só atos de registro civil
+C: Art. 20, § 3º.
+Q O interino de serventia vaga recebe toda a renda líquida, sem limite.
+= Errado
+C: Submete-se ao teto do art. 37, XI, da CF (STF, Tema 779).
+Q Não pode ser designado interino:
+- o substituto mais antigo
+* o sobrinho do antigo titular
+- o tabelião de outra serventia
+- o substituto condenado por crime culposo
+C: Parentes até o 3º grau do antigo delegatário estão impedidos; condenação por crime culposo não impede.
+Q A cessação da interinidade exige processo administrativo disciplinar prévio.
+= Errado
+C: O interino é de confiança do Estado; basta decisão motivada.
+
+FASE quiz Direitos, deveres e vedações
+### Direitos e deveres
+Direitos (arts. 28 e 29): **independência** no exercício das atribuições, **emolumentos integrais**, só perder a delegação nas hipóteses legais, **exercer opção** no desmembramento ou desdobramento da serventia e **organizar associações ou sindicatos** de classe.
+Deveres (art. 30), entre outros:
+- manter em ordem livros e documentos, em local seguro;
+- atender com eficiência, urbanidade e presteza;
+- atender prioritariamente requisições do Judiciário e da Administração para defesa das pessoas jurídicas de direito público;
+- **dignificar a função na atividade e na vida privada**;
+- guardar **sigilo**; observar os emolumentos e **dar recibo**; observar os prazos;
+- **fiscalizar o recolhimento dos impostos** sobre os atos;
+- encaminhar ao juízo as **dúvidas** levantadas pelos interessados.
+
+### Incompatibilidade e impedimento
+- **Incompatível** com a atividade (art. 25): **advocacia**, intermediação de seus serviços e qualquer **cargo, emprego ou função pública**, ainda que em comissão.
+- **Mandato eletivo**: a **diplomação** implica afastamento da atividade; o serviço fica com o substituto.
+- **Acumulação** de especialidades é vedada, salvo nos municípios que não comportem serviços separados (anexação prevista em lei).
+- **Impedimento** (art. 27): o titular não pratica, **pessoalmente**, ato de seu interesse, do cônjuge ou de parentes, em linha reta ou colateral, consanguíneos ou afins, **até o 3º grau**. O ato pode ser praticado pelo substituto.
+- Incompatibilidade é o "cartão vermelho" (afasta da função); impedimento, o "cartão amarelo" (só aquele ato).
+Q É direito do notário exercer opção nos casos de desmembramento ou desdobramento da serventia.
+= Certo
+C: Art. 29, I.
+Q Dar recibo dos emolumentos percebidos é:
+- direito do notário
+* dever do notário
+- faculdade do usuário
+- obrigação só do registrador civil
+C: Art. 30, IX.
+Q O notário pode exercer a advocacia fora do horário do cartório.
+= Errado
+C: A advocacia é incompatível com a atividade notarial e de registro (art. 25).
+Q O registrador eleito vereador deve se afastar da atividade a partir:
+- da posse
+* da diplomação
+- da eleição
+- do registro da candidatura
+C: Art. 25, § 2º.
+Q O tabelião pode lavrar pessoalmente a escritura de compra feita por seu sobrinho.
+= Errado
+C: Sobrinho é colateral de 3º grau; o impedimento alcança até o 3º grau. O substituto pode lavrar.
+Q O dever de proceder de forma a dignificar a função abrange também a vida privada do delegatário.
+= Certo
+C: Art. 30, V.
+
+FASE quiz Responsabilidade e infrações
+### Responsabilidade civil, penal e do Estado
+- **Delegatário**: responde **subjetivamente** (culpa ou dolo), pessoalmente e pelos substitutos e escreventes, com direito de regresso (art. 22, redação da Lei 13.286/2016).
+- Prescrição da reparação: **3 anos**, contados da **lavratura** do ato.
+- **Estado**: responde **objetiva e primariamente** pelos danos causados por notários e registradores, com **dever de regresso** contra o responsável nos casos de dolo ou culpa, **sob pena de improbidade** (STF, Tema 777).
+- O cartório **não tem personalidade jurídica**; o novo titular não responde por atos do antecessor.
+- Responsabilidade **penal** é pessoal (art. 24); aplicam-se, no que couber, os crimes contra a Administração Pública.
+- A responsabilidade civil independe da criminal.
+
+### Infrações e penas
+Infrações (art. 31): inobservância de prescrições legais ou normativas; conduta atentatória às instituições; **cobrança indevida ou excessiva** de emolumentos, ainda que por urgência; **violação do sigilo**; descumprimento dos deveres do art. 30.
+Penas (arts. 32 e 33), aplicadas pelo juízo competente, com ampla defesa:
+- **repreensão**: falta leve;
+- **multa**: reincidência ou infração que não configure falta mais grave;
+- **suspensão por 90 dias, prorrogável por 30**: descumprimento reiterado dos deveres ou falta grave;
+- **perda da delegação**: por **sentença transitada em julgado** ou por **processo administrativo** com ampla defesa (art. 35).
+- Configurada a hipótese de perda, o juízo **suspende** o delegatário até a decisão final e **designa interventor**.
+- Suspensão preventiva para apurar faltas: **90 dias, prorrogável por 30** (art. 36).
+Q A responsabilidade civil do notário pelos danos que causar é:
+- objetiva
+* subjetiva, dependente de culpa ou dolo
+- objetiva só para danos morais
+- inexistente, pois responde o Estado
+C: Art. 22 da Lei 8.935/1994.
+Q A pretensão de reparação contra o notário prescreve em:
+- 5 anos do conhecimento do dano
+* 3 anos, contados da lavratura do ato
+- 10 anos
+- 2 anos do registro
+C: Art. 22, parágrafo único.
+Q Para o STF, o Estado responde objetivamente pelos danos causados por registradores, com dever de regresso nos casos de dolo ou culpa.
+= Certo
+C: Tema 777.
+Q O descumprimento reiterado dos deveres sujeita o tabelião à pena de:
+- repreensão
+- multa
+* suspensão por 90 dias, prorrogável por 30
+- perda da delegação imediata
+C: Art. 33, III.
+Q A perda da delegação depende sempre de sentença judicial transitada em julgado.
+= Errado
+C: Também pode decorrer de processo administrativo com ampla defesa (art. 35, II).
+Q Cobrar emolumentos acima da tabela, alegando urgência, é infração disciplinar.
+= Certo
+C: Art. 31, III.
+
+FASE mem Penas e hipóteses
+P Falta leve = Repreensão
+P Reincidência ou infração não grave = Multa
+P Descumprimento reiterado ou falta grave = Suspensão por 90 dias + 30
+P Sentença transitada ou processo administrativo = Perda da delegação
+P Afastamento preventivo para apurar faltas = 90 dias, prorrogável por mais 30
+P Caso de perda da delegação em apuração = Suspensão do titular e designação de interventor
+
+FASE quiz Extinção e vacância
+### Extinção da delegação
+Art. 39 da Lei 8.935: extingue-se a delegação por
+- **morte**;
+- **aposentadoria facultativa**;
+- **invalidez**;
+- **renúncia**;
+- **perda** (art. 35);
+- descumprimento comprovado da **gratuidade** da Lei 9.534/1997 (nascimento e óbito).
+- **Não há aposentadoria compulsória** por idade para notários e registradores (STF, ADI 2.602): não são servidores públicos.
+- Extinta a delegação, a autoridade **declara vagos** os serviços, designa **interino** e abre concurso (art. 39, § 2º). Atos praticados após a extinção pelo antigo titular são nulos.
+- Os tribunais publicam **semestralmente** a lista de serventias vagas.
+- Sem candidatos para serventia deficitária, o juízo pode propor a **extinção do serviço** e a **anexação** ao serviço da mesma natureza mais próximo (art. 44).
+Q É hipótese de extinção da delegação notarial:
+- atingir 75 anos de idade
+* a renúncia
+- a mudança de domicílio
+- a eleição para vereador
+C: Art. 39. Não há aposentadoria compulsória (STF, ADI 2.602); o mandato gera afastamento, não extinção.
+Q Notários e registradores se aposentam compulsoriamente aos 75 anos, como os servidores.
+= Errado
+C: O STF afastou a aposentadoria compulsória: eles não ocupam cargo público efetivo.
+Q O descumprimento comprovado da gratuidade do registro de nascimento pode levar à extinção da delegação.
+= Certo
+C: Art. 39, VI.
+Q Extinta a delegação, a autoridade competente:
+* declara vago o serviço, designa interino e abre concurso
+- nomeia livremente novo titular
+- transfere o serviço ao Estado definitivamente
+- espera dois anos para decidir
+C: Art. 39, § 2º.
+Q Diante da impossibilidade absoluta de prover por concurso serventia deficitária, pode haver extinção do serviço e anexação ao da mesma natureza mais próximo.
+= Certo
+C: Art. 44.
+
+FASE quiz Emolumentos e gratuidades
+### Emolumentos
+- Remuneram os atos notariais e de registro; são fixados por **lei estadual**, com normas gerais da **Lei 10.169/2000**.
+- Natureza **tributária de taxa** (STF): sujeitam-se à **legalidade**; o delegatário **não pode dar desconto nem majorar** — cobrar fora da tabela, para mais ou para menos, é infração.
+- É vedado fixar emolumentos em **percentual do valor do negócio** (art. 3º, II, Lei 10.169) e cobrar das partes quaisquer valores não previstos na tabela.
+- Incide **ISS** sobre os serviços notariais e de registro (STF, ADI 3.089).
+- O pagamento pode ser em meio eletrônico e parcelado, a critério do usuário.
+
+### Gratuidades
+- **Gratuitos para todos**: registro de **nascimento**, assento de **óbito** e a **primeira certidão** de cada (art. 30 da LRP; art. 45 da Lei 8.935).
+- **Reconhecidamente pobres**: isentos também das demais certidões do registro civil, vedada a menção à pobreza na certidão.
+- Habilitação, registro e primeira certidão do **casamento**: gratuitos para quem declarar pobreza (art. 1.512 do CC).
+- Divórcio, inventário e partilha por escritura: gratuitos para quem se declarar pobre (Resolução CNJ 35/2007).
+Q Os emolumentos têm natureza tributária de taxa, segundo o STF.
+= Certo
+C: Por isso dependem de lei e não admitem desconto ou acréscimo pelo delegatário.
+Q Lei estadual pode fixar os emolumentos da escritura em 1% do valor do imóvel.
+= Errado
+C: A Lei 10.169/2000 veda fixá-los em percentual do valor do negócio.
+Q O tabelião pode conceder desconto nos emolumentos a cliente frequente.
+= Errado
+C: Cobrar em desacordo com a tabela, inclusive a menor, viola o dever de observar os emolumentos.
+Q São gratuitos para todos, independentemente da situação econômica:
+* registro de nascimento, assento de óbito e a primeira certidão de cada
+- todas as certidões do registro civil
+- habilitação e registro do casamento
+- escritura de inventário
+C: Art. 30 da LRP. Os demais dependem de declaração de pobreza.
+Q Incide ISS sobre os serviços notariais e de registro.
+= Certo
+C: STF, ADI 3.089.
+
+FASE quiz Livros, documentos e dados
+### Guarda e eliminação de documentos
+- Livros e documentos ficam na serventia; os **livros só saem com autorização judicial**, e diligências que os exijam são feitas **no próprio cartório**.
+- Os oficiais respondem pela **ordem e conservação** dos livros, permanentemente.
+- **Tabela de Temporalidade** do CNJ (Provimento 50/2015): define prazos de guarda dos documentos auxiliares; **livros e escrituras são de guarda permanente**.
+- O descarte de documentos vencidos é feito por método que impeça a leitura (fragmentação), com registro e comunicação ao juiz corregedor.
+- Livros administrativos obrigatórios (Código Nacional de Normas): **Visitas e Correições**, **Diário Auxiliar da Receita e da Despesa** e **Controle de Depósito Prévio**.
+
+### LGPD nas serventias
+- Notários e registradores tratam dados como **controladores**, por delegação do poder público (Provimento CNJ 134/2022, hoje no Código Nacional de Normas).
+- Devem nomear **encarregado** (DPO), manter registro das operações, política de privacidade e medidas de segurança.
+- A **publicidade registral** não depende de consentimento: a base legal é o cumprimento da função pública. Certidões seguem as regras de cada especialidade.
+- **Privacy by design**: privacidade desde a concepção dos sistemas; **by default**: a configuração padrão já é a mais protetiva.
+Q Escrituras públicas podem ser descartadas após 20 anos, conforme a Tabela de Temporalidade.
+= Errado
+C: Livros e escrituras são de guarda permanente.
+Q São livros administrativos obrigatórios do Código Nacional de Normas:
+- Protocolo, Índice e Selos
+* Visitas e Correições; Diário Auxiliar da Receita e da Despesa; Controle de Depósito Prévio
+- Registro Geral e Auxiliar
+- Apontamentos e Editais
+C: Valem para todas as especialidades.
+Q Os livros do cartório podem sair da serventia por requisição do delegado de polícia.
+= Errado
+C: Só com autorização judicial; as diligências são feitas no próprio cartório.
+Q Na LGPD, a serventia extrajudicial deve nomear um encarregado pelo tratamento de dados.
+= Certo
+C: Código Nacional de Normas (antigo Provimento 134/2022).
+Q Garantir a privacidade desde a criação dos sistemas de tratamento de dados corresponde a:
+* privacy by design
+- privacy by default
+- anonimização
+- portabilidade
+C: By default é a configuração padrão mais protetiva.
+
+FASE mem Livros, prazos e dados
+P Saída de livros do cartório = Só com autorização judicial
+P Livros e escrituras = Guarda permanente
+P Prazos de guarda de documentos auxiliares = Tabela de Temporalidade do CNJ
+P Encarregado na LGPD = Obrigatório em cada serventia
+P Privacy by design = Privacidade desde a concepção do sistema
+P Privacy by default = Configuração padrão mais protetiva
+
+FASE boss Chefe: regime jurídico
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) Pela Lei nº 8.935/1994, é um DIREITO do notário e do registrador:
+- encaminhar ao juízo as dúvidas levantadas pelos interessados;
+* exercer a opção, nos casos de desmembramento ou desdobramento de sua serventia;
+- fiscalizar o recolhimento dos impostos incidentes sobre os atos que praticam;
+- dar recibo dos emolumentos percebidos;
+- observar os emolumentos fixados para os atos do ofício.
+C: Direitos (art. 29): exercer opção no desmembramento ou desdobramento e organizar associações ou sindicatos. As demais alternativas são deveres (art. 30).
+Q (ENAC 2025.1) Fábio, notário, agindo com negligência, causou dano material a um particular ao lavrar escritura de forma incorreta. Pela CF e pelo STF, é correto afirmar que:
+* o Estado responderá objetivamente, com direito de regresso contra Fábio, que agiu com culpa, sob pena de improbidade administrativa;
+- o Estado responderá subjetivamente, com regresso contra Fábio;
+- Fábio e o Estado responderão subjetiva e solidariamente;
+- Fábio e o Estado responderão objetiva e solidariamente;
+- Fábio responderá objetivamente, independentemente de dolo ou culpa.
+C: STF, Tema 777: o Estado responde objetivamente pelos atos dos notários e registradores e tem o dever de regresso nos casos de dolo ou culpa, sob pena de improbidade. O delegatário responde subjetivamente (art. 22 da Lei 8.935).
+Q (ENAC 2025.1) A remuneração dos substitutos designados, em caráter precário, para responder por serventia extrajudicial vaga deve observar o seguinte:
+- equiparam-se aos titulares e se sujeitam ao teto, se forem servidores concursados;
+* como não se equiparam aos titulares, aplica-se a eles o teto remuneratório da Constituição;
+- equiparam-se aos titulares e se sujeitam ao teto;
+- não se equiparam aos titulares e não se sujeitam ao teto;
+- equiparam-se aos titulares e não se sujeitam ao teto.
+C: STF, Tema 779: o interino é preposto do Estado, não titular, e se submete ao teto do art. 37, XI, da CF.
+Q (ENAC 2025.2) Vaga uma serventia, a CGJ designaria o substituto mais antigo como interino. Os candidatos: João, condenado com trânsito em julgado por homicídio culposo na direção de veículo; e Caio, condenado por improbidade dolosa em decisão confirmada pelo TJ, pendente recurso especial. Pelo Código Nacional de Normas, a designação:
+- pode recair sobre Caio, com correição contínua, mas não sobre João;
+* pode recair sobre João, mas não sobre Caio;
+- pode recair sobre Caio, mas não sobre João;
+- não pode recair sobre nenhum dos dois;
+- pode recair sobre qualquer dos dois.
+C: Não pode ser interino quem foi condenado, com trânsito ou por órgão colegiado, por improbidade ou pelos crimes da lógica da Ficha Limpa, que exclui os crimes culposos.
+Q (ENAC 2025.2) Guilherme, notário, praticou falta grave punível, em tese, com perda da delegação. Pela Lei nº 8.935/1994, é correto afirmar que:
+- o juízo o suspenderá e pedirá ao CNJ que designe interventor;
+* ele pode perder a delegação por sentença judicial transitada em julgado ou por decisão em processo administrativo instaurado pelo juízo competente, assegurada ampla defesa;
+- com mais de dois anos de exercício, só perde a delegação por sentença;
+- é vedada a suspensão antes da decisão final, pela presunção de inocência;
+- não cabe perda da delegação por processo administrativo.
+C: Art. 35. Quando o caso configurar perda, o próprio juízo suspende o delegatário até a decisão final e designa interventor (§ 1º).
+Q (ENAC 2025.2) Em correição, verificou-se que Nino, tabelião, descumpre reiteradamente seus deveres, sem caso de perda da delegação. Pela Lei nº 8.935/1994, ele está sujeito a:
+- suspensão por 60 dias, prorrogável por 30, ou multa;
+- suspensão por até 60 dias, substituível por multa;
+* suspensão por 90 dias, prorrogável por mais 30;
+- repreensão por escrito;
+- multa.
+C: Arts. 32 e 33: repreensão (falta leve), multa (reincidência ou infração não grave), suspensão por 90 dias + 30 (descumprimento reiterado ou falta grave), perda da delegação.
+
+FASE prova ENAC real 2
+Q (ENAC 2025.2) Em 2015, o registrador Marcelo fez dolosamente averbação falsa. Descoberto em 2017, Marcelo já fora substituído por Altair, aprovado em concurso. A responsabilidade civil recai:
+- direta e objetivamente sobre Marcelo;
+* primariamente sobre o Estado, de forma objetiva, e, em regresso, exclusivamente sobre Marcelo, subjetivamente;
+- só sobre o Estado, sem regresso;
+- sobre o Estado e, em regresso, sobre Altair;
+- sobre Marcelo e, subjetivamente, sobre Altair.
+C: STF, Tema 777. O novo titular não responde por atos do antecessor, e a serventia não tem personalidade jurídica.
+Q (ENAC 2026.1) Escrevente vendeu dados de ato notarial sigiloso; o delegatário não tinha controles de acesso nem orientou os prepostos. É correto afirmar que:
+- ambos respondem penalmente;
+- a responsabilidade é só administrativa;
+- só o escrevente responde em todas as esferas;
+- o delegatário responde penalmente pela falha de fiscalização;
+* o escrevente responde nas esferas administrativa, civil e penal, e o delegatário responde civil e disciplinarmente pela falha na organização e fiscalização da serventia.
+C: Responsabilidade penal é pessoal. O titular responde civilmente pelos prepostos (art. 22 da Lei 8.935) e disciplinarmente por falhar no dever de sigilo e de organização.
+Q (ENAC 2026.1) Usuário alegou que os emolumentos seriam livres por se tratar de atividade privada e pediu desconto. É correto afirmar que:
+- os emolumentos são privados e livremente ajustáveis;
+- não têm natureza tributária;
+- podem ser revistos por ato do delegatário;
+- o delegatário pode dar descontos, mas não majorar;
+* a cobrança em desacordo com a tabela, para mais ou para menos, é infração disciplinar.
+C: Para o STF, emolumentos são taxas, fixadas por lei estadual com base na Lei 10.169/2000. Cobrar fora da tabela descumpre dever funcional.
+Q (ENAC 2026.1) Na lavratura de um ato, o delegatário causou danos materiais substanciais a Maria. Pela Lei nº 8.935/1994, é correto afirmar que:
+- a responsabilidade é objetiva, com excludentes, e prescreve em 3 anos;
+- é objetiva, com decadência de 5 anos;
+- é subjetiva, dispensando dolo ou culpa, com decadência de 5 anos;
+* é subjetiva, exigindo-se a demonstração de dolo ou culpa, e a pretensão prescreve em 3 anos;
+- é objetiva por falta de previsão legal, prescrevendo em 3 anos.
+C: Art. 22 (Lei 13.286/2016): responsabilidade por culpa ou dolo; prescrição de 3 anos contados da lavratura do ato.
+Q (ENAC 2026.1) Para a interinidade em serventia vaga: Dionísio foi condenado por órgão colegiado por crime contra a fé pública (há recurso); Luiz, com trânsito em julgado, por corrupção passiva; Bernardo, por órgão colegiado, por crime eleitoral com pena privativa de liberdade. A designação:
+- não pode recair sobre Dionísio, mas sim sobre Luiz ou Bernardo;
+- pode recair sobre Dionísio, não sobre Luiz ou Bernardo;
+- pode recair sobre Dionísio e Bernardo;
+* não poderá recair sobre Dionísio, Luiz ou Bernardo;
+- pode recair sobre qualquer deles.
+C: Seguindo a lógica da Ficha Limpa, impedem a designação condenações transitadas ou por órgão colegiado por crimes contra a fé pública, contra a Administração e eleitorais com pena privativa.
+Q (ENAC 2026.1) Pela Lei nº 8.935/1994, notários e registradores podem organizar:
+- sindicatos, vedadas associações; dignidade só na atividade profissional;
+- associações, vedados sindicatos; dignidade só na atividade;
+- sindicatos; dignidade também na vida privada;
+- associações; dignidade também na vida privada;
+* associações ou sindicatos de classe e deles participar; e devem dignificar a função tanto nas atividades profissionais como na vida privada.
+C: Art. 29, II (direito) e art. 30, V (dever).
+
+FASE prova ENAC real 3
+Q (ENAC 2026.1) Guilherme, notário, praticou pessoalmente ato de interesse de seu tio (colateral de 3º grau), sem vantagem. Pela Lei nº 8.935/1994, ele:
+- praticou infração: a vedação vai até o 4º grau, inclusive por interposta pessoa;
+- não praticou infração: a vedação vai até o 2º grau;
+* praticou infração disciplinar, pois é vedado praticar pessoalmente atos de seu interesse, do cônjuge ou de parentes, na linha reta ou colateral, consanguíneos ou afins, até o terceiro grau;
+- não praticou: a vedação é só na linha reta;
+- não praticou: não há proibição.
+C: Art. 27 da Lei 8.935/1994. O ato pode ser lavrado pelo substituto.
+Q (ENAC 2026.1) Lei estadual permitiu a permuta direta de delegações entre titulares com mais de 5 anos, dispensando novo concurso; um tabelião e um registrador trocaram de serventia. A previsão é:
+- inconstitucional, por exigir lei federal;
+- válida, pois o concurso só se exige no ingresso;
+* inconstitucional, pois a permuta requer prévia aprovação em concurso público;
+- válida se as serventias forem da mesma natureza e entrância;
+- válida, pois a norma do concurso não é autoaplicável.
+C: Art. 236, § 3º, CF: ingresso e remoção dependem de concurso. O STF tem a norma por autoaplicável e invalida permutas sem concurso.
+Q (ENAC 2026.1) A CGJ fez cessar, em decisão motivada, a interinidade de João no RCPN por atos contra a moralidade, sem processo administrativo prévio. O CNJ não conheceu do PCA de João, e o STF declarou-se incompetente para a ação originária. A situação:
+* não apresenta nenhuma irregularidade;
+- só é irregular quanto à incompetência do STF;
+- só é irregular quanto à interinidade, se ele fosse preposto na vacância;
+- só é irregular pela falta de processo administrativo;
+- só é irregular pelo não conhecimento do PCA.
+C: O interino é preposto do Estado, de confiança, e pode ser dispensado por decisão motivada sem processo disciplinar. O STF só julga ações contra atos efetivos do CNJ.

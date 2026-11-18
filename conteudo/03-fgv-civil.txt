@@ -97,13 +97,13 @@ Q O devedor notificado da cessão que nada opõe perde a compensação que teria
 = Certo
 C: Art. 377 do CC.
 
-FASE mem Obrigações e contratos
-P Art. 265 do CC = Solidariedade não se presume
-P Art. 303 do CC = Silêncio do credor hipotecário em 30 dias é assentimento
-P Art. 290 do CC = Cessão eficaz perante o devedor após notificação
-P Art. 725 do CC = Corretagem devida com resultado útil
-P Súmula 543 do STJ = Restituição imediata na resolução da promessa
-P Art. 260 do CC = Caução de ratificação na obrigação indivisível
+FASE mem Regras das obrigações
+P Solidariedade = Não se presume: decorre da lei ou da vontade
+P Assunção de dívida hipotecária = Silêncio do credor por 30 dias = assentimento
+P Cessão de crédito perante o devedor = Eficaz depois da notificação
+P Comissão de corretagem = Devida com o resultado útil
+P Resolução da promessa de compra = Restituição imediata das parcelas
+P Pagar a um só credor na obrigação indivisível = Exige caução de ratificação
 
 FASE quiz Personalidade e LINDB
 Q É absolutamente incapaz, após o Estatuto da Pessoa com Deficiência:
@@ -145,13 +145,13 @@ Q A hipoteca entre construtora e agente financeiro não tem eficácia perante os
 = Certo
 C: Súmula 308 do STJ.
 
-FASE mem Ausência e garantias
-P 1 ano = Sucessão provisória após a arrecadação
-P 10 anos = Sucessão definitiva após o trânsito da provisória
-P 7 dias = Fração mínima de tempo na multipropriedade
-P 30 anos = Perempção da hipoteca
-P Tema 982 do STF = Execução extrajudicial da alienação fiduciária
-P Art. 8º do CC = Comoriência
+FASE mem Prazos da ausência e das garantias
+P Sucessão provisória = 1 ano após a arrecadação
+P Sucessão definitiva = 10 anos após o trânsito da provisória
+P Fração mínima de tempo na multipropriedade = 7 dias
+P Perempção da hipoteca = 30 anos
+P Execução extrajudicial da alienação fiduciária = Constitucional
+P Comoriência = Presume-se morte simultânea
 
 ## DOC Resumos FGV · Direito Civil | Direito Civil
 
@@ -235,10 +235,10 @@ Q A obrigação alimentar em favor do idoso é solidária, podendo ele escolher 
 = Certo
 C: Art. 12 do Estatuto da Pessoa Idosa.
 
-FASE mem Súmulas da família e da responsabilidade
-P Súmula 596 do STJ = Alimentos dos avós: complementares e subsidiários
-P Súmula 621 do STJ = Alteração dos alimentos retroage à citação
-P Súmula 301 do STJ = Recusa ao DNA presume paternidade
-P Súmula 37 do STJ = Danos material e moral cumuláveis
-P Tema 622 do STF = Multiparentalidade
-P Tema 210 do STF = Convenções de Varsóvia e Montreal no transporte aéreo
+FASE mem Regras da família e da responsabilidade
+P Alimentos dos avós = Complementares e subsidiários
+P Alteração do valor dos alimentos = Retroage à citação
+P Recusa ao exame de DNA = Presunção relativa de paternidade
+P Dano material e moral do mesmo fato = Cumuláveis
+P Multiparentalidade = Socioafetiva e biológica ao mesmo tempo
+P Dano material em voo internacional = Convenções de Varsóvia e Montreal

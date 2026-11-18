@@ -1,0 +1,241 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Direito Processual Civil | Direito Processual Civil
+
+FASE quiz Normas fundamentais e atos
+### Princípios do CPC
+- **Devido processo legal** (formal e substancial); **contraditório** como influência efetiva: o juiz **não decide com base em fundamento sobre o qual as partes não se manifestaram**, ainda que possa conhecê-lo de ofício (**vedação à decisão surpresa**, art. 10).
+- **Cooperação**, **boa-fé processual**, **primazia do julgamento de mérito** e **duração razoável**.
+- Contraditório **diferido** admitido em tutelas de urgência e de evidência.
+
+### Atos e prazos
+- Prazos processuais em **dias úteis** (art. 219); prazo geral de **15 dias** para contestar e recorrer (salvo embargos de declaração, **5 dias**).
+- **Feriado local**: o recorrente o comprova no ato de interposição; se não o fizer, o tribunal determina a correção do vício ou o desconsidera se a informação já constar do processo eletrônico (art. 1.003, § 6º).
+- Fazenda Pública, MP e Defensoria: **prazo em dobro**.
+- Citação válida induz litispendência, torna litigiosa a coisa e constitui o devedor em mora.
+Q O juiz pode decidir com base em fundamento não debatido pelas partes, se for matéria de ordem pública, sem ouvi-las.
+= Errado
+C: Art. 10 do CPC: deve dar oportunidade de manifestação.
+Q Os prazos processuais no CPC contam-se em:
+* dias úteis
+- dias corridos
+- dias úteis só para recursos
+- horas
+C: Art. 219.
+Q O prazo para opor embargos de declaração é de:
+- 3 dias
+* 5 dias
+- 10 dias
+- 15 dias
+C: Art. 1.023.
+Q A Fazenda Pública tem prazo em dobro para todas as suas manifestações processuais.
+= Certo
+C: Art. 183, salvo prazo próprio fixado em lei.
+Q Feriado local não comprovado na interposição gera, no CPC atual, inadmissão imediata e insanável do recurso.
+= Errado
+C: O tribunal determina a correção (art. 1.003, § 6º, Lei 14.939/2024).
+
+FASE quiz Ação, pressupostos e juiz
+### Condições e elementos da ação
+- **Condições**: **legitimidade** e **interesse**; a possibilidade jurídica do pedido deixou de ser condição autônoma.
+- **Elementos**: **partes**, **causa de pedir** e **pedido** (identificam a ação para litispendência e coisa julgada).
+- **Pressupostos** de existência (jurisdição, demanda, citação) e de validade (competência, imparcialidade, capacidade, petição apta).
+- Quem tem **título extrajudicial** pode optar pelo processo de conhecimento (art. 785).
+
+### Impedimento e suspeição
+- **Impedimento** (art. 144, objetivo): juiz que atuou no processo como advogado, perito, MP ou testemunha; que decidiu em outro grau; quando for parte ou advogado o **cônjuge** ou **parente até o 3º grau**; sócio ou membro de órgão de pessoa jurídica parte. Gera **ação rescisória**.
+- **Suspeição** (art. 145, subjetivo): **amigo íntimo ou inimigo** de parte ou advogado; quem recebe presentes, aconselha a parte; **credor ou devedor** de parte; interessado no julgamento; por **foro íntimo**, sem declarar razões.
+- Arguição em **15 dias** do conhecimento do fato.
+Q A possibilidade jurídica do pedido continua sendo condição autônoma da ação no CPC de 2015.
+= Errado
+C: Restaram legitimidade e interesse.
+Q É causa de impedimento do juiz:
+- ser amigo íntimo da parte
+* ter atuado no processo como advogado
+- ser credor da parte
+- ter aconselhado a parte
+C: As demais são de suspeição.
+Q O juiz pode declarar-se suspeito por motivo de foro íntimo, sem expor as razões.
+= Certo
+C: Art. 145, § 1º.
+Q A decisão proferida por juiz impedido pode ser objeto de ação rescisória.
+= Certo
+C: Art. 966, II.
+Q São elementos da ação:
+* partes, causa de pedir e pedido
+- legitimidade e interesse
+- jurisdição e competência
+- citação e contestação
+C: Teoria da tríplice identidade.
+
+FASE mem Impedimento ou suspeição
+P Impedimento = Causa objetiva; permite ação rescisória
+P Suspeição = Causa subjetiva, como amizade íntima
+P Atuou no processo como advogado = Hipótese de impedimento
+P Credor ou devedor da parte = Hipótese de suspeição
+P Foro íntimo = Suspeição sem declarar as razões
+P Prazo para arguir = 15 dias do conhecimento do fato
+
+FASE quiz Tutela provisória
+### Urgência e evidência
+- **Urgência** (art. 300): **probabilidade do direito** + **perigo de dano** ou risco ao resultado útil. Pode ser **antecipada** (satisfativa) ou **cautelar**, **antecedente** ou **incidental**. Não se concede a antecipada se houver perigo de **irreversibilidade**.
+- **Estabilização** (art. 304): a tutela **antecipada antecedente** se estabiliza se não houver **recurso**; o processo é extinto; qualquer parte pode propor ação para revê-la em **2 anos**; **não faz coisa julgada**.
+- **Evidência** (art. 311), **independe de urgência**: I) abuso do direito de defesa ou propósito protelatório; II) fatos provados documentalmente e tese em **repetitivos ou súmula vinculante**; III) pedido reipersecutório com **contrato de depósito**; IV) inicial com prova documental suficiente sem contraprova capaz de gerar dúvida.
+- Liminar na evidência só nas hipóteses **II e III**.
+Q A tutela de evidência exige demonstração de perigo de dano.
+= Errado
+C: Independe de urgência (art. 311).
+Q A tutela antecipada antecedente se estabiliza quando:
+* o réu não interpõe recurso contra a decisão que a concede
+- o autor desiste
+- o juiz a confirma na sentença
+- transita em julgado a sentença
+C: Art. 304.
+Q A decisão que estabiliza a tutela faz coisa julgada.
+= Errado
+C: Art. 304, § 6º; pode ser revista em 2 anos.
+Q A tutela de evidência pode ser concedida liminarmente na hipótese de contrato de depósito.
+= Certo
+C: Art. 311, parágrafo único (incisos II e III).
+Q O prazo para propor ação que reveja a tutela estabilizada é de:
+- 1 ano
+* 2 anos
+- 5 anos
+- 120 dias
+C: Art. 304, § 5º.
+
+FASE quiz Provas
+### Teoria da prova
+- **Ônus**: autor prova o fato constitutivo; réu, os impeditivos, modificativos ou extintivos. O juiz pode **distribuir dinamicamente** o ônus, por decisão fundamentada, com oportunidade de a parte se desincumbir (art. 373, § 1º).
+- **Produção antecipada de provas** (art. 381): cabe não só na urgência, mas também para viabilizar **autocomposição** ou evitar a ação; não se pronuncia sobre o fato nem suas consequências.
+- **Ata notarial** é meio de prova típico (art. 384).
+- **Prova emprestada** admitida, com contraditório.
+- Livre convencimento **motivado** (persuasão racional).
+- Fatos notórios, confessados e incontroversos **independem de prova**.
+Q O juiz pode distribuir o ônus da prova de modo diverso, por decisão fundamentada.
+= Certo
+C: Art. 373, § 1º.
+Q A produção antecipada de provas só cabe se houver urgência.
+= Errado
+C: Também para viabilizar autocomposição ou justificar ou evitar ação (art. 381).
+Q A ata notarial é meio de prova previsto no CPC.
+= Certo
+C: Art. 384.
+Q Independem de prova os fatos:
+* notórios e incontroversos
+- alegados na inicial
+- favoráveis ao autor
+- de direito estrangeiro
+C: Art. 374.
+
+FASE quiz Recursos e coisa julgada
+### Recursos
+- Prazo de **15 dias úteis**, salvo embargos de declaração (5).
+- **Apelação**: efeito **suspensivo** em regra (exceções do art. 1.012, § 1º). A devolução se limita ao **capítulo impugnado**.
+- **Agravo de instrumento**: rol do art. 1.015, com **taxatividade mitigada** quando houver urgência (STJ, Tema 988). Interposto direto no tribunal.
+- **Recurso adesivo**: na apelação, no RE e no REsp; não é conhecido se o principal for inadmissível ou houver desistência.
+- **Preparo** não comprovado: intimação para recolher **em dobro** (art. 1.007, § 4º).
+
+### Coisa julgada
+- A **questão prejudicial** decidida expressa e incidentemente faz coisa julgada se dela depender o mérito, houver **contraditório efetivo** e o juízo for competente (art. 503, § 1º).
+- **Ação rescisória**: **2 anos** do trânsito em julgado.
+- Sentença que acolhe a **prescrição** é de **mérito** (art. 487, II).
+Q A apelação tem, em regra, efeito suspensivo.
+= Certo
+C: Art. 1.012.
+Q Sem a comprovação do preparo, o recorrente é intimado a recolhê-lo:
+- de forma simples
+* em dobro
+- em triplo
+- não pode mais recolher
+C: Art. 1.007, § 4º.
+Q O recurso adesivo é conhecido mesmo que o recorrente principal desista.
+= Errado
+C: É subordinado ao principal (art. 997, § 2º, III).
+Q A ação rescisória deve ser proposta em:
+- 1 ano
+* 2 anos do trânsito em julgado
+- 4 anos
+- 5 anos
+C: Art. 975.
+Q A sentença que reconhece a prescrição extingue o processo:
+* com resolução do mérito
+- sem resolução do mérito
+- só se for total
+- sem coisa julgada
+C: Art. 487, II.
+
+FASE quiz Execução e arbitragem
+### Títulos e execução
+- **Títulos extrajudiciais** (art. 784): letra de câmbio, nota promissória, duplicata, debênture, **cheque**; **escritura pública** ou documento público assinado pelo devedor; **documento particular assinado pelo devedor e por 2 testemunhas**; instrumento de transação referendado; contratos com garantia real; CDA; crédito de aluguel; certidão de emolumentos dos cartórios; entre outros.
+- **Títulos judiciais** (art. 515): sentença civil, **sentença penal** condenatória transitada, **sentença arbitral**, formal e certidão de partilha, homologação de autocomposição, sentença estrangeira homologada.
+- **Embargos à execução**: **15 dias** da juntada do mandado de citação, **sem necessidade de garantia**; em regra sem efeito suspensivo.
+- Decisão transitada pode ser **protestada** após o prazo de pagamento voluntário (art. 517).
+- **Certidão** de emolumentos e demais despesas devidas pelos atos do cartório é título executivo extrajudicial.
+
+### Arbitragem (Lei 9.307/1996)
+- **Cláusula compromissória**: por **escrito**, no contrato ou em documento apartado que a ele se refira; é **autônoma** em relação ao contrato.
+- O árbitro decide sobre a própria competência (**competência-competência**).
+- Convenção de arbitragem é **preliminar** da contestação, **não conhecida de ofício** pelo juiz.
+- O árbitro pode expedir **carta arbitral** para o Judiciário praticar atos; antes de instituída a arbitragem, as partes podem pedir **tutela de urgência** ao Judiciário.
+Q O documento particular assinado pelo devedor e por duas testemunhas é título executivo extrajudicial.
+= Certo
+C: Art. 784, III.
+Q A sentença arbitral é título executivo extrajudicial.
+= Errado
+C: É título judicial (art. 515, VII).
+Q Os embargos à execução dependem de garantia do juízo.
+= Errado
+C: Art. 914: independem de penhora, depósito ou caução.
+Q A certidão de emolumentos devidos pelos atos do cartório é título executivo extrajudicial.
+= Certo
+C: Art. 784, XI.
+Q O juiz pode conhecer de ofício da existência de convenção de arbitragem.
+= Errado
+C: Art. 337, § 5º.
+Q A cláusula compromissória deve ser estipulada:
+* por escrito, no contrato ou em documento apartado que a ele se refira
+- verbalmente
+- só por escritura pública
+- só após o litígio
+C: Art. 4º, § 1º, da Lei 9.307/1996.
+
+FASE mem Prazos do processo civil
+P Contestação e recursos em geral = 15 dias úteis
+P Embargos de declaração = 5 dias
+P Ação rescisória = 2 anos do trânsito em julgado
+P Revisão da tutela estabilizada = 2 anos
+P Embargos à execução = 15 dias da juntada do mandado
+P Preparo não comprovado = Recolhimento em dobro
+
+FASE boss Chefe: Processo Civil
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) Em ação de cobrança, Elias alegou em preliminar a existência de cláusula compromissória na escritura e também a prescrição. É correto afirmar que:
+- a convenção de arbitragem deveria ser arguida como prejudicial de mérito;
+- acolhida a prescrição, o processo é extinto sem resolução do mérito;
+* para ser acolhida, a cláusula compromissória deve ser escrita, podendo estar no próprio contrato ou em documento apartado que a ele se refira;
+- a sentença de prescrição admite apelação com retratação em 10 dias;
+- a alegação era desnecessária, pois o juiz conheceria da arbitragem de ofício.
+C: Lei 9.307/1996, art. 4º, § 1º. A convenção de arbitragem é preliminar que o juiz não conhece de ofício; prescrição gera sentença de mérito.
+Q (ENAC 2025.1) Regina foi condenada a pagar danos materiais, morais e estéticos. Apelou para reduzir o dano estético e excluir o moral, em data justificada por feriado local não comprovado, sem comprovar o preparo. Flávia apelou adesivamente para majorar o dano moral. É correto afirmar que:
+- sem prova do feriado local na interposição, o relator não conhecerá da apelação de plano;
+* o Tribunal apreciará os capítulos do dano estético e do dano moral, vedada a apreciação do dano material;
+- a falta de preparo gera intimação para recolhimento simples, sob pena de deserção;
+- o adesivo pode ser conhecido mesmo com desistência ou inadmissão do principal;
+- não cabe apelação adesiva no CPC.
+C: A devolução se limita aos capítulos impugnados. O feriado não comprovado deve ser corrigido por determinação do tribunal (art. 1.003, § 6º); sem preparo, recolhe-se em dobro; o adesivo depende do principal.
+Q (ENAC 2025.2) Dentre as alternativas, é título executivo EXTRAJUDICIAL expressamente previsto no CPC:
+* cheque;
+- sentença arbitral;
+- sentença penal condenatória transitada em julgado;
+- formal e certidão de partilha;
+- decisão que reconheça a exigibilidade de obrigação de pagar.
+C: Art. 784, I. As demais alternativas são títulos judiciais (art. 515).
+Q (ENAC 2025.2) Em ação de cobrança, o réu arguiu, como questão prejudicial, a anulabilidade do instrumento por coação e, no mérito, o pagamento. Após instrução com contraditório, o juiz rejeitou expressamente a prejudicial e julgou procedente o pedido. É correto afirmar que:
+* a coisa julgada material incidirá sobre a questão prejudicial e sobre o mérito;
+- cabe rescisória em quatro anos do trânsito;
+- cabe agravo de instrumento contra o capítulo da prejudicial;
+- a alegação de pagamento dispensa oitiva do autor e prova;
+- havendo título extrajudicial, não havia interesse no procedimento comum.
+C: Art. 503, § 1º: a prejudicial decidida expressa e incidentalmente, com contraditório efetivo e juízo competente, faz coisa julgada. A rescisória é de 2 anos, e quem tem título extrajudicial pode optar pela ação de conhecimento (art. 785).

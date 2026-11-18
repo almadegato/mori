@@ -1,0 +1,126 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Direito Processual Penal | Direito Processual Penal
+
+FASE quiz Inquérito e ação penal
+### Inquérito policial
+- Procedimento **administrativo**, **inquisitivo**, **escrito**, **sigiloso** e **dispensável**; presidido pela **autoridade policial** (delegado de carreira).
+- Instauração: **de ofício**, por **requisição** do MP (ou juiz), a **requerimento** do ofendido; na ação privada e na condicionada, depende de requerimento ou representação.
+- **Arquivamento**: o MP ordena e comunica à vítima, ao investigado e à polícia, com revisão na instância do próprio MP (art. 28, após a Lei 13.964/2019 e o STF).
+
+### Ação penal
+- **Pública incondicionada**: princípios da **obrigatoriedade** e da **indisponibilidade** (o MP não desiste).
+- **Pública condicionada**: depende de **representação** do ofendido em **6 meses** do conhecimento da autoria (decadência); retratável **até o oferecimento da denúncia**.
+- **Privada**: **queixa** em **6 meses**; princípios da **oportunidade**, **disponibilidade** e **indivisibilidade**; perdão, perempção e renúncia extinguem a punibilidade.
+- **ANPP** (art. 28-A): crime **sem violência ou grave ameaça**, pena mínima **inferior a 4 anos**, **confissão** formal e circunstanciada.
+Q O inquérito policial é indispensável para o oferecimento da denúncia.
+= Errado
+C: É dispensável, se o MP tiver elementos.
+Q O prazo para a representação do ofendido é de:
+- 30 dias
+- 3 meses
+* 6 meses do conhecimento da autoria
+- 1 ano
+C: Art. 38 do CPP.
+Q A representação é retratável até:
+* o oferecimento da denúncia
+- o recebimento da denúncia
+- a sentença
+- qualquer tempo
+C: Art. 25 do CPP.
+Q A indivisibilidade é princípio da ação penal privada.
+= Certo
+C: A queixa contra um obriga ao processo de todos (art. 48).
+Q O ANPP exige crime sem violência ou grave ameaça com pena mínima inferior a 4 anos e confissão.
+= Certo
+C: Art. 28-A do CPP.
+
+FASE quiz Provas, prisões e sentença
+### Provas
+- **Provas ilícitas** são inadmissíveis, assim como as **derivadas**, salvo **fonte independente** ou **descoberta inevitável** (art. 157). A ilícita pode ser usada **a favor do réu**.
+
+### Cautelares e prisão
+- Pressupostos: **fumus comissi delicti** e **periculum libertatis**.
+- **Cautelares diversas** (art. 319): comparecimento periódico, proibição de frequentar lugares, de contato, de ausentar-se, recolhimento noturno, suspensão de função, internação, fiança, **monitoração eletrônica**.
+- O juiz **não decreta a preventiva de ofício** nem converte de ofício o flagrante (Súmula 676 do STJ).
+- **Flagrante**: **qualquer do povo pode** prender; as **autoridades policiais e seus agentes devem** (art. 301).
+- **Prisão especial** para diplomados em curso superior é **inconstitucional** (STF, ADPF 334).
+
+### Sentença
+- **Emendatio libelli** (art. 383): o juiz dá ao fato **definição jurídica diversa**, sem alterá-lo, ainda que a pena seja mais grave.
+- **Mutatio libelli** (art. 384): surge **fato novo** na instrução; o MP deve **aditar** a denúncia em **5 dias**.
+Q O juiz pode decretar a prisão preventiva de ofício na fase de inquérito.
+= Errado
+C: Após a Lei 13.964/2019, não pode, nem converter de ofício o flagrante.
+Q Na prisão em flagrante, qualquer do povo pode prender, e as autoridades policiais devem.
+= Certo
+C: Art. 301 do CPP.
+Q A prova ilícita pode ser usada em favor do réu.
+= Certo
+C: Proporcionalidade pro reo.
+Q Quando o juiz dá ao fato definição jurídica diversa, sem alterar a descrição, trata-se de:
+* emendatio libelli
+- mutatio libelli
+- aditamento
+- nulidade
+C: Art. 383.
+Q Diplomado em curso superior tem direito a prisão especial.
+= Errado
+C: STF, ADPF 334.
+
+FASE quiz Competência e lei processual
+### Lei processual
+- **No tempo**: aplicação **imediata** (tempus regit actum), sem prejuízo dos atos já praticados (art. 2º).
+- **No espaço**: **territorialidade**.
+- Admite **interpretação extensiva** e aplicação **analógica** (art. 3º).
+
+### Competência
+- Regra: **lugar da infração** (consumação); na tentativa, o do último ato de execução.
+- **Uso de documento falso**: firma-se pela entidade ou órgão a quem o documento foi **apresentado**, não pelo expedidor (Súmula 546 do STJ).
+- **Conexão** entre crime federal e estadual: a **Justiça Federal** atrai o estadual (Súmula 122 do STJ).
+- Na conexão e continência na mesma justiça, prevalece o crime **mais grave**, depois o lugar com mais infrações, depois a prevenção.
+- Crime praticado contra **autarquia previdenciária** (INSS): Justiça Federal; estelionato com papel-moeda grosseiramente falsificado: estadual (Súmula 73).
+Q A lei processual penal nova aplica-se desde logo, preservados os atos já praticados.
+= Certo
+C: Art. 2º do CPP.
+Q A competência para o crime de uso de documento falso é definida pelo:
+- órgão expedidor
+* órgão a quem o documento foi apresentado
+- domicílio do réu
+- lugar da falsificação
+C: Súmula 546 do STJ.
+Q Havendo conexão entre crime federal e estadual, a competência é:
+* da Justiça Federal para ambos
+- da Justiça Estadual
+- cindida
+- do crime de pena mais grave
+C: Súmula 122 do STJ.
+Q A lei processual penal não admite interpretação extensiva.
+= Errado
+C: Art. 3º do CPP.
+
+FASE mem Prazos do processo penal
+P Representação do ofendido = 6 meses do conhecimento da autoria
+P Queixa-crime = 6 meses
+P Retratação da representação = Até o oferecimento da denúncia
+P Aditamento na mutatio libelli = 5 dias
+P ANPP = Pena mínima inferior a 4 anos
+P Preventiva de ofício = Vedada
+
+FASE boss Chefe: Processo Penal
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) Abordado pela Polícia Rodoviária Federal, Antônio apresentou identidade falsa expedida pela Secretaria de Segurança estadual; no porta-malas havia petrechos de falsificação. Sobre a competência, é correto afirmar que:
+- é da Justiça Estadual, pois nenhum crime afeta interesse da União;
+* apresentado o documento falso a órgão da União, a competência é da Justiça Federal, que atrairá o julgamento do outro crime;
+- haverá cisão entre as Justiças Federal e Estadual;
+- na conexão entre crimes federal e estadual, prevalece o de pena mais grave;
+- o órgão expedidor do documento define a competência.
+C: Súmula 546 do STJ (vale o órgão a quem o documento foi apresentado) e Súmula 122 do STJ (a Justiça Federal atrai o crime estadual conexo).
+Q (ENAC 2025.2) No tabelionato, Caio, diplomado em universidade federal, tentou roubar João com arma de fogo, à vista do funcionário Marcos. Pelo CPP e pelo STF:
+- João e Marcos podem prender; o dever é da polícia; Caio terá prisão especial;
+- João pode prender, Marcos deve; Caio terá prisão especial;
+- João e Marcos devem prender; Caio não terá prisão especial;
+* João e Marcos podem prender Caio em flagrante, mas o dever recai sobre as autoridades policiais e seus agentes; e Caio não terá direito à prisão especial;
+- João pode, Marcos deve; sem prisão especial.
+C: Flagrante facultativo para qualquer do povo e obrigatório para a polícia (art. 301 do CPP). O STF (ADPF 334) declarou inconstitucional a prisão especial para diplomados.

@@ -1,0 +1,88 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Conhecimentos Gerais | Conhecimentos Gerais
+
+FASE quiz Tecnologia e dados
+### LGPD, documentos eletrônicos e certificação
+- **Privacy by design**: proteção de dados desde a **concepção** de produtos e sistemas (art. 46, § 2º, da LGPD).
+- **Privacy by default**: na ausência de escolha do titular, a **configuração padrão** é a mais protetiva, com coleta do **mínimo necessário** (princípio da necessidade, art. 6º, III).
+- Princípios da LGPD: finalidade, adequação, necessidade, livre acesso, qualidade, transparência, segurança, prevenção, não discriminação e responsabilização.
+- **Marco Civil da Internet** (Lei 12.965/2014): neutralidade de rede, guarda de registros, responsabilidade do provedor após ordem judicial.
+- **Assinatura digital** com certificado **ICP-Brasil** tem presunção de veracidade; documentos eletrônicos e digitalização seguem normas do CNJ.
+Q Privacy by default significa que a configuração padrão deve ser a mais protetiva à privacidade.
+= Certo
+C: Coleta-se só o necessário.
+Q Proteger os dados desde a fase de concepção do sistema corresponde a:
+* privacy by design
+- privacy by default
+- anonimização
+- portabilidade
+C: Art. 46, § 2º, da LGPD.
+Q A assinatura com certificado ICP-Brasil goza de presunção de veracidade.
+= Certo
+C: MP 2.200-2/2001.
+Q A LGPD não se aplica aos cartórios, por exercerem função pública.
+= Errado
+C: Aplica-se; as serventias tratam dados como controladoras.
+
+FASE quiz Gestão de pessoas e trabalho
+### Registros trabalhistas e saúde
+- **CAGED** (Lei 4.923/1965): registra **admissões e demissões** de celetistas; hoje integrado ao **eSocial**.
+- **RAIS** (1975): declaração **anual** de vínculos, salários e movimentações; desde 2024 pelo eSocial.
+- **PCMSO** (NR-7): exames **admissional, periódico, de retorno, de mudança de risco e demissional**, por médico do trabalho.
+- **PPRA** (antiga NR-9): substituído em 2022 pelo **PGR** (Programa de Gerenciamento de Riscos).
+- Gestão de cartório: o titular contrata pela **CLT**, define funções e remuneração e responde pelo gerenciamento administrativo e financeiro.
+Q O CAGED registra as admissões e demissões de empregados celetistas.
+= Certo
+C: Lei 4.923/1965, hoje no eSocial.
+Q O PPRA foi substituído pelo:
+- PCMSO
+* PGR
+- CAGED
+- eSocial
+C: Atualização da NR-9 em 2022.
+Q O PCMSO prevê exames admissional, periódico, de retorno, de mudança de risco e demissional.
+= Certo
+C: NR-7.
+Q A RAIS é uma declaração mensal das empresas.
+= Errado
+C: É anual.
+
+FASE quiz Atualidades e cultura
+### Mundo e Brasil
+- **Brexit**: saída do Reino Unido da União Europeia, aprovada em plebiscito em **2016**; tema mais sensível foi a fronteira entre a **Irlanda** e a **Irlanda do Norte** (Acordo da Sexta-Feira Santa, 1998).
+- **Urbanização**: o Sudeste passou a ser urbano nos anos 1950; o **Nordeste** tem a **menor** taxa de urbanização; o Centro-Oeste urbanizou-se com Brasília (1960). **RIDEs** reúnem municípios de estados diferentes, criadas por lei complementar federal (DF e Entorno, Petrolina-Juazeiro, Grande Teresina). Megalópole em formação entre São Paulo e Rio.
+- **Nobel 2024**: Física, Hopfield e Hinton (redes neurais); Química, Baker, Hassabis e Jumper (estrutura de proteínas por IA); Medicina, Ambros e Ruvkun (microRNA); Literatura, **Han Kang**; Paz, **Nihon Hidankyo** (sobreviventes de Hiroshima e Nagasaki); Economia, Acemoglu, Johnson e Robinson (instituições).
+- **Yanomami**: emergência de saúde pública declarada em **janeiro de 2023**, ligada ao **garimpo ilegal** (proibido em terras indígenas) e à contaminação por mercúrio.
+- **Parnasianismo**: "arte pela arte", forma rígida; **Olavo Bilac**. **MPB**: maxixe, choro, samba, baião, bossa nova.
+Q O Nobel da Paz de 2024 foi atribuído à organização japonesa Nihon Hidankyo.
+= Certo
+C: Sobreviventes das bombas atômicas.
+Q A região brasileira com menor taxa de urbanização é a:
+- Norte
+* Nordeste
+- Sul
+- Centro-Oeste
+C: Dados do IBGE.
+Q O ideal da "arte pela arte" e a forma rígida marcam o:
+- Modernismo
+* Parnasianismo
+- Romantismo
+- Barroco
+C: Olavo Bilac.
+Q O ponto mais sensível das negociações do Brexit foi a fronteira entre a Irlanda e a Irlanda do Norte.
+= Certo
+C: Acordo da Sexta-Feira Santa.
+Q As RIDEs reúnem municípios de estados diferentes e são criadas por lei complementar federal.
+= Certo
+C: Ex.: Distrito Federal e Entorno.
+
+FASE mem Siglas e marcos
+P CAGED = Admissões e demissões de celetistas
+P RAIS = Declaração anual de vínculos de trabalho
+P PCMSO = Exames médicos ocupacionais (NR-7)
+P PGR = Substituto do PPRA desde 2022
+P Privacy by default = Configuração padrão mais protetiva
+P Emergência Yanomami = Janeiro de 2023
+
+FASE boss Chefe: Conhecimentos Gerais

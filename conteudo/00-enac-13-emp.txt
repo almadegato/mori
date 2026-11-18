@@ -1,0 +1,230 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Direito Empresarial | Direito Empresarial
+
+FASE quiz Empresa e registro
+### Empresa e empresário
+- Fases: **atos de comércio** (Código Comercial de 1850, teoria francesa) → **teoria da empresa** (Código Civil de 2002, italiana).
+- **Empresário** (art. 966): exerce profissionalmente **atividade econômica organizada** para produção ou circulação de bens ou serviços. Não é empresário quem exerce profissão **intelectual, científica, literária ou artística**, salvo se for **elemento de empresa**.
+- **Teoria poliédrica** (Asquini): perfis **subjetivo** (empresário), **funcional** (atividade), **objetivo** (estabelecimento) e **corporativo** (empresário e colaboradores).
+- **Rural**: registro na Junta é facultativo; se registrar, equipara-se ao empresário.
+- **Prepostos**: o **gerente** e o **contabilista**; o preponente responde pelos atos praticados no estabelecimento relativos à atividade, ainda que sem autorização escrita.
+
+### Juntas Comerciais (Lei 8.934/1994)
+- Registro Público de Empresas Mercantis, de forma **sistêmica** por órgãos federais (DREI) e estaduais (Juntas).
+- Atos: **matrícula** de leiloeiros, tradutores e outros auxiliares; **arquivamento** de atos de empresários, sociedades empresárias e **cooperativas**; **autenticação** de livros.
+- Documentos apresentados em **30 dias** da assinatura: o arquivamento **retroage** à data do ato.
+- Não se arquivam, entre outros: documentos que não obedeçam às formalidades legais ou contrários aos bons costumes; atos de empresas com nome **idêntico** a outro já existente.
+Q Profissional liberal que atua sozinho, sem elemento de empresa, é empresário.
+= Errado
+C: Art. 966, parágrafo único, do CC.
+Q O perfil da empresa que corresponde à atividade econômica organizada é o:
+- subjetivo
+* funcional
+- objetivo
+- corporativo
+C: Teoria poliédrica de Asquini.
+Q O produtor rural está obrigado a se registrar na Junta Comercial.
+= Errado
+C: É facultativo (art. 971).
+Q Apresentado o ato à Junta em 30 dias da assinatura, os efeitos do arquivamento retroagem à data do ato.
+= Certo
+C: Art. 36 da Lei 8.934/1994.
+Q Compete à Junta Comercial a matrícula dos leiloeiros.
+= Certo
+C: Art. 32, I, da Lei 8.934/1994.
+
+FASE quiz Sociedades
+### Tipos e responsabilidade
+- **Simples** (registro no **RCPJ**) e **empresária** (registro na **Junta**). **S/A** é sempre empresária; **cooperativa** é sempre simples, mas arquiva na **Junta**.
+- **Sociedade em conta de participação**: **sem personalidade jurídica**, sem registro obrigatório; o **sócio ostensivo** se obriga perante terceiros; o participante (oculto) só perante o ostensivo.
+- **Limitada**: responsabilidade de cada sócio restrita às quotas, mas **todos respondem solidariamente** pela integralização do capital. Pode ser **unipessoal**. Pode ter **conselho fiscal** com 3 ou mais membros.
+- **Redução de capital**: por perdas irreparáveis ou capital excessivo; o credor quirografário pode se opor em **90 dias** da publicação.
+- Sociedade em **nome coletivo**: responsabilidade ilimitada e solidária dos sócios, todos pessoas físicas.
+- **Transformação, incorporação, fusão e cisão**: o credor prejudicado pode pedir a anulação em **90 dias** da publicação.
+- **Cooperativa**: variabilidade do capital, número mínimo de sócios, singularidade do voto (um sócio, um voto), retorno das sobras proporcional às operações.
+Q A sociedade anônima é sempre empresária, qualquer que seja o objeto.
+= Certo
+C: Art. 982, parágrafo único.
+Q A sociedade em conta de participação adquire personalidade jurídica com o registro do contrato.
+= Errado
+C: Não tem personalidade, mesmo se registrado o contrato (art. 993).
+Q Na limitada, os sócios respondem solidariamente:
+* pela integralização do capital social
+- por todas as dívidas da sociedade
+- só pelas dívidas trabalhistas
+- nunca
+C: Art. 1.052.
+Q O credor quirografário pode se opor à redução do capital da limitada em:
+- 30 dias
+* 90 dias
+- 1 ano
+- 15 dias
+C: Art. 1.084, § 1º.
+Q Na cooperativa, cada sócio tem um voto, qualquer que seja o valor de sua quota.
+= Certo
+C: Art. 1.094, VI.
+
+FASE mem Onde e quanto
+P Sociedade simples = RCPJ
+P Sociedade empresária e cooperativa = Junta Comercial
+P Arquivamento com efeito retroativo = 30 dias
+P Oposição à redução de capital = 90 dias, pelo credor quirografário
+P Anulação de incorporação, fusão ou cisão = 90 dias da publicação, pelo credor prejudicado
+P Sociedade em conta de participação = Sem personalidade nem registro obrigatório
+
+FASE quiz Sociedade anônima e mercado
+### S/A
+- **Constituição por subscrição particular**: assembleia ou **escritura pública** assinada por **todos os subscritores**, com estatuto, relação das ações e entradas, **recibo do depósito** (mínimo de **10%** das ações em dinheiro, em banco) e nomeação dos primeiros administradores.
+- **Subscrição pública**: registro na CVM, **prospecto** e instituição financeira intermediária.
+- Ações com **usufruto**: o voto depende de **prévio acordo** entre nu-proprietário e usufrutuário, se o ato não dispuser; a fiscalização segue com o nu-proprietário.
+
+### Mercado de capitais
+- **Valores mobiliários** (Lei 6.385/1976): ações, debêntures, bônus de subscrição, cotas de fundos, contratos de investimento coletivo; regulados pela **CVM**.
+- **Underwriting**: distribuição por instituição intermediária. **Garantia firme** (a instituição subscreve o que não for vendido), **melhores esforços** (sem garantia) e **stand-by**.
+- **Bookbuilding**: formação do preço pela coleta de intenções de investidores.
+- **Open finance**: compartilhamento padronizado de dados e serviços financeiros, **com consentimento** do cliente.
+Q Na constituição da S/A por subscrição particular por escritura, ela deve ser assinada por:
+- metade dos subscritores
+* todos os subscritores
+- os fundadores apenas
+- o diretor eleito
+C: Art. 88, § 2º, da Lei 6.404/1976.
+Q O depósito mínimo do capital subscrito em dinheiro, na constituição da S/A, é de:
+- 5%
+* 10%
+- 20%
+- 50%
+C: Art. 80, II.
+Q No underwriting com garantia firme, a instituição subscreve as ações não vendidas ao público.
+= Certo
+C: Diferente do regime de melhores esforços.
+Q Bookbuilding é a formação do preço por coleta de intenções de investidores.
+= Certo
+C: Usado nas ofertas públicas.
+Q No open finance, o compartilhamento de dados dispensa o consentimento do cliente.
+= Errado
+C: Depende de consentimento.
+
+FASE quiz Títulos de crédito
+### Princípios e espécies
+- **Cartularidade** (documento necessário), **literalidade** (vale o que está escrito) e **autonomia** (obrigações independentes; **inoponibilidade das exceções pessoais** ao terceiro de boa-fé).
+- **Endosso** transfere o título à ordem; título **não à ordem** circula por **cessão de crédito**.
+- **Duplicata**: título **causal** (compra e venda mercantil ou serviço); protesto por falta de pagamento, de aceite ou de devolução, inclusive **por indicações**; **duplicata escritural** emitida em sistema eletrônico.
+- **Cheque**: apresentação em **30 dias** (mesma praça) ou **60 dias** (outra praça); execução em **6 meses** após o prazo de apresentação; **monitória** do cheque prescrito em **5 anos** (Súmula 503). Pré-datado apresentado antes: **dano moral** (Súmula 370).
+- **Súmula 475**: endossatário translativo responde por protesto indevido de título com vício formal.
+- **Cédula Imobiliária Rural (CIR)**: garantida por **patrimônio rural em afetação** registrado na matrícula.
+Q A duplicata é título causal.
+= Certo
+C: Só pode ser emitida a partir de compra e venda mercantil ou prestação de serviço.
+Q O prazo de apresentação do cheque emitido na mesma praça do pagamento é de:
+* 30 dias
+- 60 dias
+- 6 meses
+- 90 dias
+C: Art. 33 da Lei 7.357/1985.
+Q A ação monitória fundada em cheque prescrito pode ser proposta em:
+- 2 anos
+- 3 anos
+* 5 anos
+- 10 anos
+C: Súmula 503 do STJ.
+Q O devedor pode opor ao terceiro de boa-fé as exceções pessoais que tinha contra o credor originário.
+= Errado
+C: Princípio da autonomia (inoponibilidade das exceções pessoais).
+Q O título não à ordem circula por:
+- endosso em branco
+* cessão de crédito
+- tradição simples
+- aval
+C: Art. 17 da Lei Uniforme.
+
+FASE mem Prazos dos títulos
+P Apresentação do cheque na mesma praça = 30 dias
+P Apresentação do cheque em outra praça = 60 dias
+P Execução do cheque = 6 meses após o prazo de apresentação
+P Monitória do cheque prescrito = 5 anos
+P Pedido de falência por impontualidade = Títulos protestados acima de 40 salários mínimos
+P Stay period da recuperação = 180 dias
+
+FASE quiz Recuperação, falência e marítimo
+### Recuperação e falência
+- Falência por **impontualidade** (art. 94, I, da Lei 11.101): obrigação líquida em títulos **protestados** acima de **40 salários mínimos**. A intimação do protesto deve identificar quem a recebeu (Súmula 361).
+- Recuperação judicial: plano em **60 dias**; **stay period** de **180 dias**.
+- O credor titular de **propriedade fiduciária** não se sujeita à recuperação (art. 49, § 3º), mas os bens de capital essenciais ficam com o devedor durante o stay.
+
+### Direito marítimo
+- Toda embarcação brasileira é **inscrita na Capitania dos Portos**; o **registro no Tribunal Marítimo** é obrigatório acima de **100 de arqueação bruta**.
+- Direitos reais e ônus sobre embarcações: registro no **Tribunal Marítimo**, sob pena de não valerem contra terceiros.
+- Atos sobre embarcações: **tabeliães e oficiais de registro de contratos marítimos** (Lei 8.935, art. 10).
+- **Tribunal Marítimo**: julga acidentes e fatos da navegação e mantém o registro da propriedade marítima.
+Q A falência por impontualidade exige títulos protestados de valor superior a:
+- 10 salários mínimos
+* 40 salários mínimos
+- 100 salários mínimos
+- qualquer valor
+C: Art. 94, I, da Lei 11.101/2005.
+Q O stay period da recuperação judicial é de:
+- 60 dias
+- 90 dias
+* 180 dias
+- 1 ano
+C: Art. 6º, § 4º.
+Q O registro da propriedade no Tribunal Marítimo é obrigatório para embarcações com arqueação bruta superior a:
+- 20
+- 50
+* 100
+- 500
+C: Lei 7.652/1988, art. 3º.
+Q Os direitos reais sobre embarcação devem ser registrados no Tribunal Marítimo para valer contra terceiros.
+= Certo
+C: Lei 7.652/1988.
+Q O credor com alienação fiduciária se submete aos efeitos da recuperação judicial.
+= Errado
+C: Art. 49, § 3º (crédito extraconcursal).
+
+FASE boss Chefe: Empresarial
+
+FASE prova ENAC real 1
+Q (ENAC 2025.2) Na sociedade por ações, se nu-proprietário e usufrutuário de ações não chegarem a acordo sobre o exercício dos direitos de fiscalização e de voto:
+- ficarão ambos suspensos;
+- ambos serão exercidos pelo usufrutuário;
+- fica suspensa a fiscalização, e o usufrutuário vota;
+- fica suspenso o voto, e só o usufrutuário fiscaliza;
+* fica suspenso o voto, mas o nu-proprietário poderá continuar a fiscalizar a sociedade.
+C: Sem regra no ato do gravame, o voto exige prévio acordo entre nu-proprietário e usufrutuário (art. 114 da Lei 6.404/1976); a fiscalização é direito essencial do acionista.
+Q (ENAC 2025.2) A sacadora de duplicatas de R$ 1 milhão quer protestá-las para requerer a falência do devedor. Considerada a disciplina dos títulos de crédito, o protesto:
+- deve ser necessariamente por falta de pagamento;
+* deve necessariamente indicar a pessoa que recebeu a intimação;
+- deve ser necessariamente o especial para fins falimentares;
+- deve ser especial e indicar quem o recebeu;
+- não pode ser por indicações por falta de aceite.
+C: Súmula 361 do STJ: a notificação do protesto para pedido de falência exige a identificação de quem a recebeu. O STJ admite o protesto comum para instruir o pedido.
+Q (ENAC 2025.2) Considere: i) holding Família Silva Administração de Patrimônio Imobiliário S/A; ii) cooperativa de agricultores; iii) Lourenço & Luan Empreitadas SCP. É obrigatório o registro na Junta Comercial de:
+- i, apenas;
+- ii, apenas;
+* i e ii, apenas;
+- ii e iii, apenas;
+- i, ii e iii.
+C: A S/A é sempre empresária e a cooperativa, embora sociedade simples, arquiva seus atos na Junta. A sociedade em conta de participação não tem registro.
+Q (ENAC 2026.1) Uma limitada de serviços educacionais prestados pelos sócios, sem elemento de empresa, e uma cooperativa de crédito rural estão em formação. Sobre o registro e o efeito do arquivamento, é correto afirmar que:
+- a limitada vai ao RCPJ e a cooperativa à Junta por ser empresária, em 30 dias sob pena de decadência;
+- a limitada vai à Junta e a cooperativa ao RCPJ;
+* a limitada vai ao RCPJ por ter natureza simples e a cooperativa à Junta Comercial por previsão da legislação cooperativa, devendo o arquivamento ser pedido em 30 dias da constituição para que o efeito retroaja;
+- ambas vão à Junta;
+- ambas vão ao RCPJ em 60 dias.
+C: Cooperativa é sociedade simples por força de lei, mas arquiva na Junta. Apresentados em 30 dias, os efeitos do registro retroagem à data do ato (art. 1.151 do CC; Lei 8.934, art. 36).
+Q (ENAC 2026.1) Uma sociedade limitada unipessoal passou a pagar reiteradamente obrigações particulares de sua administradora Antonina, sem retirada ou pró-labore; a sociedade não está insolvente. É correto afirmar que:
+- não cabe desconsideração, pois não há insolvência;
+- a desconsideração só pode atingir a sócia única;
+- sócia única não administradora configura abuso;
+- a desconsideração inversa não se aplica a administradores;
+* o cumprimento repetitivo pela sociedade de obrigações particulares da administradora caracteriza confusão patrimonial, ensejando a desconsideração.
+C: Art. 50, § 2º, I, do CC (Lei 13.874/2019). A insolvência não é requisito da teoria maior do Código Civil.
+Q (ENAC 2026.1) Duas sociedades vão constituir uma S/A sem oferta pública (subscrição particular), por escritura pública. A escritura deve conter necessariamente:
+- o prospecto assinado pelos fundadores;
+- a qualificação dos diretores e conselheiros e o prazo dos mandatos;
+- a cláusula de capital autorizado;
+* a transcrição do recibo do depósito bancário da parte do capital realizada em dinheiro;
+- a assinatura de subscritores que representem mais da metade do capital.
+C: Art. 88, § 2º, da Lei 6.404/1976: a escritura é assinada por todos os subscritores e contém, entre outros, o estatuto, a relação das ações, o recibo do depósito e a nomeação dos primeiros administradores.

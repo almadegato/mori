@@ -85,13 +85,13 @@ Q A responsabilidade do diretor pelo crédito tributário com base no art. 135 d
 = Errado
 C: É imputação direta por lei; não há véu a levantar, e o pedido se dirige ao responsável como parte.
 
-FASE mem Dispositivos-chave
-P Art. 50 do CC = Teoria maior: abuso por desvio de finalidade ou confusão patrimonial
-P Art. 28, § 5º, do CDC = Teoria menor: personalidade como obstáculo ao ressarcimento
-P Art. 50, § 3º, do CC = Desconsideração inversa
-P Art. 134, § 2º, do CPC = Dispensa do incidente quando pedida na inicial
-P Art. 137 do CPC = Alienação em fraude à execução ineficaz perante o requerente
-P Art. 50, § 4º, do CC = Grupo econômico, por si, não autoriza a medida
+FASE mem Requisitos e regras
+P Teoria maior (Código Civil) = Exige abuso: desvio de finalidade ou confusão patrimonial
+P Teoria menor (CDC, ambiental) = Basta a personalidade ser obstáculo ao ressarcimento
+P Desconsideração inversa = Atinge a sociedade por dívida do sócio
+P Pedido feito na petição inicial = Dispensa a instauração do incidente
+P Alienação após acolhida a desconsideração = Fraude à execução: ineficaz perante o requerente
+P Grupo econômico, por si só = Não autoriza a desconsideração
 
 FASE quiz Incidente e efeitos
 Q Pedida a desconsideração na fase de cumprimento de sentença, o sócio deve ser citado para se manifestar no prazo de:
@@ -336,13 +336,13 @@ Q A teoria do nexo causal adotada pelo art. 403 do CC é a:
 - imputação objetiva
 C: As perdas e danos só incluem os prejuízos por efeito direto e imediato da inexecução.
 
-FASE mem Súmulas e artigos
-P Súmula 479 do STJ = Banco responde por fortuito interno em fraudes de terceiros
-P Súmula 54 do STJ = Juros desde o evento danoso na extracontratual
-P Súmula 227 do STJ = Pessoa jurídica pode sofrer dano moral
-P Súmula 387 do STJ = Dano estético cumulável com dano moral
-P Art. 945 do CC = Culpa concorrente reduz a indenização
-P Art. 944 do CC = Indenização mede-se pela extensão do dano
+FASE mem Regras da indenização
+P Fraude bancária praticada por terceiro = Fortuito interno: o banco responde objetivamente
+P Juros na responsabilidade extracontratual = Correm desde o evento danoso
+P Correção monetária do dano moral = Corre desde o arbitramento
+P Pessoa jurídica = Pode sofrer dano moral
+P Dano estético e dano moral = Podem ser cumulados
+P Culpa concorrente da vítima = Reduz a indenização na proporção da culpa
 
 FASE quiz Danos e prazos
 Q A pretensão de reparação por fato do produto prescreve em:
@@ -458,13 +458,13 @@ Q Na judicialização da saúde, a decisão que segue o Tema 793 deve reconhecer
 = Certo
 C: São as três partes da tese.
 
-FASE mem Teses da saúde
-P Tema 793 do STF = Solidariedade, direcionamento e ressarcimento entre entes
-P Tema 6 do STF = Medicamento registrado e não incorporado: regra de não concessão
-P Súmula Vinculante 61 = Concessão de não incorporado deve seguir o Tema 6
-P Tema 106 do STJ = Laudo, incapacidade financeira e registro na ANVISA
-P Tema 84 do STJ = Sequestro de valores para garantir medicamento
-P Tema 698 do STF = Intervenção em políticas públicas por plano e finalidades
+FASE mem Quem responde e como
+P Entes federativos na saúde = Responsabilidade solidária, com direcionamento pelas regras do SUS
+P Medicamento registrado, mas não incorporado = Regra: não concessão judicial, salvo requisitos estritos
+P Requisitos do STJ para medicamento fora do SUS = Laudo médico, incapacidade financeira e registro na Anvisa
+P Garantir o fornecimento ordenado = Juiz pode bloquear ou sequestrar verbas públicas
+P Intervenção judicial em política pública = Juiz aponta finalidades; a Administração apresenta o plano
+P Ente que cumpriu dever alheio = Tem direito a ressarcimento pelo responsável
 
 FASE quiz Tema 6 e controle de políticas
 Q Segundo o Tema 6, a decisão que concede medicamento não incorporado sem analisar o ato de não incorporação e sem consultar o NATJUS (quando disponível) é:
@@ -580,12 +580,12 @@ Q Segundo as ADIs 7156 e 7236, o juiz fica vinculado à capitulação jurídica 
 C: Os fatos cabem ao autor; o enquadramento jurídico é atribuição do Judiciário.
 
 FASE mem Números da improbidade
-P 8 anos = Prazo prescricional, contado do fato
-P 180 dias = Suspensão máxima da prescrição pelo inquérito civil
-P 20 anos = Prazo máximo global da ação, fixado pelo STF
-P Tema 1199 = Retroatividade da Lei 14.230/2021
-P Art. 17-B = Acordo de não persecução civil
-P Tema 1043 = Colaboração premiada na ação de improbidade
+P Prescrição da ação de improbidade = 8 anos, contados do fato
+P Prescrição intercorrente = 4 anos (metade do prazo)
+P Suspensão da prescrição pelo inquérito civil = Até 180 dias
+P Multa no ato contra princípios = Até 24 vezes a remuneração
+P Proibição de contratar: dano ao erário = Até 12 anos
+P Proibição de contratar: violação a princípios = Até 4 anos
 
 FASE quiz Urgência, acordo e sanções
 Q No acordo de não persecução civil, é inegociável:
@@ -699,13 +699,13 @@ Q O redirecionamento da execução fiscal ao sócio-gerente por dissolução irr
 = Errado
 C: É imputação direta (art. 135 do CTN), feita nos próprios autos.
 
-FASE mem Percentuais e súmulas
-P 20% do tributo = Teto da multa moratória
-P 100% do tributo = Teto da multa punitiva
-P 60% do tributo = Teto da multa isolada sem agravantes
-P Súmula 435 do STJ = Dissolução irregular presumida autoriza redirecionamento
-P Súmula 393 do STJ = Exceção de pré-executividade na execução fiscal
-P Art. 106, II, c, do CTN = Retroatividade da penalidade menos severa
+FASE mem Multas e redirecionamento
+P Teto da multa moratória = 20% do tributo
+P Teto da multa punitiva = 100% do tributo
+P Teto da multa isolada sem agravantes = 60% do tributo
+P Dissolução irregular presumida = Autoriza redirecionar a execução ao sócio-gerente
+P Exceção de pré-executividade = Matéria de ordem pública sem dilação probatória
+P Penalidade mais branda posterior = Retroage a ato não definitivamente julgado
 
 FASE quiz LC 236/2026 e responsabilidade do Estado
 Q Pela LC 236/2026, a aceitação de seguro garantia pelo credor na execução fiscal:
@@ -825,12 +825,12 @@ Q A falta de recursos materiais é causa suficiente para a perda do poder famili
 C: A pobreza leva à inclusão em programas de apoio, não à retirada da criança.
 
 FASE mem Entrega e adoção
-P Art. 19-A do ECA = Entrega voluntária com escuta interprofissional e sigilo
-P 90 dias = Busca da família extensa na entrega voluntária, prorrogável
-P Art. 238 do ECA = Crime de entrega de filho mediante paga ou recompensa
-P Art. 1.638, V, do CC = Perda do poder familiar por entrega irregular para adoção
-P Art. 50, § 13, do ECA = Adoção por não cadastrado em hipóteses legais
-P Art. 1.691 do CC = Limites à administração dos bens dos filhos
+P Entrega voluntária para adoção = Escuta da equipe interprofissional, com sigilo
+P Busca da família extensa = 90 dias, prorrogáveis por igual período
+P Entregar filho mediante paga ou recompensa = Crime previsto no ECA
+P Entrega irregular de filho para adoção = Causa de perda do poder familiar
+P Adoção por quem não está no cadastro = Só nas hipóteses legais, como unilateral ou por parente
+P Alienar imóvel do filho menor = Depende de autorização judicial
 
 FASE quiz Entrega voluntária e adoção
 Q Gestante manifesta no hospital o desejo de entregar o bebê. O encaminhamento correto é:
@@ -944,13 +944,13 @@ Q A internação por descumprimento reiterado e injustificável de medida anteri
 = Certo
 C: Art. 122, § 1º, do ECA.
 
-FASE mem Súmulas do STJ
-P Súmula 492 = Ato análogo ao tráfico não impõe internação por si só
-P Súmula 605 = Maioridade penal não afeta medida em curso até os 21 anos
-P Súmula 265 = Oitiva do adolescente antes da regressão
-P Súmula 342 = Nula a desistência de provas diante da confissão
-P Súmula 338 = Prescrição penal aplica-se às medidas socioeducativas
-P Súmula 108 = Medida socioeducativa é competência exclusiva do juiz
+FASE mem Regras do ato infracional
+P Ato infracional análogo ao tráfico = Não impõe, por si só, a internação
+P Medida socioeducativa após os 18 anos = Pode ser cumprida até os 21 anos
+P Regressão da medida = Exige oitiva prévia do adolescente
+P Confissão do adolescente = Não autoriza desistir das demais provas
+P Prescrição penal = Aplica-se às medidas socioeducativas
+P Aplicar medida socioeducativa = Competência exclusiva do juiz
 
 FASE quiz Execução e criança vítima
 Q A reavaliação da internação deve ocorrer, no máximo, a cada:

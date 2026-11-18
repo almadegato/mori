@@ -1,3 +1,17 @@
+## Mori 9.0 — Trilhas do ENAC
+
+**16 trilhas por matéria do ENAC**, no grupo "ENAC · Trilhas por matéria", no topo da lista de trilhas:
+- Notarial e Registral (7 trilhas): Regime jurídico, Tabelionato de Notas, Tabelionato de Protesto, Registro de Imóveis I e II, Registro Civil das Pessoas Naturais, e RTD/RCPJ/Serp/apostila.
+- Constitucional, Administrativo, Tributário, Processo Civil, Civil, Empresarial, Penal, Processo Penal e Conhecimentos Gerais.
+
+Cada trilha tem unidades com perguntas curtas, jogos da memória, um chefe e, no fim, fases **"ENAC real"** com questões das provas 2025.1, 2025.2 e 2026.1, com comentário (4 vidas).
+
+**Cards liberados pelas trilhas:** cada unidade tem cards explicativos que aparecem no topo do feed quando você conclui a fase, junto com as perguntas dela, para revisão espaçada. Eles não contam no limite diário de novos cards.
+
+**Jogos da memória revistos:** agora só pedem o que se decora (prazos, quóruns, competências, princípios e regras), sem ligar número de artigo ou de súmula ao conteúdo. Isso vale também para as trilhas antigas e para as trilhas criadas pela IA.
+
+**Conteúdos unificados:** os pacotes "Registros Públicos e Notas", "Protesto e Notas" e "Imóveis Rurais e Súmulas" foram incorporados às trilhas do ENAC e saem do app. As outras trilhas foram atualizadas mantendo suas estrelas.
+
 ## Mori 8.4 — Imóveis Rurais e Súmulas
 
 Novo pacote pré-instalado com 4 trilhas e cards no feed:

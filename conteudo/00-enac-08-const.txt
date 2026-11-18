@@ -1,0 +1,352 @@
+# PACOTE enac | ENAC · Trilhas por matéria
+
+## TRILHA Direito Constitucional | Direito Constitucional
+
+FASE quiz Constitucionalismo e poder constituinte
+### Constitucionalismo
+- **Constitucionalismo moderno**: limitação do poder e garantia de direitos (Constituições escritas dos EUA, 1787, e da França, 1791).
+- **Neoconstitucionalismo** (pós-positivismo): **força normativa** da Constituição, centralidade dos **direitos fundamentais**, normatividade dos **princípios**, expansão da jurisdição constitucional e reaproximação entre direito e moral.
+- Brasil: Estado **federal**, **república**, **presidencialista**, regime **democrático**. Constituição de 1988: **rígida**, escrita, promulgada, analítica, dogmática.
+- Constituições anteriores: 1824 (outorgada, semirrígida, poder moderador), 1891 (primeira republicana, federalismo), 1934 (direitos sociais), 1937 (outorgada, "polaca"), 1946 (redemocratização), 1967/69 (regime militar).
+
+### Poder constituinte
+- **Originário**: cria a Constituição; é **inicial, ilimitado juridicamente, incondicionado** e permanente.
+- **Derivado reformador**: emendas; sofre limites **formais, circunstanciais** (intervenção federal, estado de defesa e de sítio) e **materiais** (cláusulas pétreas: forma federativa, voto direto, secreto, universal e periódico, separação dos Poderes, direitos e garantias individuais).
+- **Derivado decorrente**: Constituições estaduais, limitadas pela simetria.
+- **Difuso**: **mutação constitucional**, mudança de sentido sem alterar o texto.
+- Não há direito adquirido contra a Constituição originária.
+Q O poder constituinte originário é juridicamente ilimitado e incondicionado.
+= Certo
+C: É inicial, não se subordina à ordem anterior.
+Q A mudança de interpretação da norma constitucional sem alteração do texto decorre do poder constituinte:
+- decorrente
+* difuso (mutação constitucional)
+- reformador
+- revisor
+C: Mutação constitucional.
+Q Não pode ser emendada a Constituição durante intervenção federal, estado de defesa ou estado de sítio.
+= Certo
+C: Limitação circunstancial (art. 60, § 1º).
+Q É cláusula pétrea:
+* o voto direto, secreto, universal e periódico
+- o sistema presidencialista
+- a forma republicana
+- o número de ministros do STF
+C: Art. 60, § 4º.
+Q O neoconstitucionalismo reconhece força normativa aos princípios.
+= Certo
+C: Marca do pós-positivismo.
+
+FASE quiz Competências
+### Repartição de competências
+- **Privativa da União** (art. 22): direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho; **registros públicos**; trânsito e transporte; **serviço postal**; telecomunicações; desapropriação; seguridade social. Lei complementar pode delegar questões específicas aos estados.
+- **Comum** (art. 23): proteger o meio ambiente, saúde, patrimônio histórico, combater a pobreza.
+- **Concorrente** (art. 24): direito tributário, financeiro, econômico, urbanístico; **consumo**; meio ambiente; educação; procedimentos em matéria processual; proteção à infância. União edita **normas gerais**; os estados suplementam; sem lei federal, exercem a competência **plena**, suspensa pela superveniência da lei federal no que for contrária.
+- **Municípios**: **interesse local** e suplementar a legislação federal e estadual. Fixam o **horário de funcionamento do comércio** (SV 38).
+- STF: lei estadual que disciplina **serviço postal** é inconstitucional (competência da União); crimes de responsabilidade são da União (SV 46).
+Q Legislar sobre registros públicos é competência privativa da União.
+= Certo
+C: Art. 22, XXV.
+Q Legislar sobre produção e consumo é competência:
+- privativa da União
+* concorrente da União, dos estados e do DF
+- exclusiva dos municípios
+- comum
+C: Art. 24, V.
+Q Fixar o horário de funcionamento do comércio local compete ao:
+- Estado
+- União
+* Município
+- DF apenas
+C: Súmula Vinculante 38.
+Q Na competência concorrente, a superveniência de lei federal sobre normas gerais revoga a lei estadual.
+= Errado
+C: Suspende a eficácia da lei estadual no que lhe for contrária (art. 24, § 4º).
+Q Lei estadual que regula a forma de postagem de correspondências invade competência privativa da União.
+= Certo
+C: Serviço postal (art. 22, V).
+
+FASE mem Quem legisla sobre o quê
+P Registros públicos = Privativa da União
+P Consumo = Concorrente: União, estados e DF
+P Horário do comércio local = Município, por interesse local
+P Proteção administrativa do meio ambiente = Comum a todos os entes
+P Normas gerais na competência concorrente = Cabem à União
+P Estado sem lei federal de normas gerais = Exerce competência legislativa plena
+
+FASE quiz Hermenêutica constitucional
+### Métodos de interpretação
+- **Jurídico ou clássico** (Forsthoff): usa os elementos tradicionais (gramatical, histórico, sistemático, teleológico).
+- **Tópico-problemático** (Viehweg): parte do **problema** para a norma.
+- **Hermenêutico-concretizador** (Konrad Hesse): parte da norma, com a **pré-compreensão** do intérprete.
+- **Científico-espiritual** (Smend): valores e realidade social, integração.
+- **Normativo-estruturante** (Müller): norma = texto + realidade (programa e âmbito normativo).
+- **Concretista da Constituição aberta** (Peter Häberle): **sociedade aberta dos intérpretes**; base do amicus curiae e das audiências públicas.
+- **Pragmatismo**: antifundacionalismo, contextualismo e consequencialismo.
+
+### Princípios de interpretação
+- **Unidade**: a Constituição é um todo sem hierarquia entre normas originárias.
+- **Efeito integrador**: favorece a integração política e social.
+- **Máxima efetividade**: maior eficácia aos direitos fundamentais.
+- **Justeza ou conformidade funcional**: o intérprete não subverte a repartição de funções.
+- **Concordância prática (harmonização)**: conciliar bens em conflito sem sacrificar totalmente nenhum.
+- **Força normativa** (Hesse) e **interpretação conforme** a Constituição.
+Q O método que parte do problema concreto para a norma é o:
+* tópico-problemático
+- hermenêutico-concretizador
+- normativo-estruturante
+- científico-espiritual
+C: Theodor Viehweg.
+Q A sociedade aberta dos intérpretes da Constituição é ideia de:
+- Konrad Hesse
+* Peter Häberle
+- Friedrich Müller
+- Rudolf Smend
+C: Método concretista da Constituição aberta.
+Q Pelo princípio da unidade, há hierarquia entre normas constitucionais originárias.
+= Errado
+C: Não há hierarquia; interpreta-se o conjunto.
+Q Conciliar bens constitucionais em conflito sem sacrificar totalmente nenhum é o princípio da:
+- justeza
+* concordância prática
+- efeito integrador
+- força normativa
+C: Também chamado de harmonização.
+Q O método hermenêutico-concretizador parte da pré-compreensão do intérprete sobre a norma.
+= Certo
+C: Konrad Hesse.
+
+FASE mem Métodos e princípios
+P Tópico-problemático = Viehweg: do problema para a norma
+P Hermenêutico-concretizador = Hesse: pré-compreensão do intérprete
+P Concretista da Constituição aberta = Häberle: sociedade aberta dos intérpretes
+P Normativo-estruturante = Müller: norma é texto mais realidade
+P Concordância prática = Harmonizar bens sem sacrificar nenhum
+P Justeza ou conformidade funcional = Não subverter a repartição de funções
+
+FASE quiz Controle de constitucionalidade
+### Formas e ações
+- **Preventivo** (projeto: CCJ, veto, MS de parlamentar) e **repressivo** (Judiciário; também o Legislativo ao sustar atos que exorbitam a delegação).
+- **Difuso**: qualquer juiz, no caso concreto. Tribunais só declaram inconstitucionalidade pela **maioria absoluta** do pleno ou do órgão especial (**reserva de plenário**, art. 97; SV 10).
+- **Concentrado** no STF: ADI, ADC, ADO e ADPF. Legitimados do art. 103: Presidente, Mesas do Senado, da Câmara e das Assembleias, governadores, PGR, **Conselho Federal da OAB**, **partido com representação no Congresso**, confederação sindical ou entidade de classe nacional. Mesa de Assembleia, governador e confederação ou entidade de classe são legitimados **especiais**: precisam demonstrar **pertinência temática**.
+- **ADPF**: subsidiária; alcança **atos concretos**, leis **municipais** e normas **anteriores** à Constituição.
+- Decisões com eficácia **erga omnes** e **efeito vinculante** para o Judiciário e a Administração, **não** para o Legislativo em sua função de legislar.
+- Quórum: **8 ministros** presentes; declaração por **6 votos**; **modulação** dos efeitos por **2/3**.
+- **TJ** controla lei estadual ou municipal em face da Constituição estadual, inclusive normas de **reprodução obrigatória** da CF; recurso extraordinário ao STF.
+Q A ADPF pode impugnar atos sem generalidade e abstração.
+= Certo
+C: Inclusive atos concretos e normas pré-constitucionais.
+Q O efeito vinculante da ADI alcança o Poder Legislativo na sua função de legislar.
+= Errado
+C: Vincula o Judiciário e a Administração (art. 102, § 2º).
+Q A modulação dos efeitos da declaração de inconstitucionalidade exige:
+- maioria simples
+- maioria absoluta
+* 2/3 dos ministros
+- unanimidade
+C: Art. 27 da Lei 9.868/1999.
+Q Órgão fracionário de tribunal que afasta a incidência de lei sem declará-la inconstitucional:
+* viola a cláusula de reserva de plenário
+- age corretamente
+- exerce controle concentrado
+- só viola se for o STF
+C: Súmula Vinculante 10.
+Q O Conselho Federal da OAB é legitimado universal para a ADI.
+= Certo
+C: Não precisa demonstrar pertinência temática.
+
+FASE quiz Processo legislativo e intervenção
+### Emendas, veto e atribuições do Presidente
+- **Emenda**: proposta de **1/3** da Câmara ou do Senado, do **Presidente** ou de **mais da metade das Assembleias**, cada uma pela maioria relativa; votação em **2 turnos** em cada Casa, aprovação por **3/5**; **não há sanção nem veto**; promulgação pelas Mesas.
+- Matéria rejeitada ou prejudicada não pode ser reapresentada **na mesma sessão legislativa**.
+- **Veto**: em **15 dias úteis**; silêncio = sanção tácita. O Congresso aprecia em **30 dias**, em sessão conjunta; derrubada por **maioria absoluta**. Veto parcial abrange texto integral de artigo, parágrafo, inciso ou alínea.
+- **Lei complementar**: maioria absoluta. **Lei ordinária**: maioria simples.
+- Atribuições privativas do Presidente **delegáveis** a ministros, PGR ou AGU: dispor por decreto sobre organização da administração e extinguir cargos vagos, conceder indulto e prover cargos públicos (art. 84, VI, XII e XXV, parágrafo único).
+
+### Intervenção federal
+- **Espontânea** (de ofício pelo Presidente): integridade nacional, invasão, grave comprometimento da ordem, reorganizar finanças (suspender a dívida por mais de 2 anos; **deixar de entregar aos municípios** receitas tributárias no prazo).
+- **Provocada**: solicitação do Poder coagido; **requisição** do STF, STJ ou TSE; **provimento de representação do PGR** pelo STF (princípios sensíveis e recusa à execução de **lei federal**).
+- O decreto especifica amplitude, prazo e condições e, se couber, nomeia interventor; é apreciado pelo Congresso em **24 horas**, salvo quando se limitar a **suspender o ato**.
+Q A emenda constitucional é aprovada em dois turnos, em cada Casa, por três quintos dos votos.
+= Certo
+C: Art. 60, § 2º.
+Q A proposta de emenda constitucional se submete à sanção do Presidente da República.
+= Errado
+C: Não há sanção nem veto; promulgam as Mesas.
+Q O prazo para o Presidente vetar projeto de lei é de:
+- 10 dias corridos
+* 15 dias úteis
+- 30 dias
+- 45 dias
+C: Art. 66, § 1º.
+Q A derrubada do veto exige:
+- 3/5 em dois turnos
+* maioria absoluta dos deputados e senadores
+- maioria simples
+- 2/3
+C: Art. 66, § 4º.
+Q Para prover a execução de lei federal, a intervenção depende de provimento, pelo STF, de representação do PGR.
+= Certo
+C: Art. 36, III.
+Q Deixar de repassar aos municípios receitas tributárias no prazo legal autoriza intervenção federal de ofício.
+= Certo
+C: Art. 34, V, b.
+
+FASE mem Quóruns e prazos
+P Emenda constitucional = 3/5, em 2 turnos, nas duas Casas
+P Lei complementar = Maioria absoluta
+P Derrubada do veto = Maioria absoluta, em sessão conjunta
+P Prazo para vetar = 15 dias úteis
+P Declaração de inconstitucionalidade no STF = 6 votos, com 8 presentes
+P Modulação de efeitos = 2/3 dos ministros
+
+FASE quiz Direitos fundamentais e nacionalidade
+### Direitos fundamentais
+- **Dimensões**: 1ª (liberdades, abstenção do Estado), 2ª (direitos sociais, prestações), 3ª (fraternidade, meio ambiente, paz), 4ª (democracia, pluralismo, informação; Bonavides).
+- **Eficácia horizontal**: aplicam-se também às relações entre particulares.
+- **Tratados de direitos humanos**: aprovados como emenda (**3/5 em 2 turnos**) têm status constitucional; os demais, **supralegal** (por isso é ilícita a prisão do **depositário infiel**, SV 25).
+- **Três vertentes** de proteção da pessoa: direitos humanos, direito humanitário e direito dos refugiados (com o princípio da **não devolução**).
+- **DUDH** (1948): resolução da ONU, base do sistema global.
+- **Corte IDH** e o Brasil: primeira condenação em **Ximenes Lopes** (2006); também Gomes Lund (Araguaia), Fazenda Brasil Verde (trabalho escravo), Favela Nova Brasília, Herzog.
+
+### Nacionalidade
+- **Natos**: nascidos no Brasil, salvo filhos de estrangeiros **a serviço de seu país**; nascidos no exterior de pai ou mãe brasileiros a serviço do Brasil; ou registrados em repartição brasileira, ou que venham residir e optem.
+- **Perda** (EC 131/2023): cancelamento da naturalização por **fraude** ou atentado à ordem democrática; ou **pedido expresso de perda**, ressalvada a **apatridia**. Adquirir outra nacionalidade **não** faz perder a brasileira.
+- Cargos privativos de **nato**: Presidente e Vice, presidentes da Câmara e do Senado, ministros do **STF**, carreira diplomática, oficial das Forças Armadas, Ministro da Defesa.
+- Terras indígenas: STF afastou o **marco temporal** (Tema 1.031).
+Q Tratado de direitos humanos aprovado sem o rito de emenda tem status supralegal.
+= Certo
+C: Entendimento do STF (RE 466.343).
+Q Após a EC 131/2023, o brasileiro que adquire outra nacionalidade perde automaticamente a brasileira.
+= Errado
+C: Perde só por pedido expresso, sem gerar apatridia, ou por cancelamento da naturalização.
+Q É cargo privativo de brasileiro nato:
+* ministro do STF
+- senador
+- governador
+- ministro do STJ
+C: Art. 12, § 3º.
+Q A primeira condenação do Brasil na Corte Interamericana foi no caso:
+- Gomes Lund
+* Ximenes Lopes
+- Herzog
+- Favela Nova Brasília
+C: Sentença de 2006.
+Q Filho de estrangeiros a serviço de seu país, nascido no Brasil, é brasileiro nato.
+= Errado
+C: Art. 12, I, a, parte final.
+
+FASE quiz Organização do Estado e súmulas
+### Temas cobrados
+- Tribunais de Contas estaduais seguem o **modelo do TCU** (simetria), inclusive as vagas de auditores e do MP de Contas.
+- **Verba indenizatória** por sessão extraordinária é vedada também aos deputados estaduais.
+- **Ministério Público**: pode defender interesses individuais homogêneos com **relevância social**; a defesa do **patrimônio público** é função própria; a legitimação para a ação civil pública **não exclui** a de terceiros.
+- **Espaços territoriais protegidos**: alteração ou supressão **só por lei** (art. 225, § 1º, III).
+- **Prioridade absoluta** da criança e do adolescente (art. 227).
+- **Governança interfederativa** em regiões metropolitanas (Estatuto da Metrópole).
+
+### Súmulas vinculantes úteis
+- SV 13: **nepotismo** até o 3º grau.
+- SV 21: inconstitucional exigir **depósito prévio** para recurso administrativo.
+- SV 25: ilícita a prisão do **depositário infiel**.
+- SV 29: taxa pode usar elemento da base de imposto, sem identidade integral.
+- SV 41: **iluminação pública** não se cobra por taxa.
+- SV 47: honorários advocatícios têm natureza **alimentar**.
+- Súmula 654: a irretroatividade não pode ser invocada pelo **ente que editou** a lei.
+Q A alteração de área de preservação criada por decreto só pode ser feita por lei.
+= Certo
+C: Art. 225, § 1º, III, da CF.
+Q É constitucional exigir depósito prévio como requisito para recurso administrativo.
+= Errado
+C: Súmula Vinculante 21.
+Q A prisão civil do depositário infiel é:
+- admitida em qualquer depósito
+* ilícita, qualquer que seja a modalidade de depósito
+- admitida só no depósito judicial
+- admitida só no depósito convencional
+C: Súmula Vinculante 25.
+Q O nepotismo vedado pela SV 13 alcança parentes até o:
+- 2º grau
+* 3º grau
+- 4º grau
+- 1º grau
+C: Inclusive o nepotismo cruzado.
+Q Estado pode compor seu Tribunal de Contas com livre escolha do governador nas vagas de auditores.
+= Errado
+C: Viola a simetria com o modelo do TCU.
+
+FASE boss Chefe: Constitucional
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) O governador do Estado Alfa editou decreto mandando a administração estadual não cumprir a Lei Federal X, editada pela União em sua competência privativa. Discutiu-se a intervenção federal. É correto concluir que a intervenção:
+* pressupõe o ajuizamento de ação direta interventiva, com a correlata procedência;
+- pode ser decretada de forma espontânea, sem provocação;
+- só pode ser decretada após representação provida pelo Tribunal de Justiça de Alfa;
+- exige que o Congresso aprove o decreto que se limite a suspender o ato impugnado;
+- não pode ser decretada, cabendo só ao Judiciário restabelecer a normalidade.
+C: Para prover a execução de lei federal, a intervenção depende de provimento pelo STF de representação do PGR (arts. 34, VI, e 36, III, CF). O decreto que só suspende o ato dispensa apreciação do Congresso.
+Q (ENAC 2025.1) João, brasileiro, quer obter a nacionalidade de um país asiático e analisou a possibilidade de renunciar à brasileira ou ter duas nacionalidades. Concluiu corretamente que:
+- ao obter a nova nacionalidade, a brasileira será cancelada automaticamente;
+- pode renunciar à brasileira e, depois, requerer a nova;
+* pode requerer a nova nacionalidade, mas não pode renunciar à brasileira antes disso;
+- a brasileira pode ser livremente renunciada e se perde com a nova;
+- a brasileira é irrenunciável em qualquer circunstância.
+C: Após a EC 131/2023, perde a nacionalidade quem pede expressamente a perda, ressalvadas situações que gerem apatridia (art. 12, § 4º, II). Adquirir outra nacionalidade não faz perder a brasileira.
+Q (ENAC 2025.1) Um partido político cogitou usar a arguição de descumprimento de preceito fundamental (ADPF). A assessoria observou corretamente que esse instrumento:
+* pode ser usado para impugnar tanto atos normativos como atos sem generalidade e abstração;
+- gera acórdão erga omnes que vincula todas as estruturas estatais de poder;
+- pressupõe demonstração de repercussão geral para atos de entes subnacionais;
+- não serve para atos anteriores à Constituição, pela não recepção;
+- não pode impugnar atos anteriores a emenda constitucional usada como parâmetro.
+C: A ADPF alcança atos concretos, atos municipais e normas pré-constitucionais. O efeito vinculante não atinge o Legislativo na função de legislar.
+Q (ENAC 2025.1) Um conselho de fiscalização profissional suspendeu o exercício profissional de inscritos por inadimplência de anuidades. Segundo o STF, o conselho agiu:
+* incorretamente, pois a medida é inconstitucional e consiste em sanção política em matéria tributária;
+- corretamente, pois a medida é constitucional e consiste em sanção política tributária;
+- corretamente, pois a medida é proporcional, já que o conselho fiscaliza a profissão;
+- incorretamente, pois as anuidades não são tributos;
+- corretamente, pois as anuidades são contribuições de interesse das categorias profissionais.
+C: STF, Tema 732: é inconstitucional suspender o exercício profissional por inadimplência de anuidade (sanção política). As anuidades são tributos, mas isso não legitima a sanção.
+Q (ENAC 2025.2) Um grupo no CNMP estudou propostas sobre o Ministério Público: I. A ação civil pública, além do MP, só poderia ser ajuizada por instituições com legitimidade constitucional. II. O MP poderia defender interesses individuais patrimoniais desde que com relevância social. III. A defesa do patrimônio público seria obrigação secundária do MP, dependente da omissão do titular. É constitucional o que consta em:
+- I, apenas;
+* II, apenas;
+- I e III, apenas;
+- II e III, apenas;
+- I, II e III.
+C: A legitimação do MP não impede a de terceiros previstos em lei (art. 129, § 1º); a proteção do patrimônio público é função institucional própria do MP (art. 129, III).
+Q (ENAC 2025.2) O Estado Alfa deixou de repassar aos municípios, no prazo legal, os 25% do ICMS. Sobre a intervenção federal, é correto concluir que:
+- cabe intervenção provocada, dependente de representação do PGR provida;
+- cabe intervenção espontânea, se a falta de repasse durar mais de dois exercícios;
+* cabe intervenção espontânea, devendo o decreto especificar amplitude, prazo e condições de execução e, se couber, nomear o interventor;
+- cabe intervenção provocada por requerimento de município, com apreciação posterior do Congresso;
+- não cabe intervenção; a questão vai ao STF em ação originária.
+C: Deixar de entregar aos municípios receitas tributárias constitucionais no prazo legal autoriza intervenção federal de ofício (art. 34, V, b; art. 36, § 1º).
+
+FASE prova ENAC real 2
+Q (ENAC 2025.2) O prefeito editou decreto declarando certa área como de preservação permanente. Anos depois, cogitou-se que deixasse de sê-lo. Sob a ótica constitucional:
+* os efeitos do decreto só podem ser afastados por lei;
+- os efeitos são imutáveis, pela vedação ao retrocesso ambiental;
+- o decreto é inválido, pois a APP exige lei;
+- os efeitos são imutáveis, pela integração ao plano nacional;
+- o decreto pode ser revogado por outro decreto (paridade das formas).
+C: Espaços territoriais protegidos podem ser criados por ato do Poder Público, mas sua alteração ou supressão só por lei (art. 225, § 1º, III, CF).
+Q (ENAC 2025.2) No controle difuso, o relator defendeu que o sentido do preceito constitucional deve partir de uma concepção antifundacionalista, influenciada pelo contexto, buscando as consequências mais favoráveis ao maior número de pessoas. Esse posicionamento é:
+* compatível com o pragmatismo;
+- incompatível com o realismo jurídico;
+- compatível com o procedimentalismo;
+- incompatível com a mutação constitucional;
+- incompatível com o pensamento problemático.
+C: Antifundacionalismo, contextualismo e consequencialismo são os três traços do pragmatismo jurídico.
+Q (ENAC 2025.2) Emenda à Constituição do Estado Alfa garantiu aos deputados estaduais verba indenizatória adicional por sessão legislativa extraordinária. A norma é:
+- inconstitucional se ultrapassar 75% do subsídio dos deputados federais;
+- constitucional, pois a verba é indenizatória;
+- constitucional, pela autonomia estadual;
+- constitucional, pois não há simetria;
+* inconstitucional, porque a CF veda o pagamento de verba indenizatória por convocação extraordinária, norma de reprodução obrigatória pelos estados.
+C: Art. 57, § 7º, CF, aplicado aos estados por força do art. 27, § 2º.
+Q (ENAC 2025.2) A Constituição do Estado Gama permite ao governador escolher livremente qualquer cidadão para as vagas de conselheiro do TCE reservadas a auditores e membros do MP de Contas, quando não houver integrantes aptos. Segundo o STF, a previsão é:
+- constitucional, pois a falta de aptos justifica a livre escolha;
+- inconstitucional, pois a escolha deve ser da Assembleia por maioria absoluta;
+- constitucional, pela autonomia dos estados;
+* inconstitucional, por violar a simetria, já que o modelo federal de composição dos Tribunais de Contas é de observância obrigatória;
+- constitucional, pois a regra só vale para o TCU.
+C: Art. 75 da CF: o modelo do TCU é de reprodução obrigatória, inclusive as vagas de auditores e do MP de Contas.
