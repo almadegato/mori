@@ -1,3 +1,13 @@
+## Mori 9.1 — Gabaritos oficiais, painel do edital e revisão dos erros
+
+**Questões reais conferidas com os gabaritos oficiais** do ENAC 2025.1, 2025.2 e 2026.1: respostas corrigidas onde divergiam, questões anuladas retiradas e mais questões incluídas (218 no total). Cards e perguntas das trilhas foram ajustados ao entendimento da banca.
+
+**Painel do edital** (Trilhas › Painel do edital): domínio de cada matéria ponderado pelo número de questões dela na prova, acerto nas questões reais e lista do que mais rende estudar agora.
+
+**Revisão dos erros**: as questões de prova que você erra ficam guardadas; revise-as pelo mapa da trilha ou pelo painel até acertar.
+
+**Foco no ENAC** (ligado por padrão): as trilhas e os cards antigos (TJMG e Resumos FGV) saem do feed e vão para "Outras trilhas", no fim da lista. Desligue no painel para trazê-los de volta. O seu próprio conteúdo continua sempre no feed.
+
 ## Mori 9.0 — Trilhas do ENAC
 
 **16 trilhas por matéria do ENAC**, no grupo "ENAC · Trilhas por matéria", no topo da lista de trilhas:

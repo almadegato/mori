@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Notarial e Registral · Registro de Imóveis I | Direito Notarial e Registral
+PESO 9
 
 FASE quiz Princípios registrais
 ### Sistema e princípios
@@ -149,7 +150,7 @@ FASE quiz Retificação e cancelamento
 
 ### Cancelamento (art. 250)
 - Feito por **decisão judicial transitada** que o determine, por **requerimento unânime** das partes do ato, ou a requerimento do interessado com documento hábil (ex.: quitação da hipoteca).
-- Sentença de paternidade posterior **não** cancela o registro da partilha: o caminho é a **petição de herança**.
+- Sentença de paternidade posterior **não** cancela por si o registro da partilha (o caminho é a **petição de herança**): o oficial **devolve** o pedido e **oficia ao juiz corregedor**, que pode **bloquear** a matrícula.
 Q Inserir medida perimetral que altere a área pode ser feito de ofício pelo oficial.
 = Errado
 C: Só a requerimento, com planta, memorial, ART e confrontantes (art. 213, II).
@@ -168,9 +169,9 @@ C: Art. 250, II.
 Q Registrada a partilha, filho reconhecido depois pede ao RI o cancelamento do registro. O oficial deve:
 - cancelar o registro
 - refazer a partilha
-* devolver o requerimento, pois o ato foi regularmente registrado
-- bloquear a matrícula de ofício
-C: Cabe petição de herança; cancelamento exige decisão que o determine.
+* devolver o requerimento e oficiar ao juiz corregedor, pedindo o bloqueio da matrícula
+- bloquear a matrícula de ofício, sem comunicar ninguém
+C: O cancelamento exige decisão que o determine; o bloqueio protege terceiros até a solução judicial (gabarito do ENAC 2026.1).
 
 FASE quiz Usucapião extrajudicial
 ### Usucapião no RI (art. 216-A)
@@ -278,13 +279,13 @@ Q (ENAC 2025.1) Matheus, por advogado, pediu o reconhecimento extrajudicial de u
 - se o confinante for condomínio edilício, notificam-se todos os condôminos e o síndico;
 - a rejeição do pedido extrajudicial impede a ação judicial com o mesmo fundamento.
 C: Art. 216-A, § 3º. O titular notificado tem 15 dias e o silêncio é concordância; no condomínio basta notificar o síndico; a rejeição não impede a ação.
-Q (ENAC 2025.1) Júlia pediu o registro da partilha judicial que lhe atribuiu a fração de André sobre um imóvel; o título foi prenotado em 03/07/2024 e, em 05/07/2024, chegou pela CNIB ordem de indisponibilidade dos bens de André. Para orientar o registrador, o CNJ:
-- estabeleceu que a prioridade garante a preferência dos títulos prenotados sobre a indisponibilidade superveniente, sem ressalvas;
-- estabeleceu que a indisponibilidade superveniente impede o registro, ainda que prenotado antes, salvo previsão em contrário na ordem;
-* estabeleceu que a superveniência da ordem de indisponibilidade não sustará o registro dos títulos prenotados antes, assegurada a prioridade destes, salvo previsão em contrário na ordem judicial;
-- nada dispôs, mas o STJ consolidou que decisão posterior não impede os efeitos da coisa julgada anterior;
-- nada dispôs, cabendo aos códigos estaduais.
-C: Normas da CNIB no Código Nacional de Normas: a prenotação anterior garante a prioridade, salvo determinação expressa em contrário na própria ordem.
+Q (ENAC 2025.1) João tem posse mansa de imóvel urbano de 250 m² há cinco anos, para moradia, e estudou o pedido de usucapião extrajudicial. Pela Lei nº 6.015/1973, concluiu corretamente que:
+- o requerimento basta instruído com ata notarial que ateste o tempo de posse;
+- o oficial de RTD publicará o edital para ciência de interessados;
+- o requerimento deve ser instruído com as comunicações feitas por João às fazendas;
+* o requerimento será autuado pelo registrador, prorrogando-se a prenotação até o acolhimento ou a rejeição do pedido;
+- se o imóvel for unidade de condomínio edilício, exige-se o consentimento dos titulares de direitos sobre os imóveis confinantes.
+C: Art. 216-A, § 1º. O edital é publicado pelo oficial do RI, as fazendas são cientificadas pelo registrador e, no condomínio, basta notificar o síndico.
 Q (ENAC 2025.2) João comprou imóvel situado na circunscrição X por escritura pública, mas mora em outro estado e quer fazer o registro de forma eletrônica. À luz da sistemática vigente, é correto afirmar que:
 - é vedado o registro dessa forma, pois a escritura original deve ser arquivada no RI;
 - os emolumentos devem ser pagos em até 30 dias após a conclusão do registro eletrônico, sob pena de perda da prioridade;
@@ -326,9 +327,9 @@ Q (ENAC 2026.1) Registrada a escritura de inventário de Roberto, sentença tran
 - averbar o cancelamento;
 - devolver e bloquear a matrícula;
 - refazer a partilha;
-* devolver o requerimento, uma vez que o ato foi regularmente registrado;
-- devolver e pedir bloqueio ao juízo.
-C: O cancelamento de registro exige decisão judicial que o determine ou requerimento de todos os interessados (art. 250 da LRP). A sentença de paternidade não anula a partilha; o caminho é a petição de herança.
+- devolver o requerimento, uma vez que o ato foi regularmente registrado;
+* devolver e pedir bloqueio ao juízo.
+C: Gabarito oficial: o registrador não cancela o registro por conta própria; devolve o requerimento e oficia ao juiz corregedor pedindo o bloqueio da matrícula, preservando terceiros até a solução judicial.
 Q (ENAC 2026.1) O Município apresentou ao RI mandado judicial de imissão provisória na posse em desapropriação. O oficial deve:
 * registrar no Livro 2, embora esse ato não transfira propriedade;
 - averbar, pois não transfere propriedade;

@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Notarial e Registral · Registro Civil das Pessoas Naturais | Direito Notarial e Registral
+PESO 13
 
 FASE quiz Atribuições e livros
 ### O que se registra no RCPN
@@ -248,7 +249,7 @@ FASE quiz Estrangeiros e retificações
 - Sentença estrangeira de **divórcio consensual puro** produz efeitos **sem homologação**; demais sentenças estrangeiras precisam de homologação do STJ.
 
 ### Retificação
-- **Administrativa** (art. 110): erros que não exijam indagação, constatáveis por documentos (ex.: regime de bens omitido mas comprovado na habilitação), sem juiz nem MP.
+- **Administrativa** (art. 110): erros que não exijam indagação, constatáveis por documentos, sem juiz nem MP. Dado **omitido** no assento e comprovado por documento do cartório (ex.: regime de bens que consta da habilitação) é **suprimento** administrativo.
 - **Judicial** (art. 109): restauração, suprimento ou retificação que exija prova; impugnação → prova em **10 dias**, manifestações em **3 dias**, decisão em **5 dias**; sem impugnação, decisão em **5 dias**; recurso: **apelação** com ambos os efeitos; mandado para outra jurisdição vai **por ofício** com "cumpra-se".
 Q Brasileiro sem domicílio no Brasil, casado no exterior, tem o casamento trasladado no:
 - cartório de sua naturalidade
@@ -350,6 +351,22 @@ Q (ENAC 2025.1) Ava, brasileira registrada no 4º RCPN do Rio de Janeiro, casou-
 - requerimento ao 4º Ofício do RJ, com tradução e apostila;
 - requerimento ao 4º Ofício do RJ, com legalização e firma atestada por oficial brasileiro.
 C: Sem domicílio no Brasil, o traslado vai ao 1º Ofício do DF (Livro E). O Egito não é parte da Convenção da Apostila, por isso a legalização consular.
+Q (ENAC 2025.1) John, americano, e Maria, brasileira, viviam em união estável em país da América Central; Maria obteve lá sentença declarando a dissolução da união e quer registrá-la no RCPN brasileiro. O registro do título estrangeiro:
+* pressupõe a sua prévia homologação;
+- será feito no Livro E do RCPN da última residência de Maria;
+- é admitido se a lei estrangeira tiver instituto similar;
+- é admitido se legalizado ou apostilado e traduzido;
+- é admitido se convertido em título brasileiro.
+C: Sentença estrangeira, salvo a de divórcio consensual puro, só produz efeitos no Brasil após homologação pelo STJ.
+Q (ENAC 2025.1) Manoel precisa da 2ª via das certidões de nascimento e de óbito da mãe: o assento de nascimento não foi localizado (há livro e folha na identidade dela), e o de óbito omitiu o local do falecimento (há cópia da declaração de óbito). Ele deve requerer:
+* restauração administrativa do assento de nascimento e suprimento administrativo da certidão de óbito;
+- restauração administrativa do nascimento e restauração judicial do óbito;
+- suprimento administrativo do nascimento e restauração judicial do óbito;
+- restauração administrativa de ambos, a do óbito após autorização do juiz corregedor;
+- suprimento judicial do nascimento e restauração administrativa do óbito.
+C: Com elementos documentais seguros, a restauração do assento e o suprimento de dado omitido se fazem na via administrativa.
+
+FASE prova ENAC real 3
 Q (ENAC 2025.2) Poucas horas após o nascimento, a criança foi registrada pelos pais dentro da maternidade, e mãe e filho saíram do hospital com a certidão. Essa certidão foi impressa por um(a):
 * unidade interligada;
 - sucursal do cartório de registro civil;
@@ -364,15 +381,6 @@ Q (ENAC 2025.2) Maria, brasileira, divorciou-se do marido alemão no exterior po
 - depende de homologação pelo STJ;
 - pode ser feita, e Maria pode retomar o nome de solteira só manifestando isso na averbação.
 C: Divórcio consensual puro (sem partilha, guarda ou alimentos) estrangeiro produz efeitos sem homologação (art. 961, § 5º, CPC) e é averbado direto no RCPN.
-
-FASE prova ENAC real 3
-Q (ENAC 2025.2) Pedro, companheiro de Antônia há 15 anos, quer adotar Maria, de 10 anos, filha de Antônia e de Inácio, pai que está em lugar incerto e nunca teve contato com a criança. Preenchidos os requisitos, essa adoção:
-- pode ser requerida diretamente ao oficial do RCPN;
-- gera averbação da troca do nome de Inácio pelo de Pedro, sem cancelar o registro original;
-- deve ir ao Ministério Público pelo oficial e, se o parecer for negativo, ao juiz;
-- gera averbação das novas informações, citando nas certidões os dados do processo;
-* gera um novo registro de nascimento, que pode ser lavrado no cartório da residência de Pedro, se for outra circunscrição.
-C: Adoção é sempre judicial; a sentença cancela o registro original e gera novo registro, que pode ser lavrado no cartório da residência do adotante (art. 47 do ECA). Nada consta nas certidões sobre a adoção.
 Q (ENAC 2025.2) A criança X, filha de Pedro e João, casal homoafetivo em união estável, nasceu de reprodução assistida em clínica. Sobre o assento de nascimento, é correto afirmar que:
 - indicará ascendência paterna e materna;
 - exige o comparecimento de Pedro e de João;
@@ -401,6 +409,8 @@ Q (ENAC 2025.2) Maria quer reconhecer a maternidade socioafetiva de Joana, de 13
 - II e III, apenas;
 - I, II e III.
 C: O reconhecimento é irrevogável (só se desfaz judicialmente) e pode ser feito em qualquer RCPN. A diferença mínima de idade é de 16 anos.
+
+FASE prova ENAC real 4
 Q (ENAC 2025.2) O médico constatou que o filho de Maria e João nasceu morto. O casal disse ao cartório que queria "registrar o nascimento". O oficial informou corretamente que:
 - deve ser feito apenas o assento de óbito;
 - não pode ser feito nenhum registro;
@@ -408,8 +418,6 @@ Q (ENAC 2025.2) O médico constatou que o filho de Maria e João nasceu morto. O
 - devem ser feitos dois assentos, de nascimento e de óbito;
 * podem atribuir nome ao natimorto, e não será gerado CPF.
 C: O natimorto é registrado no Livro C-Auxiliar, com os elementos que couberem, inclusive o nome se os pais quiserem, sem emissão de CPF. Nascimento e óbito separados são para quem nasceu vivo.
-
-FASE prova ENAC real 4
 Q (ENAC 2025.2) Luana e Lucas querem casar fora da sede do cartório, em um local de forte vínculo sentimental. Pelo Código Civil, o casamento:
 - pode ser fora da sede, só em prédio público, com portas abertas ou fechadas e duas testemunhas;
 - pode ser fora da sede, só em prédio público, com portas abertas e quatro testemunhas;
@@ -434,10 +442,10 @@ C: A omissão do regime não impede o traslado; o regime pode ser averbado depoi
 Q (ENAC 2026.1) O assento de casamento foi lavrado sem o regime de bens por equívoco, embora a habilitação contenha elementos seguros sobre o regime adotado. Trata-se de:
 - retificação só judicial;
 - suprimento parcial só judicial;
-- suprimento parcial extrajudicial;
+* suprimento parcial extrajudicial;
 - restauração parcial judicial;
-* retificação de assento, que pode ser feita na via extrajudicial.
-C: Erro que não exige indagação, comprovável por documentos do próprio cartório, admite retificação administrativa (art. 110 da LRP).
+- retificação de assento, que pode ser feita na via extrajudicial.
+C: Omissão de elemento do assento, comprovado pelos documentos da habilitação: suprimento parcial, feito administrativamente pelo oficial.
 Q (ENAC 2026.1) Rudolf, austríaco, é adido militar na Embaixada da Áustria; a esposa, da Tanzânia, deu à luz no Brasil. Rudolf foi registrar o filho. O oficial deve:
 - recusar o registro, pois a criança não é brasileira;
 - recusar, por turismo obstétrico;
@@ -445,6 +453,8 @@ Q (ENAC 2026.1) Rudolf, austríaco, é adido militar na Embaixada da Áustria; a
 * lavrar o registro no Livro E, com a observação de que a criança não tem nacionalidade brasileira;
 - lavrar no Livro A atribuindo nacionalidade brasileira.
 C: Filho de estrangeiros com um deles a serviço de seu país não é brasileiro nato (art. 12, I, a, CF); o registro vai ao Livro E do 1º Ofício, com essa observação.
+
+FASE prova ENAC real 5
 Q (ENAC 2026.1) Matheus nasceu no Município Alfa; a mãe reside em Beta e o pai em Sigma. Pela Lei nº 6.015/1973, a naturalidade:
 * poderá ser dos Municípios Alfa ou Beta, cabendo a opção ao declarante no ato do registro;
 - Alfa, Beta ou Sigma, à escolha do declarante;
@@ -452,7 +462,6 @@ Q (ENAC 2026.1) Matheus nasceu no Município Alfa; a mãe reside em Beta e o pai
 - será de Beta;
 - será de Alfa.
 C: Art. 54, § 4º: município do nascimento ou de residência da mãe na data do nascimento.
-
 Q (ENAC 2026.1) Bianca, 28 anos, criada pelo padrasto Jonas, pediu ao RCPN a inclusão do sobrenome dele, com a concordância expressa de Jonas. O requerimento:
 * comporta deferimento direto pelo oficial, dispensada a via judicial, com a anuência do padrasto e preservados os sobrenomes de família originais;
 - depende de procedimento com oitiva do MP;
@@ -460,3 +469,10 @@ Q (ENAC 2026.1) Bianca, 28 anos, criada pelo padrasto Jonas, pediu ao RCPN a inc
 - exige excluir o sobrenome do pai biológico;
 - exige ação judicial.
 C: Art. 57, § 8º, da LRP (Lei 14.382/2022): averba-se o nome de família do padrasto ou madrasta, com concordância deles, sem prejuízo dos apelidos de família.
+Q (ENAC 2026.1) Companheiros com união estável registrada no RCPN querem alterar o regime de bens e procuraram, por representante, outro RCPN. Foi esclarecido corretamente que:
+- deve haver escritura de rerratificação no tabelionato;
+- a alteração retroage aos bens anteriores;
+- exige certidões de inexistência de dívidas, salvo anuência dos credores;
+- exige comparecimento pessoal no RCPN do registro;
+* o requerimento pode ser processado no RCPN procurado, sem processo judicial, salvo se houver certidão de interdição positiva.
+C: Código Nacional de Normas: alteração do regime da união estável direto no RCPN, com efeitos para o futuro.

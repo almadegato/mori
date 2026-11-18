@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Notarial e Registral · RTD, RCPJ, Serp e apostila | Direito Notarial e Registral
+PESO 5
 
 FASE quiz Registro de Títulos e Documentos
 ### Atribuições do RTD
@@ -43,16 +44,16 @@ FASE quiz Pessoas jurídicas
 - Faz a **matrícula** de jornais, periódicos, oficinas impressoras, empresas de radiodifusão e agências de notícias (art. 122).
 - **Não registra** pessoa jurídica com objeto ou fim **ilícito**, contrário aos bons costumes ou à ordem pública (art. 115); havendo dúvida, suscita ao juiz.
 - Atos constitutivos devem ser **visados por advogado**, sob pena de nulidade (Lei 8.906, art. 1º, § 2º), salvo ME e EPP.
-- **Partido político**: adquire personalidade no **RCPJ do Distrito Federal** e depois registra o estatuto no **TSE** (Lei 9.096/1995).
+- **Partido político**: adquire personalidade no **RCPJ do local da sua sede** e depois registra o estatuto no **TSE** (Lei 9.096/1995, redação da Lei 13.877/2019).
 - **Cooperativa**: sociedade simples por lei, mas arquiva os atos na **Junta Comercial**.
 - **Sociedade simples** (inclusive limitada sem elemento de empresa): RCPJ. Apresentado o ato em **30 dias**, o registro retroage à data da constituição.
 - **Fundação**: dotação por escritura ou testamento; fiscalização pelo **Ministério Público**.
 Q O partido político adquire personalidade jurídica com o registro:
 - no TSE
-* no RCPJ da Capital Federal
-- no RCPJ da sede regional
+* no RCPJ do local da sua sede, registrando depois o estatuto no TSE
+- exclusivamente no RCPJ do Distrito Federal
 - na Junta Comercial
-C: Lei 9.096/1995, art. 8º.
+C: Lei 9.096/1995, art. 8º (Lei 13.877/2019).
 Q A cooperativa arquiva seus atos constitutivos na Junta Comercial.
 = Certo
 C: Embora seja sociedade simples por força de lei.
@@ -77,7 +78,7 @@ C: Art. 1.151, § 2º, do CC.
 
 FASE mem Onde se registra
 P Associação e fundação = Registro Civil das Pessoas Jurídicas
-P Partido político = RCPJ do Distrito Federal e depois o TSE
+P Partido político = RCPJ da sede e depois o TSE
 P Cooperativa = Junta Comercial
 P Sociedade simples = RCPJ, retroage se apresentada em 30 dias
 P Jornal e oficina impressora = Matrícula no RCPJ
@@ -204,6 +205,15 @@ Q (ENAC 2025.1) José assinou confissão de dívida particular, e Felipe a levou
 - E, e o banco não poderá obter certidão;
 - B, e o banco poderá obter certidão resumida sem justificar.
 C: O registro facultativo só para conservação vai ao Livro F, não produz efeitos contra terceiros e o acesso é restrito ao requerente, salvo autoridade tributária ou ordem judicial (art. 127-A da LRP).
+Q (ENAC 2025.1) Sobre a busca e apreensão extrajudicial de bem móvel alienado fiduciariamente (Decreto-lei nº 911/1969, alterado pela Lei nº 14.711/2023), é correto afirmar que:
+- vencida a dívida, o RTD notificará o devedor para pagar em 15 dias, sob pena de consolidação;
+- sem confirmação da notificação eletrônica em 5 dias úteis, faz-se notificação postal com AR assinado pelo próprio destinatário;
+* no valor total da dívida podem ser incluídos emolumentos, despesas postais e de remoção da coisa, se o devedor a disponibilizou em vez de entregá-la;
+- a primeira notificação é obrigatoriamente eletrônica;
+- é competente o RTD do domicílio do credor ou da celebração do contrato.
+C: Art. 8º-B do Decreto-lei 911/1969, incluído pela Lei 14.711/2023.
+
+FASE prova ENAC real 2
 Q (ENAC 2025.2) João e Maria, capazes, divergem sobre um direito indisponível, mas que admite transação, e pediram mediação a um tabelionato de notas de circunscrição diversa da sua residência. O tabelião informou corretamente que:
 - é obrigatório que sejam assistidos por advogado;
 - não são suscetíveis de mediação cartorária os direitos indisponíveis;
@@ -211,8 +221,6 @@ Q (ENAC 2025.2) João e Maria, capazes, divergem sobre um direito indisponível,
 - devem pagar no ato emolumentos de uma sessão de até 120 minutos;
 * obtendo-se êxito, o cartório encaminhará o termo e os documentos ao juízo competente para homologação.
 C: Direitos indisponíveis mas transigíveis podem ser mediados em cartório, mas o acordo depende de homologação judicial. A assistência por advogado é facultativa.
-
-FASE prova ENAC real 2
 Q (ENAC 2025.2) Sobre o Serp: Maria disse que os serviços do Serp estão em rol taxativo na lei; Antônia, que a consulta pelo Serp não alcança determinações judiciais, mesmo com reflexos registrais; Augusta, que o Serp tem operador nacional, pessoa jurídica de direito privado. Está certo:
 - todas;
 - apenas Maria;
@@ -220,6 +228,13 @@ Q (ENAC 2025.2) Sobre o Serp: Maria disse que os serviços do Serp estão em rol
 - apenas Maria e Antônia;
 - apenas Augusta e Antônia.
 C: O ONSERP é pessoa jurídica de direito privado sem fins lucrativos. A consulta abrange indisponibilidades e restrições judiciais, e o rol de serviços não é fechado.
+Q (ENAC 2025.2) Maria, designer, financiou computador com alienação fiduciária com previsão de execução extrajudicial e ficou inadimplente. Pelo Código Nacional de Normas, é correto afirmar que:
+- a consolidação deve ser judicial se o bem estiver na residência;
+- o registro da notificação do RTD não é exigência do procedimento;
+- o procedimento extrajudicial exclui as vias judiciais;
+* a judicialização da consolidação obsta o posterior uso da via administrativa, salvo desistência da via judicial devidamente homologada;
+- o procedimento pressupõe o prévio registro do contrato na serventia.
+C: Código Nacional de Normas, regras da busca e apreensão extrajudicial no RTD.
 Q (ENAC 2026.1) João assumiu interinamente uma serventia de registro, afastado o titular pela CGJ. Sobre a adesão ao Serp, respondeu corretamente que:
 - por atuar como longa manus da CGJ, as informações irão ao Serp pela CGJ;
 * deve obrigatoriamente aderir ao Serp, apesar da natureza do seu vínculo, promovendo sua implantação e funcionamento adequado;
@@ -236,8 +251,8 @@ Q (ENAC 2026.1) Apresentou-se ao RTD contrato estrangeiro apostilado, em língua
 C: Art. 148 da LRP: para valer contra terceiros, é preciso registrar a tradução juramentada.
 Q (ENAC 2026.1) Um grupo apresentou ao RCPJ de um município do interior o estatuto de partido político em formação. O registro:
 - deve ser feito no TSE, não no RCPJ;
-* deve ser feito exclusivamente no Registro Civil das Pessoas Jurídicas do Distrito Federal;
+- deve ser feito exclusivamente no Registro Civil das Pessoas Jurídicas do Distrito Federal;
 - depende de autorização prévia do TSE;
 - só após deferimento no TSE;
-- no RCPJ da sede, depois no TSE.
-C: Lei 9.096/1995, art. 8º: o partido adquire personalidade jurídica no RCPJ da Capital Federal e depois registra o estatuto no TSE.
+* no RCPJ da sede, depois no TSE.
+C: Lei 9.096/1995, art. 8º (redação da Lei 13.877/2019): registro no RCPJ do local da sede do partido e, depois, do estatuto no TSE.

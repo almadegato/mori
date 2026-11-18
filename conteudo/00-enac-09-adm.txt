@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Direito Administrativo | Direito Administrativo
+PESO 4
 
 FASE quiz Princípios e organização
 ### Princípios
@@ -329,6 +330,13 @@ Q (ENAC 2025.2) O Município desapropriou imóvel com depósito inicial de R$ 50
 - precatório, para dívidas contraídas após a liminar;
 - precatório, em ordem cronológica.
 C: STF, Tema 865: se o ente não estiver em dia com os precatórios, a complementação da indenização se faz por depósito judicial direto.
+Q (ENAC 2025.2) Registrador condenado por improbidade dolosa (deixou de prestar contas) ao pagamento de multa civil; a condenação transitou em julgado e está em cumprimento. Segundo o STJ, a correção monetária e os juros da multa civil incidem a partir da:
+- data do ato ímprobo;
+- sentença recorrível;
+* data do trânsito em julgado da condenação;
+- data do ajuizamento;
+- manutenção da sentença pelo TJ.
+C: STJ: a multa civil é sanção, e seus encargos correm do trânsito em julgado.
 Q (ENAC 2026.1) Lucas, agente da equipe de fiscalização de um tabelionato, dolosamente negou publicidade a atos oficiais sem razão para sigilo, por amizade com o titular, com lesividade relevante. Ele praticou ato de improbidade que:
 * atenta contra os princípios da Administração; entre as sanções, multa de até 24 vezes a remuneração;
 - causa prejuízo ao erário, com multa de até 24 remunerações;

@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Direito Empresarial | Direito Empresarial
+PESO 4
 
 FASE quiz Empresa e registro
 ### Empresa e empresário
@@ -156,7 +157,7 @@ FASE quiz Recuperação, falência e marítimo
 ### Direito marítimo
 - Toda embarcação brasileira é **inscrita na Capitania dos Portos**; o **registro no Tribunal Marítimo** é obrigatório acima de **100 de arqueação bruta**.
 - Direitos reais e ônus sobre embarcações: registro no **Tribunal Marítimo**, sob pena de não valerem contra terceiros.
-- Atos sobre embarcações: **tabeliães e oficiais de registro de contratos marítimos** (Lei 8.935, art. 10).
+- Promessas, cessões e compras e vendas de embarcação sujeita a registro: **escritura pública** lavrada por **qualquer tabelião de notas** (Lei 7.652/1988).
 - **Tribunal Marítimo**: julga acidentes e fatos da navegação e mantém o registro da propriedade marítima.
 Q A falência por impontualidade exige títulos protestados de valor superior a:
 - 10 salários mínimos
@@ -186,13 +187,20 @@ C: Art. 49, § 3º (crédito extraconcursal).
 FASE boss Chefe: Empresarial
 
 FASE prova ENAC real 1
-Q (ENAC 2025.2) Na sociedade por ações, se nu-proprietário e usufrutuário de ações não chegarem a acordo sobre o exercício dos direitos de fiscalização e de voto:
-- ficarão ambos suspensos;
-- ambos serão exercidos pelo usufrutuário;
-- fica suspensa a fiscalização, e o usufrutuário vota;
-- fica suspenso o voto, e só o usufrutuário fiscaliza;
-* fica suspenso o voto, mas o nu-proprietário poderá continuar a fiscalizar a sociedade.
-C: Sem regra no ato do gravame, o voto exige prévio acordo entre nu-proprietário e usufrutuário (art. 114 da Lei 6.404/1976); a fiscalização é direito essencial do acionista.
+Q (ENAC 2025.1) O art. 1º da Lei nº 8.934/1994 dá ao Registro de Empresas as finalidades de dar garantia, publicidade e segurança aos atos das empresas mercantis, cadastrar as empresas e matricular os auxiliares do comércio. A referência legal tem por base a teoria:
+- poliédrica da empresa, aspecto corporativo;
+- dos atos de comércio;
+- da empresa, interpretação econômica;
+* poliédrica da empresa, em seu aspecto subjetivo;
+- da empresa, interpretação funcional.
+C: O registro cuida do empresário, isto é, do perfil subjetivo da empresa na teoria de Asquini.
+Q (ENAC 2025.1) Em relação à propriedade marítima, é correto afirmar que:
+* as promessas, cessões, compras e vendas e outras transferências de embarcação sujeita a registro são feitas por escritura pública, lavrada por qualquer tabelião de notas;
+- o registro de direitos reais sobre embarcações é feito na Capitania dos Portos;
+- a transmissão só se consolida pelo registro no Tribunal Marítimo, exceto esporte e recreio;
+- o registro no Tribunal Marítimo é obrigatório acima de 20 de arqueação bruta na navegação marítima;
+- o registro de propriedade só é deferido a pessoa física residente ou a sociedade brasileira com capital votante brasileiro.
+C: Lei 7.652/1988. Os direitos reais e ônus são registrados no Tribunal Marítimo; o registro de propriedade lá é obrigatório acima de 100 de arqueação bruta.
 Q (ENAC 2025.2) A sacadora de duplicatas de R$ 1 milhão quer protestá-las para requerer a falência do devedor. Considerada a disciplina dos títulos de crédito, o protesto:
 - deve ser necessariamente por falta de pagamento;
 * deve necessariamente indicar a pessoa que recebeu a intimação;
@@ -207,6 +215,13 @@ Q (ENAC 2025.2) Considere: i) holding Família Silva Administração de Patrimô
 - ii e iii, apenas;
 - i, ii e iii.
 C: A S/A é sempre empresária e a cooperativa, embora sociedade simples, arquiva seus atos na Junta. A sociedade em conta de participação não tem registro.
+Q (ENAC 2025.2) Juízo dispensou a juntada do original de título de crédito na execução, embora o STJ, em regra, a exija pelas características cambiais. A peculiaridade que justifica a dispensa é tratar-se de título:
+- não à ordem, desde que nominativo;
+- nominativo com cláusula proibitiva de endosso;
+- causal;
+- causal com cláusula proibitiva de endosso;
+* não à ordem.
+C: Título não à ordem não circula por endosso, mas por cessão de crédito; não há risco de circulação que exija a cártula original.
 Q (ENAC 2026.1) Uma limitada de serviços educacionais prestados pelos sócios, sem elemento de empresa, e uma cooperativa de crédito rural estão em formação. Sobre o registro e o efeito do arquivamento, é correto afirmar que:
 - a limitada vai ao RCPJ e a cooperativa à Junta por ser empresária, em 30 dias sob pena de decadência;
 - a limitada vai à Junta e a cooperativa ao RCPJ;
@@ -214,6 +229,7 @@ Q (ENAC 2026.1) Uma limitada de serviços educacionais prestados pelos sócios, 
 - ambas vão à Junta;
 - ambas vão ao RCPJ em 60 dias.
 C: Cooperativa é sociedade simples por força de lei, mas arquiva na Junta. Apresentados em 30 dias, os efeitos do registro retroagem à data do ato (art. 1.151 do CC; Lei 8.934, art. 36).
+
 Q (ENAC 2026.1) Uma sociedade limitada unipessoal passou a pagar reiteradamente obrigações particulares de sua administradora Antonina, sem retirada ou pró-labore; a sociedade não está insolvente. É correto afirmar que:
 - não cabe desconsideração, pois não há insolvência;
 - a desconsideração só pode atingir a sócia única;

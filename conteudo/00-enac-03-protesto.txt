@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Notarial e Registral · Tabelionato de Protesto | Direito Notarial e Registral
+PESO 7
 
 FASE quiz Conceito e efeitos
 ### O que é o protesto
@@ -57,6 +58,7 @@ FASE quiz Protocolo e qualificação
 - Feita no **endereço fornecido pelo apresentante**, por portador do tabelião ou qualquer meio que assegure o recebimento; a Lei 14.711/2023 admitiu meio **eletrônico** e **aplicativo de mensagens**.
 - Conteúdo (art. 14, § 2º): **nome e endereço do devedor**, **identificação do título**, **prazo limite** para cumprimento no tabelionato, **número do protocolo** e **valor a pagar**.
 - **Edital** (art. 15): devedor desconhecido, localização **incerta ou ignorada**, residente **fora da competência territorial** do tabelionato, ou ninguém se dispuser a receber a intimação.
+- O edital é exceção: a simples falta de retorno do AR **não** autoriza a intimação ficta (ENAC 2026.1). No protesto para comprovar a mora de dívida com **alienação fiduciária**, tenta-se primeiro **carta registrada com AR**, mesmo com devedor de outra circunscrição (ENAC 2025.1).
 Q O tabelião de protesto deve verificar se o título está prescrito antes de protestá-lo.
 = Errado
 C: Art. 9º: examina só os caracteres formais.
@@ -147,7 +149,7 @@ FASE quiz Cancelamento e retificação
 - Pago o débito, o **ônus de pedir o cancelamento é do devedor** (STJ, REsp repetitivo 1.339.436).
 - **ME e EPP** (LC 123, art. 73): cancelamento fundado no pagamento **sem anuência** do credor, salvo impossibilidade de apresentar o título; pagamento em cheque comum (quitação após compensação); sem acréscimos aos emolumentos além de **correio e edital**; cheque sem fundos suspende os benefícios por **1 ano**; a condição se prova por documento da **Junta ou do RCPJ**.
 - **Retificação de erro material** (art. 25): de ofício ou a pedido, **sob responsabilidade do tabelião**, com o instrumento expedido e a prova do erro, **sem emolumentos**.
-- **Renegociação** (Lei 14.711/2023): o tabelião pode adotar medidas de incentivo à **renegociação** de dívidas protestadas e não canceladas.
+- **Renegociação** (Lei 14.711/2023): o tabelião pode adotar medidas de incentivo à **renegociação** de dívidas protestadas e não canceladas, inclusive intermediando propostas; esses serviços são remunerados por **emolumentos**.
 
 ### Certidões, centrais e arquivos
 - Certidão de protesto **não cancelado** a qualquer pessoa, por **pedido escrito**; protesto cancelado só aparece a pedido do devedor ou por ordem judicial (art. 27 e 31).
@@ -198,7 +200,7 @@ FASE quiz Dano moral e responsabilidade
 - O tabelião responde **solidariamente** com o apresentante só por vício **formal** que devia barrar.
 - Para requerer **falência**, a notificação do protesto deve identificar **quem a recebeu** (Súmula 361 do STJ); o protesto comum serve.
 - **Emolumentos**: em regra pagos pelo apresentante; podem ser **postergados** e cobrados do devedor (bancos, concessionárias, credores de sentença etc.).
-- Tabelião recebendo **pagamento em espécie** de valor elevado (ex.: título ao portador) comunica à **UIF**, independentemente de indício.
+- Prevenção à lavagem: a comunicação **objetiva** de pagamento em espécie à **UIF** só é obrigatória acima dos limites das normas do CNJ; abaixo, comunica-se a operação **suspeita**.
 Q O simples apontamento irregular do título gera dano moral.
 = Errado
 C: O dano decorre da lavratura indevida.
@@ -252,6 +254,13 @@ Q (ENAC 2025.1) Ernestina, microempresária individual, aceitou duplicata e não
 - não incidem acréscimos sobre os emolumentos, exceto os fundos do Tribunal, correio e edital;
 * o cancelamento do protesto, fundado no pagamento, será feito sem declaração de anuência do credor, salvo se impossível apresentar o título original protestado.
 C: Art. 73 da LC 123. O pagamento pode ser em cheque comum (quitação condicionada); a condição de ME/EPP é provada por documento da Junta ou do RCPJ; a suspensão é de 1 ano; só se admitem despesas de correio e edital.
+Q (ENAC 2025.1) O tabelião de protesto recebeu, para comprovar a mora, cédula de crédito imobiliário com alienação fiduciária; a praça de pagamento é a circunscrição X, e o devedor, segundo o credor, mora na circunscrição Y. Pela Lei nº 9.492/1997, o tabelião deve:
+* realizar a intimação, em um primeiro momento, por carta registrada, com aviso de recebimento;
+- dar baixa no protocolo e devolver o título;
+- expedir precatória ao tabelião de Y;
+- intimar só por meio eletrônico ou aplicativo de mensagens;
+- intimar desde logo por edital.
+C: Gabarito oficial: no protesto para comprovação da mora de dívida com alienação fiduciária, a intimação é tentada primeiro por carta registrada com AR, mesmo com devedor fora da circunscrição.
 Q (ENAC 2025.2) Antes de pedir um empréstimo, João quis saber se há títulos protestados em seu nome, em quais tabelionatos e por quais valores, consultando a CENPROT. É correto concluir que a CENPROT:
 * deve disponibilizar gratuitamente, pela internet, o serviço que João deseja;
 - é colegiado administrativo deliberativo, sem essa finalidade;
@@ -259,15 +268,15 @@ Q (ENAC 2025.2) Antes de pedir um empréstimo, João quis saber se há títulos 
 - localiza protestos, mas não informa o valor;
 - tem dados completos só dos tabelionatos aderentes.
 C: A central nacional deve oferecer consulta gratuita sobre devedores, protestos, seus dados e os tabelionatos (art. 41-A, III, da Lei 9.492/1997).
-Q (ENAC 2025.2) O tabelião de protesto recebeu R$ 50.000,00 em espécie no pagamento de título ao portador protestado. Sobre a comunicação à unidade de inteligência financeira (COAF), ela:
-- não deve ser feita, pelo valor;
-- só se o devedor for pessoa física;
-* deve ser feita, quer o devedor seja pessoa física, quer jurídica;
-- só se houver operações similares nos últimos 12 meses;
-- só se houver indício de lavagem e devedor pessoa física.
-C: O pagamento em espécie de título ao portador nesse patamar é de comunicação obrigatória, independentemente de indício e da natureza do devedor (normas de prevenção à lavagem nas serventias).
 
 FASE prova ENAC real 2
+Q (ENAC 2025.2) O tabelião de protesto recebeu R$ 50.000,00 em espécie no pagamento de título ao portador protestado. Sobre a comunicação à unidade de inteligência financeira (COAF), ela:
+* não deve ser feita, pelo valor;
+- só se o devedor for pessoa física;
+- deve ser feita, quer o devedor seja pessoa física, quer jurídica;
+- só se houver operações similares nos últimos 12 meses;
+- só se houver indício de lavagem e devedor pessoa física.
+C: Gabarito oficial: o valor não atinge o limite que obriga a comunicação objetiva do tabelião de protesto à UIF; fora dos limites, comunica-se apenas a operação suspeita.
 Q (ENAC 2025.2) Três títulos foram apresentados para protesto de natureza: I. facultativa; II. comum; III. necessária. É correto afirmar que:
 * em III, o que se busca é assegurar o direito de ação;
 - em I e II, o objetivo é comprovar a falta de devolução do título;
@@ -303,6 +312,8 @@ Q (ENAC 2026.1) Protocolizado o documento de dívida, o tabelião expedirá a in
 - prazo, protocolo, valor e multa;
 * nome e endereço do devedor, elementos de identificação do título, prazo limite para cumprimento no tabelionato, número do protocolo e valor a ser pago.
 C: Art. 14, § 2º. Não há multa nem exigência do endereço do credor.
+
+FASE prova ENAC real 3
 Q (ENAC 2026.1) No tabelionato de protesto havia solicitações de retirada de documentos e mandados judiciais de sustação. Pela Lei nº 9.492/1997, quanto ao arquivamento:
 * as solicitações de retirada devem ser arquivadas por no mínimo 30 dias; os mandados de sustação, conservados com os documentos até solução definitiva pelo juízo;
 - os mandados até a solução definitiva; as retiradas não precisam ser arquivadas;
@@ -310,3 +321,24 @@ Q (ENAC 2026.1) No tabelionato de protesto havia solicitações de retirada de d
 - mandados por 10 anos; retiradas sem arquivamento;
 - retiradas por 30 dias; mandados sem arquivamento.
 C: Art. 35: intimações e editais de protestados, 1 ano; de pagos ou retirados, 6 meses; demais casos, 30 dias. Livros de protocolo, 3 anos; registros de protesto, 10 anos (art. 36).
+Q (ENAC 2026.1) Antônio, devedor de título protestado no tabelionato X, propôs no tabelionato de sua residência a renegociação, com abatimento de emolumentos e acréscimos; houve proposta e contraproposta pelo tabelionato, sem acordo, e nada se cobrou pelos serviços. A narrativa:
+- não tem irregularidade;
+- só é irregular quanto ao tabelionato procurado;
+- só é irregular quanto ao abatimento pretendido;
+- só é irregular quanto à intermediação da proposta e contraproposta;
+* só é irregular quanto à inexistência de emolumentos pelos serviços de renegociação.
+C: Gabarito oficial: as medidas de renegociação (Lei 14.711/2023) são remuneradas por emolumentos, ainda que sem acordo.
+Q (ENAC 2026.1) Leopoldo pediu ao tabelionato de protesto certidão dos documentos arquivados que instruíram protesto contra Nelson. O tabelião deve:
+- dar certidão de todos os documentos arquivados;
+- recusar, pois só o interessado obtém;
+* fornecer certidão apenas do documento protestado, desde que o protesto esteja vigente;
+- fornecer só do documento protestado, mesmo cancelado;
+- fornecer de todos os documentos se vigente.
+C: Lei 9.492/1997: a certidão abrange o protesto vigente e o título; protestos cancelados só a pedido do devedor ou por ordem judicial.
+Q (ENAC 2026.1) O tabelião enviou intimação por aplicativo de mensagens; em 3 dias úteis, sem confirmação, mandou carta com AR ao endereço do apresentante; passados 7 dias úteis, o AR não voltou. Pela Lei nº 14.711/2023, o tabelião:
+* fica impedido de recorrer à intimação ficta, pois o edital exige comprovação prévia e exauriente de que o devedor está em local incerto ou não sabido;
+- intima por edital eletrônico, pelos 7 dias úteis sem AR;
+- cancela a prenotação de ofício;
+- publica edital em jornal impresso, dispensada a central;
+- considera válida a intimação eletrônica sem confirmação.
+C: Gabarito oficial: o simples atraso do AR não autoriza o edital.

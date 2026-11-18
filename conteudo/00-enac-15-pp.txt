@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Direito Processual Penal | Direito Processual Penal
+PESO 1
 
 FASE quiz Inquérito e ação penal
 ### Inquérito policial

@@ -1,12 +1,13 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Notarial e Registral · Tabelionato de Notas | Direito Notarial e Registral
+PESO 9
 
 FASE quiz Atribuições e princípios
 ### O que o tabelião faz
 - **Art. 6º da Lei 8.935**: formalizar juridicamente a vontade das partes; intervir nos atos a que devam ou queiram dar forma legal ou autenticidade; **autenticar fatos**.
 - **Art. 7º (exclusividade)**: escrituras e procurações públicas; testamentos públicos e **aprovação dos cerrados**; **atas notariais**; **reconhecimento de firmas**; **autenticação de cópias**.
-- **Art. 7º-A (Lei 14.711/2023, sem exclusividade)**: **certificar o implemento ou a frustração de condições** e outros elementos negociais (respeitada a competência do protesto), atuar como **mediador ou conciliador** e como **árbitro**. Para certificar condições, pode fazer todas as diligências necessárias, com reembolso das despesas pelas partes, e receber valores em **conta vinculada**.
+- **Art. 7º-A (Lei 14.711/2023, sem exclusividade)**: **certificar o implemento ou a frustração de condições** e outros elementos negociais (respeitada a competência do protesto), atuar como **mediador ou conciliador** e como **árbitro**. Pode receber valores em **conta vinculada** ao negócio, que formam **patrimônio segregado**, insuscetível de constrição, e até receber em **consignação** o valor de prestação controvertida.
 - **Livre escolha** do tabelião, qualquer que seja o domicílio das partes ou a situação dos bens (art. 8º); mas ele **não pratica atos fora do município** da delegação (art. 9º).
 - Brasil adota o **notariado latino**: o tabelião redige o ato e responde pela sua juridicidade.
 
@@ -142,7 +143,7 @@ FASE quiz Testamentos
 - **Particular**: escrito e lido pelo testador perante **3 testemunhas**, que assinam; em circunstância excepcional declarada, vale **sem testemunhas**, a critério do juiz.
 - **Marítimo e aeronáutico**: perante o comandante e **2 testemunhas**; **caduca** se o testador não morrer na viagem nem nos **90 dias** após o desembarque; não vale se feito com o navio em porto onde ele poderia testar normalmente.
 - **RCTO** (Registro Central de Testamentos On-line), módulo da **CENSEC**: o tabelião informa os testamentos lavrados e aprovados. Antes da morte, só o **testador** ou seu procurador obtém certidão; depois, com certidão de óbito.
-- **Diretivas antecipadas de vontade** (testamento vital): podem ser lavradas por escritura e orientam os médicos quando a pessoa não puder se expressar.
+- **Diretivas antecipadas de vontade** (testamento vital): formalizadas por **escritura pública declaratória**, não por testamento (que só produz efeitos após a morte); orientam os médicos quando a pessoa não puder se expressar.
 - Sem cláusula revogatória, o testamento anterior **subsiste** no que não contrariar o posterior.
 Q Pode fazer testamento o maior de 16 anos com discernimento.
 = Certo
@@ -338,6 +339,20 @@ Q (ENAC 2025.1) Pela Resolução CNJ nº 35/2007, sobre inventário, partilha, d
 - a gratuidade abrange o inventário, mas não o divórcio e a extinção da união estável;
 - é necessário advogado com procuração com poderes especiais ou defensor público.
 C: Art. 3º. A escolha do tabelião é livre; pode-se suspender por 30 dias ou desistir da via judicial; o advogado assiste sem precisar de procuração.
+Q (ENAC 2025.1) Pedro e Antônio, em compra e venda parcelada de coisa móvel, divergiram sobre o índice de correção das parcelas e cogitaram a conciliação ou mediação em uma serventia extrajudicial. Pelas normas do CNJ, é correto afirmar que:
+- somente os serviços notariais estão autorizados a realizar esse procedimento;
+- o curso de formação dos mediadores deve ser oficial, organizado pelo Poder Judiciário;
+* os mediadores autorizados devem, a cada dois anos contados da autorização, comprovar curso de aperfeiçoamento na área;
+- somente os serviços de registro estão autorizados, se constarem de lista pública da CGJ;
+- notários e registradores não podem prestar serviços profissionais às partes de sessão de sua responsabilidade.
+C: Código Nacional de Normas (antigo Provimento 67/2018): notários e registradores podem, facultativamente, conciliar e mediar; os habilitados comprovam aperfeiçoamento a cada 2 anos.
+Q (ENAC 2025.1) João, credor de precatório contra o Estado Alfa, quer cedê-lo a Pedro por escritura pública no tabelionato de notas. A medida a ser adotada pelo tabelião, a pedido de João e Pedro, é:
+- comunicar o juízo X nos três dias seguintes à assinatura da escritura;
+- publicar edital para impugnação de interessados;
+- consultar o juízo X sobre restrições e lavrar a escritura se não houver;
+- pedir autorização ao juízo X para lavrar a escritura;
+* comunicar ao juízo X, o que tornará ineficaz a cessão a pessoa diversa se, em 15 dias corridos do recebimento, for lavrada a escritura de cessão.
+C: Código Nacional de Normas: a comunicação prévia ao juízo da execução reserva a cessão às partes indicadas por 15 dias corridos, para a lavratura da escritura.
 Q (ENAC 2025.2) Joana pediu acesso ao original de uma escritura de confissão de dívida, alegando falsificação da sua assinatura. O funcionário falou em verificar a "tabela de temporalidade de documentos". O tabelião informou corretamente que a temporalidade:
 - aplica-se às escrituras, com guarda por cinco anos;
 * não se aplica às escrituras públicas, que devem ser conservadas em caráter permanente;
@@ -345,6 +360,8 @@ Q (ENAC 2025.2) Joana pediu acesso ao original de uma escritura de confissão de
 - não se aplica aos tabelionatos de notas, que guardam tudo para sempre;
 - aplica-se às escrituras se as partes optarem pela digitalização.
 C: Livros e escrituras são de guarda permanente; a tabela de temporalidade só autoriza descartar documentos auxiliares após os prazos.
+
+FASE prova ENAC real 2
 Q (ENAC 2025.2) João assumiu um tabelionato de notas e pediu que separassem os livros administrativos obrigatórios do Código Nacional de Normas. Os livros corretos são:
 - Índice; Fiscalização e Requisições; Emolumentos e Selos;
 - Protocolo e Correições; Receitas, Despesas e Repasses; Registro Auxiliar;
@@ -359,15 +376,6 @@ Q (ENAC 2025.2) Na escritura de compra de imóvel por entidade privada sem fins 
 - é feita em cadastro mantido pelo CNJ;
 - é feita pela unidade de inteligência financeira, não pelo notário.
 C: Normas de prevenção à lavagem de dinheiro (antigo Provimento 88/2019): o CNB mantém o Cadastro Único de Clientes do Notariado (CCN) e o Cadastro Único de Beneficiários Finais (CBF).
-
-FASE prova ENAC real 2
-Q (ENAC 2025.2) Pedro (domiciliado em X, vendedor) e Antônio (domiciliado em Y, comprador) querem lavrar pelo e-Notariado a escritura de imóvel situado em W, no mesmo estado. Foi explicado corretamente que a lavratura:
-- pressupõe que o tabelião escolhido tenha aderido ao e-Notariado;
-* compete, com exclusividade, ao tabelião da circunscrição Y ou ao da W;
-- tem videoconferência facultativa;
-- vira ato autêntico após ratificação presencial em qualquer tabelionato;
-- exige assinaturas colhidas nos tabelionatos dos domicílios.
-C: No ato eletrônico sobre imóvel, é competente o tabelião do local do imóvel ou do domicílio do adquirente. A videoconferência para captar a vontade é obrigatória.
 Q (ENAC 2025.2) Pela Resolução CNJ nº 35/2007, o inventariante pode ser autorizado, por escritura, a vender bens do espólio para pagar as despesas do inventário, prestando garantia. Analise: I. O prazo para pagar as despesas não pode passar de seis meses da venda. II. Pagas as despesas, extingue-se a garantia. III. O bem vendido entra no acervo para cálculo de emolumentos, quinhões e ITCMD, mas não é partilhado, consignando-se a venda prévia. Está correto:
 - I, apenas;
 - II, apenas;
@@ -375,20 +383,43 @@ Q (ENAC 2025.2) Pela Resolução CNJ nº 35/2007, o inventariante pode ser autor
 * II e III, apenas;
 - I, II e III.
 C: O prazo máximo é de 1 ano da venda, admitido prazo menor pelas partes (alteração da Resolução 35 de 2024).
+Q (ENAC 2025.2) Na compra parcelada de coisa móvel, cada prestação dependia de condição a cargo do vendedor; na terceira, houve divergência sobre o implemento da condição, e o comprador procurou o tabelião de notas. Foi corretamente esclarecido que:
+* o valor da terceira prestação pode ser consignado por meio do tabelião de notas;
+- o tabelião só pode atuar como mediador, conciliador ou árbitro;
+- o RTD tem competência privativa para notificar e certificar a condição;
+- o tabelião de protesto tem competência privativa para certificar a condição;
+- as medidas só cabem ao tabelião que lavrou a escritura do negócio.
+C: Lei 14.711/2023 (art. 7º-A da Lei 8.935): o tabelião de notas certifica condições negociais e pode receber valores em conta vinculada.
+Q (ENAC 2025.2) Laura assumiu um tabelionato de notas com documentos e livros de mais de 50 anos e separou o que excedia a Tabela de Temporalidade do CNJ. Ela poderá descartar:
+- os documentos, com autorização prévia da CGJ;
+- os documentos e livros, comunicando ao juízo a cada seis meses;
+- os documentos, com autorização da CGJ e comunicação ao juízo;
+* os documentos, desfigurando os que contenham informações relevantes, comunicando os descartes ao juízo competente a cada seis meses;
+- os documentos e livros, comunicando a CGJ após cada descarte.
+C: Provimento CNJ 50/2015: livros não se descartam; documentos vencidos são eliminados de forma que não possam ser lidos, com comunicação semestral ao juízo.
+Q (ENAC 2025.2) Ana fez testamento cerrado, aprovado pelo tabelião. Joana, informada por amigos, procurou o Colégio Notarial do Brasil para saber se o testamento foi feito. É correto afirmar que:
+- a informação não foi enviada ao CNB;
+* o tabelião remeteu ao CNB os dados do instrumento de aprovação, mas a existência do testamento não pode ser informada a Joana;
+- a informação é dada pela internet em 48 horas;
+- o CNB pede autorização a Ana e então informa;
+- Joana precisa provar ser herdeira necessária.
+C: O RCTO recebe a informação do testamento, mas, em vida do testador, só ele ou seu procurador têm acesso.
+
+FASE prova ENAC real 3
 Q (ENAC 2026.1) Escritura previu que, havendo divergência sobre o implemento de condição suspensiva, João consignaria o valor perante o tabelião de notas, que o repassaria a Maria se verificada a condição ou o devolveria a João se frustrada. É correto afirmar que:
 - a atividade se assemelha à arbitragem, havendo conflito se o mesmo tabelião lavrou a escritura;
 - o tabelião não pode receber consignação, que exige ação própria;
 - a atividade só pode ser remunerada se houver convênio com o Judiciário;
-- o depósito em conta vinculada é patrimônio segregado que não pode ser constrito por autoridade judicial;
-* o tabelião, para verificar o implemento da condição, pode realizar todas as gestões e diligências necessárias ou convenientes, cabendo às partes o reembolso das despesas comprovadas.
-C: Lei 14.711/2023 (art. 7º-A da Lei 8.935): o tabelião de notas pode certificar o implemento ou a frustração de condições e outros elementos negociais, inclusive com depósito em conta vinculada.
+* o depósito em conta vinculada é patrimônio segregado que não pode ser constrito por autoridade judicial;
+- o tabelião, para verificar o implemento da condição, pode realizar todas as gestões e diligências necessárias ou convenientes, cabendo às partes o reembolso das despesas comprovadas.
+C: Lei 14.711/2023 (art. 7º-A da Lei 8.935): os valores depositados em conta vinculada ao negócio constituem patrimônio segregado, insuscetível de constrição.
 Q (ENAC 2026.1) João quer fazer, em testamento público, diretivas antecipadas de vontade sobre tratamentos médicos caso perca a capacidade de expressar sua vontade. O tabelião informou corretamente que:
 - não há disposição patrimonial que permita o testamento;
-- não cabe testamento, pois as disposições produzirão efeitos em vida;
+* não cabe testamento, pois as disposições produzirão efeitos em vida;
 - a vontade deve ser submetida ao juiz;
 - as diretivas devem ser contemporâneas aos problemas;
-* é possível acolher os objetivos de João, que serão considerados pelos médicos se ele não puder se comunicar ou expressar livremente sua vontade.
-C: As diretivas antecipadas (testamento vital) podem ser formalizadas por escritura e orientam os médicos (Resolução CFM 1.995/2012).
+- é possível acolher os objetivos de João, que serão considerados pelos médicos se ele não puder se comunicar ou expressar livremente sua vontade.
+C: Testamento só produz efeitos após a morte. As diretivas antecipadas se formalizam por escritura pública declaratória, não por testamento.
 Q (ENAC 2026.1) Sobre a CENSEC (Central Notarial de Serviços Compartilhados): I. é mantida sem ônus para o CNJ; II. tem três módulos: RCTO, CESDI e CEP; III. é integrada obrigatoriamente por todos os tabeliães e oficiais de registro que pratiquem atos notariais. É correto:
 - todas;
 - apenas I;
@@ -403,8 +434,6 @@ Q (ENAC 2026.1) Sobre a ata notarial, é correto afirmar que:
 - depende de contraditório prévio com notificação dos interessados;
 - a de publicação em rede social pode ser lavrada pelo e-Notariado por qualquer tabelião do país.
 C: Ex.: ata para usucapião, que atesta tempo de posse a partir de documentos e declarações. A presunção é relativa, e a ata eletrônica segue a regra territorial (local do fato ou domicílio do requerente).
-
-FASE prova ENAC real 3
 Q (ENAC 2026.1) Ao lavrar testamento público, o tabelião percebe que Aloísio tem fala desconexa e não sabe onde está nem que dia é; a família insiste, dizendo que não há interdição. O tabelião deve:
 * recusar motivadamente;
 - pedir atestado médico;
@@ -419,6 +448,8 @@ Q (ENAC 2026.1) Felipe pediu informações sobre o bem de família voluntário. 
 * pode envolver a formação de fundo financeiro (valores mobiliários) para o sustento da família;
 - pode ser instituído por instrumento particular abaixo de 30 salários mínimos.
 C: Art. 1.712 do CC. É instituído por escritura pública ou testamento, até 1/3 do patrimônio líquido, e se constitui pelo registro no RI.
+
+FASE prova ENAC real 4
 Q (ENAC 2026.1) Bruno (Curitiba) vendeu a Mariza (Recife) imóvel em Goiânia, por escritura no e-Notariado lavrada por tabelião de Porto Alegre, por videoconferência. O ato é:
 - regular, pois o meio eletrônico afasta a territorialidade;
 * irregular, pois deveria ter sido lavrado por tabelião de Goiânia/GO ou de Recife/PE;
@@ -433,10 +464,17 @@ Q (ENAC 2026.1) No inventário extrajudicial, faltou liquidez para pagar ITCMD, 
 - exige anuência da Corregedoria;
 * pode ser formalizada por escritura pública, sem via judicial, com a nomeação do inventariante e, entre outros requisitos, a vinculação do preço ou de parte dele ao pagamento das despesas do espólio.
 C: O bem vendido continua no acervo para cálculo de emolumentos, quinhões e ITCMD, mas não é partilhado.
-Q (ENAC 2026.1) Carlos deixou testamento com legado a uma sobrinha e reconhecimento de filho havido fora do casamento. O testamento foi aberto, registrado e confirmado judicialmente, e os herdeiros, capazes e concordes, querem inventário extrajudicial. É correto afirmar que:
-- o testamento impede o inventário extrajudicial;
-- só é possível se o testamento for declarado nulo;
-* é possível o inventário extrajudicial, pois o testamento foi previamente registrado judicialmente e todos são capazes e concordes;
-- não é possível pela complexidade do legado e da filiação;
-- o reconhecimento em testamento exige confirmação judicial da paternidade.
-C: Resolução CNJ 35/2007 (com a Resolução 571/2024): com testamento, cabe a via extrajudicial após o registro e cumprimento judicial do testamento (ou autorização do juízo), com todos capazes e concordes.
+Q (ENAC 2026.1) João e Maria fizeram compra e venda de imóvel por instrumento particular. Quanto à DOI, é correto afirmar que:
+- deve ser enviada pelo tabelionato do domicílio de uma das partes;
+* deve ser enviada pelo Registro de Imóveis, na apresentação do título, ainda que o instrumento particular não tenha força de escritura;
+- só é obrigatória acima de certo valor;
+- considera sempre o valor da base do ITBI;
+- abrange todos os imóveis do mês protocolados.
+C: Sem escritura, a DOI cabe ao registrador de imóveis que registra o título.
+Q (ENAC 2026.1) Após escritura de compra e venda de imóvel situado no Município Beta, perguntou-se sobre a comunicação à prefeitura. O tabelião respondeu corretamente que a comunicação:
+* é remetida, por meio eletrônico, à plataforma mantida pelo Colégio Notarial do Brasil;
+- só ocorre no registro;
+- vai à plataforma do ONR;
+- não é exigida, bastando convênio;
+- é remetida mensalmente ao município pela serventia.
+C: As comunicações dos atos notariais aos municípios são feitas pela plataforma eletrônica do CNB (Código Nacional de Normas).

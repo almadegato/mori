@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Notarial e Registral · Regime jurídico | Direito Notarial e Registral
+PESO 8
 
 FASE quiz Base constitucional
 ### O que são os serviços notariais e de registro
@@ -444,3 +445,10 @@ Q (ENAC 2026.1) A CGJ fez cessar, em decisão motivada, a interinidade de João 
 - só é irregular pela falta de processo administrativo;
 - só é irregular pelo não conhecimento do PCA.
 C: O interino é preposto do Estado, de confiança, e pode ser dispensado por decisão motivada sem processo disciplinar. O STF só julga ações contra atos efetivos do CNJ.
+Q (ENAC 2026.1) Falecida a titular de um Registro de Imóveis, o órgão competente vai designar interino enquanto não há concurso. A designação:
+- deve ser feita pela CGJ;
+* deve recair apenas sobre o substituto mais antigo, que exerça a substituição no momento da declaração da vacância;
+- não pode recair sobre condenado por qualquer crime doloso;
+- deve ser antecedida de edital aos delegatários da circunscrição;
+- pode recair sobre cônjuge ou parente que já atuava na serventia.
+C: Código Nacional de Normas: o interino é o substituto mais antigo em exercício na vacância; parentes do antigo titular não podem ser designados.

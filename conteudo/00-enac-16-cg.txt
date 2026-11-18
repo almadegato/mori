@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Conhecimentos Gerais | Conhecimentos Gerais
+PESO 1
 
 FASE quiz Tecnologia e dados
 ### LGPD, documentos eletrônicos e certificação
@@ -86,3 +87,12 @@ P Privacy by default = Configuração padrão mais protetiva
 P Emergência Yanomami = Janeiro de 2023
 
 FASE boss Chefe: Conhecimentos Gerais
+
+FASE prova ENAC real 1
+Q (ENAC 2025.1) Associação de delegatários estudou como aperfeiçoar mecanismos de privacy by default, à luz da LGPD. Concluiu corretamente que isso se alcança com:
+- a estruturação dos processos de trabalho para evitar rupturas de sigilo;
+- tratamento de dados só com autorização judicial;
+- a privacidade desde a criação dos mecanismos de tratamento;
+* medidas aplicadas de maneira constante aos dados, de modo que o tratamento seja de conhecimento do titular;
+- a montagem arquitetônica dos sistemas que resguarde a privacidade pelo formato do serviço.
+C: Gabarito oficial. "Desde a criação" e a arquitetura dos sistemas correspondem ao privacy by design.

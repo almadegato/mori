@@ -13,6 +13,7 @@ Formato dos arquivos:
   Q <enunciado>          (alternativas: "- errada" / "* correta"; ou "= Certo|Errado")
   C: <comentario>
   P <item> = <resposta>  (pares do jogo da memoria: prazos, quoruns, competencias...)
+  PESO <n>               (numero de questoes da materia na prova; usado no painel do ENAC)
   FASE boss sem questoes = chefe montado com 10 questoes das fases de perguntas anteriores.
   FASE prova = questoes reais de provas (4 vidas).
 
@@ -130,6 +131,9 @@ def parse(path):
                     sys.exit('%s: card de licao fora de fase: %s' % (path, t))
                 lesson = {'t': t[4:].strip(), 'lines': [], 'ph': len(cur[1]['fases']) - 1}
                 continue
+            if t.startswith('PESO '):
+                cur[1]['peso'] = int(t[5:])
+                continue
             if t.startswith('FASE '):
                 end_q()
                 _, tipo, titulo = t.split(' ', 2)
@@ -167,7 +171,7 @@ def parse(path):
     lesson_trails = [t for t in trails.values() if t.get('lessons')]
     pack['docs'] = [dict({'key': key(d['title']), 'title': d['title'], 'subj': d['subj'], 'cards': d['cards']}, **({'trail': ''} if lesson_trails else {})) for d in docs.values()]
     pack['docs'] += [{'key': key(t['title']), 'title': t['title'], 'subj': t['subj'], 'cards': t['lessons'], 'trail': key(t['title'])} for t in lesson_trails]
-    pack['trails'] = [{'key': key(t['title']), 'titulo': t['title'], 'subj': t['subj'], 'fases': t['fases']} for t in trails.values()]
+    pack['trails'] = [dict({'key': key(t['title']), 'titulo': t['title'], 'subj': t['subj'], 'fases': t['fases']}, **({'peso': t['peso']} if t.get('peso') else {})) for t in trails.values()]
     for t in pack['trails']:
         rnd = random.Random(t['key'])
         for i, f in enumerate(t['fases']):

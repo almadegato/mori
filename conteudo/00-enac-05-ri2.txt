@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Notarial e Registral · Registro de Imóveis II | Direito Notarial e Registral
+PESO 9
 
 FASE quiz Parcelamento do solo
 ### Loteamento e desmembramento (Lei 6.766/1979)
@@ -167,7 +168,7 @@ FASE quiz Imóveis rurais
 ### Estatuto da Terra e regularização na Amazônia
 - **Arrendamento** (aluguel da terra): preço máximo de **15%** do valor cadastral (30% na exploração intensiva parcial); prazo mínimo de **3 anos**; renovação automática sem notificação **6 meses** antes; **preferência** na compra em 30 dias da notificação.
 - **Parceria**: partilha de lucros e riscos; prazo mínimo de **3 anos**; quota do proprietário de **20%** (só terra nua) a **75%**.
-- Reforma agrária: título de domínio e **CDRU** têm cláusulas resolutivas, são outorgados após **medição e demarcação** e são **inegociáveis por 10 anos**.
+- Reforma agrária: a **CDRU** é **gratuita**, outorgada na implantação do assentamento, e sua disposição segue as condicionantes legais; o **título de domínio** tem cláusulas resolutivas e é outorgado após **medição e demarcação**; ambos são **inegociáveis por 10 anos**.
 - **Lei 11.952/2009** (Amazônia Legal): ocupante **brasileiro nato ou naturalizado**, **sem imóvel rural** em qualquer parte do país, praticando **cultura efetiva** (exploração agropecuária, extrativa, florestal, pesqueira, de turismo ou similar), com ocupação anterior a 22/07/2008.
 Q Para a legislação agrária, imóvel rural se define pela localização fora do perímetro urbano.
 = Errado
@@ -277,15 +278,6 @@ Q (ENAC 2025.1) Sobre o patrimônio de afetação na incorporação (Lei nº 4.5
 - I e III, apenas;
 * I, II e III.
 C: Art. 31-A, §§ 1º, 3º e 6º.
-Q (ENAC 2025.1) Michelle arrematou uma casa em leilão judicial e, antes de registrar a carta de arrematação, recebeu proposta de três pessoas para comprar o imóvel e explorá-lo em multipropriedade. O oficial deve orientar que será necessário:
-* registrar na matrícula a carta de arrematação, a escritura de compra e venda e a convenção de multipropriedade, abrindo uma matrícula para cada fração de tempo;
-- registrar a carta e a escritura e, se quiserem, a convenção no RTD;
-- registrar carta, escritura e convenção, sem matrícula própria para as frações de tempo;
-- abrir nova matrícula para a arrematação, por ser aquisição originária, e outra para cada fração;
-- abrir nova matrícula para a arrematação e registrar a convenção no RTD.
-C: Na multipropriedade há a matrícula do imóvel e uma matrícula para cada fração de tempo (art. 176, § 10, LRP). A arrematação é registrada na matrícula existente.
-
-FASE prova ENAC real 2
 Q (ENAC 2025.2) João vai submeter loteamento ao registro. Pela Lei nº 6.766/1979, entre os documentos, estão certidões negativas de:
 - tributos sobre o imóvel, ações reais por 5 anos e ações penais por crimes ambientais e contra a Administração;
 * tributos federais, estaduais e municipais sobre o imóvel, ações reais referentes ao imóvel por 10 anos e ações penais por crimes contra o patrimônio e contra a Administração Pública;
@@ -293,6 +285,8 @@ Q (ENAC 2025.2) João vai submeter loteamento ao registro. Pela Lei nº 6.766/19
 - ações reais por 5 anos e ações penais ambientais e contra a Administração;
 - ações reais por 10 anos e ações penais ambientais.
 C: Art. 18, III, da Lei 6.766/1979.
+
+FASE prova ENAC real 2
 Q (ENAC 2025.2) Pela Lei nº 4.591/1964, sobre o síndico do condomínio, é correto afirmar que:
 - pode ser condômino ou pessoa física estranha, mas não pessoa jurídica;
 * pode ser destituído na forma da convenção ou, no silêncio, pelo voto de dois terços dos condôminos presentes em assembleia especialmente convocada;
@@ -321,15 +315,29 @@ Q (ENAC 2025.2) João vai desmembrar imóvel rural e perguntou ao oficial sobre 
 * há isenção de custos se a soma das áreas dos imóveis rurais de João não exceder quatro módulos fiscais;
 - basta memorial georreferenciado se a área exceder quatro módulos.
 C: O memorial georreferenciado com ART e certificação do Incra é exigido; a isenção de custos vale até 4 módulos fiscais (art. 176, § 3º, LRP).
+Q (ENAC 2025.2) O banco exigiu que a operação de crédito de Maria fosse garantida por alienação fiduciária de dois imóveis. Pelo Marco Legal das Garantias (Lei nº 14.711/2023), a exigência é:
+- legal, mas cada imóvel deve ser vinculado a parcelas específicas;
+- legal só se Maria for investidora profissional;
+- ilegal, por exigir correspondência entre operações e imóveis;
+* legal, e, não vinculado cada imóvel a uma parcela, a mora permitirá ao credor excutir os dois imóveis em ato simultâneo;
+- legal, mas a excussão sem vinculação só ocorre em atos sucessivos.
+C: Lei 9.514/1997, alterada pela Lei 14.711/2023.
+Q (ENAC 2025.2) Pedro vai lotear gleba urbana e quer submeter o terreno, a infraestrutura e os direitos do loteamento ao regime de afetação. Foi informado corretamente de que:
+- a gestão caberá a comissão de adquirentes;
+- a afetação exige dois objetos e não cabe no loteamento;
+* com a afetação, o loteamento não se comunica com o patrimônio geral do loteador, respondendo só pelas dívidas do loteamento e pela entrega dos lotes urbanizados;
+- a afetação dá preferência aos adquirentes em qualquer execução;
+- a afetação exige a aquiescência dos adquirentes.
+C: A Lei 6.766/1979, como a de incorporações, admite o patrimônio de afetação no loteamento.
+
+FASE prova ENAC real 3
 Q (ENAC 2026.1) João e Maria receberam concessão de direito real de uso (CDRU) de lote em assentamento da reforma agrária e querem negociá-la. É correto afirmar que a concessão:
-- foi gratuita e a disposição depende das condicionantes legais;
-* contém cláusula resolutiva e foi outorgada após a medição e a demarcação topográfica do imóvel;
+* foi gratuita e a disposição depende das condicionantes legais;
+- contém cláusula resolutiva e foi outorgada após a medição e a demarcação topográfica do imóvel;
 - foi outorgada na implantação do assentamento como antecedente do título de domínio;
 - é inegociável por 20 anos;
 - é a única forma de acesso ao imóvel da reforma agrária.
-C: Lei 8.629/1993, art. 18: título de domínio e CDRU têm cláusulas resolutivas, são outorgados após medição e demarcação e são inegociáveis por 10 anos.
-
-FASE prova ENAC real 3
+C: Lei 8.629/1993: a CDRU é gratuita, e sua disposição fica sujeita às condicionantes legais (inclusive a inegociabilidade por 10 anos).
 Q (ENAC 2026.1) Sinistro destruiu mais de 2/3 de um edifício segurado 100 dias após o habite-se. A assembleia, por votos que representam metade mais uma das frações ideais, decidiu reconstruir; a maioria pediu em juízo a adjudicação das frações da minoria, depositando os valores da avaliação. É correto afirmar que:
 - o prazo legal do seguro não foi observado;
 - o quórum é inválido pela dimensão do sinistro;
@@ -358,3 +366,33 @@ Q (ENAC 2026.1) Pela Lei nº 11.952/2009 (regularização fundiária na Amazôni
 - não ter imóvel rural no estado e praticar cultura efetiva;
 - ser brasileiros e praticar exploração direta.
 C: Art. 5º (também ocupação mansa e pacífica anterior a 22/07/2008 e não ter sido beneficiado pela reforma agrária).
+Q (ENAC 2026.1) A incorporadora contratou construtora sob empreitada a preço reajustável e submeteu a incorporação ao patrimônio de afetação. Esse patrimônio:
+- não pode ser dado em garantia real;
+- abrange os recursos necessários à quitação do financiamento da construção;
+- paga dívidas de outras incorporações;
+* não abrange o valor referente ao preço de alienação da fração ideal do terreno de cada unidade vendida;
+- não inclui o produto da cessão dos créditos das vendas.
+C: Art. 31-A, § 8º, II, da Lei 4.591/1964 (construção por empreitada ou administração).
+
+FASE prova ENAC real 4
+Q (ENAC 2026.1) A empresa Alfa quer garantir nova operação com o imóvel que já tem propriedade fiduciária constituída (extensão da alienação fiduciária). Foi esclarecido corretamente que a extensão:
+- só pode ser contratada por pessoas naturais;
+- não admite garantir operações novas e autônomas;
+- é admitida, e as operações podem ser transferidas isoladamente;
+* somente pode ser contratada com o credor titular da propriedade fiduciária, ressalvadas as exceções legais;
+- é permitida, salvo com empresas simples de crédito.
+C: Art. 9º-A da Lei 9.514/1997, incluído pela Lei 14.711/2023.
+Q (ENAC 2026.1) Manoel emprestou dinheiro a Carlos por escritura, com hipoteca; inadimplente Carlos, perguntou sobre a execução extrajudicial. A execução extrajudicial da hipoteca:
+- é regra;
+- é vedada;
+- só cabe na hipoteca judiciária;
+* depende de previsão no título;
+- só cabe na hipoteca cedular.
+C: Lei 14.711/2023: a hipoteca pode ser executada extrajudicialmente se o título o previr.
+Q (ENAC 2026.1) O memorial de incorporação prevê garagem coletiva como área comum, sem vagas individualizadas ou vinculadas a unidades, com uso disciplinado pela convenção. O registro deve ser:
+- recusado, por violar a especialidade objetiva;
+* admitido, embora inviabilize eventual venda de vagas entre os futuros condôminos;
+- recusado, pois toda vaga deve ser vinculada a unidade;
+- recusado, pois vagas precisam de matrícula própria;
+- admitido, sem impedir a venda de vagas.
+C: Vaga como área comum é válida, mas não é unidade alienável.

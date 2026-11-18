@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Direito Penal | Direito Penal
+PESO 1
 
 FASE quiz Lei penal no tempo e no espaço
 ### Tempo e lugar do crime
@@ -129,13 +130,6 @@ Q (ENAC 2025.1) Sobre os agentes obrigados pela Lei nº 9.613/1998 (lavagem de d
 - a lei prevê o dever de abster-se de realizar operação com indícios de lavagem;
 * os agentes obrigados podem ser pessoas físicas ou jurídicas, entre elas seguradoras, empresas de transporte e guarda de valores, juntas comerciais e registros públicos.
 C: Art. 9º. A inabilitação vai até 10 anos, e não se dá ciência da comunicação a ninguém, nem ao próprio envolvido (art. 11, II).
-Q (ENAC 2025.2) Daniel, agente público, prevalecendo-se do cargo, omitiu em escritura pública declaração que dela devia constar, para alterar a verdade sobre fato juridicamente relevante. Ele responde por:
-- falsificação de documento público simples com aumento;
-- falsificação de documento público qualificada;
-* falsidade ideológica simples, com causa de aumento de pena;
-- falsificação de documento público simples;
-- falsidade ideológica simples, sem aumento.
-C: Omitir declaração devida é falsidade ideológica (art. 299). Funcionário público que se prevalece do cargo tem pena aumentada da sexta parte (parágrafo único).
 Q (ENAC 2026.1) Em roubo com concurso de agentes, restrição de liberdade e arma de fogo, o juiz aplicou só uma majorante, com base no art. 68, parágrafo único, do CP, escolhendo a de 1/3, a mais benéfica. Segundo o CP e a Terceira Seção do STJ, a decisão é:
 * incorreta, pois, aplicada só uma causa de aumento, deve incidir a mais gravosa, no caso a de 2/3 da arma de fogo;
 - correta, pela discricionariedade do juiz;

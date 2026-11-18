@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Direito Civil | Direito Civil
+PESO 14
 
 FASE quiz Pessoas e capacidade
 ### Capacidade e emancipação
@@ -312,7 +313,7 @@ FASE quiz Sucessões
 - **Petição de herança**: prescreve em **10 anos**; investigação de paternidade é **imprescritível** (Súmula 149 do STF).
 
 ### Atos sobre a herança
-- **Cessão de direitos hereditários**: por **escritura pública**; cessão de **bem singular** é **ineficaz** (o STJ a trata como condicional à partilha); a **preferência** tanto por tanto dos coerdeiros vale só na cessão a **estranho**.
+- **Cessão de direitos hereditários**: por **escritura pública**; cessão de **bem singular** sem autorização do juiz da sucessão é **ineficaz**; os coerdeiros têm **preferência** tanto por tanto e, se vários a exercerem, o quinhão se divide na proporção das quotas (arts. 1.793 a 1.795).
 - **Renúncia**: escritura pública ou termo judicial; não se renuncia em parte.
 - **Colação**: só **descendentes** (e cônjuge) colacionam doações recebidas.
 - Testamento posterior sem cláusula revogatória **mantém** o anterior no que for compatível.
@@ -329,9 +330,9 @@ C: Art. 1.841.
 Q A ação de petição de herança é imprescritível.
 = Errado
 C: Prescreve em 10 anos; a investigação de paternidade é imprescritível.
-Q A cessão de direitos hereditários a um coerdeiro exige respeitar a preferência dos demais coerdeiros.
-= Errado
-C: A preferência existe na cessão a estranho (art. 1.794).
+Q A cessão de bem singular do espólio, sem autorização do juiz da sucessão, é ineficaz.
+= Certo
+C: Art. 1.793, §§ 2º e 3º, do CC.
 Q A ação de exclusão por indignidade deve ser proposta em:
 - 2 anos
 * 4 anos da abertura da sucessão
@@ -378,6 +379,22 @@ Q (ENAC 2025.1) João, 35 anos, tem esquizofrenia moderada, com momentos de luci
 - os apoiadores decidirão em nome de João, sem sua manifestação;
 - a curatela é a única medida para questões patrimoniais.
 C: Após o Estatuto da Pessoa com Deficiência, só os menores de 16 anos são absolutamente incapazes (art. 3º do CC). Na tomada de decisão apoiada, os apoiadores auxiliam, não representam.
+Q (ENAC 2025.1) O nome é regido pelo princípio da definitividade, mas o STJ admite alterações. Dentre as hipóteses reconhecidas, está:
+- a substituição total do nome de pessoa autoidentificada indígena por nome da língua ancestral;
+- a inclusão de patronímico para homenagear a avó materna;
+- a exclusão do agnome "filho" de menor e inclusão do sobrenome materno após o divórcio dos pais;
+- a alteração do sobrenome para adequá-lo à assinatura artística;
+* a inclusão superveniente do sobrenome do cônjuge após o casamento, mesmo quando, na época, optou por manter o nome de solteiro.
+C: STJ admite incluir o sobrenome do cônjuge depois do casamento. Hoje a Lei 14.382/2022 permite isso direto no cartório (art. 57 da LRP).
+Q (ENAC 2025.1) NÃO serão válidas as escrituras públicas de:
+* adoção de maior de idade; e de renúncia a alimentos lavrada durante a união estável;
+- partilha em vida com dispensa de colação; e pacto antenupcial afastando a Súmula 377;
+- partilha em vida; e adoção de maior;
+- renúncia a alimentos durante a união; e fixação de alimentos no divórcio extrajudicial;
+- pacto afastando a Súmula 377; e fixação de alimentos no divórcio extrajudicial.
+C: A adoção, inclusive de maior, exige sentença (art. 1.619 do CC). Alimentos são irrenunciáveis na constância da união (art. 1.707). Partilha em vida, pacto afastando a Súmula 377 e alimentos no divórcio extrajudicial são válidos.
+
+FASE prova ENAC real 2
 Q (ENAC 2025.2) Caio, menor de 16 anos, fez testamento. Maria, plenamente capaz, também testou e, anos depois, perdeu totalmente o discernimento. Pelo Código Civil:
 - o testamento de Caio é inválido, mas a capacidade superveniente o validará; o de Maria permanece válido;
 * o testamento de Caio é inválido, e a capacidade superveniente não o validará; o de Maria permanece válido;
@@ -391,8 +408,6 @@ Q (ENAC 2025.2) João vai passar 12 meses no Chile e quer dar procuração a adv
 - alienar e transigir exigem-se poderes especiais; para hipotecar, gerais;
 * alienar, hipotecar e transigir, exige-se procuração com poderes especiais e expressos.
 C: Art. 661, § 1º, do CC: atos que exorbitam a administração ordinária exigem poderes especiais e expressos.
-
-FASE prova ENAC real 2
 Q (ENAC 2025.2) João, com 17 anos, colou grau em curso superior de economia. Caio, com 16, criou estabelecimento comercial com economia própria. Pelo Código Civil, a incapacidade de:
 - João cessou se tiver economia própria; a de Caio, aos 18;
 * João cessou com a colação de grau; a de Caio cessou com o estabelecimento que lhe deu economia própria;
@@ -421,13 +436,15 @@ Q (ENAC 2025.2) João, de 80 anos, casou-se com Cleuza em 2021 sem pacto. Em 202
 - necessária, e a falta só afeta a meação de Cleuza;
 - necessária, mas suprida pela assinatura como testemunha.
 C: A separação obrigatória não é a "separação absoluta" que dispensa a outorga (art. 1.647). Fiança sem outorga é totalmente ineficaz (Súmula 332 do STJ).
+
+FASE prova ENAC real 3
 Q (ENAC 2025.2) Herdeiros querem ceder a um coerdeiro direitos hereditários sobre valores de um fundo de investimento, havendo outros sete herdeiros. O tabelião recusou: seria vedado ceder bem singular do espólio, e haveria preferência dos demais coerdeiros. À luz do CC e do STJ:
-* nenhuma das ressalvas se sustenta;
-- ambas estão corretas;
+- nenhuma das ressalvas se sustenta;
+* ambas estão corretas;
 - só a segunda não se sustenta, pois não há preferência entre coerdeiros;
 - só a segunda não se sustenta, por serem bens móveis divisíveis;
 - só a primeira não se sustenta, por ser negócio condicional.
-C: A cessão de bem singular é ineficaz, não proibida, e o STJ a trata como negócio condicional à partilha. A preferência tanto por tanto só existe na cessão a estranho (art. 1.794), e aqui o cessionário é coerdeiro.
+C: Gabarito oficial: a cessão de bem singular do espólio é ineficaz sem autorização do juiz da sucessão (art. 1.793, §§ 2º e 3º, do CC), e os coerdeiros têm preferência tanto por tanto, dividindo-se o quinhão na proporção das quotas se vários a exercerem (arts. 1.794 e 1.795).
 Q (ENAC 2025.2) Serafim, com 79 anos, desapareceu há mais de seis anos sem deixar bens. Os herdeiros querem sucedê-lo num contrato de locação não residencial e pediram diretamente a sucessão definitiva. À luz do STJ:
 - não é possível pular as fases, nem há interesse sem bens arrecadáveis;
 - é possível ir direto à definitiva, mas não há interesse sem bens;
@@ -435,8 +452,6 @@ Q (ENAC 2025.2) Serafim, com 79 anos, desapareceu há mais de seis anos sem deix
 - não é possível se ele tinha menos de 80 anos ao desaparecer;
 * é possível ir direto à sucessão definitiva, pois ele já teria 85 anos e as últimas notícias datam de mais de 5 anos; e não é necessário haver bens para justificar o procedimento de ausência.
 C: Art. 38 do CC (80 anos de idade e 5 anos sem notícias). O STJ admite a ausência sem bens quando há outro interesse jurídico, como suceder em contrato.
-
-FASE prova ENAC real 3
 Q (ENAC 2025.2) Joana doou a uma amiga R$ 100.000,00 (mais de 100 salários mínimos), sem forma escrita. Morta Joana, os herdeiros querem reaver o valor; a amiga disse que pretendia devolvê-lo. São viáveis: i) colação; ii) nulidade da doação sem possibilidade de conversão; iii) conversão em mútuo gratuito, computado como crédito do espólio.
 - i, apenas;
 - ii, apenas;
@@ -465,6 +480,36 @@ Q (ENAC 2025.2) Helena deixou dois testamentos sucessivos, sem cláusula revogat
 - não faz jus, pois os dois testamentos se anulam;
 - faz jus, pois a renúncia é ato do testamenteiro.
 C: Sem cláusula revogatória, o testamento anterior subsiste em tudo que não for contrário ao posterior (art. 1.970, parágrafo único, do CC).
+
+FASE prova ENAC real 4
+Q (ENAC 2025.2) Maria quitou mais de 90% do preço de casa prometida à venda, mas não pagou o restante; onze anos após o vencimento da última parcela, pediu adjudicação compulsória com base no adimplemento substancial. A vendedora reconveio pedindo a rescisão. É correto afirmar que:
+- a adjudicação procede e a rescisão está prescrita;
+- a reconvenção procede, sem prazo para a rescisão;
+- a adjudicação é improcedente, sem aplicação da teoria, e a reconvenção procede;
+- a teoria se aplica em tese, mas faltam requisitos, e a reconvenção procede;
+* a adjudicação é improcedente, porque a teoria do adimplemento substancial não se aplica nem em tese, e, na reconvenção, deve-se reconhecer que já fluiu o prazo para a rescisão.
+C: Adjudicação exige o preço pago por inteiro; e a pretensão da vendedora, vinculada à cobrança do saldo, já prescreveu.
+Q (ENAC 2025.2) Maria era usufrutuária de imóvel; morta ela, o tabelião do inventário exigiu tributo pela transmissão causa mortis do usufruto ao viúvo José. A cobrança é:
+* indevida;
+- lícita só se o usufruto for vidual;
+- lícita só se o usufruto for sucessivo;
+- lícita só se simultâneo com direito de acrescer expresso;
+- lícita se simultâneo, mesmo sem direito de acrescer expresso.
+C: O usufruto é intransmissível e se extingue com a morte do usufrutuário; não há transmissão a tributar.
+Q (ENAC 2025.2) Mário comprou na planta sala comercial e descobriu que a incorporadora alienara fiduciariamente todas as unidades para garantir o financiamento da obra. A Súmula 308 do STJ (ineficácia da hipoteca da construtora perante os adquirentes) é:
+- aplicável por analogia, sem outras condições;
+* inaplicável por analogia, independentemente de outras condições;
+- aplicável se a promessa for posterior ao Marco das Garantias;
+- aplicável se a alienação fiduciária for posterior ao Marco;
+- aplicável se posterior ao Marco e no SFI.
+C: Gabarito oficial: o STJ não estende a Súmula 308 à alienação fiduciária em favor do financiador da obra no caso de imóvel comercial adquirido por investidor.
+Q (ENAC 2025.2) À luz do STJ, o princípio da máxima preservação da vontade do testador NÃO prevalece diante do seguinte vício formal:
+- falta da segunda leitura e da menção à cegueira no testamento público;
+- testamento particular a rogo, só com a impressão digital do testador;
+* ausência de duas testemunhas presenciais, sem justificativa, somada à falta de assinatura do testador em todas as folhas do testamento particular feito em várias assentadas;
+- lavratura em casa, após minuta corrigida pelo testador idoso;
+- assinaturas colhidas em momentos diversos.
+C: O STJ relativiza vícios formais quando a vontade é certa, mas não a ausência de testemunhas sem justificativa somada a outros vícios.
 Q (ENAC 2026.1) Rodolfo, 17 anos, fez testamento marítimo perante o comandante, com dois amigos como testemunhas, durante breve parada do navio em um porto da rota. Sobreviveu e morreu 180 dias após o desembarque. O testamento:
 - caducou, pois o testador não morreu nos 120 dias seguintes ao desembarque;
 * carece de validade, pois foi feito com o navio atracado em porto onde ele poderia desembarcar e testar na forma ordinária;
@@ -480,7 +525,7 @@ Q (ENAC 2026.1) Carlos transferiu imóvel a Helena, que se obrigou a pagar renda
 - condiciona a transferência ao pagamento integral.
 C: Art. 808 do CC.
 
-FASE prova ENAC real 4
+FASE prova ENAC real 5
 Q (ENAC 2026.1) Paulo, solteiro e sem herdeiros necessários, morreu sem testamento. Restam três sobrinhos: Ana e Beatriz (filhas do irmão pré-morto José) e Mathias (filho do irmão pré-morto Pedro). A partilha:
 - dará metade a Mathias e metade a Ana e Beatriz, por estirpe;
 * será em três quotas iguais, pois os sobrinhos sucedem por direito próprio e herdam por cabeça;
@@ -524,6 +569,7 @@ Q (ENAC 2026.1) Carlos e Helena, com mais de 70 anos, iniciaram união estável 
 * por escritura pública é válida, respeitados os direitos de terceiros, e produz efeitos prospectivos.
 C: STF, Tema 1.236 (2024): a separação obrigatória dos maiores de 70 pode ser afastada por manifestação das partes; a mudança de regime vale para o futuro (ex nunc).
 
+FASE prova ENAC real 6
 Q (ENAC 2026.1) Roberto prometeu vender imóvel a Ana por escritura pública irretratável, sem registro; dois meses depois, vendeu-o a Carlos, que registrou. Ana ajuizou ação. A promessa irretratável:
 - por escritura confere direito real mesmo sem registro;
 - sem registro não produz qualquer efeito;
@@ -538,3 +584,10 @@ Q (ENAC 2026.1) A empresa locatária de loja em shopping ajuizou reintegração 
 * improcedem, independentemente de se tratar de locação em shopping center;
 - improcedem só se houver cláusula específica em shopping.
 C: O CC se aplica supletivamente às locações, e o penhor legal do locador (art. 1.467, II) decorre da lei, não sendo garantia contratual sujeita à vedação de dupla garantia do art. 37.
+Q (ENAC 2026.1) Henrique, no exterior, deu procuração pública para casar; na manhã do casamento, morreu, e o procurador e a noiva, sem saber, celebraram o ato. O casamento é:
+* inexistente, pois a morte do mandante extingue o mandato e falta consentimento na celebração;
+- anulável;
+- válido, pois a morte não cessa o mandato para casamento;
+- válido, pela boa-fé;
+- válido se os herdeiros não impugnarem.
+C: Sem vontade do nubente no momento da celebração, o casamento não existe (diferente da revogação do mandato, que gera anulabilidade, art. 1.550, V).

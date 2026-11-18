@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Direito Tributário | Direito Tributário
+PESO 4
 
 FASE quiz Espécies tributárias
 ### Espécies

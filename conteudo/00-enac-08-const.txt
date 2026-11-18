@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Direito Constitucional | Direito Constitucional
+PESO 9
 
 FASE quiz Constitucionalismo e poder constituinte
 ### Constitucionalismo
@@ -43,7 +44,7 @@ FASE quiz Competências
 - **Comum** (art. 23): proteger o meio ambiente, saúde, patrimônio histórico, combater a pobreza.
 - **Concorrente** (art. 24): direito tributário, financeiro, econômico, urbanístico; **consumo**; meio ambiente; educação; procedimentos em matéria processual; proteção à infância. União edita **normas gerais**; os estados suplementam; sem lei federal, exercem a competência **plena**, suspensa pela superveniência da lei federal no que for contrária.
 - **Municípios**: **interesse local** e suplementar a legislação federal e estadual. Fixam o **horário de funcionamento do comércio** (SV 38).
-- STF: lei estadual que disciplina **serviço postal** é inconstitucional (competência da União); crimes de responsabilidade são da União (SV 46).
+- STF: lei estadual que disciplina o **serviço postal** em si é inconstitucional, mas a que obriga imprimir no envelope as datas de boletos protege o **consumidor** e é válida; crimes de responsabilidade são da União (SV 46).
 Q Legislar sobre registros públicos é competência privativa da União.
 = Certo
 C: Art. 22, XXV.
@@ -62,9 +63,9 @@ C: Súmula Vinculante 38.
 Q Na competência concorrente, a superveniência de lei federal sobre normas gerais revoga a lei estadual.
 = Errado
 C: Suspende a eficácia da lei estadual no que lhe for contrária (art. 24, § 4º).
-Q Lei estadual que regula a forma de postagem de correspondências invade competência privativa da União.
+Q Lei estadual que obriga imprimir no envelope as datas de vencimento e de postagem dos boletos é constitucional, por tratar de direito do consumidor.
 = Certo
-C: Serviço postal (art. 22, V).
+C: STF: competência concorrente (art. 24, V); a lei não disciplina o serviço postal.
 
 FASE mem Quem legisla sobre o quê
 P Registros públicos = Privativa da União
@@ -299,13 +300,20 @@ Q (ENAC 2025.1) Um partido político cogitou usar a arguição de descumprimento
 - não serve para atos anteriores à Constituição, pela não recepção;
 - não pode impugnar atos anteriores a emenda constitucional usada como parâmetro.
 C: A ADPF alcança atos concretos, atos municipais e normas pré-constitucionais. O efeito vinculante não atinge o Legislativo na função de legislar.
-Q (ENAC 2025.1) Um conselho de fiscalização profissional suspendeu o exercício profissional de inscritos por inadimplência de anuidades. Segundo o STF, o conselho agiu:
-* incorretamente, pois a medida é inconstitucional e consiste em sanção política em matéria tributária;
-- corretamente, pois a medida é constitucional e consiste em sanção política tributária;
-- corretamente, pois a medida é proporcional, já que o conselho fiscaliza a profissão;
-- incorretamente, pois as anuidades não são tributos;
-- corretamente, pois as anuidades são contribuições de interesse das categorias profissionais.
-C: STF, Tema 732: é inconstitucional suspender o exercício profissional por inadimplência de anuidade (sanção política). As anuidades são tributos, mas isso não legitima a sanção.
+Q (ENAC 2025.1) Lei do Estado Alfa determinou que as datas de vencimento e de postagem dos boletos de cobrança sejam impressas na parte externa da correspondência. À luz da Constituição, a lei:
+- afrontou a intimidade e é inconstitucional;
+- tratou de competência residual do estado e é constitucional;
+- tratou de serviço postal, privativo da União, e é inconstitucional;
+* tratou de direito do consumidor, de competência concorrente, e é constitucional;
+- deve ter interpretação conforme para alcançar só estatais e concessionárias.
+C: STF: a norma protege o consumidor (art. 24, V, CF), sem disciplinar o serviço postal.
+Q (ENAC 2025.1) Emenda à Constituição do Estado Alfa revogou: Art. X (privatização de estatais só após plebiscito) e Art. Y (vedação de monopólio privado de serviços essenciais). Segundo o STF, as revogações de X e de Y são, respectivamente:
+- inconstitucional e inconstitucional;
+- constitucional e inconstitucional;
+- inconstitucional e inconstitucional, só serviços não essenciais admitem monopólio;
+- inconstitucional e constitucional;
+* constitucional e constitucional, pois a revogação está na discricionariedade do poder constituinte derivado e não há retrocesso, já que se admite a delegação de serviços ao setor privado sem monopólio.
+C: O STF validou a supressão da exigência de plebiscito para desestatização em constituições estaduais.
 Q (ENAC 2025.2) Um grupo no CNMP estudou propostas sobre o Ministério Público: I. A ação civil pública, além do MP, só poderia ser ajuizada por instituições com legitimidade constitucional. II. O MP poderia defender interesses individuais patrimoniais desde que com relevância social. III. A defesa do patrimônio público seria obrigação secundária do MP, dependente da omissão do titular. É constitucional o que consta em:
 - I, apenas;
 * II, apenas;
@@ -313,6 +321,8 @@ Q (ENAC 2025.2) Um grupo no CNMP estudou propostas sobre o Ministério Público:
 - II e III, apenas;
 - I, II e III.
 C: A legitimação do MP não impede a de terceiros previstos em lei (art. 129, § 1º); a proteção do patrimônio público é função institucional própria do MP (art. 129, III).
+
+FASE prova ENAC real 2
 Q (ENAC 2025.2) O Estado Alfa deixou de repassar aos municípios, no prazo legal, os 25% do ICMS. Sobre a intervenção federal, é correto concluir que:
 - cabe intervenção provocada, dependente de representação do PGR provida;
 - cabe intervenção espontânea, se a falta de repasse durar mais de dois exercícios;
@@ -320,8 +330,6 @@ Q (ENAC 2025.2) O Estado Alfa deixou de repassar aos municípios, no prazo legal
 - cabe intervenção provocada por requerimento de município, com apreciação posterior do Congresso;
 - não cabe intervenção; a questão vai ao STF em ação originária.
 C: Deixar de entregar aos municípios receitas tributárias constitucionais no prazo legal autoriza intervenção federal de ofício (art. 34, V, b; art. 36, § 1º).
-
-FASE prova ENAC real 2
 Q (ENAC 2025.2) O prefeito editou decreto declarando certa área como de preservação permanente. Anos depois, cogitou-se que deixasse de sê-lo. Sob a ótica constitucional:
 * os efeitos do decreto só podem ser afastados por lei;
 - os efeitos são imutáveis, pela vedação ao retrocesso ambiental;
@@ -350,3 +358,10 @@ Q (ENAC 2025.2) A Constituição do Estado Gama permite ao governador escolher l
 * inconstitucional, por violar a simetria, já que o modelo federal de composição dos Tribunais de Contas é de observância obrigatória;
 - constitucional, pois a regra só vale para o TCU.
 C: Art. 75 da CF: o modelo do TCU é de reprodução obrigatória, inclusive as vagas de auditores e do MP de Contas.
+Q (ENAC 2026.1) Emenda à Constituição do Estado Alfa atribuiu ao Tribunal de Justiça a competência originária para mandados de segurança contra atos de notários e registradores. A emenda é:
+- inconstitucional, pois a matéria é da lei de organização judiciária;
+- inconstitucional, pois deve estar no regimento interno;
+* constitucional, por se tratar de causa cível, embora não haja correspondência dessa competência na Constituição da República;
+- inconstitucional, por criar foro por prerrogativa não previsto;
+- constitucional, por simetria.
+C: A Constituição estadual define a competência do TJ (art. 125, § 1º, CF).

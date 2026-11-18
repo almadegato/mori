@@ -1,6 +1,7 @@
 # PACOTE enac | ENAC · Trilhas por matéria
 
 ## TRILHA Direito Processual Civil | Direito Processual Civil
+PESO 2
 
 FASE quiz Normas fundamentais e atos
 ### Princípios do CPC
