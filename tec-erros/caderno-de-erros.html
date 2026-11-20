@@ -220,6 +220,11 @@ function estadoVazio(){return{erros:{},rm:{ids:{},fps:{}},cads:{},reg:{},auto:tr
 let S=estadoVazio();
 let podeSalvar=true;
 try{const r=localStorage.getItem(CHAVE);if(r)S=Object.assign(estadoVazio(),JSON.parse(r))}catch(e){podeSalvar=false}
+// Corrige dados importados por versões anteriores: "[object Object]", soma de ids e chave h…
+function migrar(){Object.values(S.erros).forEach(x=>{
+    CAMPOS.forEach(k=>{if(x[k]==='[object Object]')x[k]=''});
+    if(x.vs){x.v=maxV(x);x.rep=(x.rep||[]).filter(r=>r.v<=x.v)}
+    const q=Object.keys(x.vs||{}).find(id=>id[0]==='q');if(x.id[0]==='h'&&q&&!S.erros[q])trocarId(x,q)})}
 function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(S))}catch(e){if(podeSalvar){podeSalvar=false;toast('Este navegador não deixou salvar. Use “Baixar backup” para não perder nada.',6000)}}}
 
 /* ================= Edital: matérias, palavras-chave e tópicos ================= */
@@ -249,8 +254,11 @@ function topDe(e){const mat=matDe(e.mat),ass=e.ass||'';if(!ass)return null;
 
 /* ================= Importação ================= */
 const CAMPOS=['mat','ass','cad','banca','orgao','ano','prova','enun','alts','marc','gab','com','prof','url'];
-const vazio=v=>v==null||v===''||(Array.isArray(v)&&!v.length);
-function somaV(x){return Object.values(x.vs||{}).reduce((a,b)=>a+b,0)||x.v||1}
+const vazio=v=>v==null||v===''||v==='[object Object]'||(Array.isArray(v)&&!v.length);
+// Ids diferentes com o mesmo enunciado são a MESMA questão: vale a maior contagem, não a soma
+function maxV(x){const v=Object.values(x.vs||{});return v.length?Math.max(1,...v):(x.v||1)}
+// Troca a chave de um registro (ex.: h… → q…, o número do TEC)
+function trocarId(x,novo){if(x.id===novo)return x;delete S.erros[x.id];x.id=novo;S.erros[novo]=x;return x}
 
 function importar(j,silencioso){
   if(typeof j==='string')j=JSON.parse(j);
@@ -266,14 +274,15 @@ function importar(j,silencioso){
     if(!x&&porFp[f])x=S.erros[porFp[f]];          // mesmo texto com outro id
     if(!x){
       x=Object.assign({},e,{st:'novo',rep:[],imp:Date.now(),vs:{[e.id]:e.v||1},ds:(e.ds||[e.d]).filter(Boolean)});
-      x.v=somaV(x);S.erros[e.id]=x;porFp[f]=e.id;r.novos++;return}
-    const antes=somaV(x),antV=(x.vs||{})[e.id]||0;
+      x.v=maxV(x);S.erros[e.id]=x;porFp[f]=e.id;r.novos++;return}
+    const antes=maxV(x),antV=(x.vs||{})[e.id]||0;
     x.vs=x.vs||{[x.id]:x.v||1};
     if((e.v||1)>antV)x.vs[e.id]=e.v||1;
-    x.v=somaV(x);
+    x.v=maxV(x);
+    if(x.id[0]==='h'&&e.id[0]==='q'){trocarId(x,e.id);porFp[f]=e.id}
     // Campos: completa o que falta; resposta/gabarito mais recentes valem
     const maisNovo=(e.t||0)>(x.t||0);
-    CAMPOS.forEach(k=>{if(vazio(e[k]))return;if(k==='com'&&!x.com)r.com++;if(vazio(x[k])||(maisNovo&&(k==='marc'||k==='gab'||k==='url')))x[k]=e[k]});
+    CAMPOS.forEach(k=>{if(vazio(e[k]))return;if(k==='com'&&vazio(x.com))r.com++;if(vazio(x[k])||(maisNovo&&(k==='marc'||k==='gab'||k==='url')))x[k]=e[k]});
     x.ds=[...new Set([...(x.ds||[]),...(e.ds||[e.d])].filter(Boolean))].sort();
     if(x.v>antes){x.rep=x.rep||[];x.rep.push({d:e.d||hojeISO(),v:x.v});x.st='novo';r.rep++}
     if(maisNovo){x.d=e.d;x.t=e.t}});
@@ -484,7 +493,7 @@ $('bApagar').addEventListener('click',()=>{if(!confirm('Apagar TUDO deste painel
 
 /* ================= Início ================= */
 function renderTudo(){renderErros();renderCadernos();renderEdital();renderDados()}
-renderTudo();
+migrar();salvar();renderTudo();
 })();
 </script>
 </body>

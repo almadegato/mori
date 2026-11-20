@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "TEC Erros",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Guarda as questões que você erra no TEC Concursos (com gabarito e comentário) e os totais dos cadernos. Tudo fica só no seu navegador.",
   "permissions": ["storage"],
   "host_permissions": ["https://www.tecconcursos.com.br/*"],

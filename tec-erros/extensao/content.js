@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  const VERSAO = '1.0.0';
+  const VERSAO = '1.1.0';
 
   // ---------- Seletores (hipóteses; confira com o Diagnóstico do popup) ----------
   const SEL = {
@@ -30,6 +30,11 @@
   }
 
   // Hash curto (djb2) para identificar questões sem id
+  // Impressão digital do enunciado (a mesma usada pelo painel)
+  const fp = t => sem(t).replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim().slice(0, 300);
+  // Ignora textos inválidos vindos de objetos
+  const val = s => (s && s !== '[object Object]' ? s : '');
+
   function hash(s) {
     let h = 5381;
     for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0;
@@ -52,15 +57,17 @@
 
   // ---------- Leitura da questão na tela ----------
   // Texto do cabeçalho: sobe a partir do enunciado até achar "Matéria:" ou "#123..."
+  // Prefere o primeiro ancestral que tenha o "#id"; se não houver, o que tem "Matéria:"
   function textoCabecalho(enunEl) {
-    let el = enunEl;
-    for (let i = 0; el && i < 14; i++) {
+    let el = enunEl, comMateria = '';
+    for (let i = 0; el && i < 25; i++) {
       el = el.parentElement;
-      if (!el) break;
+      if (!el || el === document.body) break;
       const t = el.innerText || '';
-      if (/Mat[ée]ria\s*:/i.test(t) || /#\d{5,}/.test(t)) return t;
+      if (/#\d{5,}\s/.test(t)) return t;
+      if (!comMateria && /Mat[ée]ria\s*:/i.test(t)) comMateria = t;
     }
-    return '';
+    return comMateria;
   }
 
   function lerCabecalho(t) {
@@ -162,8 +169,8 @@
         ano: cab.ano || '',
         prova: cab.prova || '',
         enun, alts, marc, gab,
-        com: com || (ng && ng.comentario) || '',
-        prof: prof || (ng && ng.professor) || '',
+        com: com || val(ng && ng.comentario) || '',
+        prof: prof || val(ng && ng.professor) || '',
         url: location.href
       }
     };
@@ -171,6 +178,7 @@
 
   // ---------- Caderno ----------
   function tituloCaderno() {
+    if (/\/questoes\/filtrar/i.test(location.pathname) || /^Filtre as Quest/i.test(document.title)) return 'Filtro de questões';
     return umaLinha(document.title.replace(/\s*[-|–]\s*TEC\s*Concursos.*$/i, '').replace(/^TEC\s*Concursos\s*[-|–]\s*/i, ''));
   }
   const RE_CAD = /Quest[ãa]o\s+(\d+)\s+de\s+(\d+)\s*\(\s*(\d+)\s+Resolvidas?\s*,\s*(\d+)\s+Acertos?\s+e\s+(\d+)\s+Erros?\s*\)/i;
@@ -198,6 +206,15 @@
   async function salvarErro(novo, rec) {
     const r = await ler('erros');
     const erros = r.erros || {};
+    // A mesma questão pode ser lida com id "h…" (sem cabeçalho) ou "q…" (com o número do TEC)
+    if (!erros[rec.id]) {
+      const f = fp(rec.enun);
+      const outro = Object.values(erros).find(x => x.id !== rec.id && fp(x.enun) === f && (rec.id[0] === 'h' || x.id[0] === 'h'));
+      if (outro) {
+        if (rec.id[0] === 'h') rec.id = outro.id;               // usa o id já conhecido
+        else { delete erros[outro.id]; erros[rec.id] = Object.assign({}, outro, { id: rec.id }); } // troca h… por q…
+      }
+    }
     const velho = erros[rec.id];
     const hoje = hojeISO();
     let aviso = null;
@@ -263,7 +280,8 @@
       if (cad) await salvarCaderno(cad);
       if (!q) return;
 
-      if (q.rec.id !== atual.id) atual = { id: q.rec.id, abertaDesde: 0, armada: false };
+      const chave = fp(q.rec.enun);
+      if (chave !== atual.id) atual = { id: chave, abertaDesde: 0, armada: false };
       const agora = Date.now();
 
       if (q.status === 'aberta') {
@@ -286,6 +304,29 @@
       ocupado = false;
     }
   }
+  // Junta registros antigos duplicados (h… e q… com o mesmo enunciado) e limpa "[object Object]"
+  function unificar() {
+    if (!vivo()) return;
+    chrome.storage.local.get('erros', r => {
+      const erros = (r && r.erros) || {};
+      const antes = JSON.stringify(erros);
+      Object.values(erros).forEach(x => { if (x.com === '[object Object]') x.com = ''; });
+      const porFp = {};
+      Object.values(erros).filter(x => x.id[0] === 'q').forEach(x => { porFp[fp(x.enun)] = x; });
+      Object.values(erros).filter(x => x.id[0] === 'h').forEach(h => {
+        const q = porFp[fp(h.enun)];
+        if (!q) return;
+        for (const k in h) { const v = h[k]; if (k !== 'id' && v !== '' && v != null && (q[k] == null || q[k] === '' || (Array.isArray(q[k]) && !q[k].length))) q[k] = v; }
+        q.v = Math.max(q.v || 1, h.v || 1);
+        q.ds = [...new Set([...(q.ds || []), ...(h.ds || [])])].sort();
+        if ((h.t || 0) > (q.t || 0)) { q.t = h.t; q.d = h.d; }
+        delete erros[h.id];
+      });
+      if (JSON.stringify(erros) !== antes) chrome.storage.local.set({ erros });
+    });
+  }
+  unificar();
+
   const timer = setInterval(tick, 1000);
 
   // ---------- Aviso no canto ----------

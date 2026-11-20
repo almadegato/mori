@@ -5,7 +5,23 @@
 
   // Remove tags HTML e espaços extras
   function texto(html) {
-    return String(html == null ? '' : html).replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+    // O comentário pode vir como objeto do Angular ($sce): tenta extrair o texto
+    if (html && typeof html === 'object') {
+      try {
+        html = typeof html.$$unwrapTrustedValue === 'function' ? html.$$unwrapTrustedValue()
+          : (html.texto || html.html || html.textoComentario || html.conteudo || '');
+      } catch (e) { html = ''; }
+      if (html && typeof html === 'object') html = '';
+    }
+    const t = String(html == null ? '' : html).replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+    return t === '[object Object]' ? '' : t;
+  }
+
+  // Descreve o tipo de um valor (só para o diagnóstico)
+  function tipo(v) {
+    if (v == null) return String(v);
+    if (typeof v !== 'object') return typeof v;
+    try { return 'objeto: ' + Object.keys(v).slice(0, 8).join(', '); } catch (e) { return 'objeto'; }
   }
 
   // Primeiro valor definido entre vários caminhos possíveis
@@ -53,6 +69,7 @@
       assunto: pega(vm, ['nomeAssuntoExibicao']) || pega(q, ['nomeAssunto', 'assunto.nome']),
       enunIni: texto(q.enunciado).slice(0, 80),
       comentario: texto(pega(com, ['textoComentario'])),
+      comentarioTipo: tipo(com.textoComentario),
       professor: pega(com, ['nomeProfessor'])
     };
     // Valores primitivos apenas (postMessage não aceita objetos do Angular)

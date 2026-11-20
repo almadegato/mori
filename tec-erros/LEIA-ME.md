@@ -5,6 +5,15 @@ Duas peças:
 - **`extensao/`**: extensão do Chrome que guarda as questões que você erra no TEC Concursos (com gabarito e comentário do professor) e os totais de cada caderno. Ela só lê o que aparece na tela. Não clica, não responde e não envia nada para servidor nenhum: tudo fica no `chrome.storage.local` do seu navegador.
 - **`caderno-de-erros.html`**: o painel que recebe esses dados. Abra no Chrome do computador. Não depende do Mori.
 
+## Versão 1.1 (correções após o primeiro uso real)
+
+- A mesma questão não é mais guardada duas vezes (uma com id `q…` e outra com id `h…` depois de abrir "Ver resolução"). Os pares já gravados são juntados sozinhos na próxima vez que você abrir o TEC.
+- O comentário não aparece mais como `[object Object]`.
+- No painel, questões com o mesmo enunciado contam como uma só (vale a maior contagem, não a soma). Os dados já importados são corrigidos ao abrir o painel.
+- Na página "Filtrar questões" o caderno aparece como "Filtro de questões".
+
+Para atualizar: substitua os arquivos da pasta da extensão, clique no ↻ do "TEC Erros" em `chrome://extensions` e recarregue a aba do TEC. Troque também o `caderno-de-erros.html`.
+
 ## 1. Instalar a extensão (primeira vez)
 
 1. Descompacte `tec-erros-extensao.zip` numa pasta que você não vai apagar (por exemplo `Documentos\tec-erros-extensao`). Se baixou a pasta `extensao/`, serve do mesmo jeito.
