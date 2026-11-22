@@ -1,3 +1,13 @@
+## Mori 9.2 — Revisão de véspera do ENAC e visual novo
+
+**Trilha "Véspera do ENAC"** (no topo de Trilhas, com contagem regressiva até a prova de 23/11/2026): 25 fases em 7 seções (Regra de ouro, Protesto, Marco Legal das Garantias, Registro de Imóveis, Registro Civil, Notas/RTD/teoria geral e Reta final), feitas a partir do resumo de véspera.
+- **9 jogos da memória**: livros do RI, do Registro Civil e do RTD/RCPJ/Notas; prazos do protesto, arquivos e livros do protesto, prazos das garantias (DL 911 e Lei 14.711), números da Lei 4.591, prazos do Registro Civil e números da teoria geral.
+- **9 fases "Seus erros"** com as 81 questões que você errou nos simulados (sem repetições e sem a de direito sanitário), cada uma com um comentário curto. Valem 5 vidas, e as que você errar de novo ficam na revisão dos erros.
+- **6 fases de perguntas** sobre os gatilhos que mais caem e **18 cards de lição**, liberados no topo do feed quando você conclui a fase.
+- Todas as fases ficam abertas: siga a ordem ou pule direto para o que precisa. O chefe final mistura perguntas e erros de toda a trilha.
+
+**Visual novo**: superfícies em camadas com bordas finas, cabeçalho e barra de navegação em vidro (a navegação virou um dock flutuante), botões e opções mais leves, modais que sobem com desfoque do fundo, mapa das trilhas com caminho desenhado entre as fases, divisórias de seção e cor por tipo de fase (perguntas em dourado, memória em violeta, erros em vermelho, questões reais em verde-água, chefe em roxo), selo de concluída e cartas do jogo da memória que giram em 3D.
+
 ## Mori 9.1 — Gabaritos oficiais, painel do edital e revisão dos erros
 
 **Questões reais conferidas com os gabaritos oficiais** do ENAC 2025.1, 2025.2 e 2026.1: respostas corrigidas onde divergiam, questões anuladas retiradas e mais questões incluídas (218 no total). Cards e perguntas das trilhas foram ajustados ao entendimento da banca.

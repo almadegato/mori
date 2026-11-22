@@ -16,6 +16,11 @@ Formato dos arquivos:
   PESO <n>               (numero de questoes da materia na prova; usado no painel do ENAC)
   FASE boss sem questoes = chefe montado com 10 questoes das fases de perguntas anteriores.
   FASE prova = questoes reais de provas (4 vidas).
+  FASE erros = questoes que o usuario errou em simulados (como "prova", com outro texto de abertura).
+  | <linha>              (logo depois de Q: continua o enunciado em nova linha, ex.: itens I, II, III)
+  SECAO <titulo>         (abre uma secao no mapa da trilha a partir da proxima FASE)
+  DATA <aaaa-mm-dd>      (data da prova: o app mostra a contagem regressiva da trilha)
+  LIVRE                  (todas as fases da trilha ficam abertas, sem exigir a anterior)
 
 Blocos DOC/TRILHA com o mesmo titulo dentro do pacote sao mesclados; arquivos com o mesmo
 id de PACOTE viram um pacote so. Pacotes listados em RETIRED sao removidos dos aparelhos.
@@ -69,7 +74,7 @@ def render(lines):
 def parse(path):
     pack, docs, trails = None, {}, {}
     cur = None  # ('doc', obj) | ('trail', obj)
-    card = phase = q = lesson = None
+    card = phase = q = lesson = sec = None
 
     def end_lesson():
         nonlocal lesson
@@ -117,7 +122,7 @@ def parse(path):
                 card['lines'].append(ln)
         elif cur and cur[0] == 'trail':
             t = ln.strip()
-            directive = t.startswith(('FASE ', 'Q ', 'P ', '### ', 'C: ', '= ', '* ')) or (t.startswith('- ') and q is not None)
+            directive = t.startswith(('FASE ', 'Q ', 'P ', '### ', 'C: ', '= ', '* ', 'SECAO ', 'DATA ', 'LIVRE')) or (t.startswith(('- ', '| ')) and q is not None)
             if lesson is not None and not directive:
                 lesson['lines'].append(ln)
                 continue
@@ -134,17 +139,36 @@ def parse(path):
             if t.startswith('PESO '):
                 cur[1]['peso'] = int(t[5:])
                 continue
+            if t.startswith('DATA '):
+                if not re.match(r'^\d{4}-\d{2}-\d{2}$', t[5:].strip()):
+                    sys.exit('%s: data invalida: %s' % (path, t))
+                cur[1]['data'] = t[5:].strip()
+                continue
+            if t == 'LIVRE':
+                cur[1]['livre'] = 1
+                continue
+            if t.startswith('SECAO '):
+                end_q()
+                sec = t[6:].strip()
+                continue
             if t.startswith('FASE '):
                 end_q()
                 _, tipo, titulo = t.split(' ', 2)
-                tp = {'mem': 'memoria', 'boss': 'chefe', 'prova': 'prova', 'quiz': 'quiz'}.get(tipo)
+                tp = {'mem': 'memoria', 'boss': 'chefe', 'prova': 'prova', 'erros': 'prova', 'quiz': 'quiz'}.get(tipo)
                 if not tp:
                     sys.exit('%s: tipo de fase desconhecido: %s' % (path, t))
                 phase = {'tipo': tp, 'titulo': titulo, 'questoes': [], 'pares': []}
+                if tipo == 'erros':
+                    phase['erros'] = 1
+                if sec:
+                    phase['secao'] = sec
+                    sec = None
                 cur[1]['fases'].append(phase)
             elif t.startswith('Q '):
                 end_q()
                 q = {'stem': t[2:].strip(), 'alts': []}
+            elif t.startswith('| ') and q is not None and not q['alts']:
+                q['stem'] += '\n' + t[2:].strip()
             elif t.startswith('* ') or t.startswith('- '):
                 if t.startswith('* '):
                     q['gab'] = 'ABCDE'[len(q['alts'])]
@@ -171,12 +195,12 @@ def parse(path):
     lesson_trails = [t for t in trails.values() if t.get('lessons')]
     pack['docs'] = [dict({'key': key(d['title']), 'title': d['title'], 'subj': d['subj'], 'cards': d['cards']}, **({'trail': ''} if lesson_trails else {})) for d in docs.values()]
     pack['docs'] += [{'key': key(t['title']), 'title': t['title'], 'subj': t['subj'], 'cards': t['lessons'], 'trail': key(t['title'])} for t in lesson_trails]
-    pack['trails'] = [dict({'key': key(t['title']), 'titulo': t['title'], 'subj': t['subj'], 'fases': t['fases']}, **({'peso': t['peso']} if t.get('peso') else {})) for t in trails.values()]
+    pack['trails'] = [dict({'key': key(t['title']), 'titulo': t['title'], 'subj': t['subj'], 'fases': t['fases']}, **({'peso': t['peso']} if t.get('peso') else {}), **({'data': t['data']} if t.get('data') else {}), **({'livre': 1} if t.get('livre') else {})) for t in trails.values()]
     for t in pack['trails']:
         rnd = random.Random(t['key'])
         for i, f in enumerate(t['fases']):
             if f['tipo'] == 'chefe' and not f['questoes']:
-                pool = [q for g in t['fases'][:i] if g['tipo'] == 'quiz' for q in g['questoes']]
+                pool = [q for g in t['fases'][:i] if g['tipo'] == 'quiz' or g.get('erros') for q in g['questoes']]
                 f['questoes'] = rnd.sample(pool, min(10, len(pool)))
             if f['tipo'] in ('chefe', 'prova') and not f['questoes']:
                 sys.exit('%s: fase sem questoes em %s' % (path, t['titulo']))

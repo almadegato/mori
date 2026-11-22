@@ -1,0 +1,1124 @@
+# PACOTE vespera | ENAC · Revisão de véspera
+
+## TRILHA Véspera do ENAC | Direito Notarial e Registral
+DATA 2026-11-23
+LIVRE
+
+SECAO Regra de ouro
+FASE quiz O oficial resolve?
+### Regra prática para amanhã
+A FGV cobra **normas de 2023 a 2026 na literalidade**: Lei 14.711/2023 e os Provimentos CNJ que a regulamentaram (188/2024, 195, 196 e 197/2025, 240 e 242/2026).
+Seu erro mais frequente é **subestimar a desjudicialização**: em pelo menos 9 questões você marcou "depende de juiz" quando a lei já deixa o oficial resolver.
+- Antes de marcar **"depende de juiz"**, procure o artigo que dá a via extrajudicial.
+- Antes de marcar **"pode tudo"**, procure a vedação expressa no Provimento 149.
+- Em ADI sobre cartório, aceite a resposta **parcial ou condicionada** ("desde que").
+- Confira **quem pratica o ato**: tabelião, RTD, RI, CENPROT ou plataforma do CNB.
+
+### Onde o oficial resolve sozinho
+- **Inventariante vende bem do espólio** por escritura, sem juiz (Res. 571/2024).
+- **Impugnação na usucapião**: o oficial analisa; rejeita se injustificada.
+- **Sobrenome do padrasto**: direto no RCPN, com anuência dele.
+- **Prenome de condenado**: não há óbice legal.
+- **Autotutela registral**: silêncio em 15 dias = concordância.
+- **Registro tardio de incapaz internado**: o MP pede direto ao oficial.
+- **Retificação com terra pública**: via administrativa (Lei 6.739, art. 8º-A).
+- **Prenome imotivado** após os 18 anos, uma vez, direto no RCPN.
+- **Divórcio estrangeiro consensual puro**: averba sem STJ.
+- **Consolidação fiduciária de móvel**: no RTD.
+
+### Onde a norma proíbe
+- **Socioafetiva conjunta**: vedada; só **unilateral**, um ascendente socioafetivo.
+- **Dupla maternidade em inseminação caseira**: o oficial **recusa**; o juiz corregedor pode autorizar.
+- **Adoção**: sempre **judicial**.
+- **Execução extrajudicial da hipoteca sem cláusula expressa**: vedada.
+- **Extensão da alienação fiduciária com outro credor**: vedada.
+- **Conta notarial**: na divergência, o tabelião **não decide**; documenta e restitui.
+Q Na usucapião extrajudicial, frustrada a conciliação sobre a impugnação de um confrontante, o oficial deve remeter o caso ao juiz de imediato.
+= Errado
+C: Ele analisa: rejeita a impugnação injustificada e só remete ao juiz a fundamentada.
+Q A enteada maior de idade pode incluir o sobrenome do padrasto direto no RCPN, com a anuência dele.
+= Certo
+C: LRP, art. 57, § 8º, mantidos os apelidos de família originais.
+Q O inventariante nomeado pode alienar imóvel do espólio por escritura pública, sem autorização judicial, para pagar ITCMD, emolumentos e honorários.
+= Certo
+C: Res. CNJ 35, art. 11-A (Res. 571/2024), com o preço vinculado às despesas.
+Q Dois interessados podem reconhecer, em conjunto e no RCPN, a filiação socioafetiva da mesma criança, se houver consenso.
+= Errado
+C: Só unilateral (CNN, art. 510). O pedido conjunto é recusado.
+Q Condenado que cumpre pena em regime aberto pede ao RCPN a alteração do prenome. O registrador deve:
+* acolher, por não haver óbice legal, e fazer as comunicações devidas
+- exigir autorização judicial enquanto durar a pena
+- recusar, pela suspensão dos direitos políticos
+- recusar até a extinção da pena
+C: Não há vedação legal; o oficial comunica os órgãos pertinentes.
+Q Na autotutela registral, notificados os titulares, o silêncio em 15 dias:
+- obriga a remessa ao juiz corregedor
+* faz presumir a concordância, e o oficial pratica o saneamento
+- extingue o procedimento
+- exige nova notificação por edital
+C: Prov. 195/2025. Sem consenso, relatório definitivo e remessa ao juiz corregedor.
+Q Gerado por inseminação caseira, o filho de duas mães casadas tem a dupla maternidade registrada direto pelo oficial, como na reprodução em clínica.
+= Errado
+C: O oficial recusa (o CNN exige declaração da clínica); o juiz corregedor pode autorizar, com base no STJ.
+
+SECAO Protesto
+FASE quiz Protesto: intimação e baixa
+### Intimação passo a passo (Lei 14.711)
+- **Onde:** no endereço dado pelo apresentante; cumprida com a **entrega comprovada** ali (protocolo, AR ou equivalente).
+- **Conteúdo:** nome e endereço do devedor, identificação do título, prazo limite, número do protocolo e valor.
+- **Eletrônica:** e-mail ou aplicativo; vale com a confirmação de recebimento. Sem ela em **3 dias úteis**, refaz-se pelo meio físico.
+- **AR que não volta** em **7 dias úteis** (lei): edital. O CNN fala em 10 dias úteis; se a questão pedir a Lei 9.492, marque 7.
+- **Edital:** devedor desconhecido, em local incerto, **fora da competência territorial** ou se ninguém recebe. Afixado no tabelionato e publicado no **site da central nacional** (não mais na imprensa).
+- **Fora da competência:** o CNN manda esgotar antes a **via postal**. "Vai direto ao edital" está errado.
+- **Intimação no último dia ou depois:** protesto no **1º dia útil seguinte**.
+
+### Protesto falimentar e competência
+- Tabelionato do **principal estabelecimento** do devedor; a intimação identifica **quem recebeu** (Súmula 361 do STJ).
+- Registro em **livro único**, qualquer que seja o valor.
+- Competência comum: praça de pagamento; na falta, foro de eleição; na falta, domicílio do devedor.
+- **Sentença** é protestada após os 15 dias do art. 523 do CPC, sempre no domicílio do devedor.
+- O tabelião **não investiga prescrição** nem caducidade (art. 9º).
+- **Moeda estrangeira:** tradução juramentada; paga-se em reais, convertido na data da apresentação.
+
+### Desistência, sustação e cancelamento
+- **Desistência** (art. 16): antes do protesto, só o apresentante, pagos os emolumentos; o título volta a ele.
+- **Sustação** (art. 17): ordem judicial; o título **fica no tabelionato** e só é pago, protestado ou retirado com autorização do juiz. Revogada, protesta-se **sem nova intimação**.
+- **Cancelamento** (art. 26): depois do protesto, por qualquer interessado, com o título, **declaração de anuência** com firma do credor ou ordem judicial. Motivo diverso do pagamento exige juiz.
+- **ME e EPP:** cancelamento fundado no pagamento **independe de anuência**, salvo se não houver o título original.
+- **Erro material** (art. 25): retificação de ofício, sob responsabilidade do tabelião, **sem emolumentos**.
+
+### Solução negocial e renegociação: tudo pela CENPROT
+- **Solução negocial prévia** (art. 11-A): requerimento expresso do apresentante, **pela CENPROT**; resposta em até **30 dias**. Frustrada, vira protesto pelo **valor original**.
+- Proposta entre **31 e 120 dias** do vencimento: emolumentos antecipados; depois de 120 dias, depósito prévio.
+- **Renegociação de dívida protestada** (art. 26-A): credor, devedor ou tabelião propõem a qualquer tempo; **proposta e contraproposta tramitam pela CENPROT**. Emolumentos só se houver acordo.
+Q A intimação por aplicativo de mensagens vale quando a plataforma confirma o recebimento; sem confirmação em 3 dias úteis, refaz-se pelo meio físico.
+= Certo
+C: Lei 9.492, art. 14, §§ 3º e 4º, com a redação da Lei 14.711.
+Q O edital de protesto deve ser publicado na imprensa local.
+= Errado
+C: Hoje é afixado no tabelionato e publicado no site da central nacional (art. 15).
+Q Devedor domiciliado fora da competência territorial do tabelionato: segundo o CNN, o tabelião deve
+- publicar o edital de imediato
+* tentar antes a intimação postal no endereço dado pelo apresentante
+- expedir precatória a outro tabelião
+- devolver o título ao apresentante
+C: O edital só se consuma se o comprovante postal não voltar no prazo.
+Q O protesto especial para fins falimentares é registrado em livro próprio só se o valor superar 40 salários mínimos.
+= Errado
+C: Livro único, qualquer que seja o valor, no tabelionato do principal estabelecimento.
+Q Sustado judicialmente o protesto, o devedor pode pagar o título no tabelionato sem autorização do juiz.
+= Errado
+C: Art. 17: pagamento, protesto ou retirada só com autorização judicial.
+Q Na renegociação de dívida já protestada, a contraproposta do credor tramita:
+- pelo tabelionato onde o título foi protestado
+* pela CENPROT, central nacional dos tabeliães de protesto
+- pelo tabelionato do domicílio do devedor
+- por carta com AR
+C: Art. 26-A da Lei 9.492. Foi o seu erro no simulado.
+Q A retificação de erro material do protesto exige o pagamento de emolumentos.
+= Errado
+C: Art. 25: sem ônus, sob responsabilidade do tabelião.
+
+FASE mem Prazos do protesto
+P Protocolo do título = Em até 24 horas da apresentação
+P Registro do protesto = 3 dias úteis da protocolização
+P Intimação eletrônica sem confirmação = Após 3 dias úteis, refaz pelo meio físico
+P AR que não volta (Lei 9.492) = Após 7 dias úteis, intimação por edital
+P Resposta à solução negocial prévia = Prazo de até 30 dias
+P Proposta de SNP com emolumentos antecipados = Entre 31 e 120 dias do vencimento
+P Certidão do tabelião de protesto = Em 5 dias úteis, abrangendo 5 anos
+P Repasse do valor pago ao credor = No 1º dia útil seguinte
+
+FASE mem Arquivos e livros do protesto
+P Pedidos de retirada e comprovantes de pagamento = Guardados por 30 dias
+P Intimações e editais de títulos pagos ou retirados = Guardados por 6 meses
+P Intimações e editais de títulos protestados = Guardados por 1 ano, com as ordens de cancelamento
+P Mandados de sustação, com os documentos = Até a solução definitiva do juízo
+P Livro de protocolo = Conservado por 3 anos
+P Livro de registro de protestos = Conservado por 10 anos, com índice pelo devedor
+P Protesto para fins falimentares = Livro único, qualquer que seja o valor
+
+FASE erros Seus erros · Protesto
+Q Enzo figura como credor em um título de crédito no qual Mário é o devedor. Como o respectivo valor não foi pago no prazo convencionado, Enzo decidiu adotar as providências necessárias para protestá-lo. Com esse objetivo, entrou em contato telefônico com o Tabelionato de Protestos e solicitou informações em relação à possibilidade, ou não, de apresentar o título mediante simples indicação.
+| Foi corretamente esclarecido a Enzo que o referido protesto por indicação é:
+- vedado, sendo necessária a apresentação física do título
+* admitido, desde que realizado exclusivamente por meio eletrônico
+- admitido, podendo ser realizado por meio da central nacional de protestos
+- vedado, ressalvada a situação em que o título foi formado e assinado digitalmente
+- admitido, sendo exigida apenas a declaração do apresentante quanto à juridicidade da dívida e de que o título está em seu poder.
+C: O CNN admite o protesto por indicação feito exclusivamente por meio eletrônico, com declaração do apresentante de que a dívida foi regularmente constituída e de que os originais (ou cópias autenticadas) estão em seu poder.
+Q Matheus, empresário, protocolizou título de dívida vencida há diversos anos, em moeda estrangeira, em um determinado Tabelionato de Protesto de Títulos.
+| Nesse cenário, considerando as disposições da Lei nº 9.492/1997, é correto afirmar que:
+* o título de dívida em moeda estrangeira poderá ser protestado, acompanhado de tradução efetuada por tradutor público juramentado, sendo certo que, em caso de pagamento, este será efetuado em moeda corrente nacional, cumprindo ao apresentante a conversão na data de apresentação do documento para protesto
+- muito embora não caiba ao tabelião de protesto investigar eventual ocorrência de prescrição, não se admite o protesto de título de dívida em moeda estrangeira, salvo se acompanhado de tradução efetuada por profissional idôneo
+- admitido o protesto de título de dívida em moeda estrangeira, em caso de pagamento, este será efetuado em observância à referida moeda, indicada no documento protestado
+- não se admite o protesto de título de dívida em moeda estrangeira, ainda que esteja acompanhado de tradução efetuada por tradutor público juramentado
+- ainda que se admita o protesto de título de dívida em moeda estrangeira, caberá ao tabelião de protesto investigar eventual ocorrência de prescrição.
+C: Título em moeda estrangeira: protesta-se com tradução de tradutor público juramentado, e o pagamento é em reais, convertido pelo apresentante na data da apresentação (art. 10). O tabelião não investiga prescrição (art. 9º).
+Q Mariana, funcionária em Tabelionato de Protesto, percebeu que havia, em sua mesa, diversas solicitações de retirada de documentos por apresentantes e mandados judiciais de sustação de protesto. Assim, ela consultou a legislação de regência para adotar as medidas cabíveis no que se refere ao arquivamento por parte do tabelião de protesto.
+| Nesse cenário, considerando as disposições da Lei nº 9.492/1997, é correto afirmar que:
+* as solicitações de retirada dos apresentantes deverão ser arquivadas pelo prazo mínimo de 30 dias; por outro lado, os mandados judiciais de sustação de protesto deverão ser conservados, juntamente com os respectivos documentos, até solução definitiva por parte do juízo
+- os mandados judiciais de sustação de protesto deverão ser conservados, juntamente com os respectivos documentos, até solução definitiva por parte do juízo; por outro lado, não há exigência de arquivamento das solicitações de retirada de documentos por apresentantes
+- as solicitações de retirada dos apresentantes deverão ser arquivadas pelo prazo mínimo de 30 dias; por outro lado, os mandados judiciais de sustação de protesto deverão ser conservados, juntamente com os respectivos documentos, pelo prazo mínimo de 10 anos
+- os mandados judiciais de sustação de protesto deverão ser conservados, juntamente com os respectivos documentos, pelo prazo mínimo de 10 anos; por outro lado, não há exigência de arquivamento das solicitações de retirada de documentos por apresentantes
+- as solicitações de retirada dos apresentantes deverão ser arquivadas pelo prazo mínimo de 30 dias; por outro lado, não há exigência de arquivamento dos mandados judiciais de sustação de protesto.
+C: Art. 35: solicitações de retirada, comprovantes de pagamento e de devolução ficam 30 dias; mandados de sustação, com os documentos, até a solução definitiva do juízo.
+Q Pedro foi intimado pelo tabelião de protesto, na condição de devedor, dando-lhe ciência de que João, que figurava como credor, encaminhara a protesto um documento de dívida. Por entender que a alegada dívida não tinha pertinência fática ou jurídica, Pedro ingressou com ação judicial requerendo a sustação do protesto, obtendo provimento liminar nesse sentido, o que se deu em sede de cognição sumária.
+| Na situação descrita, considerando os balizamentos estabelecidos pela Lei nº 9.492/1997, é correto afirmar que:
+- João pode retirar do Tabelionato de Protesto o documento de dívida
+* caso Pedro decida pagar o documento de dívida, será necessária a autorização judicial
+- revogada a ordem de sustação, há necessidade de se proceder a nova intimação de Pedro
+- o documento de dívida deve ser encaminhado ao juízo que determinou a sustação provisória do protesto
+- o documento de dívida será arquivado no Tabelionato de Protesto caso seja tornada definitiva a ordem de sustação.
+C: Sustado o protesto, o título fica no tabelionato e só é pago, protestado ou retirado com autorização judicial (art. 17). Revogada a sustação, protesta-se sem nova intimação.
+Q João figura como credor em título de crédito levado a protesto perante o Tabelionato de Protesto da Circunscrição Sigma. Após a efetivação do protesto, identificou a existência de erro material, o que era passível de ser comprovado por meio de prova documental. Por tal razão, cogitou solicitar a retificação.
+| Na situação descrita, é correto afirmar que:
+- a averbação da retificação é possível, independentemente de autorização judicial, recolhidos os emolumentos devidos
+* a averbação da retificação pode ser realizada, ocorrendo sempre sob responsabilidade do tabelião de protesto
+- o protesto consubstancia ato jurídico perfeito, insuscetível de alteração posterior, ressalvada a existência de fato que comprometa sua validade
+- a averbação da retificação não está condicionada à apresentação do instrumento eventualmente expedido, que, se for o caso, deixará de produzir efeitos
+- a alteração subsequente de protesto legalmente hígido pressupõe autorização do juízo competente, ao qual o tabelião deve submeter eventual requerimento de João.
+C: Erro material: retificação de ofício ou a requerimento, sob responsabilidade do tabelião, sem juiz e SEM emolumentos (art. 25), com a apresentação do instrumento expedido e da prova do erro.
+Q Antônio figura como devedor de Maria em título protestado, tendo dívida não paga e não cancelada, no Tabelionato de Protesto da Circunscrição X. Por tal razão, Antônio propôs, perante o Tabelionato de Protesto da circunscrição de sua residência, que fossem adotadas medidas visando à renegociação dessa dívida, inclusive com a concessão de abatimento de emolumentos e demais acréscimos legais. A partir daí, foi formulada proposta e recebida contraproposta de Maria por intermédio do referido tabelionato. Como não chegaram a um acordo, não são devidos emolumentos pelos serviços prestados no âmbito da renegociação da dívida.
+| Em relação a essa narrativa, é correto afirmar que:
+- não apresenta nenhuma irregularidade
+- somente apresenta irregularidade em relação à estrutura perante a qual Antônio propôs a renegociação
+- somente apresenta irregularidade em relação à pretensão de abatimento de emolumentos e demais acréscimos legais
+* somente apresenta irregularidade em relação à formulação da proposta e ao recebimento da contraproposta pelo tabelionato
+- somente apresenta irregularidade em relação à inexistência de emolumentos a serem pagos pelos serviços de renegociação da dívida.
+C: Art. 26-A: proposta e contraproposta tramitam pela CENPROT, não pelo tabelionato. Abatimento de emolumentos é possível e, sem acordo, não há emolumentos. A única irregularidade é a via usada.
+Q O tabelião de protesto da circunscrição X recebeu para protesto, para fins de comprovação da mora, após a devida protocolização, uma cédula de crédito imobiliário, garantida por alienação fiduciária, na qual Pedro figurava como devedor. A praça de pagamento do título é a circunscrição X. Na ocasião, João, credor do título e apontador do protesto, forneceu o endereço de Pedro, que teria domicílio na circunscrição territorial Y.
+| Nessa situação, à luz da sistemática estabelecida pela Lei nº 9.492/1997, o tabelião deve:
+* realizar a intimação, em um primeiro momento, por carta registrada, com aviso de recebimento
+- dar baixa no protocolo e devolver o título ao apresentante, considerando o domicílio do devedor
+- expedir precatória ao tabelião da circunscrição territorial Y para que proceda à intimação de Pedro
+- realizar a intimação por meio eletrônico ou aplicativo multiplataforma de mensagens instantâneas e chamadas de voz
+- realizar a intimação, em um primeiro momento, por meio de edital, a ser afixado e publicado nos locais indicados em lei.
+C: Protesto para comprovar a mora na AF: tenta-se primeiro a carta registrada com AR, mesmo com devedor de outra circunscrição. Edital direto está errado.
+Q Uma gráfica produziu catálogos para divulgação dos lançamentos de uma luxuosa marca de vestuário, com filiais espalhadas por todo o Brasil. Vencidas e não pagas as duplicatas aceitas pela contratante, a gráfica requereu a lavratura de protesto especial para fins falimentares em face da devedora.
+| Na hipótese descrita, o protesto falimentar deverá ser:
+- lavrado e registrado no livro único do Ofício de Protestos de qualquer comarca onde a devedora tenha filial, sendo irrelevante o valor dos títulos
+* lavrado no Ofício de Protestos da comarca do principal estabelecimento da devedora e registrado em livro único, sendo irrelevante o valor dos títulos
+- lavrado no Ofício de Protestos da comarca do principal estabelecimento da devedora e registrado eletronicamente na Central de Protestos (CENPROT), sendo irrelevante o valor dos títulos
+- lavrado no Ofício de Protestos da comarca do principal estabelecimento da devedora e registrado no Livro 2 da serventia, desde que o valor dos títulos ultrapasse 40 salários mínimos
+- lavrado e registrado de forma eletrônica pela CENPROT, mediante requerimento on-line ou em meio físico, após digitalização do pedido e dos documentos por qualquer Ofício de Protestos, desde que o valor dos títulos ultrapasse 40 salários mínimos.
+C: Protesto falimentar: no tabelionato do PRINCIPAL ESTABELECIMENTO do devedor, registrado em LIVRO ÚNICO, qualquer que seja o valor.
+Q A microempresária individual Ernestina aceitou duplicata de prestação de serviços sacada pela sociedade empresária Canhoba & Cia Ltda., mas não honrou o pagamento na data do vencimento. A sacadora solicitou o protesto da duplicata por falta de pagamento ao tabelionato de protesto de título do lugar do pagamento.
+| Considerando-se a condição de microempresária da devedora e o tratamento diferenciado conferido pela Lei Complementar nº 123/2006 em relação ao protesto de títulos, é correto afirmar que:
+- em caso de pagamento da duplicata em cartório por meio de cheque, a devedora deverá apresentar cheque de emissão de estabelecimento bancário (cheque administrativo), sendo a quitação dada pelo tabelionato de protesto condicionada à efetiva liquidação do cheque
+- a devedora está dispensada de provar sua qualidade de microempresária perante o tabelionato de protestos de títulos, bastando a indicação do Número de Identificação do Registro de Empresas (NIRE)
+- se a devedora efetuar o pagamento da duplicata em cartório por meio de cheque e esse for devolvido por falta ou insuficiente provisão de fundos, serão automaticamente suspensos pelos cartórios de protesto, pelo prazo de cinco anos, todos os benefícios relativos ao protesto de títulos, independentemente da lavratura e do registro do respectivo protesto
+- sobre os emolumentos do tabelião, não incidirão quaisquer acréscimos a título de taxas, custas e contribuições oficiais, exceto aquelas para fundos especiais do Tribunal de Justiça, das despesas de correio e com a publicação de edital para realização da intimação da devedora
+* o cancelamento do registro de protesto, fundado no pagamento da duplicata, será feito independentemente de declaração de anuência da sacadora, salvo em caso de impossibilidade de apresentação da duplicata original protestada.
+C: LC 123, art. 73: o cancelamento do protesto de ME/EPP fundado no pagamento independe de anuência do credor, salvo se não houver como apresentar o título original.
+
+SECAO Marco Legal das Garantias
+FASE quiz Garantias: quem executa
+### Alienação fiduciária de móvel (DL 911)
+Corre no **RTD do domicílio do devedor OU da localização do bem** (nunca o da assinatura nem o da sede do credor).
+- Exige **cláusula em destaque** e mora comprovada.
+- Notificação eletrônica; sem confirmação em **3 dias úteis**, carta com AR.
+- O devedor tem **20 dias** para pagar ou impugnar (na defesa parcial, paga o incontroverso).
+- Não paga nem entrega: **multa de 5%** e consolidação averbada; depois, busca e apreensão extrajudicial pelo RTD.
+- No total da dívida entram emolumentos, despesas postais e de remoção.
+- Registro prévio do contrato no RTD **não é obrigatório**.
+- Ajuizada a ação, a via extrajudicial fica bloqueada, salvo desistência.
+- Na **falência** do fiduciante, o credor tem **pedido de restituição**.
+
+### Alienação fiduciária de imóvel e extensão
+- O **RI** intima o devedor: purga em **15 dias**; depois, consolidação e leilões. Preferência do devedor para readquirir até o 2º leilão.
+- **Propriedade superveniente:** registrável desde a celebração, eficaz com o cancelamento da anterior; **a anterior tem prioridade**.
+- **Extensão da AF** (Lei 13.476): usa a garantia já constituída para novas operações, só com o **mesmo credor**, do **SFN ou ESC**, por pessoa física ou jurídica. Operações transferidas só **em conjunto**; vencimento cruzado exige **cláusula** e intimação pelo RI.
+- **Extensão da hipoteca:** nova dívida com o mesmo credor, por averbação.
+
+### Execução extrajudicial da hipoteca e notas
+- Lei 14.711, art. 9º: exige **cláusula expressa**; o **RI intima** para purgar; leilão em até **60 dias** da averbação; frustrados os leilões, venda direta em até **180 dias**.
+- **Ata de arrematação**, título do arrematante, lavrada só pelo **tabelião da circunscrição do imóvel**.
+- **Não se aplica ao crédito agropecuário.**
+- **Agente de garantia** (CC, art. 853-A): age em nome próprio em benefício dos credores; o produto forma patrimônio separado.
+- **Tabelião (Lei 8.935, art. 7º-A):** concilia, media, arbitra, **certifica implemento ou frustração de condição** e recebe valores em **conta notarial**, patrimônio **segregado e impenhorável** por dívida estranha. Na divergência, **documenta e restitui**, não decide.
+Q A consolidação extrajudicial da propriedade de veículo alienado fiduciariamente pode correr no RTD do local onde o contrato foi assinado.
+= Errado
+C: Só no RTD do domicílio do devedor ou da localização do bem.
+Q Notificado pelo RTD, o devedor fiduciante de bem móvel tem quantos dias para pagar ou impugnar?
+- 15 dias
+* 20 dias
+- 5 dias úteis
+- 30 dias
+C: DL 911, art. 8º-B. "15 dias" é a pegadinha.
+Q A extensão da alienação fiduciária de imóvel pode garantir nova operação com credor diverso do titular da propriedade fiduciária.
+= Errado
+C: Só com o mesmo credor, instituição do SFN ou ESC.
+Q A execução extrajudicial da hipoteca termina com a ata de arrematação lavrada:
+- por qualquer tabelião, à escolha do credor
+* pelo tabelião da circunscrição do imóvel
+- pelo oficial do RI
+- pelo leiloeiro
+C: Lei 14.711, art. 9º, § 11.
+Q Havendo divergência sobre o implemento da condição, o tabelião que recebeu o valor em conta notarial decide quem tem razão.
+= Errado
+C: Ele não decide: lavra ata, suspende e restitui ao depositante.
+Q O valor depositado em conta notarial vinculada ao negócio pode ser penhorado por dívida do depositante estranha ao negócio.
+= Errado
+C: É patrimônio segregado, imune a constrição por dívida estranha.
+Q A execução extrajudicial da hipoteca não se aplica às operações de financiamento da atividade agropecuária.
+= Certo
+C: Lei 14.711, art. 9º, § 13.
+
+FASE mem Prazos das garantias
+P AF de móvel: prazo para pagar ou impugnar = 20 dias da notificação do RTD
+P Devedor que não paga nem entrega o bem = Multa de 5% e consolidação averbada
+P Notificação eletrônica sem confirmação (DL 911) = Carta com AR após 3 dias úteis
+P RTD competente na AF de móvel = Domicílio do devedor ou local do bem
+P AF de imóvel: purgação da mora = 15 dias, intimado pelo RI
+P Hipoteca executada: 1º leilão = Em até 60 dias da averbação
+P Hipoteca: venda direta após leilões frustrados = Em até 180 dias
+P Ata de arrematação da hipoteca = Tabelião da circunscrição do imóvel
+
+FASE erros Seus erros · Garantias
+Q A instituição financeira Alfa celebrou contratos de alienação fiduciária com a sociedade empresária Beta, tendo por objeto alguns veículos automotores, a serem utilizados no objeto social desta última, que é a locação de automóveis. Como Alfa acompanhava regularmente as informações de natureza pública concernentes à higidez financeira das pessoas naturais e jurídicas com as quais contratava, constatou que Beta passava por um processo de crescente endividamento, o que gerou dúvidas sobre a própria continuidade das operações dessa sociedade e sobre os respectivos efeitos nos contratos de alienação fiduciária.
+| Com base na sistemática vigente, em relação aos referidos veículos automotores, Alfa concluiu corretamente que:
+* é assegurado a Alfa o direito de pedir a sua restituição na hipótese de falência de Beta
+- pode ser determinado o bloqueio judicial em razão de dívidas das quais decorram créditos preferenciais
+- não é legalmente admitida qualquer discussão em relação à preferência de Alfa quanto aos valores obtidos com sua eventual alienação
+- acarreta a suspensão de eventual medida de busca e apreensão a formulação de pedido de recuperação judicial ou extrajudicial por Beta
+- serão mantidos em poder de Beta aqueles veículos indispensáveis à continuidade das atividades, caso deferido pedido de recuperação judicial ou extrajudicial, vedada a busca e apreensão.
+C: Na falência do fiduciante, o credor fiduciário tem pedido de restituição (DL 911, art. 7º; LRF, art. 85). A E erra ao estender a proteção à recuperação extrajudicial e ao vedar, em termos absolutos, a busca e apreensão.
+Q Caio, residente e domiciliado no Município de Duque de Caxias, celebrou contrato de alienação fiduciária em garantia de um veículo automotor com a instituição financeira Alfa, que possui sede no Município de São Paulo. Registre-se que o contrato foi efetivamente assinado em uma agência bancária localizada no Município do Rio de Janeiro e que o automóvel objeto da avença está localizado no Município de Niterói. Nesse contexto, constatada a mora de Caio no cumprimento de suas obrigações, a instituição financeira Alfa pretende, em observância às formalidades legais, promover a consolidação da propriedade perante o competente cartório de Registro de Títulos e Documentos, em vez de ingressar com demanda em juízo.
+| Nesse cenário, considerando as disposições do Decreto-Lei nº 911/1969, para a consolidação da propriedade de forma extrajudicial, é competente um dos cartórios de Registro de Títulos e Documentos localizado no Município de:
+- São Paulo (sede da instituição financeira Alfa) ou no Município de Niterói (localização do bem da celebração do contrato)
+* Duque de Caxias (domicílio do devedor) ou no Município de Niterói (localização do bem da celebração do contrato)
+- São Paulo (sede da instituição financeira Alfa) ou no Município do Rio de Janeiro (local da assinatura do contrato)
+- Duque de Caxias (domicílio do devedor) ou no Município do Rio de Janeiro (local da assinatura do contrato)
+- Duque de Caxias (domicílio do devedor) ou no Município de São Paulo (sede da instituição financeira Alfa).
+C: DL 911 (Lei 14.711): a consolidação extrajudicial corre no RTD do domicílio do devedor OU da localização do bem. Local da assinatura e sede do credor não fixam competência.
+Q A sociedade empresária Alfa, credora, tem a pretensão de promover a consolidação da propriedade de um veículo automotor, objeto de alienação fiduciária em garantia, perante o competente cartório de registro de títulos e documentos no lugar do procedimento judicial, em razão da mora do devedor fiduciário, devidamente comprovada na forma da legislação de regência. Registre-se, ainda, que o contrato celebrado contém previsão expressa, em cláusula destacada, sobre a possibilidade de se proceder à consolidação da propriedade de forma extrajudicial.
+| Nesse cenário, considerando as disposições do Decreto-Lei nº 911/1969, alterado pela Lei no 14.711/2023, é correto afirmar que:
+- vencida e não paga a dívida, o oficial de registro de títulos e documentos, a requerimento do credor fiduciário acompanhado da comprovação da mora, na forma da lei, notificará o devedor fiduciário para pagar voluntariamente a dívida no prazo de 15 dias, sob pena de consolidação da propriedade, ou para apresentar, se for o caso, documentos comprobatórios de que a cobrança é total ou parcialmente indevida
+- a ausência de confirmação do recebimento da notificação eletrônica em até cinco dias úteis, contados do recebimento, implicará a realização da notificação postal, com aviso de recebimento, a cargo do oficial de registro de títulos e documentos, ao endereço indicado em contrato pelo devedor fiduciário, exigindo-se que a assinatura constante do aviso de recebimento seja a do próprio destinatário
+* no valor total da dívida, poderão ser incluídos os valores dos emolumentos, das despesas postais e das despesas com remoção da coisa na hipótese de o devedor tê-la disponibilizado em vez de tê-la entregado voluntariamente
+- a primeira notificação, a cargo do oficial de registro de títulos e documentos, será feita obrigatoriamente por meio eletrônico, a ser enviada ao endereço eletrônico indicado em contrato pelo devedor fiduciário
+- é competente o Cartório de Registro de Títulos e Documentos do domicílio do credor fiduciário ou da localização do bem da celebração do contrato.
+C: No valor total da dívida entram emolumentos, despesas postais e, se o devedor só disponibilizou o bem, as de remoção. Pegadinhas: o prazo é de 20 dias (não 15); a eletrônica sem confirmação em 3 dias úteis (não 5) vira postal; RTD do devedor ou do bem.
+Q Maria, designer gráfica, precisou adquirir, para fins exclusivamente profissionais, um sofisticado computador. Em razão do elevado custo, obteve recursos junto a uma instituição financeira, daí resultando a celebração do negócio jurídico de alienação fiduciária em garantia, sendo prevista a possibilidade de execução extrajudicial da garantia. Como ocorreu o inadimplemento das obrigações assumidas pela fiduciante, a fiduciária decidiu exigir a posse plena e exclusiva do computador.
+| Na situação descrita, é correto afirmar, à luz do Provimento nº 149/2023, que institui o Código Nacional de Normas da Corregedoria Nacional de Justiça do Conselho Nacional de Justiça - Foro Extrajudicial (CNN/CN/CNJ-Extra), que:
+- a consolidação da propriedade fiduciária deve ser realizada por autoridade jurisdicional, caso o computador esteja na residência de Maria
+- a averbação ou o registro da carta de notificação expedida pelo Ofício de Registro de Títulos e Documentos não é uma exigência concernente ao processo extrajudicial
+- o procedimento de consolidação da propriedade extrajudicial perante o Ofício de Registro de Títulos e Documentos é excludente do uso das vias judiciais pela fiduciária ou pela fiduciante
+* a judicialização da demanda relativa à consolidação da propriedade obsta o posterior uso da via administrativa, salvo se houver desistência da via judicial, devidamente homologada
+- o procedimento de consolidação da propriedade extrajudicial perante o Ofício de Registro de Títulos e Documentos pressupõe o prévio registro do contrato de alienação fiduciária em garantia na serventia com competência.
+C: Ajuizada a ação, a via extrajudicial fica bloqueada, salvo desistência homologada. O registro prévio do contrato no RTD não é exigido (art. 397-L), e a residência do devedor não obriga ir ao juiz.
+Q A sociedade empresária Alfa almeja realizar operação de crédito com a instituição financeira Sigma, sendo informada da necessidade de garanti-la por meio de alienação fiduciária de coisa imóvel. Como o imóvel de Alfa já tinha propriedade fiduciária constituída, questionou-se a instituição financeira em relação à possibilidade, ou não, de se promover a extensão da alienação fiduciária.
+| Em relação à extensão pretendida, foi corretamente esclarecido a Alfa que:
+- somente pode ser contratada por pessoas naturais, não por pessoas jurídicas como Alfa
+- não é possível que a propriedade fiduciária já constituída seja utilizada como garantia de operações de crédito novas e autônomas
+- é admitida, mas as operações de crédito garantidas preservam a sua individualidade, podendo ser transferidas de modo isolado ou conjunto
+* somente pode ser realizada caso a operação de crédito seja contratada com o credor titular da propriedade fiduciária, ressalvadas as exceções legais
+- é permitido que a propriedade fiduciária seja utilizada para garantir uma nova operação de crédito, exceto se esta última for realizada com empresas simples de crédito.
+C: Extensão da AF (Lei 13.476, art. 9º-A): só com o MESMO credor titular, instituição do SFN ou ESC, para pessoa física ou jurídica. As operações só se transferem em conjunto.
+Q João celebrou, com a instituição financeira Alfa, negócio jurídico de alienação fiduciária de propriedade superveniente de coisa imóvel por ele adquirida. Tinha dúvidas, no entanto, em relação aos efeitos do ajuste, considerando existirem alienações fiduciárias anteriores, e quanto à possibilidade, ou não, de ser levado a registro no registro de imóveis.
+| À luz da sistemática introduzida pela Lei nº 14.711/2023, é correto afirmar que:
+- o registro somente é possível após o cancelamento da propriedade fiduciária anteriormente constituída
+- como há alienações fiduciárias sucessivas da propriedade superveniente, as posteriores terão prioridade sobre as anteriores na excussão da garantia
+- por força de lei, o inadimplemento de quaisquer obrigações faculta a Alfa declarar vencidas as demais obrigações de que for titular, garantidas pelo mesmo imóvel
+- o registro deve ser realizado no âmbito do registro de títulos e documentos, tornando-se eficaz a partir da autorização do titular da propriedade fiduciária anteriormente constituída
+* caso Alfa opte por declarar vencidas as demais obrigações de que for titular, garantidas pelo mesmo imóvel, com registro e eficácia, deve requerer a intimação de João pelo oficial do registro de imóveis para que realize os pagamentos devidos.
+C: AF da propriedade superveniente: registrável desde a celebração, eficaz com o cancelamento da anterior, e a anterior tem prioridade. O vencimento cruzado exige cláusula, e o credor requer a intimação do fiduciante pelo oficial do RI.
+Q João, vendedor, celebrou negócio jurídico de compra e venda de coisa móvel com Pedro, comprador, sendo acordado que o respectivo preço seria pago em três prestações, estando a exigibilidade de cada uma delas condicionada à ocorrência de certas condições, cuja implementação dependeria de ações específicas do vendedor. No vencimento da terceira prestação, houve uma divergência entre João e Pedro a respeito da sua exigibilidade, mais especificamente sobre a presença, ou não, da condição exigida. Em razão do ocorrido, Pedro procurou o tabelião de notas da circunscrição X e solicitou informações em relação às medidas que poderiam ser adotadas no âmbito dessa serventia.
+| Foi corretamente esclarecido a Pedro que:
+* o valor da terceira prestação pode ser consignado por meio do tabelião de notas
+- as únicas medidas passíveis de serem adotadas pelo tabelião de notas seriam as de atuar como mediador, conciliador ou árbitro
+- o oficial do Registro de Títulos e Documentos tem competência privativa para notificar João e certificar o implemento ou a frustração da condição
+- o tabelião de protesto tem competência privativa para certificar o implemento ou a frustração da condição, mas não haveria óbice à lavratura de ata notarial pelo tabelião de notas
+- as medidas necessárias à certificação da injuridicidade da recusa de João em receber o respectivo valor podem ser adotadas pelo tabelião de notas caso tenha elaborado a escritura que formalizou o negócio jurídico.
+C: Lei 8.935, art. 7º-A: o tabelião pode receber em consignação o valor da prestação condicionada e certificar o implemento ou a frustração da condição. Sem exclusividade de RTD ou protesto.
+Q Maria celebrou com João, por meio de escritura pública lavrada em determinado cartório, negócio jurídico que tem por objeto o pagamento de quantia certa, pela primeira, ao segundo, após a ocorrência da condição suspensiva descrita no ajuste. O mesmo ajuste também previu que, na hipótese de divergência entre as partes a respeito do implemento da condição suspensiva, João deveria consignar o valor devido por meio do tabelião de notas, que repassaria o valor a Maria, caso constatasse a ocorrência da condição, ou o devolveria a João, na hipótese de frustração.
+| Na situação descrita, é correto afirmar que:
+- a atividade atribuída ao tabelião se assemelha à arbitragem, estando presente um conflito de interesses caso o mesmo agente tenha lavrado a escritura pública
+- o tabelião não pode receber o valor em consignação, medida que somente pode ser adotada em ação própria, a ser ajuizada por João perante o juízo competente
+- a atividade atribuída ao tabelião somente pode ser exercida, em caráter remunerado, se houver convênio com o Poder Judiciário, integrando-a a um núcleo de solução consensual
+* o depósito feito por João em conta vinculada ao negócio, nos termos da sistemática vigente, constituirá patrimônio segregado, não podendo ser constrito por autoridade judicial
+- o tabelião, para verificar o implemento da condição suspensiva, pode realizar todas as gestões e diligências necessárias ou convenientes, cabendo a João e a Maria o reembolso das despesas comprovadas.
+C: O depósito em conta notarial vinculada ao negócio é patrimônio SEGREGADO, que não se sujeita a constrição por dívida estranha ao negócio. Na divergência, o tabelião documenta e restitui, sem decidir.
+Q A incorporadora XTY lançou um grande empreendimento imobiliário na cidade de Recife. Para se financiar, contratou mútuo com o Banco Crescer é Preciso S/A e pretendia dar em hipoteca as unidades que construiria e venderia. O registrador responsável, no entanto, suscitou dúvida, quanto ao requerimento, em três aspectos:
+| I. é impossível a constituição de hipoteca sobre bem futuro, que ainda não é de propriedade do devedor nem será (porque as unidades serão comercializadas);
+| II. também é inviável a constituição da garantia real sobre o terreno que está para sofrer incorporação imobiliária, uma vez que a hipoteca traduz vínculo jurídico indivisível, que adere à coisa por inteiro e a cada uma das suas partes, de modo que não contemplaria as modificações que já se anunciam sobre o imóvel; e
+| III. a constituição de hipoteca seria inócua, por ser ineficaz perante futuros adquirentes das unidades privativas.
+| Nesse sentido, é correto afirmar que:
+* apenas a terceira alegação procede, embora não impeça a constituição da garantia
+- procedem a segunda alegação, embora seja superável pela expressa e imprescindível menção no título constitutivo de que a garantia compreende todas as acessões, melhoramentos ou construções do imóvel, e a terceira alegação, que, no entanto, não obsta a constituição da garantia
+- improcede a primeira alegação, porque não há qualquer impedimento à constituição de hipoteca sobre bem futuro, bem como a segunda, porque a hipoteca abrange ex lege todas as acessões, melhoramentos ou construções do imóvel
+- procede apenas a primeira alegação, diante do impedimento à constituição de hipoteca sobre bem futuro, o mesmo que se verifica quanto ao penhor, por exemplo
+- todas as alegações improcedem, na medida em que o princípio da especialização é superado no caso de hipotecas para financiamento de incorporação imobiliária, sendo certo, ademais, que a garantia já abrange ex lege todas as acessões, melhoramentos ou construções do imóvel, bem como que não há vedação para a futura alienação das unidades privativas.
+C: Só a alegação III procede: pela Súmula 308 do STJ, a hipoteca da construtora com o banco não tem eficácia perante os adquirentes, mas isso não impede constituí-la. Hipoteca de bem futuro é possível e abrange por lei as acessões e construções (CC, art. 1.474).
+Q Considere os seguintes atos e fatos jurídicos:
+| I) impenhorabilidade do bem de família;
+| II) legitimidade do agente de garantias para execução e para ações judiciais que envolvam discussões sobre a existência, a validade ou a eficácia do ato jurídico do crédito garantido; e
+| III) direito de preferência do locatário em adquirir o imóvel locado.
+| Sobre o tema, é correto afirmar que:
+- a oponibilidade a terceiros depende do registro do título correlato em todas as hipóteses, mas em nenhuma delas terá eficácia constitutiva
+- a oponibilidade a terceiros depende do registro do título nas hipóteses II e III, ao passo que, na hipótese I, o registro será constitutivo
+- nas hipóteses II e III, o registro do título é constitutivo do direito, ao passo que, na hipótese I, o registro apenas tornará o direito oponível a terceiros
+- em nenhuma das hipóteses o registro terá eficácia constitutiva e a oponibilidade do título dependerá de registro apenas nas hipóteses II e III
+* em nenhuma das hipóteses o registro terá eficácia constitutiva e a oponibilidade do título dependerá de registro apenas na hipótese III.
+C: Bem de família legal e legitimidade do agente de garantia independem de registro. Só a preferência do locatário depende de averbação do contrato para ser oponível ao adquirente (Lei 8.245, art. 33). Em nenhum caso o registro é constitutivo.
+
+SECAO Registro de Imóveis
+FASE quiz Lei 4.591 e Registro de Imóveis
+### Condomínio (Lei 4.591, Título I)
+- **Seguro** obrigatório da edificação em **120 dias do habite-se**, sob multa mensal de 1/12 do IPTU.
+- **Sinistro total ou de mais de 2/3:** reconstruir ou vender por **metade mais uma das frações ideais**.
+- Minoria que não reconstrói: a maioria pede a **adjudicação** das frações; a liminar é **averbada no RI com a indicação de que resultou de liminar**.
+- **Síndico:** condômino ou pessoa física ou **jurídica** estranha; destituição como diz a convenção ou, no silêncio, por **2/3 dos presentes** em assembleia especial. Dos atos do síndico cabe recurso à assembleia.
+- **Convenção:** **2/3 das frações ideais**; registrada no **Livro 3**.
+
+### Incorporação e patrimônio de afetação
+- O incorporador só aliena ou onera frações **depois de registrar o memorial** no RI.
+- Registro válido por **180 dias**; prazo de carência facultativo e improrrogável; contratar em **60 dias** do fim da carência.
+- **Afetação:** facultativa, por **averbação**; incomunicável e fora da falência. Garantia real só para crédito **integralmente destinado à obra**.
+- A afetação **EXCLUI** o preço da fração ideal de cada unidade vendida, os recursos para **quitar o financiamento** da construção e o que exceder o necessário.
+- **Comissão de representantes:** no mínimo **3 adquirentes**.
+- **Atraso:** tolerância de **180 dias**, se pactuada; depois, resolução ou indenização de 1% ao mês.
+- **Distrato:** pena até **25%** do pago; **50%** com afetação.
+
+### Registro de Imóveis: o que mais cai
+- **Imissão provisória na posse** do Poder Público = **registro no Livro 2**, mesmo sem transferir propriedade. CDRU e CUEM também são registro.
+- Imóvel em mais de uma circunscrição: matrícula em **todas**; unidade de loteamento, onde está, com averbação remissiva.
+- **Usucapião extrajudicial:** advogado; ata do tabelião do **município do imóvel**; pedido **autuado** e prenotação prorrogada; entes públicos em **15 dias**; silêncio do titular = concordância.
+- **Adjudicação compulsória:** ata do tabelião provando pagamento e mora (notificação e **15 dias**); certidões dos distribuidores; ITBI pago.
+- **Indisponibilidade:** só pela **CNIB 2.0**, mantida pelo ONR (Prov. 188/2024).
+- **Remembramento rural:** o Incra certifica a poligonal; basta a declaração do requerente.
+- **Remição de hipoteca:** devedor omisso, o juiz decide por **sentença**.
+Q O seguro obrigatório da edificação em condomínio deve ser feito em até:
+- 60 dias do habite-se
+* 120 dias do habite-se
+- 180 dias do registro da incorporação
+- 1 ano da instituição do condomínio
+C: Lei 4.591, art. 13.
+Q No silêncio da convenção, o síndico é destituído pelo voto de 2/3 dos condôminos presentes em assembleia especialmente convocada.
+= Certo
+C: Lei 4.591, art. 22, § 5º.
+Q O patrimônio de afetação abrange os recursos necessários para quitar o financiamento da construção.
+= Errado
+C: Art. 31-A, § 8º: esses recursos ficam excluídos, assim como o preço da fração ideal.
+Q O mandado de imissão provisória na posse concedida ao Município deve ser:
+- averbado, porque não transfere a propriedade
+* registrado no Livro 2, embora não transfira a propriedade
+- registrado no Livro 3
+- devolvido até o título definitivo
+C: LRP, art. 167, I, 36.
+Q Na usucapião extrajudicial, a União, o Estado e o Município tomam ciência para se manifestar em:
+- 30 dias
+- 10 dias
+* 15 dias
+- 5 dias úteis
+C: Pessoalmente, pelo RTD ou pelo correio com AR (art. 216-A, § 3º).
+Q A ordem judicial de indisponibilidade de bens pode ser enviada por ofício diretamente a cada Registro de Imóveis.
+= Errado
+C: Só é operativa pela CNIB 2.0, mantida pelo ONR.
+Q Na adjudicação compulsória extrajudicial, a ata notarial que prova o pagamento e a mora é lavrada pelo oficial do Registro de Imóveis.
+= Errado
+C: É do tabelião de notas; a mora se caracteriza 15 dias após a notificação.
+
+FASE mem Números da Lei 4.591
+P Seguro da edificação = Em 120 dias do habite-se
+P Reconstruir ou vender após sinistro grave = Metade mais uma das frações ideais
+P Destituir o síndico (convenção omissa) = 2/3 dos condôminos presentes
+P Aprovar a convenção de condomínio = 2/3 das frações ideais
+P Validade do registro da incorporação = 180 dias
+P Comissão de representantes = No mínimo 3 adquirentes
+P Tolerância de atraso na entrega da obra = 180 dias, se pactuada
+P Pena no distrato com patrimônio de afetação = Até 50% do valor pago
+
+FASE mem Livros do Registro de Imóveis
+P Livro 1 = Protocolo: todos os títulos apresentados, dia a dia
+P Livro 2 = Registro geral: matrícula, compra e venda, hipoteca, AF, imissão provisória
+P Livro 3 = Registro auxiliar: convenção de condomínio, pacto antenupcial, cédulas
+P Livro 4 = Indicador real: todos os imóveis citados
+P Livro 5 = Indicador pessoal: todos os nomes, em ordem alfabética
+P Livro especial = Aquisição de imóvel rural por estrangeiro
+
+FASE erros Seus erros · Imóveis I
+Q Um procedimento de usucapião extrajudicial é regularmente instaurado no Registro de Imóveis, com documentação formalmente adequada. Um dos confrontantes apresenta impugnação escrita, acompanhada de documentos que indicam possível sobreposição de áreas e divergência quanto à delimitação do imóvel. O registrador faz tentativa de solução consensual entre as partes, que resta infrutífera.
+| Considerando a disciplina legal e os deveres do registrador, ele deve:
+- registrar a área incontroversa e suspender o restante
+- remeter imediatamente o procedimento ao juízo competente
+- prosseguir com o procedimento, desconsiderando a impugnação
+- indeferir de plano o pedido de usucapião, uma vez que não há consenso entre as partes
+* analisar a impugnação, refutando-a se for injustificada ou encaminhando o caso ao Judiciário, se a considerar fundamentada.
+C: Usucapião extrajudicial: frustrada a conciliação, o oficial ANALISA a impugnação: rejeita se injustificada; se fundamentada, remete ao juiz. Não remete de plano.
+Q Quando estava na iminência de ingressar com uma ação de adjudicação compulsória junto ao Poder Judiciário, João tomou conhecimento de que a medida pode ser efetivada extrajudicialmente, no Registro de Imóveis da situação do imóvel.
+| Nesse cenário, considerando as disposições da Lei nº 6.015/1973, é correto afirmar que o pedido de adjudicação compulsória extrajudicial deverá ser instruído, dentre outros, com o(s) seguinte(s) documento(s):
+- ata notarial lavrada por oficial de Registro de Imóveis da qual constem a identificação do imóvel, o nome e a qualificação dos promitentes comprador e vendedor ou de seus sucessores constantes do contrato de promessa de compra e venda, a prova do pagamento do respectivo preço e da caracterização do inadimplemento da obrigação de outorgar ou receber o título de propriedade
+- prova do inadimplemento, caracterizado pela não celebração do título de transmissão da propriedade plena no prazo de 30 dias, contado da entrega de notificação extrajudicial pelo oficial do Registro de Imóveis da situação do imóvel, que poderá delegar a diligência ao oficial do Registro de Títulos e Documentos
+* certidões dos distribuidores forenses da comarca da situação do imóvel e do domicílio do requerente que demonstrem a inexistência de litígio envolvendo o contrato de promessa de compra e venda do imóvel objeto da adjudicação
+- comprovante de pagamento do imposto sobre a propriedade predial e territorial urbana (IPTU) e do imposto sobre a transmissão de bens imóveis (ITBI)
+- procuração com poderes gerais.
+C: Adjudicação compulsória (art. 216-B): exige certidões dos distribuidores (comarca do imóvel e domicílio do requerente). A ata é do TABELIÃO; o prazo após a notificação é de 15 dias; advogado com procuração específica.
+Q Matheus, por intermédio do seu advogado, ingressou, junto ao cartório de registro de imóveis competente, com pedido de reconhecimento de usucapião extrajudicial, apresentando uma série de documentos ao oficial de registro.
+| Nesse cenário, considerando as disposições da Lei nº 6.015/1973, é correto afirmar que:
+- se a planta não contiver a assinatura de qualquer um dos titulares de direitos registrados ou averbados na matrícula do imóvel usucapiendo ou na matrícula dos imóveis confinantes, o titular será notificado pelo registrador competente, pessoalmente ou pelo correio, com aviso de recebimento, para manifestar consentimento expresso em 30 dias, interpretado o silêncio como discordância
+- em caso de impugnação justificada ou injustificada do pedido de reconhecimento extrajudicial de usucapião, o oficial de registro de imóveis remeterá os autos ao juízo competente da comarca da situação do imóvel, cabendo ao requerente emendar a petição inicial para adequá-la ao procedimento comum
+* o oficial de registro de imóveis dará ciência à União, ao estado, ao Distrito Federal e ao município, pessoalmente, por intermédio do oficial de registro de títulos e documentos, ou pelo correio, com aviso de recebimento, para que se manifestem, em 15 dias, sobre o pedido
+- se o imóvel confinante contiver um condomínio edilício, proceder-se-á à notificação de todos os condôminos e do síndico
+- a rejeição do pedido extrajudicial impede o ajuizamento de ação de usucapião com base em idêntico fundamento.
+C: Usucapião extrajudicial: os entes públicos tomam ciência pessoalmente, pelo RTD ou pelo correio com AR, para se manifestar em 15 dias. O titular notificado que silencia concorda.
+Q João tinha a posse mansa e pacífica de imóvel urbano, com área de 250 m2, por cinco anos, utilizando-o para sua moradia. Preenchia, portanto, os requisitos para a aquisição do domínio por meio de usucapião, conforme prevê a sistemática constitucional. Por tal razão, decidiu analisar a legislação com o objetivo de verificar os requisitos a serem preenchidos para o pedido de reconhecimento extrajudicial de usucapião.
+| Ao fim de sua análise, com base na sistemática estabelecida na Lei nº 6.015/1973, João concluiu, corretamente, que:
+- o requerimento deve ser instruído com ata notarial lavrada por tabelião de notas, atestando o tempo de posse
+- o oficial do Registro de Títulos e Documentos promoverá a publicação de edital para a ciência de eventuais interessados
+- o requerimento deve ser instruído com as comunicações realizadas por João às fazendas federal, estadual e municipal
+* o requerimento será autuado pelo registrador, devendo ser prorrogado o prazo da prenotação até o acolhimento ou a rejeição do pedido
+- é exigido o consentimento dos titulares de direitos reais e outros direitos registrados ou averbados na matrícula dos imóveis confinantes, caso o imóvel usucapiendo seja unidade autônoma de condomínio edilício.
+C: Usucapião extrajudicial: o pedido é AUTUADO e a prenotação fica prorrogada até o acolhimento ou a rejeição (art. 216-A, § 1º). A ata é do tabelião do município do imóvel.
+Q O Município Alfa tomou conhecimento de que determinada pessoa jurídica de direito privado logrou êxito em abrir matrícula e registrar imóvel rural que avançou sobre área pública municipal confrontante. Esse estado de coisas decorria do fato de o título que ensejou a abertura da nova matrícula ter caracterizado o imóvel de maneira divergente da que constava no registro anterior. Por tal razão, o Município Alfa decidiu requerer a retificação da matrícula.
+| Na situação descrita, é correto afirmar que a retificação:
+* pode ser realizada pela via administrativa, cabendo ao oficial do Registro de Imóveis, caso a acolha, dar ciência à sociedade empresária, no prazo de 5 dias, contados da retificação
+- pressupõe o ajuizamento de ação judicial em face da sociedade empresária, com o correlato êxito do Município Alfa em demonstrar que a propriedade rural avançou sobre a área pública
+- pressupõe que seja requerida a retificação ao juízo competente em matéria de registros públicos, o que exige a individualização da área pública de maneira georreferenciada
+- pressupõe a instrumentalização em processo administrativo instaurado no âmbito do Cartório do Registro de Imóveis, cabendo ao oficial ouvir a sociedade empresária, no prazo de 15 dias, anexar as provas apresentadas e submeter o processo ao juízo competente
+- exige a apresentação, ao oficial do Registro de Imóveis, de provimento jurisdicional que reconheça que a propriedade rural se sobrepõe parcialmente à área pública, o que possibilitará a retificação administrativa, sendo cabível a suscitação de dúvida.
+C: Lei 6.739, art. 8º-A: o ente público pede a retificação pela VIA ADMINISTRATIVA ao RI; acolhida, o oficial dá ciência ao titular atingido em 5 dias.
+Q João, oficial do Registro de Imóveis do Município Alfa, ao perceber a existência de potencial litígio envolvendo dois titulares de direitos registrados sobre a mesma fração de imóvel urbano, decidiu instaurar autos de incidente de procedimento de autotutela registral.
+| Seguindo o rito normativo, o oficial elaborou relatório circunstanciado preliminar sobre a situação e notificou os titulares de direitos contraditórios, enviando cópia do relatório e outros documentos necessários, para que apresentassem manifestação e provas documentais no prazo de 15 dias.
+| Depois, recebeu impugnação de um dos titulares, sem que houvesse transação amigável entre as partes. João convocou os interessados para uma sessão de conciliação e mediação, que presidiu de forma eletrônica. Ante a falta de consenso, elaborou relatório definitivo, narrando fatos e impugnações, e encaminhou os autos ao juiz corregedor.
+| Considerando a situação hipotética narrada, à luz do Provimento nº 149/2023 do Conselho Nacional de Justiça e suas recentes alterações, é correto afirmar que a condução do procedimento administrativo pelo oficial João:
+- autoriza a prolação de decisão de mérito pelo próprio registrador para solucionar a controvérsia após o insucesso da mediação, determinando o arquivamento do feito sem o envio ao juiz corregedor
+* permite a prática dos atos de saneamento no fólio real caso haja a concordância dos titulares notificados, a qual é presumida legalmente diante da ausência de impugnação no prazo de 15 dias
+- exige a remessa dos autos ao juiz corregedor de forma obrigatória, mesmo na hipótese de celebração de acordo amigável entre os interessados, para fins de controle de legalidade dos atos praticados
+- fica condicionada à apresentação prévia de laudos técnicos particulares, restando afastada a possibilidade de realização de diligências de ofício pelo registrador para a averiguação física, in loco, da sobreposição das áreas
+- dispensa a elaboração do relatório circunstanciado preliminar na hipótese de comparecimento espontâneo das partes para a tentativa de conciliação, configurando requisito formal secundário para a instauração regular do incidente.
+C: Autotutela registral (Prov. 195/2025): notificados, o silêncio em 15 dias presume concordância e o oficial pratica o saneamento. Sem consenso, relatório definitivo e remessa ao juiz corregedor.
+Q Após o registro da escritura de inventário por falecimento de Roberto no Registro de Imóveis, sobrevém uma decisão judicial reconhecendo a paternidade do falecido em relação a Adriano, filho até então desconhecido e que, por isso, não constou da partilha. Adriano, por requerimento, apresenta certidão da sentença transitada em julgado ao Registro de Imóveis, solicitando o cancelamento do registro da escritura.
+| Diante dessa situação, o procedimento mais adequado a ser adotado pelo registrador é:
+- averbar o cancelamento do registro da escritura
+- devolver o requerimento e bloquear a matrícula
+- refazer a partilha, alterando as frações ideais dos herdeiros
+- devolver o requerimento, uma vez que o ato foi regularmente registrado
+* devolver o requerimento e oficiar ao juízo corregedor solicitando o bloqueio da matrícula.
+C: Gabarito FGV (contestável): sentença que só reconhece paternidade não cancela o registro. O oficial devolve e provoca o juiz corregedor, a quem cabe bloquear a matrícula (art. 214, § 3º). Decore a regra.
+Q No âmbito do Ofício do Registro de Imóveis da circunscrição territorial X, foi requerido, pelo respectivo proprietário, o remembramento de imóveis rurais cuja somatória da área equivalia a cinco módulos fiscais.
+| O oficial do Registro de Imóveis, ao analisar o requerimento formulado, em conformidade com os requisitos estabelecidos pela Lei nº 6.015/1973, concluiu, corretamente, que:
+- é garantida a isenção de custos financeiros ao proprietário, considerando a área dos imóveis rurais
+- é exigida, para a identificação dos imóveis rurais, apenas a indicação do código de cada imóvel perante o Incra
+* cabe ao Incra certificar que a poligonal, objeto do memorial descritivo, se ajusta ao seu cadastro e às exigências técnicas
+- é exigida a anuência dos confrontantes, não bastando a mera declaração do requerente de que respeitou os limites e as confrontações
+- é exigida a apresentação de memorial descritivo, assinado por profissional habilitado, dispensado o georreferenciamento ao Sistema Geodésico Brasileiro.
+C: Remembramento rural com georreferenciamento: o Incra certifica que a poligonal se ajusta ao cadastro, e basta a declaração do requerente sobre limites e confrontações (LRP, art. 176).
+Q Em setembro de 2006, Ana ajuíza ação de usucapião do imóvel de matrícula XXXX, comprovando que, naquele mês, completara os requisitos para usucapião constitucional. Em outubro de 2015, seu pleito é julgado procedente. Sucede que a sentença é anulada por ausência de citação dos confrontantes, de modo que, em novembro de 2024, nova sentença é proferida, também de procedência, e transita em julgado em janeiro de 2025.
+| Ao apresentar o título a registro, Ana toma ciência de que, em outubro de 2024, o imóvel fora arrematado por João, nos autos de ação de cobrança de cotas condominiais distribuída contra o proprietário registral.
+| Nesse caso, abstraindo-se as questões processuais envolvidas, o responsável deverá registrar o imóvel:
+- diretamente em nome de Ana, considerando a aquisição originária do domínio por usucapião
+- diretamente em nome de João, considerando a aquisição originária do domínio por arrematação
+* primeiramente em nome de Ana, posteriormente transferindo-se a João
+- primeiramente em nome de João, posteriormente transferindo-se a Ana
+- concomitantemente em nome de Ana e João, por títulos diversos.
+C: Registra-se primeiro a sentença de usucapião em nome de Ana (aquisição originária) e depois a transferência a João, arrematante na cobrança de cotas condominiais, obrigação propter rem (STJ).
+Q Mediante escritura pública, João adquiriu dois imóveis. O imóvel A consiste em uma extensa área não construída, que se estende por mais de uma circunscrição do registro de imóveis. O imóvel B, por sua vez, é uma unidade imobiliária construída em loteamento, o qual também se estende por mais de uma circunscrição.
+| Em relação à situação dos imóveis A e B no registro de imóveis, o que irá influenciar as providências registrais a serem adotadas por João, é correto afirmar que:
+* o imóvel B deve ter matrícula na circunscrição em que está situado, procedendo-se à averbação remissiva
+- os imóveis A e B devem ter matrículas em ambas as circunscrições, devendo ser realizado o registro em ambas
+- os imóveis A e B devem ter matrícula na circunscrição em que esteja situada a sua maior área e, em caso de igualdade, naquela de numeração ordinal inferior
+- caso os imóveis A e B tenham matrículas nas duas circunscrições, é facultado a João requerer a unificação de ambos os imóveis na circunscrição em que se encontrar a matrícula mais antiga
+- o imóvel A deve ter matrícula em ambas as circunscrições, onde se procederá aos registros, enquanto as averbações serão realizadas apenas na circunscrição em que estiver situada a maior área.
+C: LRP, art. 169: imóvel em mais de uma circunscrição tem matrícula em todas; a unidade de loteamento é matriculada onde está situada, com averbações remissivas nas demais.
+
+FASE erros Seus erros · Imóveis II
+Q O procurador do Município de Alvaluz protocola, no Registro de Imóveis, mandado judicial de imissão provisória na posse.
+| O oficial, após regular qualificação, deve:
+* registrar no Livro 2, embora esse ato não transfira propriedade
+- averbar, uma vez que esse ato não transfere propriedade
+- registrar na matrícula, considerando que há transferência de propriedade
+- registrar no Livro 3, uma vez que esse ato não transfere propriedade
+- devolver, exigindo a apresentação do título definitivo.
+C: Imissão provisória na posse concedida ao Poder Público é ato de REGISTRO no Livro 2 (LRP, art. 167, I, 36), embora não transfira a propriedade.
+Q A sociedade empresária Alfa contratou a construtora Beta para, sob regime de empreitada, a preço reajustável por índice previamente determinado, promover a construção de edificação em condomínio no imóvel que adquirira de Sigma. O objetivo de Alfa era o de alienar as respectivas unidades imobiliárias autônomas. Para evitar percalços na realização desse objetivo, Alfa decidiu que o terreno e as acessões objeto de incorporação imobiliária, bem como os demais bens e direitos vinculados à construção, constituiriam patrimônio de afetação.
+| Na situação descrita, é correto afirmar que o referido patrimônio:
+- não pode ser objeto de garantia real em operação de crédito
+- abrange os recursos necessários à quitação do financiamento para a construção
+- pode ser utilizado para o pagamento de dívidas preexistentes de Alfa, decorrentes de outras incorporações
+* não abrange o valor referente ao preço de alienação da fração ideal do terreno de cada unidade vendida
+- não será integrado pelo produto da cessão dos direitos creditórios oriundos da comercialização das referidas unidades.
+C: Lei 4.591, art. 31-A, § 8º: a afetação EXCLUI o preço da fração ideal de cada unidade vendida (empreitada ou administração), os recursos para quitar o financiamento da construção e o que exceder o necessário à obra.
+Q Os condôminos do prédio Alfa, localizado no Município de Maceió/AL, foram convocados para assembleia destinada à eleição do novo síndico, visando à administração do condomínio. Assim sendo, Lucas, morador do local, buscou informações sobre a temática na legislação de regência, até mesmo para exercer o seu direito ao voto de forma embasada e adequada.
+| Nesse cenário, considerando as disposições da Lei nº 4.591/1964, é correto afirmar que:
+- ao síndico, que poderá ser condômino ou pessoa física estranha ao condomínio, mas não pessoa jurídica, será fixada a remuneração pela mesma assembleia que o eleger, salvo se a convenção dispuser diferentemente
+* o síndico poderá ser destituído pela forma e sob as condições previstas na convenção ou, no silêncio desta, pelo voto de dois terços dos condôminos, presentes em assembleia geral especialmente convocada
+- dos atos do síndico, caberá recurso para a assembleia, que poderá sustá-los pelo voto da maioria absoluta dos condôminos, salvo previsão da convenção em sentido contrário
+- a convenção poderá prever a eleição de subsíndicos, definindo as suas atribuições e fixando-lhes o mandato, que não poderá exceder a dois anos, vedada a reeleição
+- compete ao síndico guardar toda a documentação relativa ao condomínio, durante o prazo de dez anos, para eventuais necessidades de verificação contábil.
+C: Lei 4.591, art. 22, § 5º: na omissão da convenção, o síndico é destituído por 2/3 dos condôminos PRESENTES em assembleia especialmente convocada. Pode ser pessoa física ou jurídica estranha.
+Q O condomínio do Edifício Alfa promoveu, conforme previsto na sua convenção, a contratação de seguro da edificação contra incêndio, abrangendo todas as unidades autônomas e partes comuns, 100 dias após a data de concessão do habite-se. Em razão da ocorrência de sinistro, que destruiu mais de 2/3 da edificação, decidiu-se, em assembleia geral, por maioria de votos, que representam a metade mais uma das frações ideais do respectivo terreno, pela reconstrução do edifício. Os condôminos que representavam os votos vencidos, no entanto, não queriam contribuir com a reconstrução, o que levou a maioria a requerer judicialmente a adjudicação, a ela, das frações ideais da minoria, depositando, à disposição do juízo, as importâncias arbitradas na vistoria para avaliação.
+| Na situação descrita, é correto afirmar que:
+- o prazo legal para a contratação do seguro não foi observado
+- a deliberação de reconstrução com o quórum de aprovação indicado na narrativa é inválida em razão da dimensão do sinistro
+- a adjudicação requerida importa em transmissão da propriedade e somente produz efeitos após o trânsito em julgado do provimento jurisdicional que a acolheu
+* a adjudicação requerida, caso autorizada pelo juízo em caráter liminar, deve ser averbada pelo oficial do Registro de Imóveis com a indicação de que resultou de liminar
+- a adjudicação requerida não é cabível, considerando o caráter indissolúvel do condomínio edilício, devendo ser promovida a reconstrução, caso prevista na convenção, com as consequências legais na hipótese de inadimplência.
+C: Art. 15 da Lei 4.591: a adjudicação liminar das frações da minoria é averbada no RI com a indicação de que resultou de liminar. O seguro deve ser feito em 120 dias do habite-se (100 dias cumpriu).
+Q Em conformidade com a Lei nº 6.015/1973, se o credor de segunda hipoteca, embora não vencida a dívida, requerer a remição, juntará o título e a certidão da inscrição da anterior e depositará a importância devida ao primeiro credor, pedindo a citação deste para levantar o depósito, e a citação do devedor para, dentro do prazo de cinco dias, remir a hipoteca, sob pena de ficar o requerente sub-rogado nos direitos creditórios, sem prejuízo dos que lhe couberem em virtude da segunda hipoteca.
+| Nesse cenário, considerando as disposições da Lei nº 6.015/1973, é correto afirmar que:
+- se o primeiro credor estiver promovendo a execução da hipoteca, a remição, que abrangerá a importância das custas e despesas realizadas, poderá ser efetuada antes da primeira praça ou após a assinatura do auto de arrematação
+- se o devedor não comparecer ou não remir a hipoteca, os autos serão conclusos ao juiz para julgar, por decisão interlocutória, a remição pedida pelo segundo credor
+* se o devedor comparecer e quiser efetuar a remição, notificar-se-á o credor para receber o preço, ficando sem efeito o depósito realizado pelo autor
+- da decisão interlocutória que julgar o pedido de remição caberá agravo interno, com efeitos devolutivo e suspensivo
+- exige-se a remição ainda que o credor assine, com o vendedor, escritura de venda do imóvel gravado.
+C: LRP, art. 272: o devedor que comparece para remir manda notificar o credor para receber, e o depósito do autor fica sem efeito. Devedor omisso: o juiz julga por SENTENÇA; execução em curso: nem antes da 1ª praça, nem depois da arrematação.
+Q Inácio, agente público e pessoa politicamente exposta, responde a ação ajuizada pelo Ministério Público do Estado Alfa pela prática de ato de improbidade administrativa. No bojo desse processo, em tramitação no juízo fazendário da Comarca Sigma, foi concedido provimento cautelar, o que resultou na decretação da indisponibilidade dos imóveis A, B e C de Inácio, os quais são abrangidos, respectivamente, pelas circunscrições Alfa, Beta e Gama.
+| Em relação aos distintos aspectos afetos à referida medida de indisponibilidade, é correto afirmar que o juízo deve:
+- acessar a central nacional afeta à temática, exclusivamente com o uso de certificado ICP-Brasil, e providenciar o cadastro da ordem de indisponibilidade
+- comunicar aos três Registros de Imóveis, que encaminharão as informações à central nacional mantida pelo Operador Nacional do Sistema de Registro Eletrônico de Imóveis
+- comunicar à central nacional mantida pelo Conselho Nacional de Justiça, que irá inserir a medida de indisponibilidade no cadastro nacional, que deve ser diariamente consultado pelos Registros de Imóveis
+* tornar a ordem operativa apenas por meio da central nacional mantida pelo Operador Nacional do Sistema de Registro Eletrônico de Imóveis, vedada a utilização de outro meio
+- encaminhar o mandado ao Operador Nacional do Sistema de Registro Eletrônico de Imóveis, que o cadastrará na central nacional, ou diretamente aos Registros de Imóveis das circunscrições Alfa, Beta e Gama.
+C: Prov. 188/2024: a ordem de indisponibilidade só é operativa pela CNIB 2.0, mantida pelo ONR, vedado outro meio. Notas e RI consultam a central.
+Q O Incra constatou que certos lotes em projeto de assentamento para fins de reforma agrária, criado há três anos, tinham sido ocupados sem autorização, de modo que a respectiva posse era irregular. As famílias que ocupavam os lotes, ao serem notificadas de sua situação irregular, formularam requerimento administrativo ao Incra solicitando a sua regularização.
+| Na situação descrita, à luz das modificações introduzidas na Lei nº 8.629/1993 pela Lei nº 13.465/2017, é correto afirmar que:
+- como o projeto de assentamento não foi criado há mais de cinco anos, o requerimento não pode ser acolhido
+- um dos requisitos exigidos é o de que haja a ocupação e a exploração pelo interessado há, no mínimo, dois anos
+- como a regularização fundiária não é admitida em relação aos projetos de assentamento destinados à reforma agrária, o requerimento não pode ser acolhido
+* um dos requisitos exigidos é a quitação ou assunção, pelo interessado, dos débitos relativos ao crédito de instalação reembolsável concedido ao beneficiário original
+- um dos requisitos exigidos é o de que, se o interessado for proprietário, cotista ou acionista de sociedade empresária em atividade, esta deve ser enquadrada como microempresa.
+C: Lei 8.629, art. 26-B: regulariza-se o lote em assentamento criado há mais de 2 anos, com ocupação e exploração direta há pelo menos 1 ano, sem excedentes, e com quitação ou assunção dos débitos do crédito de instalação do beneficiário original.
+Q Mário, pessoa interessada na temática afeta à regularização fundiária, procedeu à análise da Lei nº 11.952/2009, que dispõe sobre a regularização fundiária das ocupações incidentes em terras situadas em áreas da União, no âmbito da Amazônia Legal, mediante alienação e concessão de direito real de uso de imóveis. Nesse contexto, Mário, durante os estudos, deparou-se com o seguinte conceito, previsto na legislação de regência: “exploração agropecuária, agroindustrial, extrativa, florestal, pesqueira, de turismo ou outra atividade similar que envolva a exploração do solo”.
+| Considerando as disposições da Lei nº 11.952/2009, alterada pela Lei nº 13.465/2017, está-se diante do conceito de:
+- ordenamento territorial urbano
+- exploração indireta
+- ocupação indireta
+- exploração direta
+* cultura efetiva.
+C: Lei 11.952, art. 2º: cultura efetiva é a exploração agropecuária, agroindustrial, extrativa, florestal, pesqueira, de turismo ou similar que envolva o solo. Exploração direta é a feita pelo ocupante com a família ou terceiros, ainda que assalariados.
+Q A Lei nº 6.766/1979 preconiza que o parcelamento do solo urbano poderá ser feito mediante loteamento ou desmembramento, observadas as disposições da referida legislação e as das legislações estaduais e municipais pertinentes. Ademais, ao tratar da matéria, a normativa legal definiu os requisitos urbanísticos que devem estar presentes para fins de loteamento.
+| Nesse cenário, considerando as disposições da Lei nº 6.766/1979, é correto afirmar que os loteamentos deverão atender ao seguinte requisito:
+- ao longo das águas correntes e dormentes, as áreas de faixas não edificáveis, nos loteamentos, deverão respeitar a lei estadual que aprovar o instrumento de planejamento territorial e que definir e regulamentar a largura das faixas marginais de cursos d´água naturais em área urbana consolidada, com obrigatoriedade de reserva de uma faixa não edificável para cada trecho de margem, indicada em diagnóstico socioambiental elaborado pelo estado
+- ao longo das faixas de domínio público das rodovias, a reserva de faixa não edificável, nos loteamentos, será de, no mínimo, 30 metros de cada lado, podendo ser reduzida por lei municipal ou distrital que aprovar o instrumento do planejamento territorial, até o limite mínimo de 10 metros de cada lado
+* as áreas destinadas a sistemas de circulação, a implantação de equipamento urbano e comunitário, bem como a espaços livres de uso público, serão proporcionais à densidade de ocupação prevista pelo plano diretor ou aprovada por lei municipal para a zona em que se situem
+- os lotes terão área mínima de 250 m2 e frente mínima de 10 metros, salvo quando o loteamento se destinar a urbanização específica ou edificação de conjuntos habitacionais de interesse social, previamente aprovados pelos órgãos públicos competentes
+- ao longo da faixa de domínio das ferrovias, será obrigatória a reserva, nos loteamentos, de uma faixa não edificável de, no mínimo, 50 metros de cada lado.
+C: Lei 6.766, art. 4º: áreas de circulação, equipamentos e espaços livres públicos proporcionais à densidade de ocupação prevista no plano diretor ou em lei municipal para a zona.
+
+SECAO Registro Civil
+FASE mem Livros do Registro Civil
+P Livro A = Nascimentos, inclusive por reprodução assistida
+P Livro B = Casamentos
+P Livro B-Auxiliar = Casamento religioso com efeitos civis
+P Livro C = Óbitos
+P Livro C-Auxiliar = Natimortos
+P Livro D = Proclamas
+P Livro E (1º Ofício) = Emancipação, interdição, ausência, união estável, filho de diplomata estrangeiro
+
+FASE quiz RCPN: filiação, nome e casamento
+### Filiação no RCPN
+- **Socioafetiva** (CNN, arts. 505 a 511): só **unilateral**, um ascendente socioafetivo; filho **com mais de 12 anos**; requerente maior de 18 com **16 anos de diferença**; irmãos e ascendentes não podem; **irrevogável**; pode correr em RCPN diverso do assento.
+- **Adoção:** sempre judicial. Bilateral de criança cancela o registro e lavra outro; **unilateral e de maior averbam** no assento original, sem cancelar.
+- **Relativamente incapaz** reconhece filho sem assistência: pais de 16 e 17 anos registram com a DNV.
+- **Reprodução assistida:** declaração do diretor técnico da clínica. Inseminação caseira: o oficial recusa a dupla maternidade; o juiz corregedor pode autorizar.
+- **Filho de estrangeiros a serviço de seu país:** Livro E, com a observação de que não é brasileiro.
+- **Registro tardio de incapaz internado:** o MP pede direto ao oficial.
+
+### Nome, natimorto e casamento
+- **Prenome imotivado:** maior de 18, **uma vez**, direto no RCPN. Condenado em cumprimento de pena pode alterar.
+- **Padrasto:** enteado inclui o sobrenome direto no RCPN, com anuência dele.
+- **Natimorto** (Lei 15.139/2025): Livro C-Auxiliar; os pais podem dar nome, inclusive em registro antigo; basta um deles, mas indício de abuso exige prova da concordância do outro.
+- **Habilitação:** edital por **15 dias**; oposição escrita; impugnação vai ao juiz; certificado com eficácia de **90 dias**.
+- **Casamento por procuração:** pública, com poderes especiais, **90 dias**; morte do mandante antes da celebração = casamento **inexistente**.
+- **Divórcio estrangeiro consensual puro:** averba direto; o qualificado vai ao STJ.
+- **União estável estrangeira:** sentença exige homologação; registro no Livro E.
+- **Traslado:** 1º Ofício do domicílio; sem domicílio no Brasil, **1º Ofício do DF**.
+Q Na via administrativa, o reconhecimento socioafetivo exige que o filho tenha mais de 12 anos e que o requerente seja ao menos 16 anos mais velho.
+= Certo
+C: CNN, art. 505; o filho maior de 12 consente.
+Q A adoção unilateral de criança pelo companheiro da mãe leva ao cancelamento do registro original e à lavratura de um novo.
+= Errado
+C: Averba-se a substituição do genitor no assento original, sem cancelar.
+Q Genitores de 16 e 17 anos, não emancipados e sem os pais deles, comparecem com a DNV. O oficial deve:
+- recusar até chegarem os representantes legais
+- registrar só a maternidade
+* registrar com a indicação de ambos os genitores
+- registrar e comunicar ao MP
+C: CNN, art. 501, § 4º: o relativamente incapaz reconhece sem assistência.
+Q O filho de diplomata estrangeiro a serviço de seu país, nascido no Brasil, é registrado:
+- no Livro A, como brasileiro nato
+- no Livro A, com a observação de que não é brasileiro
+* no Livro E, com a observação de que não é brasileiro
+- não é registrado no Brasil
+C: Res. CNJ 155, art. 15.
+Q Se o mandante morre antes da celebração do casamento por procuração, o casamento é anulável.
+= Errado
+C: É inexistente: o mandato se extinguiu e faltou vontade.
+Q A sentença estrangeira de divórcio consensual puro pode ser averbada direto no assento de casamento, sem homologação do STJ.
+= Certo
+C: CNN. Divórcio com guarda, alimentos ou partilha exige homologação.
+Q Natimorto é registrado no Livro A, com nome atribuído pelos pais.
+= Errado
+C: Livro C-Auxiliar; os pais podem dar nome (Lei 15.139/2025).
+
+FASE mem Prazos do Registro Civil e da família
+P Registro de nascimento = 15 dias; até 3 meses se a mais de 30 km
+P Edital de proclamas = Afixado por 15 dias
+P Eficácia da habilitação para o casamento = 90 dias
+P Procuração para casamento = Pública, poderes especiais, eficácia de 90 dias
+P Procuração para divórcio por escritura = Pública, poderes especiais, validade de 30 dias
+P Socioafetiva no RCPN: idade do filho = Mais de 12 anos, e ele consente
+P Socioafetiva: diferença mínima de idade = 16 anos
+P Alteração imotivada do prenome = Após os 18 anos, uma única vez
+
+FASE erros Seus erros · Registro Civil I
+Q Mauro e Isabel comparecem ao Registro Civil das Pessoas Naturais com o objetivo de reconhecer, de forma conjunta, a filiação socioafetiva de uma criança, já registrada com filiação biológica estabelecida. Alegam convivência contínua e vínculo afetivo consolidado, sem qualquer litígio ou oposição de Lúcio e Joana, genitores biológicos.
+| Diante desse cenário, o oficial deve:
+* recusar o pedido na via administrativa
+- admitir o reconhecimento conjunto, se comprovado o vínculo socioafetivo
+- averbar a multiparentalidade após manifestação do Ministério Público
+- admitir o reconhecimento conjunto, desde que haja consenso entre os envolvidos
+- analisar qual a melhor solução para a criança, decidindo de acordo com essa percepção.
+C: Socioafetiva no RCPN é só UNILATERAL (CNN, art. 510): o pedido conjunto de dois pais socioafetivos deve ser recusado na via administrativa.
+Q Maria almeja reconhecer a maternidade socioafetiva de Joana, de 13 anos de idade, em cujo registro de nascimento consta que ela é filha de Pedro e Antônia. Esse reconhecimento seria feito perante o Oficial do Registro Civil das Pessoas Naturais (ORCPN). Uma conhecida lhe informou que, a seu ver:
+| I. o reconhecimento, uma vez efetivado, não poderá ser revogado por Maria;
+| II. Maria deve ser pelo menos 15 anos mais velha que Joana;
+| III. o requerimento pode ser processado por ORCPN diverso daquele em que foi lavrado o assento de nascimento.
+| Ao analisar a sistemática vigente, Maria concluiu corretamente, em relação a essas três informações, que:
+- apenas a informação I está certa
+- apenas a informação II está certa
+* apenas as informações I e III estão certas
+- apenas as informações II e III estão certas
+- as informações I, II e III estão certas.
+C: Socioafetiva: irrevogável (I certa) e pode ser processada em RCPN diverso do assento (III certa). A diferença mínima de idade é de 16 anos, não 15 (II errada).
+Q Lúcia e Eduardo comparecem ao Registro Civil das Pessoas Naturais para registrar o nascimento de seu filho. Lúcia tem 16 anos de idade e Eduardo, 17 anos. Ambos são solteiros, não emancipados e estão desacompanhados de seus representantes legais. Apresentam Declaração de Nascido Vivo regularmente preenchida, com indicação de ambos como genitores, e manifestam vontade de constarem como mãe e pai no assento de nascimento.
+| Nesse caso, o registrador deve:
+* realizar o registro com indicação de ambos os genitores
+- recusar-se a fazer o registro até o comparecimento dos representantes legais de ambos
+- realizar o registro apenas da maternidade, exigindo assistência para o reconhecimento da paternidade
+- realizar o registro e comunicar posteriormente ao Ministério Público
+- realizar o registro sem indicação de filiação, instaurando averiguação oficiosa.
+C: CNN, art. 501, § 4º: reconhecimento por relativamente incapaz independe de assistência. Pais de 16 e 17 anos registram com a DNV e constam ambos no assento.
+Q A criança X, filha de Pedro e João, casal homoafetivo que vive em união estável, foi havida a partir do emprego de técnicas de reprodução assistida em uma clínica destinada a esse objetivo.
+| Na situação descrita, é correto afirmar, em relação ao assento de nascimento de X, a ser realizado do Registro Civil das Pessoas Naturais, que:
+- indicará a ascendência paterna e materna
+- pressupõe o comparecimento de Pedro e João ao cartório para o ato de registro
+- preserva a ascendência biológica para fins de proteção dos direitos de X em relação à parturiente e ao doador
+- contará com a averbação do nome da parturiente, responsável pela gestação por substituição, o que não será informado nas certidões a serem emitidas
+* exige a apresentação de declaração, com firma reconhecida, do diretor técnico da clínica em que foi realizada a reprodução assistida, indicando que X foi gerada por reprodução assistida heteróloga, e o nome dos beneficiários.
+C: Reprodução assistida: exige declaração do diretor técnico da clínica, com firma reconhecida, indicando a técnica e os beneficiários. Casal homoafetivo: assento sem distinguir ascendência paterna ou materna.
+Q Lívia e Mariana, casadas desde 2020, de comum acordo realizaram procedimento de autoinseminação caseira, utilizando sêmen voluntariamente cedido por um amigo do casal para tal finalidade. Em janeiro de 2024, Mariana constatou que estava grávida.
+| Após o nascimento de Miguel, o casal dirigiu-se ao Registro Civil de Pessoas Naturais (RCPN) portando identidade, declaração de nascido vivo da criança e certidão de casamento. Todavia, o oficial consignou apenas Mariana na filiação da criança, ao fundamento de que o Provimento nº 149/2023 do CNJ somente autoriza o registro de dupla maternidade quando oriunda de reprodução assistida, realizada em clínica médica.
+| Nesse caso, é correto afirmar que o registrador agiu:
+- mal, pois deveria ter suscitado dúvida ao juiz corregedor antes de registrar o nascimento de Miguel
+- bem, pois, embora o STF tenha reconhecido a inconstitucionalidade da vedação instituída pelo CNJ, o casal não apresentou autorização expressa do doador do sêmen, pai biológico do bebê
+- mal, pois, segundo o STF, a recusa revela distinção inconstitucional entre casais homoafetivos, discriminando os que não têm meios de custear a reprodução assistida em clínica médica e afrontando o decidido na ADPF 132 e na ADI 4277
+* bem, pois deve observar o que dispôs o CNJ, mas o juiz corregedor poderá autorizar o registro, amparado em decisão do STJ, no sentido de que é possível presumir a maternidade da mãe não biológica, por analogia ao Art. 1.597, V, do Código Civil
+- bem, pois o STF reputou constitucional a distinção de tratamento entre as hipóteses de inseminação caseira e de reprodução assistida, justificada no interesse de proteger a criança de tráfico de pessoas, adoção à brasileira e “barriga de aluguel” remunerada.
+C: Inseminação caseira: o oficial segue o CNN e recusa a dupla maternidade, mas o juiz corregedor pode autorizar com base no STJ (presunção por analogia ao CC, art. 1.597, V).
+Q Pedro é companheiro de Antônia há 15 anos. Em razão da solidez desse relacionamento, decidiu requerer a adoção semiplena de Maria, de 10 anos de idade, filha de Antônia e de Inácio. Ressalte- se que o genitor biológico de Maria se encontra em lugar incerto e não sabido e não tem qualquer contato com a criança desde o seu nascimento.
+| Na situação descrita, é correto afirmar que, preenchidos os demais requisitos exigidos, a referida adoção:
+- pode ser requerida diretamente ao oficial do Registro Civil das Pessoas Naturais
+* acarreta a averbação da substituição do nome de Inácio pelo nome de Pedro, sem cancelamento do registro de nascimento primitivo de Maria
+- deve ser submetida ao Ministério Público, pelo oficial do Registro Civil das Pessoas Naturais, e, se o parecer for negativo, ao juízo competente
+- acarreta a averbação das novas informações afetas à ascendência paterna de Maria, devendo ser mencionados os dados do processo judicial nas certidões emitidas
+- acarreta a lavratura de um novo registro de nascimento no Cartório de Registro Civil da circunscrição de residência de Pedro, caso corresponda a circunscrição distinta daquela em que se encontra o assento original.
+C: Adoção é sempre judicial. Na unilateral, AVERBA-SE a substituição do pai no assento original, sem cancelar o registro (Prov. 191/2025).
+Q João, pessoa absolutamente incapaz, que aparentava ter cerca de 25 anos de idade, estava internado em hospital psiquiátrico em razão de patologias congênitas, não tendo familiares conhecidos ou registro de nascimento em poder do diretor do nosocômio. Acresça-se que a ausência da certidão de nascimento vinha obstando a fruição de certos benefícios por João.
+| Na situação descrita, é correto afirmar que o registro de nascimento:
+* pode ser requerido pelo Ministério Público diretamente ao oficial de registro civil competente
+- deve ser requerido ao oficial do registro civil, pelo Ministério Público ou pelo diretor do nosocômio, que o submeterá, após a devida instrução, ao juízo competente
+- deve ser requerido ao juízo competente, apenas pelo Ministério Público, instruindo-se o pedido com os elementos informativos disponíveis, incluindo atestado médico com a idade aparente de João
+- deve ser requerido ao juízo competente, pelo Ministério Público ou pelo diretor do nosocômio, instruindo-se o pedido com os elementos informativos disponíveis, incluindo atestado médico com a idade aparente de João
+- deve ser realizado diretamente pelo oficial do registro civil, mediante requerimento de qualquer pessoa, desde que fornecidos elementos que individualizem João, procedendo-se à averbação, no assento, de que se trata de registro tardio.
+C: CNN, art. 492: registro tardio de incapaz internado sem família conhecida pode ser requerido pelo MP DIRETAMENTE ao oficial, sem juiz.
+Q Pedro nasceu do relacionamento entre João e Maria. Quinze dias após o nascimento, ocorrido na residência dos pais de Maria, esta última compareceu ao Ofício do Registro Civil das Pessoas Naturais da circunscrição de residência dos seus pais e solicitou a realização do registro de nascimento de Pedro. O oficial, no entanto, duvidou da declaração de nascimento realizada por Maria, já que não lhe foi apresentado nenhum documento oficial comprobatório da ocorrência desse fato.
+| Na sistemática da Lei nº 6.015/1973, é correto afirmar que:
+* o oficial pode ir à casa de Pedro verificar a sua existência e realizar o registro
+- a declaração de nascimento não pode ser realizada por Maria, salvo se comprovada a falta ou o impedimento de João
+- como foi ultrapassado o prazo legal para a realização do registro de nascimento, Maria deve solicitá-lo judicialmente
+- é vedada a realização do registro de nascimento desacompanhado de atestado médico descrevendo as características físicas de Pedro
+- o oficial deve submeter os fatos ao Ministério Público para que se pronuncie sobre a realização do registro, com posterior apreciação pelo juízo competente.
+C: LRP: havendo dúvida sobre a declaração, o oficial pode ir à casa do recém-nascido, exigir atestado médico ou ouvir duas testemunhas. O prazo de 15 dias não havia vencido.
+Q Rudolf, de nacionalidade austríaca, é adido militar na Embaixada da Áustria no Brasil. Sua esposa, Fátima, nacional da Tanzânia, ingressa posteriormente no Brasil com visto de turista, em avançado estado de gravidez. Enquanto Fátima se encontra no Brasil, dá à luz um menino, Hassam, filho do casal. Rudolf comparece ao cartório para fazer o registro do nascimento.
+| O oficial de registro deve:
+- recusar-se a registrar, uma vez que a criança não tem nacionalidade brasileira
+- recusar-se a registrar, por estar caracterizado o chamado turismo obstétrico, em que a estrangeira grávida ingressa no país para obter nacionalidade brasileira para o filho que está por nascer
+- lavrar o registro no Livro A, com a observação de que a criança não tem nacionalidade brasileira
+* lavrar o registro no Livro E, com a observação de que a criança não tem nacionalidade brasileira
+- lavrar o registro no Livro A, atribuindo nacionalidade brasileira, para evitar a apatridia, após verificar que na Áustria é adotado o jus sanguinis e que na Tanzânia adota-se o jus soli.
+C: Filho de estrangeiros a serviço de seu país nasce no Brasil sem nacionalidade brasileira: registro no LIVRO E do 1º Ofício, com essa observação (Res. CNJ 155, art. 15).
+
+FASE erros Seus erros · Registro Civil II
+Q Bianca, de 28 anos de idade, foi criada desde a primeira infância por seu padrasto, Jonas, com quem possui forte vínculo afetivo. Desejando homenageá-lo, ela comparece perante o oficial do Registro Civil das Pessoas Naturais de sua residência e requer a inclusão do sobrenome de Jonas em seu assento de nascimento. O padrasto acompanha Bianca ao cartório e manifesta expressamente a sua concordância com o pedido.
+| À luz das disposições da Lei de Registros Públicos, é correto afirmar que o requerimento formulado:
+* comporta deferimento direto pelo oficial de registro civil, dispensada a via judicial, mediante a anuência do padrasto e a preservação dos apelidos de família originais da enteada
+- depende da instauração de procedimento administrativo com a prévia oitiva do Ministério Público, órgão competente para atestar a legitimidade dos motivos da retificação patronímica no registro
+- encontra óbice na preclusão temporal do direito potestativo, visto que a alteração do designativo familiar dispensa a via judicial desde que requerida no primeiro ano da maioridade da interessada
+- autoriza a averbação da referida inclusão patronímica no assento de nascimento, condicionada à exclusão concomitante do sobrenome do genitor biológico, buscando obstar a multiplicidade de patronímicos
+- demanda a propositura de ação judicial para a devida comprovação do vínculo socioafetivo, afastando-se a competência do registrador para a modificação do assento de nascimento na esfera extrajudicial.
+C: LRP, art. 57, § 8º: o enteado inclui o sobrenome do padrasto DIRETO no RCPN, com a anuência dele e mantendo os apelidos de família originais. Sem juiz e sem MP.
+Q Merrelwelvelsson Sá foi preso por sequestro e tráfico internacional de crianças em operação da Polícia Federal, e condenado definitivamente a 25 anos de prisão. A operação conferiu extrema notoriedade a Merrelwelvelsson.
+| Anos depois, já em regime aberto, o apenado apresenta ao RCPN requerimento de alteração de prenome para chamar-se Marcello Sá, alegando que não consegue se empregar, formar família nem criar vínculos na comunidade. Sustenta que a mudança é fundamental para assegurar seu direito ao esquecimento e à ressocialização, inviabilizados por seu nome inconfundível. O requerimento foi instruído com toda a documentação necessária, inclusive com certidão positiva de execução criminal.
+| O registrador civil deverá:
+- condicionar o requerimento de alteração de nome a prévia autorização judicial, tendo em vista que o requerente ainda está cumprindo pena
+* acatar o requerimento de alteração de nome, haja vista a inexistência de óbice legal a tanto, procedendo às comunicações aos órgãos pertinentes
+- recusar o requerimento de alteração de nome, tendo em vista que os direitos políticos do condenado permanecem suspensos durante o cumprimento da pena, na forma do Art. 15, III, da Constituição da República
+- recusar o requerimento de alteração de nome, tendo em vista a inexistência de direito ao esquecimento enquanto não extinta a pena, o que dificultaria sobremaneira o controle social sobre as consequências do crime
+- recusar o requerimento de alteração de nome enquanto subsistirem efeitos da condenação, evitando que a mudança se preste a fraudar a ficha de antecedentes criminais e o controle do cumprimento da pena por Merrelwelvelsson.
+C: Não há óbice legal à alteração de prenome de quem cumpre pena: o RCPN acolhe e faz as comunicações aos órgãos pertinentes. Não cabe exigir juiz.
+Q Rodrigo e Natália esperavam o nascimento de seu filho, cujo nome escolheram no início do namoro: Roberto, em homenagem ao avô de Natália. O parto estava previsto para 15/09/2015, mas, na véspera, Natália foi atropelada e o feto não resistiu.
+| Em 2026, Rodrigo e Natália, que nunca se recuperaram do trauma, se divorciam. Rodrigo, então, comparece ao Registro Civil das Pessoas Naturais visando a atribuir nome a seu filho natimorto, se bem que agora deseja que ele se chame Rodrigo Jr., porque, segundo declara, não quer mais homenagear ninguém da família da ex.
+| Nesse caso, o delegatário deverá:
+- reconhecer a caducidade para retificação do registro, fins de atribuição de nome
+- proceder ao registro com o nome escolhido pelo pai, independentemente de qualquer outra providência
+- condicionar o registro ao comparecimento da genitora, porque a atribuição de nome é prerrogativa que deve ser exercida por ambos os genitores
+- recusar o registro, porque o nascimento sem vida ocorreu antes da Lei nº 15.139/2025, que instituiu o direito dos pais a darem nome a filhos natimortos, acrescendo o §3º ao Art. 51 da Lei de Registros Públicos
+* condicionar o registro à demonstração de que a genitora concorda com a alteração do nome previamente acordado (de Roberto para Rodrigo Jr.), porquanto, embora não seja necessária a presença de ambos os genitores no ato, há indícios de atuação abusiva de Rodrigo.
+C: Lei 15.139/2025: os pais podem dar nome ao natimorto, inclusive em registro antigo, bastando um deles. Havendo indício de abuso (mudar o nome antes acordado), exige-se prova da concordância do outro.
+Q Maria, brasileira nata, era casada com Johan, de nacionalidade alemã. No entanto, no último ano, o vínculo conjugal foi dissolvido no estrangeiro por força de sentença judicial de divórcio consensual puro. Ao retornar ao território brasileiro, Maria consultou um especialista em relação à possibilidade, ou não, de promover a averbação da referida sentença em cartório de registro civil das pessoas naturais.
+| Foi corretamente explicado a Maria que, à luz do Provimento nº 149/2023, que institui o Código Nacional de Normas da Corregedoria Nacional de Justiça do Conselho Nacional de Justiça - Foro Extrajudicial (CNN/CN/CNJ-Extra), a referida averbação:
+* pode ser realizada diretamente no assento de casamento, independentemente de prévia homologação
+- pressupõe a concessão de exequatur, pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça, conforme o caso
+- pressupõe a homologação da sentença estrangeira pelo Superior Tribunal de Justiça, sendo ainda exigido o seu cumprimento ou execução em juízo federal
+- pressupõe a homologação de sentença estrangeira pelo Superior Tribunal de Justiça, independentemente do seu cumprimento ou execução em juízo federal
+- pode ser realizada, observados os trâmites legais, sendo permitido que Maria volte a usar o nome de solteira, caso manifeste esse desiderato no momento da averbação.
+C: CNN: sentença estrangeira de divórcio consensual PURO é averbada direto no assento de casamento, sem homologação do STJ. Divórcio qualificado (guarda, alimentos, partilha) exige homologação.
+Q John, de nacionalidade americana, e Maria, de nacionalidade brasileira, viviam em união estável em determinado país da América Central. Após alguns anos, o casal se separou. Ato contínuo, Maria ingressou com ação judicial, no foro do antigo domicílio do casal, com o objetivo de que fosse declarada a dissolução da união estável, considerando o período em que viveu com John, tendo obtido o provimento jurisdicional almejado. Ao retornar ao território brasileiro, Maria decidiu realizar o registro dessa sentença no Registro Civil das Pessoas Naturais.
+| Nessa situação, à luz da sistemática vigente, o registro do título estrangeiro:
+* pressupõe a sua prévia homologação
+- será feito no Livro E do Registro Civil das Pessoas Naturais em que Maria teve sua última residência
+- é admitido caso Maria demonstre que a legislação estrangeira contempla instituto similar ao da união estável brasileira
+- é admitido caso tenha sido devidamente legalizado ou apostilado e esteja acompanhado de tradução juramentada
+- é admitido caso Maria obtenha a sua conversão em título brasileiro, consignando o histórico transnacional do convívio more uxorio.
+C: Sentença estrangeira de dissolução de união estável precisa de homologação do STJ antes de ir ao RCPN. Título estrangeiro só entra sem isso se for de união regida pela lei brasileira.
+Q Ava, brasileira, solteira, registrada no 4º Ofício do RCPN do Rio de Janeiro, mudou-se para o Egito, onde veio a se casar com Martin. O casal estabeleceu domicílio no Cairo, onde Ava veio a óbito em 2024. Para realizar o inventário dos bens imóveis de Ava situados no Brasil, o juízo orfanológico exigiu as certidões de casamento e de óbito de Ava. Ambos os atos foram registrados no Egito, pela autoridade local.
+| Para realizar o traslado dos assentos para o Brasil, Martin deverá apresentar, além da certidão de nascimento de Ava:
+* requerimento assinado ao 1º Ofício do RCPN do Distrito Federal, instruído com as certidões de casamento e óbito de Ava, legalizadas por autoridade consular brasileira e traduzidas por tradutor público juramentado
+- requerimento assinado ao 4º Ofício do RCPN do Rio de Janeiro, instruído com as certidões de casamento e óbito de Ava, legalizadas por autoridade consular brasileira e traduzidas por tradutor público juramentado
+- requerimento assinado ao 1º Ofício do RCPN do Distrito Federal, instruído com a tradução juramentada das certidões de casamento e óbito de Ava e seu posterior apostilamento, sendo dispensada a legalização consular se os documentos forem originais
+- requerimento assinado ao 4º Ofício do RCPN do Rio de Janeiro, instruído com a tradução juramentada das certidões de casamento e óbito de Ava e seu posterior apostilamento, sendo dispensada a legalização consular se os documentos forem originais
+- requerimento assinado ao 4º Ofício do RCPN do Rio de Janeiro, instruído com as certidões de casamento e óbito de Ava, falecida, legalizadas por autoridade consular brasileira, cuja firma deverá ter a autenticidade atestada por oficial brasileiro, e traduzidas por tradutor público juramentado.
+C: Traslado de assento estrangeiro (Res. 155): sem domicílio no Brasil, vai ao 1º Ofício do DF, com as certidões legalizadas pelo consulado brasileiro e traduzidas por tradutor juramentado (o gabarito exige a legalização consular).
+Q Com o objetivo de constituir um núcleo familiar, José e Maria buscaram informações sobre o processo de habilitação para o casamento. Dessa forma, o casal tomou conhecimento de que o requerimento de habilitação para o casamento será firmado por ambos os nubentes, de próprio punho, ou, a seu pedido, por procurador, devendo ser instruído com determinados documentos.
+| Nesse cenário, considerando as disposições do Código Civil, é correto afirmar que:
+- estando em ordem a documentação, o oficial extrairá o edital, que será afixado, durante dez dias, nas circunscrições do Registro Civil de ambos os nubentes e será publicado na imprensa local, vedada a dispensa da publicação em caso de urgência
+- tanto os impedimentos quanto as causas suspensivas serão opostos, por escrito ou oralmente, preferencialmente instruídos com as provas do fato alegado ou com a indicação do lugar onde possam ser obtidas
+- caso haja requerimento dos nubentes, o oficial de registro os esclarecerá a respeito dos fatos que possam ocasionar a invalidade do casamento, bem como sobre os diversos regimes de bens
+* caso haja impugnação do oficial, do Ministério Público ou de terceiro, a habilitação será submetida ao juiz
+- a eficácia da habilitação será de 120 dias, a contar da data do requerimento inicial desta.
+C: CC, art. 1.526, parágrafo único: havendo impugnação do oficial, do MP ou de terceiro, a habilitação vai ao juiz. Edital por 15 dias (dispensável na urgência), oposição só por escrito e certificado com eficácia de 90 dias.
+Q Henrique, brasileiro residente no exterior, decidiu casar-se com Camila, residente no Brasil. Para tanto, outorgou procuração pública com poderes especiais para casamento, lavrada em 1º de fevereiro de 2024, nomeando seu primo João como representante para a celebração do matrimônio.
+| Em 10 de fevereiro de 2024, Henrique e Camila requereram a habilitação para o casamento, que foi regularmente processada, com publicação de proclamas e expedição da certidão de habilitação em 20 de março de 2024. O casamento foi designado e celebrado no dia 10 de abril de 2024, às 18h, perante autoridade competente, com a presença de duas testemunhas e de João, na qualidade de procurador de Henrique.
+| Na manhã do mesmo dia, antes da cerimônia, Henrique faleceu subitamente no exterior. João e Camila, que desconheciam o óbito no momento da celebração, consumaram o ato nupcial regularmente.
+| Posteriormente, os herdeiros de Henrique tomaram conhecimento do casamento e passaram a contestar sua validade, argumentando que a morte do mandante teria extinguido o mandato antes da celebração, comprometendo o consentimento e a própria existência jurídica do vínculo.
+| À luz do Código Civil, é correto afirmar que o casamento é:
+* inexistente, pois a morte do mandante extingue o mandato e, consequentemente, implica ausência de consentimento no momento da celebração
+- anulável, pois o consentimento de Henrique, manifestado na procuração, foi extinto pela sua morte antes da celebração, configurando vício que compromete a validade do ato nupcial
+- válido, pois a morte do mandante não cessa a eficácia do mandato para casamento quando a celebração ocorre no dia designado, afastando a regra geral de extinção do mandato pela morte
+- válido em razão da boa-fé objetiva de João e Camila, que desconheciam a morte de Henrique no momento da celebração, aplicando-se por analogia as regras do mandato aparente para preservar a validade do ato nupcial
+- válido, desde que os herdeiros de Henrique não impugnem o ato no prazo decadencial previsto no Código Civil, operando-se a convalidação pelo decurso do tempo na ausência de insurgência dos interessados.
+C: A morte do mandante extingue o mandato (CC, art. 682, II): no momento da celebração não havia vontade de Henrique, e o casamento é inexistente. Revogação ignorada pelo mandatário é outra hipótese (anulabilidade).
+
+SECAO Notas, RTD e teoria geral
+FASE mem Livros do RTD, RCPJ e Notas
+P RTD · Livro B = Trasladação integral, com eficácia contra terceiros
+P RTD · Livro C = Inscrição por extrato, com data certa
+P RTD · Livro F = Conservação: só o requerente acessa
+P RTD · Livro D = Indicador pessoal
+P RCPJ · Livro A = Sociedades simples, associações, fundações e partidos
+P RCPJ · Livro B = Matrícula de jornais, oficinas e emissoras
+P Notas · conciliação e mediação = Livro exclusivo, numeração que não se interrompe
+
+FASE quiz Notas, RTD e teoria geral
+### Notas e inventário extrajudicial
+- **Res. 35 com a Res. 571/2024:** consenso e advogado sempre; tabelião de livre escolha.
+- **Herdeiro incapaz:** escritura possível, quinhão em parte ideal de cada bem, sem atos de disposição, com **parecer favorável do MP**.
+- **Venda antecipada** (art. 11-A): inventariante vende por escritura, sem juiz; despesas pagas em até **1 ano**; o bem segue no acervo para emolumentos, quinhões e ITCMD, mas não é partilhado.
+- **Divórcio com filho incapaz:** escritura se guarda, visitas e alimentos já foram resolvidos em juízo. Procuração com validade de **30 dias**.
+- **VGBL e PGBL** pagos a beneficiário: sem ITCMD.
+- **Comunicação ao Município:** logo após a escritura, à **plataforma do CNB**.
+- **CENSEC:** mantida pelo CNB sem ônus para o CNJ; **4 módulos** (RCTO, CESDI, CEP e sinal público); integração obrigatória.
+- **e-Notariado:** escritura de imóvel pelo tabelião do município do imóvel ou do domicílio do adquirente; ata, pelo local do fato.
+
+### RTD e RCPJ
+- **Livro F do RTD** (conservação): acesso só do requerente, salvo fisco ou juiz; não gera efeito contra terceiros.
+- **Livro B** (integral) e **Livro C** (extrato): eficácia contra terceiros.
+- **Competência residual** do RTD para o que não cabe a outro ofício.
+- **Partido político:** RCPJ do local da sede, depois o TSE.
+- **RCPJ Livro B:** matrícula de jornais, oficinas e emissoras; alterações em 8 dias.
+- Nome da PJ não pode ter "cartório", "registro", "notas" etc.; objeto ilícito: o oficial suscita dúvida.
+- **Prov. 242/2026:** Número Nacional de Protocolo único; assinatura avançada ou qualificada para apresentação eletrônica.
+
+### Teoria geral, COAF e competência
+- **Responsabilidade** (Lei 8.935, art. 22): **subjetiva**, prescrição em **3 anos**; o Estado responde objetivamente (Tema 777). Ato anterior à Lei 13.286/2016: objetiva do titular que o praticou.
+- **Interinidade:** substituto mais antigo, por no máximo **6 meses improrrogáveis**. Não pode quem tem condenação colegiada contra a fé pública, transitada por corrupção ou colegiada por crime eleitoral com prisão.
+- **Penas:** repreensão, multa, suspensão por **90 dias prorrogáveis por 30**, perda da delegação.
+- **UIF:** espécie **≥ R$ 100 mil** comunica sem análise; no RI, atenção a doação a não parente com venal ≥ R$ 100 mil e a sociedades dissolvidas que voltaram à atividade.
+- **LGPD:** *by default* = proteção por padrão, constante; *by design* = desde a concepção.
+- **Apostila:** facultativa para serviços do interior; numeração única nacional; dispensada se o país de destino não exige legalização.
+- **Competência:** prazo registral é da **União**; emolumentos são taxa e o Estado pode isentar; reorganizar serventias exige lei de **iniciativa do TJ** e concurso.
+Q A CENSEC é integrada por três módulos: RCTO, CESDI e CEP.
+= Errado
+C: São quatro módulos, com o sinal público. Foi o seu erro.
+Q Tabelião de notas lavra escritura de compra e venda de imóvel urbano. A comunicação ao Município é feita:
+* logo após a escritura, por meio eletrônico, à plataforma do Colégio Notarial do Brasil
+- só depois do registro no RI, pelo ONR
+- mensalmente, direto à Prefeitura
+- não é exigida
+C: CNN, art. 184-A.
+Q Confissão de dívida registrada no RTD para conservação pode ser consultada por banco que justifique interesse em apurar o endividamento do devedor.
+= Errado
+C: Livro F: acesso só do requerente, salvo fisco ou juiz (art. 127-A).
+Q A responsabilidade civil de notários e registradores por ato praticado hoje é:
+- objetiva, com prescrição em 5 anos
+* subjetiva, com prescrição em 3 anos contados da lavratura do ato
+- subjetiva, com decadência em 5 anos
+- objetiva, com prescrição em 3 anos
+C: Lei 8.935, art. 22.
+Q Pagamento em espécie de R$ 50 mil no tabelionato de protesto obriga comunicação à UIF independentemente de análise.
+= Errado
+C: O gatilho automático é igual ou superior a R$ 100 mil.
+Q Lei estadual que reduz o prazo de registro de títulos e isenta entidades beneficentes de emolumentos é:
+- totalmente válida
+- totalmente inválida
+* inconstitucional só quanto ao prazo registral
+- inconstitucional só quanto aos emolumentos
+C: Prazo registral é da União (art. 22, XXV); isenção de taxa o Estado pode dar.
+Q O partido político adquire personalidade civil com o registro no RCPJ do local da sede, antes do registro no TSE.
+= Certo
+C: Lei 9.096, art. 8º.
+
+FASE mem Números da teoria geral
+P Prescrição da reparação contra notário = 3 anos da lavratura do ato
+P Interinidade do substituto mais antigo = Até 6 meses improrrogáveis
+P Suspensão do delegatário = 90 dias, prorrogáveis por mais 30
+P Espécie que obriga comunicar à UIF = Igual ou superior a R$ 100 mil
+P Módulos da CENSEC = Quatro: RCTO, CESDI, CEP e sinal público
+P Despesas pagas após venda de bem do espólio = Em até 1 ano da venda
+P Bem de família voluntário = Até 1/3 do patrimônio líquido
+
+FASE erros Seus erros · Notas e RTD
+Q Foi lavrada escritura pública de compra e venda de imóvel urbano, situado no Município Beta, em que Joana e Maria figuram, respectivamente, como vendedora e compradora, ato praticado no Tabelionato de Notas da Circunscrição X. Após a prática do ato, um empregado da serventia questionou o tabelião em relação à necessidade, ou não, de ser realizada comunicação à Prefeitura do Município Beta.
+| O tabelião respondeu corretamente que a comunicação:
+* é remetida, por meio eletrônico, à plataforma mantida pelo Colégio Notarial do Brasil
+- somente é remetida por ocasião do registro da compra e venda no Registro de Imóveis
+- é remetida, por meio eletrônico, à plataforma mantida pelo Operador Nacional do Sistema de Registro Eletrônico de Imóveis
+- não é exigida, embora o acesso aos atos praticados na serventia deva ser franqueado ao Município Beta, mediante convênio padronizado
+- deve ser remetida mensalmente pela serventia, por meio eletrônico e mediante recibo de entrega, ao município no qual o imóvel está localizado.
+C: CNN, art. 184-A: a mudança de titularidade do imóvel é comunicada logo após a escritura, por meio eletrônico, à plataforma do Colégio Notarial do Brasil (CNB/CF), sem esperar o registro.
+Q Joana, que atua em um Ofício de Notas, recepcionou uma colega de trabalho recém-admitida, tendo-lhe questionado, a título de treinamento, conforme orientação do oficial, sobre o funcionamento da Central Eletrônica Notarial de Serviços Compartilhados (CENSEC), os módulos que a integram e o vínculo que os tabeliães possuem com ela. A colega de Joana informou que, a seu ver, a CENSEC:
+| I. é mantida sem ônus para o Conselho Nacional de Justiça;
+| II. é integrada por três módulos, que são o Registro Central de Testamentos On-Line, a Central de Escrituras de Separação, Divórcios e Inventários, e a Central de Escrituras e Procurações; e
+| III. é integrada, obrigatoriamente, por todos os tabeliães de notas e oficiais de registro que pratiquem atos notariais.
+| Em relação às afirmações da colega, Joana respondeu corretamente que:
+- todas estão certas
+- apenas a afirmação I está certa
+- apenas a afirmação II está certa
+* apenas as afirmações I e III estão certas
+- apenas as afirmações II e III estão certas.
+C: CENSEC: mantida pelo CNB/CF sem ônus para o CNJ; QUATRO módulos (RCTO, CESDI, CEP e sinal público); integração obrigatória de todos que praticam atos notariais. Só I e III certas.
+Q Maria, residente em uma pequena cidade do interior do Estado Delta, concluiu o ensino médio em uma escola particular. Pouco tempo depois, sua família decidiu sair do território brasileiro e se mudar para o exterior, o que a levou a reunir o seu histórico escolar e o certificado de conclusão com o objetivo de poder cursar uma faculdade no país de destino. Como esse país é signatário da Convenção sobre a Eliminação da Exigência de Legalização de Documentos Públicos Estrangeiros (Convenção da Apostila), Maria foi informada sobre a necessidade de emissão de uma apostila, o que a levou a comparecer perante o Tabelionato de Notas da circunscrição de sua residência. Nessa ocasião, foi-lhe corretamente informado que o apostilamento:
+- pode ter por objeto apenas documentos públicos, o que não é o caso
+* é realizado de modo facultativo pelos serviços de notas do interior
+- é realizado diretamente junto ao Conselho Nacional de Justiça, por meio de sistema próprio
+- é realizado apenas pelos serviços escolhidos pela Corregedoria Geral da Justiça, com base em critérios demográficos e georreferenciados
+- é realizado de modo obrigatório por todos os serviços de notas e de registro, mas é possível a dispensa se forem expostos motivos justificados, devidamente acolhidos.
+C: A apostila é facultativa para os serviços notariais e de registro do interior (Res. CNJ 228; CNN). O histórico da escola particular também pode ser apostilado.
+Q Maria, de nacionalidade brasileira, almejava a legalização de documentos pessoais produzidos no território nacional, de modo que viessem a surtir efeitos no país Alfa, parte da Convenção sobre a Eliminação da Exigência de Legalização de Documentos Públicos Estrangeiros, e onde passaria a residir em futuro próximo.
+| Nessa situação, à luz da Resolução CNJ nº 228/2016, é correto afirmar que:
+- a aposição de apostila é regida pelas normas do Ministério das Relações Exteriores
+- a apostila de autenticação seguirá numeração serial própria no âmbito de cada ente federativo
+* não é exigida a aposição de apostila caso a legislação em vigor de Alfa afaste o ato de legalização diplomática ou consular
+- a aposição de apostila é de competência da Corregedoria Nacional de Justiça, que pode delegá-la a pessoas jurídicas de direito público e a órgãos públicos ou privados
+- a aposição de apostila pela Corregedoria-Geral de Justiça de cada Estado membro pressupõe o prévio aceite da representação consular ou diplomática de Alfa.
+C: Res. CNJ 228: dispensa-se a apostila quando a legislação do país de destino afasta a legalização. A numeração é única nacional, a competência é do CNJ e não depende de aceite consular.
+Q Nos termos do Código Nacional de Normas da Corregedoria Nacional de Justiça do Conselho Nacional de Justiça, os serviços notariais e de registro optantes pela prestação do serviço de conciliação e de mediação deverão instituir livro sobre a matéria, cuja abertura atenderá às normas estabelecidas pelas Corregedorias Gerais da Justiça dos Estados, do Distrito Federal e dos Territórios.
+| Nesse cenário, considerando as disposições do Provimento nº 149/2023 da Corregedoria Nacional de Justiça, é correto afirmar que:
+- o livro sob a responsabilidade de um escrevente é de seu uso privativo, permitida a utilização por outro escrevente excepcionalmente, mediante fundamentação idônea do último, lançada e datada no livro de carga
+- os termos de audiência de conciliação ou de mediação serão lavrados em livro privativo, permitida a sua utilização para outros fins apenas com autorização prévia do notário ou do registrador
+* os números de ordem dos termos de conciliação e de mediação não serão interrompidos ao final de cada livro, mas continuarão indefinidamente nos livros seguintes da mesma espécie
+- os livros obedecerão aos modelos de uso corrente, aprovados pelo corregedor-geral da Justiça do Estado onde está localizada a serventia extrajudicial
+- a adoção simultânea de mais de um livro de conciliação e de mediação é vedada, inclusive para lavratura de audiências por meio eletrônico.
+C: CNN, art. 43: na conciliação e mediação, a numeração dos termos não se interrompe ao fim do livro; o livro é exclusivo e o de escrevente é de uso exclusivo dele.
+Q Após o falecimento de Carlos, seus herdeiros, todos maiores e capazes, optaram pela realização de inventário extrajudicial perante Tabelionato de Notas. Durante a tramitação do procedimento, verificou-se a falta de liquidez do acervo hereditário para viabilizar o pagamento de despesas do próprio inventário, incluindo o Imposto sobre Transmissão Causa Mortis e Doação (ITCMD), honorários advocatícios e emolumentos. Diante desse cenário, o inventariante, nomeado por escritura pública declaratória prévia, solicitou ao tabelião a lavratura de escritura pública de compra e venda de um imóvel pertencente ao espólio, antes da ultimação da partilha, com o objetivo de angariar recursos para quitar tais despesas.
+| Considerando a situação narrada e as disposições da Resolução nº 571/2024 do Conselho Nacional de Justiça, o tabelião de notas responsável pelo ato deverá orientar os interessados no sentido de que a alienação antecipada do referido imóvel:
+- implica a dedução do respectivo valor do monte-mor para fins de tributação, de modo que o montante auferido não compõe a base de cálculo do ITCMD
+- prescinde da forma pública para sua validade, admitindo-se a formalização por instrumento particular assinado pelo inventariante, com posterior menção na escritura definitiva
+- depende de prévia autorização judicial, em virtude da necessidade de controle jurisdicional sobre a disposição de bens do acervo hereditário antes da homologação da partilha
+- exige a anuência prévia da Corregedoria-Geral da Justiça local, que atua como órgão fiscalizador da atividade extrajudicial na proteção do patrimônio imobiliário em sucessão
+* pode ser formalizada por escritura pública, independentemente de via judicial, mediante a nomeação do inventariante e, dentre outros requisitos, a vinculação do preço recebido ou parte dele ao pagamento das despesas discriminadas relativas ao espólio.
+C: Res. 571/2024 (art. 11-A da Res. 35): o inventariante vende bem do espólio por ESCRITURA, sem juiz, vinculando o preço às despesas (ITCMD, emolumentos, honorários). O bem segue no acervo para o ITCMD.
+Q Nos termos da Resolução nº 35/2007 do Conselho Nacional de Justiça, o inventariante poderá ser autorizado, através de escritura pública, a alienar móveis e imóveis de propriedade do espólio, independentemente de autorização judicial, observadas as formalidades legais, que inclui a prestação de garantia, real ou fidejussória, pelo inventariante quanto à destinação do produto da venda para o pagamento das despesas do inventário com o pagamento dos impostos de transmissão, honorários advocatícios, emolumentos notariais e registrais e outros tributos e despesas devidos pela lavratura da escritura de inventário.
+| De acordo com a narrativa e considerando as disposições da Resolução nº 35/2007 do Conselho Nacional de Justiça, analise as afirmativas a seguir.
+| I. O prazo para o pagamento das despesas do inventário não poderá ser superior a seis meses, a contar da venda do bem, autorizada a estipulação de prazo inferior pelas partes.
+| II. Cumprida a obrigação do inventariante de pagar as despesas discriminadas, fica extinta a garantia por ele prestada.
+| III. O bem alienado será relacionado no acervo hereditário para fins de apuração dos emolumentos do inventário, cálculo dos quinhões hereditários, apuração do imposto de transmissão causa mortis, mas não será objeto de partilha, consignando-se a sua venda prévia na escritura do inventário.
+| Nesse cenário, considerando as disposições da Resolução nº 35/2007 do Conselho Nacional de Justiça, está correto o que se afirma em:
+- I, apenas
+- II, apenas
+- III, apenas
+* II e III, apenas
+- I, II e III.
+C: Art. 11-A da Res. 35: pagamento das despesas em até 1 ANO da venda (não 6 meses); cumprida a obrigação, extingue-se a garantia; o bem vendido entra no acervo para emolumentos, quinhões e ITCMD, mas não é partilhado.
+Q José firmou instrumento particular de confissão de dívida, reconhecendo dever a Felipe vultosa quantia de dinheiro e comprometendo-se a pagar em prestações anuais. Felipe promoveu a transcrição do documento no ofício de Registro de Títulos e Documentos (RTD), a fim de preservar sua existência.
+| Antes de conceder empréstimo bancário, a instituição financeira requereu ao RTD informações sobre o teor daquele documento, a fim de apurar o grau de endividamento de José.
+| Na hipótese, o registro do título será feito no Livro:
+- F da serventia, e a instituição financeira poderá obter cópia integral do título, mediante requerimento justificado
+* F da serventia, e a instituição financeira não poderá acessar seu conteúdo, sequer mediante requerimento justificado
+- B da serventia, e a instituição financeira poderá obter certidão resumida de seu teor, mediante requerimento justificado
+- E da serventia, por se tratar de instrumento particular sem eficácia executiva, e a instituição financeira não poderá obter certidão resumida de seu teor
+- B da serventia, e a instituição financeira poderá obter certidão resumida de seu teor mediante requerimento, sem necessidade de justificar seu interesse, já que a finalidade dos registros é dar publicidade aos atos registrados.
+C: Registro para conservação vai ao LIVRO F do RTD (art. 127-A): só o requerente acessa, salvo autoridade tributária ou ordem judicial. O banco não obtém nada, nem justificando.
+Q Um grupo político organizado apresenta, ao Registro Civil das Pessoas Jurídicas de um município do interior, o estatuto e os documentos constitutivos de um partido político em formação, requerendo seu registro como pessoa jurídica. O estatuto atende aos requisitos formais exigidos para associações civis.
+| Considerando o regime jurídico dos partidos políticos, é correto afirmar que o registro:
+- deve ser realizado no Tribunal Superior Eleitoral, e não no Registro Civil das Pessoas Jurídicas
+- deve ser realizado exclusivamente no Registro Civil das Pessoas Jurídicas do Distrito Federal
+- depende de autorização prévia do Tribunal Superior Eleitoral
+- somente pode ser realizado no Registro Civil das Pessoas Jurídicas após o seu deferimento no Tribunal Superior Eleitoral
+* deve ser feito no Registro Civil das Pessoas Jurídicas do local da sede do partido, sendo posteriormente registrado perante o Tribunal Superior Eleitoral para os fins legais.
+C: O partido adquire personalidade com o registro no RCPJ do local da sede e, depois, registra o estatuto no TSE (Lei 9.096, art. 8º).
+
+FASE erros Seus erros · Teoria geral
+Q Por ocasião da lavratura de determinado ato notarial, João, registrador no Estado XPTO, causou danos materiais substanciais à particular Maria. Irresignada com a situação posta, a ofendida procurou o auxílio de um advogado, buscando a adequada orientação jurídica sobre a temática.
+| Nesse cenário, considerando as disposições da Lei nº 8.935/1994, é correto afirmar que:
+- apesar da natureza objetiva da responsabilidade civil de João, na qualidade de notário, admitem-se excludentes do nexo de causalidade, como o fato exclusivo da vítima ou de terceiros; consigne-se que a pretensão de reparação civil por parte de Maria prescreverá em 3 anos
+- em conformidade com a legislação de regência, a responsabilidade civil de João, na qualidade de notário, tem natureza objetiva; consigne-se que a pretensão de reparação civil por parte de Maria está sujeita ao prazo decadencial de 5 anos
+- a responsabilidade civil de João, na qualidade de notário, tem natureza subjetiva, dispensando a demonstração do dolo ou da culpa; consigne-se que a pretensão de reparação civil por parte de Maria está sujeita ao prazo decadencial de 5 anos
+* a responsabilidade civil de João, na qualidade de notário, tem natureza subjetiva, exigindo-se a demonstração do dolo ou da culpa; consigne-se que a pretensão de reparação civil por parte de Maria prescreverá em 3 anos
+- por ausência de previsão legal específica, a responsabilidade civil de João, na qualidade de notário, tem natureza objetiva; consigne-se que a pretensão de reparação civil por parte de Maria prescreverá em 3 anos.
+C: Lei 8.935, art. 22: responsabilidade SUBJETIVA (dolo ou culpa) de notários e registradores, com prescrição em 3 anos contados da lavratura do ato. O Estado responde objetivamente (Tema 777).
+Q Em 2015, Marcelo, registrador do Zº Ofício, dolosamente, procedeu a falsa averbação na matrícula de um imóvel. Os fatos só foram descobertos em 2017, quando Marcelo já havia sido exonerado da delegação que passou, por concurso público, a Altair.
+| Nesse caso, a responsabilidade civil pelo ilícito recai:
+* direta e objetivamente sobre Marcelo
+- primariamente sobre o Estado, de maneira objetiva; e, em regresso, exclusivamente sobre Marcelo, subjetivamente
+- direta e exclusivamente sobre o Estado, de maneira objetiva, considerada a impossibilidade de regresso quanto ao atual titular da serventia Altair
+- primariamente sobre o Estado, de maneira objetiva; e, em regresso, sobre o atual titular da serventia Altair, subjetivamente por eventual culpa ou dolo em não retificar o registro iníquo
+- direta e objetivamente sobre Marcelo e, considerando a sucessão no tabelionato que não tem personalidade jurídica própria, também sobre Altair, subjetivamente por eventual culpa ou dolo em não retificar o registro iníquo.
+C: Ato praticado em 2015, antes da Lei 13.286/2016: o STJ aplica a responsabilidade objetiva e pessoal do titular que o praticou (Marcelo). O sucessor na delegação não responde por ato do antecessor. Hoje a regra é subjetiva (Lei 8.935, art. 22).
+Q Após a observância do contraditório e da ampla defesa, Dionísio foi condenado, por órgão jurisdicional colegiado, pela prática de crime contra a fé pública. Registre-se que há recurso pendente de apreciação, sem que haja o trânsito em julgado do decreto condenatório. Por outro lado, Luiz foi condenado, em decisão transitada em julgado, pelo crime de corrupção passiva. Por fim, o órgão colegiado competente condenou Bernardo pela prática de crime eleitoral, em relação ao qual a lei comina pena privativa de liberdade.
+| Nesse cenário, considerando as disposições do Código Nacional de Normas da Corregedoria Nacional de Justiça do Conselho Nacional de Justiça (Foro Extrajudicial), é correto afirmar que a designação de substituto para responder interinamente pelo expediente, em razão da vacância de serventia extrajudicial:
+- não poderá recair sobre Dionísio, mas sim sobre Luiz ou Bernardo
+- poderá recair sobre Dionísio, mas não sobre Luiz ou Bernardo
+- poderá recair sobre Dionísio e Bernardo, mas não sobre Luiz
+* não poderá recair sobre Dionísio, Luiz ou Bernardo
+- poderá recair sobre Dionísio, Luiz ou Bernardo.
+C: CNN: não pode ser interino quem tem condenação colegiada por crime contra a fé pública (mesmo sem trânsito), condenação transitada por corrupção ou condenação colegiada por crime eleitoral com pena de prisão. Nenhum dos três.
+Q Lucas, oficial de Registro de Imóveis, buscou aperfeiçoar o seu conhecimento sobre o Código Nacional de Normas da Corregedoria Nacional de Justiça do Conselho Nacional de Justiça (Foro Extrajudicial), com o objetivo de prestar um serviço mais adequado e eficiente à coletividade.
+| Nesse cenário, à luz das disposições do referido texto legal, o oficial de Registro de Imóveis deve analisar com especial atenção, operações, propostas de operação ou situações relacionadas a:
+- doações de bens imóveis ou direitos reais sobre bens imóveis para terceiros sem vínculo familiar aparente com o doador, referente a bem imóvel que tenha valor venal atribuído pelo município igual ou superior a R$ 50.000,00; caso considere a operação suspeita, o registrador de imóveis a comunicará à Unidade de Inteligência Financeira
+- registro de aquisição de imóveis por pessoas jurídicas de direito privado, quando as características do negócio não se coadunem com suas finalidades; caso considere a operação suspeita, o registrador de imóveis a comunicará à Unidade de Inteligência Financeira
+- concessão de empréstimos hipotecários ou com alienação fiduciária entre particulares e instituições financeiras; caso considere a operação suspeita, o registrador de imóveis a comunicará à autoridade policial e ao Ministério Público
+* registro de negócios celebrados por sociedades que tenham sido dissolvidas e tenham regressado à atividade; caso considere a operação suspeita, o registrador de imóveis a comunicará à Unidade de Inteligência Financeira
+- registro de transmissões sucessivas do mesmo bem em período e com diferença de valor anormais; caso considere a operação suspeita, o registrador de imóveis a comunicará à autoridade policial e ao Ministério Público.
+C: CNN, art. 162: o RI dá atenção especial a negócios de sociedades dissolvidas que regressaram à atividade e comunica à UIF se suspeitos. A doação a não parente é a partir de R$ 100 mil (não 50 mil).
+Q O tabelião de protestos da circunscrição Y recebeu em espécie, em razão do pagamento de título ao portador protestado, a importância de R$ 50.000,00, o que suscitou dúvidas em relação à necessidade, ou não, de ser realizada alguma comunicação à unidade de inteligência financeira responsável por identificar possíveis atos de lavagem de dinheiro.
+| Ao analisar a sistemática vigente, o tabelião concluiu corretamente que a referida comunicação:
+* não deve ser realizada, considerando o valor da operação
+- somente deve ser realizada se o devedor for pessoa física
+- deve ser realizada, quer o devedor seja pessoa física, quer seja pessoa jurídica
+- somente deve ser realizada se operações similares, envolvendo o mesmo devedor, tiverem sido realizadas nos últimos 12 meses
+- somente deve ser realizada se houver indício da prática de uma conduta que possa caracterizar a lavagem de dinheiro e se o devedor for pessoa física.
+C: A comunicação à UIF independente de análise exige pagamento ou recebimento em espécie igual ou superior a R$ 100 mil. Com R$ 50 mil, não há comunicação automática.
+Q Determinada associação, que congrega delegatários das serventias extrajudiciais de registro público, iniciou estudos com o objetivo de sugerir o aperfeiçoamento dos mecanismos de privacy by default pelos seus associados, isto considerando os balizamentos estabelecidos pela Lei Geral de Proteção de Dados.
+| Ao fim desses estudos, concluiu, corretamente, que o aperfeiçoamento dos referidos mecanismos pode ser alcançado com:
+- a estruturação dos processos de trabalho, de modo a evitar rupturas de sigilo
+- a adoção da regra de que o tratamento dos dados pessoais deve ser antecedido de autorização judicial
+- a garantia de que a privacidade será respeitada desde a criação e o desenvolvimento dos mecanismos de tratamento dos dados pessoais
+* a utilização de medidas a serem aplicadas de maneira constante aos dados pessoais, de modo que o seu tratamento seja de conhecimento do titular
+- a montagem arquitetônica dos sistemas, que deve possibilitar que, pelo formato do serviço prestado, seja resguardada a privacidade do titular dos dados pessoais.
+C: Privacy by default = proteção aplicada por padrão e de forma constante aos dados, com o tratamento conhecido do titular. 'Desde a criação' e 'arquitetura dos sistemas' descrevem privacy by design.
+Q Foi editada a Lei nº X, no âmbito do Estado Alfa, destinada à reestruturação dos serviços notariais e de registro. Para a realização desse objetivo, embasado em estudos técnicos, esse diploma normativo dispôs que haveria um Tabelionato de Notas para cada 150 mil habitantes no respectivo município. O mesmo diploma normativo dispôs que, no caso de vacância de serventias, a Corregedoria-Geral da Justiça deveria promover as anexações e as desanexações necessárias à implementação da imprescindível proporcionalidade entre o referencial demográfico e o número de serventias.
+| Ao ser submetida ao controle concentrado de constitucionalidade perante o órgão jurisdicional competente, a Lei nº X deverá ser julgada:
+- inconstitucional, por acarretar a inevitável redução da qualidade do serviço em detrimento da eficiência administrativa
+- inconstitucional, ao delegar à Corregedoria-Geral da Justiça a definição do âmbito de atuação das serventias, matéria sujeita à reserva de lei
+* constitucional, desde que oriunda de projeto de lei de iniciativa do Tribunal de Justiça e desde que seja observada a regra do concurso público, tanto nas anexações como nas desanexações
+- constitucional, considerando que a limitação do número de serventias estimula a regra geral da acumulabilidade, especialmente nos municípios que não comportem a especialização do serviço
+- inconstitucional, por afrontar o princípio da proporcionalidade, ao gerar lucros exorbitantes à serventia que sobejar, em detrimento de regras previamente estabelecidas quando do provimento da serventia.
+C: ADI 7.352/PB (2025): reorganizar serventias por critério populacional é constitucional se a lei for de iniciativa do TJ e as anexações e desanexações respeitarem o concurso público. Resposta condicionada: marque o 'desde que'.
+Q A Assembleia Legislativa do Estado Alfa aprovou a Lei Estadual nº XX/2026. O diploma normativo estabeleceu duas inovações para as serventias extrajudiciais situadas em seu território. O Art. 1º reduziu o prazo legal máximo para o registro de títulos translativos de propriedade imobiliária, com o fito de desburocratizar o mercado imobiliário local. O Art. 2º, por sua vez, concedeu isenção do pagamento de emolumentos cartorários para entidades beneficentes de assistência social devidamente certificadas.
+| Inconformada, a Associação de Notários e Registradores do Brasil aciona o legitimado competente para a propositura de ação direta de inconstitucionalidade em face da referida norma.
+| À luz da repartição de competências na Constituição da República de 1988 e da jurisprudência do Supremo Tribunal Federal, a referida lei estadual é:
+- totalmente válida, por tratar de competência concorrente estadual
+- totalmente inválida, por violar competência legislativa privativa da União
+- inconstitucional quanto aos emolumentos, por ostentarem a natureza de preço público
+* formalmente inconstitucional no que tange ao prazo registral, afeto à competência privativa da União
+- materialmente inconstitucional em relação aos emolumentos, por se submeter à competência normativa primária do Judiciário.
+C: Prazo registral é matéria de registros públicos, privativa da União (CF, art. 22, XXV): o art. 1º é formalmente inconstitucional. Emolumentos são taxa e o Estado pode isentar (ADI 1.624): o art. 2º vale. Lei parcialmente inconstitucional.
+Q Ao ser atendido no âmbito de determinada serventia extrajudicial, um usuário do serviço argumentou quanto à necessidade de ser observado certo direito fundamental introduzido pela Emenda Constitucional nº X (ECX), promulgada poucos dias antes. Esse direito foi previsto em norma de aplicabilidade imediata e eficácia contida, não tendo sido objeto de qualquer regulamentação no plano infraconstitucional, colidindo com a norma infraconstitucional nº Y (NIY), que seria aplicada pela serventia na situação concreta.
+| Na situação descrita, é correto afirmar que:
+- a ausência de regulamentação da ECX impede que essa emenda produza todos os seus efeitos, mas a dimensão objetiva do direito fundamental afasta a aplicação da NIY
+* a norma consagradora do direito fundamental, veiculada pela ECX, produz todos os seus efeitos, tendo acarretado a não recepção da NIY, efeito que independe da edição de outra norma
+- a atividade das serventias extrajudiciais é regulamentada pelo Poder Judiciário, o que é imprescindível à preservação da isonomia; logo, a NIY somente deve deixar de ser aplicada após manifestação do órgão de controle competente sobre o sentido da ECX
+- os direitos fundamentais, por imposição constitucional, têm aplicação imediata, indicativo de que não podem ser restringidos e não carecem de integração pela legislação infraconstitucional para produzir efeitos, o que afasta a possibilidade de aplicação da NIY
+- o direito fundamental consagrado pela ECX, pela sua natureza, pode ser restringido pela legislação infraconstitucional, de modo que a NIY deve continuar a ser aplicada até que seja identificado o alcance dessa restrição, que pode afastar a sua incidência sobre a situação do usuário.
+C: Norma de eficácia contida produz todos os efeitos desde logo; a lei anterior incompatível não foi recepcionada, sem depender de regulamentação. A restrição só pode vir de lei posterior.
+Q O Estado Delta editou lei estabelecendo regras sobre custas judiciais. A norma previa:
+| (i) fixação de valor mínimo de custas a ser pago mesmo nos casos de concessão parcial da gratuidade da justiça;
+| (ii) exigência de comprovação de recolhimento das custas no ato da interposição do recurso, sob pena de deserção;
+| (iii) limite máximo de custas recursais em valor muito elevado, calculado como percentual do valor da causa; e
+| (iv) cobrança de custas razoáveis da parte que, sem justificativa, deixar de comparecer à audiência de conciliação ou sessão de mediação.
+| À luz da jurisprudência do Supremo Tribunal Federal, é correto afirmar que:
+- todas as previsões são inconstitucionais, pois custas judiciais são matéria processual, de competência privativa da União
+- todas as previsões da lei estadual são constitucionais, pois tratam de custas forenses, matéria de competência legislativa concorrente
+- a fixação de limite máximo elevado para custas é constitucional, desde que proporcional ao valor da causa e previsto em lei estadual
+- é constitucional a exigência de recolhimento imediato das custas recursais, mas a cobrança pelo não comparecimento à audiência de conciliação é inconstitucional, por violar o direito de acesso à justiça
+* a previsão de custas para o não comparecimento à audiência de conciliação ou mediação é constitucional, sendo as demais inconstitucionais por violarem a competência privativa da União e o direito de acesso à justiça.
+C: ADI 7.553/TO: são inconstitucionais o mínimo de custas na gratuidade parcial, o preparo comprovado na interposição sob pena de deserção e o teto recursal excessivo. É constitucional cobrar custas de quem falta sem justificativa à conciliação.
+
+SECAO Reta final
+FASE erros Seus erros · Civil e outras
+Q Tabelião de notas de um Ofício de Palmas/TO é procurado por interessados em alienar a um coerdeiro direitos hereditários sobre valores depositados em fundo de investimento. Ele, no entanto, se nega a ultimar a escritura, sob a justificativa de que é vedada a disposição sobre bem singular do espólio composto por diversos bens e que envolve outros sete legitimários. Ressalta, ainda, que, para ultimar a cessão, seria necessário observar o direito de preferência dos demais coerdeiros, tanto por tanto; e, se houver mais de um a se interessar pela cessão, entre eles se distribuiria o quinhão cedido, na proporção das respectivas quotas hereditárias.
+| Nesse caso, à luz do Código Civil e da jurisprudência do Superior Tribunal de Justiça, é correto afirmar que:
+* nenhuma das ressalvas se sustenta
+- ambas as ressalvas do tabelião estão corretas
+- não se sustenta apenas a segunda ressalva, porque não há direito de preferência entre coerdeiros
+- não se sustenta apenas a segunda ressalva, porque não há direito de preferência sobre bens móveis divisíveis com fundos depositados
+- não se sustenta apenas a primeira ressalva, na medida em que, apesar de a lei cominar ineficácia à cessão de bem singular, a jurisprudência pondera que se trata de negócio jurídico condicional, cujos efeitos só se produzirão caso o bem cedido realmente reverta em favor do cedente na partilha.
+C: Nenhuma ressalva se sustenta: a cessão de bem singular do espólio é ineficaz, não proibida (vale se o bem couber ao cedente na partilha), e a preferência do art. 1.794 do CC só existe contra estranho, nunca quando o cessionário é coerdeiro.
+Q Felipe comparece ao cartório solicitando informações a respeito do bem de família voluntário, com o objetivo de proteger uma parte do patrimônio familiar.
+| Nesse cenário, o tabelião deve informar que o bem de família voluntário:
+- é registrado no Registro de Títulos e Documentos
+- é registrado apenas na matrícula do imóvel
+- tornou-se inútil após o surgimento do bem de família legal
+* pode envolver a formação de um fundo financeiro para o sustento da família
+- pode ser instituído por instrumento particular, se o imóvel tiver valor inferior a 30 salários mínimos.
+C: Bem de família voluntário pode abranger valores mobiliários cuja renda se aplique na conservação do imóvel e no sustento da família (CC, art. 1.712). Instituído por escritura ou testamento e registrado no RI, até 1/3 do patrimônio líquido.
+Q No processo de inventário dos bens deixados por Olga, rica viúva, proferiu-se, em 04/05/2007, decisão interlocutória afirmando que o companheiro sobrevivente, Paulo, não participaria da sucessão, porque só haveria bens particulares a partilhar. Como o processo demorava a findar, ao advento da Resolução CNJ nº 571/2024, os herdeiros dele desistiram e, imediatamente, requereram ao cartório de notas competente que fosse feito o inventário extrajudicial, com base na minuta que submeteram ao tabelião.
+| Sucede que Paulo se manifestou nesse procedimento, afirmando que não havia consenso sobre aquela divisão. Disse que pretendia rever judicialmente sua exclusão como herdeiro, daí a impossibilidade de ser conduzido extrajudicialmente, até porque, segundo sustenta, o plano de previdência privada que a falecida constituiu, na modalidade PGBL, não poderia ser considerado bem particular, porque nunca se intencionou sua conversão em renda, considerando que, quando do investimento, a projeção era que a falecida apenas obteria o pagamento de pensão quando completasse 102 anos.
+| Por fim, apontou ainda que, para determinar as obrigações sucessórias, era necessário computar, no monte, nota promissória há muito vencida pelo valor que consta da cártula, por força do princípio da literalidade próprio dos títulos de crédito. Assim, seria impróprio o importe atribuído pelos herdeiros com base no atual valor de mercado, considerando eventual dificuldade de recuperação daquele crédito diante do tempo de mora.
+| Nesse caso, em relação a Paulo, é correto afirmar que:
+- ainda pode questionar judicialmente sua condição de herdeiro, mas suas demais teses não procedem
+- suas teses procedem, mas não pode mais questionar sua condição de herdeiro
+* ainda pode questionar judicialmente sua condição de herdeiro, bem como está correto quanto ao fato de a previdência privada compor sua meação, mas não tem razão quanto ao último argumento
+- está correto quanto ao fato de a previdência privada compor sua meação, mas não tem razão quanto ao último argumento, sendo certo que, de todo modo, não pode mais questionar sua qualidade de herdeiro
+- ainda pode questionar judicialmente sua condição de herdeiro, bem como está correto quanto ao fato de prevalecer o valor nominal da nota promissória, mas não tem razão em alegar que a previdência privada compõe sua meação.
+C: A declaratória da condição de herdeiro é imprescritível; o PGBL não convertido em renda tem natureza de investimento e integra a partilha; o crédito entra pelo valor de mercado, não pelo nominal da cártula (STJ).
+Q Durante a lavratura de escritura pública de inventário extrajudicial, os herdeiros informaram ao tabelião que o de cujus possuía valores aplicados em plano vida gerador de benefício livre (VGBL) e plano gerador de benefício livre (PGBL), nos quais estavam indicados beneficiários específicos. Após o óbito, a entidade administradora dos planos de previdência realizou o pagamento direto dos valores aos beneficiários indicados, sem que tais valores fossem incluídos no inventário.
+| Ao analisar a situação para fins de orientação tributária e eventual incidência do Imposto sobre Transmissão Causa Mortis e Doação (ITCMD), o tabelião avaliou se o repasse desses valores caracterizou transmissão causa mortis tributável.
+| À luz da Constituição Federal de 1988 e da jurisprudência consolidada do Supremo Tribunal Federal, a interpretação juridicamente adequada é a seguinte:
+- não incide ITCMD apenas quando os valores recebidos pelos beneficiários forem inferiores ao limite de isenção previsto na legislação estadual aplicável
+- incide ITCMD apenas quando os valores dos planos VGBL ou PGBL forem recebidos por herdeiros necessários, pois nesse caso ocorre antecipação da legítima
+* não incide ITCMD sobre os valores pagos aos beneficiários de planos VGBL ou PGBL, pois tais valores não integram a herança e não configuram transmissão causa mortis
+- incide ITCMD apenas sobre os valores provenientes de planos VGBL, pois estes possuem natureza securitária, ao contrário dos planos PGBL, que possuem natureza previdenciária
+- incide ITCMD sobre os valores recebidos pelos beneficiários em ambos os planos, pois a morte do titular constitui fato gerador do imposto sempre que houver transferência patrimonial decorrente do óbito.
+C: STF: VGBL e PGBL pagos a beneficiário indicado não integram a herança e não sofrem ITCMD.
+Q A sociedade XPTO Comércio Ltda. ajuíza reintegração de posse em face de Shopping YYYY S/A. Alega ter sido locatária do réu, que, no entanto, tomara penhor sobre todo o seu estoque para garantir dívida de aluguéis. Aduz, então, que a conduta caracteriza inadmissível esbulho, porque a locação é regida pela Lei nº 8.245/1991, de modo que: i) não se aplica a disciplina supletiva do Código Civil para contratos de locação não urbana; e ii) como já havia fiança idônea, o exercício do penhor legal caracterizaria vedada a dupla garantia, nos termos do Art. 37 da lei de regência.
+| O réu apresenta contestação em que defende a reforçada liberdade contratual nas locações em shopping center, conforme Art. 54 da própria Lei nº 8.245/1991.
+| Nesse caso, os pedidos:
+- procedem, porque o autor tem razão nos dois argumentos de sua inicial (i e ii)
+- procedem, porque o autor tem razão no primeiro argumento de sua inicial (i)
+- procedem, porque o autor tem razão no segundo argumento de sua inicial (ii)
+* improcedem, independentemente de se tratar de contrato de locação em shopping center
+- improcedem, considerando tratar-se de locação em shopping center e desde que haja cláusula específica estabelecendo o exercício do penhor legal concomitantemente à execução da garantia fidejussória.
+C: O CC é subsidiário da Lei 8.245, e penhor legal mais fiança não é a dupla garantia vedada do art. 37: o pedido improcede, seja shopping ou não.
+Q Ao tomar conhecimento sobre a ocorrência de transações imobiliárias suspeitas, envolvendo milhões de reais, Lucas, registrador de imóveis, deu ciência dos fatos às autoridades públicas competentes. Deflagradas as investigações cabíveis, descobriu-se que a sociedade empresária Alfa, que mantinha contratos com o Estado Beta, praticou diversos atos lesivos ao referido estado. Assim, o poder público almeja a responsabilização da entidade privada, em observância às formalidades legais.
+| Nesse cenário, à luz das disposições da Lei nº 12.846/2013, serão levados em consideração, na aplicação das sanções na esfera administrativa, os seguintes fatores, dentre outros:
+- a existência de investimentos, por parte da sociedade empresária Alfa, em pesquisa e no desenvolvimento tecnológico do país e os efeitos negativos produzidos pelas infrações
+- a existência de investimentos, por parte da sociedade empresária Alfa, em pesquisa e no desenvolvimento tecnológico do país e la consumação ou não das infrações
+* o valor dos contratos mantidos pela sociedade empresária Alfa com o Estado Beta e os efeitos negativos produzidos pelas infrações
+- a situação econômica do Estado Beta e a cooperação da sociedade empresária Alfa para a apuração das infrações
+- a consumação ou não das infrações e a situação econômica do Estado Beta.
+C: Lei 12.846, art. 7º: pesam a gravidade, a vantagem, a consumação, o grau de lesão, o efeito negativo, a situação econômica do INFRATOR, a cooperação, o programa de integridade e o valor dos contratos com o ente lesado. Investimento em P&D não consta.
+Q Em junho de 2022, José, registrador do Xº Cartório do Registro Civil de Pessoas Naturais, praticou, de forma dolosa, ato de improbidade administrativa, pois deixou de prestar contas quando estava obrigado a fazê-lo e dispunha das condições para isso, com vistas a ocultar irregularidades. O Ministério Público ajuizou ação de improbidade em face de José em janeiro de 2023, sendo proferida, em dezembro de 2023, sentença que o condenou, entre outras, à sanção de pagamento de multa civil, no valor de 500 mil reais. José apelou da sentença e o Tribunal de Justiça manteve a condenação em junho de 2024. Após novo insucesso de José nos recursos especial e extraordinário, a sentença transitou em julgado em junho de 2025. Atualmente, o processo está em fase de cumprimento de sentença.
+| No caso em tela, de acordo com a jurisprudência do Superior Tribunal de Justiça, a correção monetária e os juros de mora em relação à multa civil devem incidir a partir da:
+* data do ato ímprobo
+- sentença condenatória recorrível
+- data do trânsito em julgado da condenação
+- data do ajuizamento da ação de improbidade
+- manutenção da sentença pelo Tribunal de Justiça.
+C: STJ (Tema 1.128): na multa civil da improbidade, correção monetária e juros correm desde a data do ato ímprobo (Súmulas 43 e 54).
+
+FASE boss Chefe final
