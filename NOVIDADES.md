@@ -16,7 +16,23 @@
 - Cartão **Continuar** no topo de Trilhas, para a trilha em que você estudou por último.
 - Em Menu › Biblioteca, as setas mudam a ordem das etapas da matéria.
 
-As trilhas de fases (TRF5, ENAC, véspera e as criadas por você) continuam iguais, agora no mesmo caminho visual. Backups antigos importam normalmente; os campos novos (ordem das etapas e desafio concluído) são opcionais.
+As trilhas de fases (TRF5, inclusive a nova Humanística completa, ENAC, véspera e as criadas por você) continuam iguais, agora no mesmo caminho visual. Backups antigos importam normalmente; os campos novos (ordem das etapas e desafio concluído) são opcionais.
+## Mori 10.1 — Humanística completa (TRF5)
+
+**Trilha "Humanística completa"** no grupo "TRF5 · Juiz Federal" (Bloco III), feita a partir dos 8 pontos do manual de Humanística: **103 fases**, todas abertas, em 9 seções:
+- Ponto 1 · Filosofia do Direito (justiça dos gregos a Rawls, conceito de direito e moral, lógica do razoável, Kelsen, Hart, Dworkin, Habermas, Gadamer, Schmitt, Foucault).
+- Ponto 2 · Sociologia do Direito (Comte, Durkheim, Weber, Marx, Luhmann, Faoro, Caio Prado, judicialização, Res. CNJ 305/2019, acesso à justiça e pluralismo).
+- Ponto 3 · Psicologia Judiciária (política antimanicomial, exame criminológico, alienação parental, depoimento especial, assédio e Res. CNJ 351/2020 com a reforma de 2026, mediação e conciliação, falsas memórias e vieses).
+- Ponto 4 · Teoria Geral do Direito e da Política (fontes, súmula vinculante, direito intertemporal, poder e legitimidade, ideologias, DUDH, Agenda 2030, gênero e Protocolo do CNJ).
+- Ponto 5 · Ética e Estatuto da Magistratura (carreira, promoção e remoção após a ADI 6.757, garantias, vedações, Código de Ética, Bangalore, CNJ e o **novo regime disciplinar de 2026**: fim da aposentadoria compulsória e a disponibilidade com proposta de perda do cargo).
+- Ponto 6 · Pragmatismo e Análise Econômica (Posner, Coase, Pareto e Kaldor-Hicks, demandas de valor esperado negativo, economia comportamental, compliance e whistleblower).
+- Ponto 7 · Direito Digital (Justiça 4.0, IA e Res. CNJ 615/2025, crimes digitais, provas e assinaturas, blockchain, LGPD com a nova ANPD e o art. 19 do Marco Civil no STF).
+- Ponto 8 · Direito da Antidiscriminação (modalidades de discriminação, racismo estrutural, injúria racial, LGBTQIA+fobia no STF, ações afirmativas e a Lei 15.142/2025, povos indígenas e o marco temporal).
+- Reta final: chefe com perguntas de toda a trilha.
+
+Cada ponto tem fases de perguntas com cards de lição, jogos da memória, uma fase **"Questões de prova"** com questões reais (TRF2, TRF5, TRF6, TRF1, TJCE, TJMS, TJTO, TJPA, TJPR, TJGO, TJSP, TJRJ e ENAM, quase todas de 2025 e 2026) e um **chefe do ponto**, que sorteia perguntas só daquele ponto. Ao todo: 68 fases de perguntas, 18 jogos da memória, 8 fases de prova e 9 chefes; 367 questões (50 de provas reais), 126 cards de lição e 96 pares.
+
+Outros ajustes: as fases de questões reais fora do ENAC aparecem como "Questões de provas reais", e o chefe de cada ponto tem texto próprio na abertura.
 
 ## Mori 10.0 — Trilhas do TRF5 (Juiz Federal, XVI Concurso)
 
