@@ -1,0 +1,386 @@
+# PACOTE trf5 | TRF5 · Juiz Federal (XVI Concurso)
+TAG TRF5
+
+## TRILHA TRF5 · Direito Internacional Público e Privado | Direito Internacional
+BLOCO III
+DESTAQUE Tratados, imunidades, migração e cooperação jurídica internacional: temas que chegam à Justiça Federal (art. 109, II, III e X)
+
+FASE quiz Fontes e tratados
+### Fontes (art. 38 do Estatuto da CIJ)
+- **Tratados**, **costume** internacional e **princípios gerais** de direito; **jurisprudência** e **doutrina** como meios auxiliares; decisão **ex aequo et bono** se as partes concordarem.
+- **Jus cogens** (art. 53 da Convenção de Viena de 1969): norma imperativa, aceita pela comunidade internacional, que não admite derrogação; tratado conflitante é **nulo**.
+
+### Tratados no Brasil
+- Celebração pelo **Presidente** (art. 84, VIII); **referendo** do Congresso por decreto legislativo (art. 49, I), quando acarretem encargos ou compromissos gravosos; **ratificação**; **promulgação** por decreto presidencial, necessária para a vigência interna.
+- **Denúncia**: o STF exige a anuência do Congresso, com efeitos prospectivos (ADC 39 e ADI 1.625, 2023).
+- **Hierarquia**: direitos humanos com rito de emenda = **emenda constitucional**; sem o rito = **supralegal**; demais = **lei ordinária**.
+- Causas fundadas em tratado da União com Estado estrangeiro ou organismo internacional: **Justiça Federal** (art. 109, III).
+Q Segundo a Convenção de Viena de 1969, é nulo o tratado que conflite com norma imperativa de direito internacional geral.
+= Certo
+C: Art. 53 (jus cogens).
+Q No Brasil, a vigência interna de um tratado ratificado depende de:
+- publicação do decreto legislativo apenas
+* promulgação por decreto presidencial
+- homologação pelo STF
+- aprovação por lei ordinária
+C: Entendimento do STF.
+Q Para o STF, a denúncia de tratado pelo Presidente dispensa a participação do Congresso, por ser ato privativo do Executivo.
+= Errado
+C: ADC 39 (2023): exige anuência do Congresso, com efeitos prospectivos.
+Q Tratado de direitos humanos aprovado sem o rito do art. 5º, § 3º, tem status:
+- constitucional
+* supralegal
+- de lei ordinária
+- de lei complementar
+C: RE 466.343.
+Q São meios auxiliares para a determinação das regras de direito, segundo o Estatuto da CIJ:
+- tratados e costumes
+* decisões judiciárias e doutrina
+- resoluções do Conselho de Segurança
+- princípios gerais de direito
+C: Art. 38, 1, d.
+
+FASE quiz Sujeitos, imunidades e responsabilidade internacional
+### Imunidades
+- **Imunidade de jurisdição** do Estado estrangeiro: relativa. Não alcança **atos de gestão** (ex.: trabalhistas), só **atos de império**.
+- **Imunidade de execução**: praticamente absoluta; ressalva para renúncia ou bens não afetados à missão.
+- **Tema 944 do STF**: atos ilícitos praticados por Estado estrangeiro em **violação a direitos humanos** não gozam de imunidade de jurisdição (caso do barco afundado na Segunda Guerra).
+- **Organismo internacional** com imunidade prevista em tratado internalizado não pode ser demandado, salvo renúncia expressa (Tema 947 do STF).
+- Competência: Estado estrangeiro ou organismo internacional × município ou pessoa domiciliada no Brasil: **juiz federal**, com **recurso ordinário ao STJ**; Estado estrangeiro × União, estado ou DF: **STF**.
+
+### Responsabilidade internacional
+- Ato ilícito = conduta **atribuível** ao Estado + violação de obrigação internacional (Artigos da CDI de 2001).
+- Excludentes: consentimento, legítima defesa, contramedidas, força maior, perigo extremo e estado de necessidade.
+- **Proteção diplomática**: exige nacionalidade e esgotamento dos recursos internos.
+Q Reclamação trabalhista contra Estado estrangeiro por ex-empregado de consulado:
+* não esbarra na imunidade de jurisdição, por se tratar de ato de gestão
+- é vedada pela imunidade absoluta de jurisdição
+- deve ser proposta no país do Estado estrangeiro
+- depende de autorização do Itamaraty
+C: Imunidade de jurisdição relativa.
+Q Segundo o STF, atos ilícitos praticados por Estado estrangeiro em violação a direitos humanos não gozam de imunidade de jurisdição.
+= Certo
+C: Tema 944 do STF.
+Q Ação de pessoa domiciliada no Brasil contra Estado estrangeiro é julgada por juiz federal, com recurso:
+- ao TRF
+* ordinário ao STJ
+- extraordinário ao STF
+- à Corte Internacional de Justiça
+C: Arts. 109, II, e 105, II, c, da CF.
+Q Organismo internacional com imunidade prevista em tratado internalizado pode ser demandado na Justiça brasileira por ato de gestão, sem renúncia.
+= Errado
+C: Tema 947 do STF: só com renúncia expressa.
+Q A proteção diplomática pressupõe, em regra, o esgotamento dos recursos internos do Estado infrator.
+= Certo
+C: Costume internacional.
+
+FASE mem Imunidades e competências
+P Ato de gestão de Estado estrangeiro = Sem imunidade de jurisdição
+P Ato de império = Com imunidade de jurisdição
+P Ilícito em violação a direitos humanos = Sem imunidade de jurisdição
+P Imunidade de execução = Quase absoluta
+P Organismo internacional com imunidade em tratado = Só com renúncia expressa
+P Estado estrangeiro × pessoa no Brasil = Juiz federal, recurso ordinário ao STJ
+P Estado estrangeiro × União = STF
+
+FASE quiz Nacionalidade, migração e refúgio
+### Lei de Migração (Lei 13.445/2017)
+- Princípios: **não criminalização** da migração, acolhida humanitária, repúdio à xenofobia.
+- Medidas de retirada: **repatriação**, **deportação** e **expulsão**; vedadas as **coletivas**.
+- **Expulsão**: condenação transitada por genocídio, crime contra a humanidade, de guerra ou de agressão, ou crime comum doloso passível de pena privativa de liberdade. Não se expulsa quem tem **filho brasileiro** sob guarda ou dependência, **cônjuge ou companheiro residente no Brasil**, entrou no país até os **12 anos** e aqui reside desde então, ou tem mais de **70 anos** e mora aqui há mais de 10.
+- **Naturalização ordinária**: residência por **4 anos** (reduzível a 1 ano em hipóteses legais).
+
+### Extradição e refúgio
+- **Extradição passiva**: julgada pelo **STF**; decisão final do Presidente. Exige dupla tipicidade e punibilidade; vedada por crime **político** ou de opinião e se a pena for inferior a **2 anos**. **Brasileiro nato** nunca é extraditado.
+- **Refúgio** (Lei 9.474/1997): fundado temor de perseguição por raça, religião, nacionalidade, grupo social ou opinião política, ou grave e generalizada violação de direitos humanos. **CONARE** decide; vige o **non-refoulement**. O pedido de refúgio **suspende** a extradição; o reconhecimento a **obsta** se baseada nos mesmos fatos.
+Q Pode ser expulso o estrangeiro condenado que tem filho brasileiro sob sua guarda ou dependência econômica.
+= Errado
+C: Art. 55, II, a, da Lei 13.445/2017: não se procederá à expulsão.
+Q A extradição passiva é julgada:
+- pelo Ministro da Justiça
+- pelo STJ
+* pelo STF, cabendo ao Presidente a decisão final de entrega
+- pela Justiça Federal de 1º grau
+C: Art. 102, I, g, da CF.
+Q O reconhecimento da condição de refugiado obsta o seguimento do pedido de extradição baseado nos mesmos fatos.
+= Certo
+C: Art. 33 da Lei 9.474/1997.
+Q A Lei de Migração admite a deportação coletiva quando houver ingresso irregular em grupo.
+= Errado
+C: Art. 61: vedadas a repatriação, a deportação e a expulsão coletivas.
+Q A naturalização ordinária exige, como regra, residência no Brasil por:
+- 1 ano
+- 2 anos
+* 4 anos
+- 15 anos
+C: Art. 65 da Lei 13.445/2017.
+
+FASE quiz Cooperação jurídica internacional
+### CPC, arts. 26 a 41 e 960 a 965
+- **Auxílio direto**: quando a medida **não** decorre de decisão estrangeira a ser submetida a juízo de delibação; tramita pela **autoridade central** (em regra, o Ministério da Justiça) e não passa pelo STJ.
+- **Carta rogatória**: **exequatur** pelo **STJ**; cumprimento pelo **juiz federal**.
+- **Homologação de decisão estrangeira** pelo STJ: autoridade competente, citação regular (ainda que haja revelia), eficácia no país de origem, não ofensa à coisa julgada brasileira e à **ordem pública**. A sentença estrangeira de **divórcio consensual** produz efeitos sem homologação. Execução pelo **juiz federal**.
+- **Competência exclusiva** do Brasil (art. 23): imóveis aqui situados; inventário e partilha de bens no Brasil; partilha de bens no Brasil em divórcio.
+- **Apostila da Haia** (Decreto 8.660/2016): dispensa a legalização consular de documentos públicos.
+- **Sequestro internacional de crianças** (Convenção da Haia de 1980): retorno imediato à residência habitual, salvo exceções (mais de 1 ano e integração; **grave risco**; oposição da criança madura). Ações da União na **Justiça Federal**.
+Q O auxílio direto depende de exequatur do STJ.
+= Errado
+C: Não há juízo de delibação; tramita pela autoridade central (art. 28 do CPC).
+Q A sentença estrangeira de divórcio consensual:
+- depende sempre de homologação pelo STJ
+* produz efeitos no Brasil independentemente de homologação
+- só vale após averbação ordenada pelo STF
+- depende de exequatur
+C: Art. 961, § 5º, do CPC.
+Q Compete à autoridade judiciária brasileira, com exclusão de qualquer outra, proceder à partilha de bens situados no Brasil em inventário.
+= Certo
+C: Art. 23, II, do CPC.
+Q O cumprimento de carta rogatória após o exequatur compete:
+- ao STJ
+* ao juiz federal
+- ao juiz estadual do domicílio da parte
+- ao Ministério da Justiça
+C: Art. 109, X, da CF.
+Q Na Convenção da Haia sobre sequestro internacional de crianças, o retorno pode ser recusado se houver grave risco de a criança ficar sujeita a perigo físico ou psíquico.
+= Certo
+C: Art. 13, b.
+
+FASE mem Cooperação: quem faz o quê
+P Exequatur de carta rogatória = STJ
+P Cumprimento de carta rogatória = Juiz federal
+P Homologação de sentença estrangeira = STJ
+P Execução de sentença estrangeira homologada = Juiz federal
+P Auxílio direto = Autoridade central, sem delibação
+P Divórcio consensual estrangeiro = Efeitos sem homologação
+P Legalização de documento estrangeiro = Apostila da Haia
+P Retorno de criança na Convenção da Haia = Ação da União na Justiça Federal
+
+FASE boss Chefe da metade: Internacional
+
+FASE quiz Direito Internacional Privado: LINDB
+### Elementos de conexão
+- **Estatuto pessoal** (art. 7º): **lei do domicílio** rege começo e fim da personalidade, nome, capacidade e direitos de família.
+- **Casamento**: formalidades pela lei do **local da celebração**; invalidade pela lei do **primeiro domicílio conjugal** se os domicílios forem diversos; **regime de bens** pela lei do domicílio dos nubentes ou, se diversos, do primeiro domicílio conjugal.
+- **Bens** (art. 8º): lei do país em que **situados**; móveis em trânsito, lei do domicílio do proprietário.
+- **Obrigações** (art. 9º): lei do país em que se **constituírem**; contrato entre ausentes, lugar de residência do **proponente**.
+- **Sucessão** (art. 10): lei do **domicílio do falecido**; bens de estrangeiro situados no Brasil seguem a lei brasileira em benefício do cônjuge ou filhos brasileiros, se mais favorável.
+- **Pessoas jurídicas** (art. 11): lei do Estado em que se **constituírem**.
+- Vedação ao **reenvio** (art. 16) e limite da **ordem pública** (art. 17).
+Q Pela LINDB, a capacidade da pessoa rege-se pela lei:
+- da nacionalidade
+* do domicílio
+- do local do ato
+- do foro
+C: Art. 7º.
+Q O regime de bens, se os nubentes tiverem domicílios diversos, rege-se pela lei do primeiro domicílio conjugal.
+= Certo
+C: Art. 7º, § 4º.
+Q A LINDB admite o reenvio de primeiro grau.
+= Errado
+C: Art. 16: veda o retorno.
+Q A obrigação resultante de contrato entre ausentes reputa-se constituída no lugar em que residir:
+* o proponente
+- o aceitante
+- o devedor
+- o credor
+C: Art. 9º, § 2º.
+Q A sucessão por morte obedece à lei do país do domicílio do falecido, qualquer que seja a natureza e a situação dos bens.
+= Certo
+C: Art. 10, com a ressalva do § 1º em favor de cônjuge e filhos brasileiros.
+
+FASE quiz Mar, espaço e meio ambiente internacional
+### Convenção de Montego Bay (1982)
+- **Mar territorial**: até **12 milhas**; soberania, com **passagem inocente**.
+- **Zona contígua**: até **24 milhas**; fiscalização aduaneira, fiscal, sanitária e de imigração.
+- **ZEE**: até **200 milhas**; direitos de soberania sobre recursos; liberdade de navegação e sobrevoo para os demais.
+- **Plataforma continental**: até 200 milhas ou a borda da margem, com limite de 350.
+- **Área** (fundos marinhos além das jurisdições): **patrimônio comum da humanidade**.
+- **Tribunal Internacional do Direito do Mar** (Hamburgo). No Brasil, Lei 8.617/1993.
+
+### Espaço e ambiente
+- Espaço aéreo sob **soberania** do Estado subjacente (Chicago, 1944); espaço **exterior** não é apropriável (Tratado de 1967); **Antártida** só para fins pacíficos (1959).
+- Marcos ambientais: Estocolmo (1972), Rio (1992, Convenções-Quadro do Clima e da Biodiversidade), Kyoto (1997) e Paris (2015).
+Q A zona econômica exclusiva estende-se até:
+- 12 milhas
+- 24 milhas
+* 200 milhas
+- 350 milhas
+C: Art. 57 da Convenção de Montego Bay.
+Q No mar territorial, navios estrangeiros gozam do direito de passagem inocente.
+= Certo
+C: Art. 17 da Convenção.
+Q A Área dos fundos marinhos além das jurisdições nacionais é patrimônio comum da humanidade.
+= Certo
+C: Art. 136 da Convenção.
+Q A zona contígua permite ao Estado costeiro:
+- exercer soberania plena
+* fiscalizar para evitar infrações aduaneiras, fiscais, de imigração e sanitárias
+- explorar com exclusividade o petróleo do subsolo
+- impedir a navegação estrangeira
+C: Art. 33.
+Q O espaço exterior pode ser objeto de apropriação nacional por ocupação.
+= Errado
+C: Tratado do Espaço de 1967.
+
+FASE quiz ONU, CIJ e Tribunal Penal Internacional
+### ONU
+- **Conselho de Segurança**: 15 membros, 5 permanentes com **veto**; decisões vinculantes no Capítulo VII.
+- **Uso da força**: proibido (art. 2.4), salvo **legítima defesa** (art. 51) ou autorização do Conselho de Segurança.
+- **CIJ**: 15 juízes, mandato de 9 anos; na via **contenciosa**, só **Estados** são partes, e a jurisdição depende do **consentimento**; também emite **pareceres consultivos**.
+
+### Tribunal Penal Internacional (Estatuto de Roma)
+- **Complementaridade**: atua se o Estado não quiser ou não puder processar.
+- Crimes: **genocídio**, contra a **humanidade**, de **guerra** e de **agressão**.
+- **Entrega** de pessoa ao TPI difere de extradição (ocorre a um tribunal internacional do qual o Brasil faz parte; art. 5º, § 4º, da CF).
+- Não se aplicam imunidades por cargo oficial nem prescrição.
+Q Na Corte Internacional de Justiça, a jurisdição contenciosa depende do consentimento dos Estados.
+= Certo
+C: Art. 36 do Estatuto da CIJ.
+Q O Tribunal Penal Internacional atua com base no princípio da:
+- primazia sobre as jurisdições nacionais
+* complementaridade
+- universalidade obrigatória
+- territorialidade
+C: Art. 1º do Estatuto de Roma.
+Q Indivíduos podem ser partes em processos contenciosos perante a CIJ.
+= Errado
+C: Só Estados (art. 34 do Estatuto).
+Q A entrega de brasileiro nato ao Tribunal Penal Internacional é equiparada à extradição e, por isso, vedada.
+= Errado
+C: Entrega a tribunal internacional não é extradição.
+Q O Conselho de Segurança tem:
+- 10 membros, todos rotativos
+* 15 membros, 5 permanentes com poder de veto
+- 20 membros, 5 permanentes
+- 193 membros
+C: Art. 23 da Carta da ONU.
+
+FASE quiz Direito internacional humanitário e penal
+### Jus ad bellum e jus in bello
+- **Jus ad bellum**: quando o uso da força é lícito (Carta da ONU). **Jus in bello** (direito humanitário): como conduzir as hostilidades, aplicável a todas as partes, qualquer que seja a causa do conflito.
+- **Convenções de Genebra** (1949) e **Protocolos Adicionais** (1977); o **art. 3º comum** aplica-se aos conflitos armados **não internacionais**.
+- Princípios: **distinção** (combatentes × civis), **proporcionalidade**, **precaução** e vedação de sofrimento desnecessário; **cláusula Martens**.
+- **CICV**: guardião das Convenções.
+
+### Responsabilidade penal individual
+- Tribunais de Nuremberg e Tóquio; tribunais ad hoc da ex-Iugoslávia e de Ruanda (criados pelo Conselho de Segurança); **TPI** permanente (Estatuto de Roma, 1998).
+- Crimes internacionais **imprescritíveis** no Estatuto de Roma; irrelevância da qualidade oficial; responsabilidade do **superior hierárquico**.
+Q O direito internacional humanitário aplica-se igualmente a todas as partes do conflito, independentemente da licitude do recurso à força.
+= Certo
+C: Separação entre jus ad bellum e jus in bello.
+Q O artigo 3º comum às Convenções de Genebra aplica-se:
+- só a guerras entre Estados
+* aos conflitos armados não internacionais
+- só em tempo de paz
+- apenas aos prisioneiros de guerra
+C: Garantias mínimas em conflitos internos.
+Q O princípio que exige diferenciar combatentes e população civil é o da:
+* distinção
+- proporcionalidade
+- necessidade
+- humanidade
+C: Base do direito humanitário.
+Q Os tribunais penais da ex-Iugoslávia e de Ruanda foram criados:
+- por tratado multilateral
+* por resoluções do Conselho de Segurança
+- pela Assembleia Geral
+- pelo TPI
+C: Capítulo VII da Carta.
+Q No Estatuto de Roma, os crimes da competência do TPI prescrevem em 20 anos.
+= Errado
+C: São imprescritíveis (art. 29).
+
+FASE quiz OMC, Mercosul e integração
+### OMC
+- Acordo de **Marraqueche** (1994). Princípios: **nação mais favorecida** e **tratamento nacional**.
+- Exceções: art. XX do GATT (saúde, recursos naturais etc.) e art. XXIV (uniões aduaneiras e zonas de livre comércio).
+- **Órgão de Solução de Controvérsias**: painéis e Órgão de Apelação (sem quórum desde 2019).
+
+### Mercosul
+- **Tratado de Assunção** (1991); **Protocolo de Ouro Preto** (1994) deu personalidade jurídica internacional; **Protocolo de Olivos** (2002) criou o **Tribunal Permanente de Revisão**, em Assunção.
+- Decisões por **consenso**; é uma união aduaneira **imperfeita**.
+- Organizações internacionais têm personalidade derivada da vontade dos Estados e capacidade limitada aos seus fins.
+Q O princípio que obriga a estender a todos os membros da OMC a vantagem concedida a um deles é o:
+* da nação mais favorecida
+- do tratamento nacional
+- da reciprocidade bilateral
+- da preferência regional
+C: Art. I do GATT.
+Q O Tratado de Assunção conferiu personalidade jurídica de direito internacional ao Mercosul.
+= Errado
+C: Foi o Protocolo de Ouro Preto (1994), art. 34.
+Q O Tribunal Permanente de Revisão do Mercosul foi criado pelo:
+- Tratado de Assunção
+- Protocolo de Ouro Preto
+* Protocolo de Olivos
+- Protocolo de Brasília
+C: Sede em Assunção.
+Q As decisões do Mercosul são tomadas por maioria qualificada.
+= Errado
+C: Por consenso.
+Q O art. XXIV do GATT admite exceções à nação mais favorecida para uniões aduaneiras e zonas de livre comércio.
+= Certo
+C: Base jurídica dos blocos regionais.
+
+FASE mem Mar e organizações em números
+P Mar territorial = 12 milhas
+P Zona contígua = 24 milhas
+P Zona econômica exclusiva = 200 milhas
+P Limite máximo da plataforma continental = 350 milhas
+P Conselho de Segurança = 15 membros, 5 permanentes
+P Juízes da CIJ = 15, com mandato de 9 anos
+P Decisões no Mercosul = Por consenso
+
+FASE quiz Apostas da comissão ★
+### Casos no estilo da prova
+- **Empresas e direitos humanos** (Princípios Ruggie) e o **tratado vinculante** em negociação no Conselho de Direitos Humanos da ONU desde 2014.
+- **Cooperação penal** (atuação no MPF): auxílio direto, carta rogatória, extradição, transferência de presos; o Brasil aderiu à **Convenção de Budapeste** sobre crime cibernético (2023).
+- **Sequestro internacional de crianças** e **refúgio**: temas com recorte de gênero e de vulnerabilidade.
+- **Arbitragem estrangeira**: sentença arbitral estrangeira se homologa no **STJ** (Convenção de Nova York).
+Q MPF precisa obter extratos bancários de investigado em país com tratado de assistência mútua. Não há decisão judicial estrangeira a delibar. O meio adequado é:
+- carta rogatória, com exequatur no STJ
+* auxílio direto, por meio da autoridade central
+- homologação de sentença estrangeira
+- extradição
+- requisição direta ao banco estrangeiro
+C: Art. 28 do CPC e tratados de assistência mútua.
+Q Mãe brasileira traz o filho ao Brasil sem autorização do pai, que vive no exterior, alegando violência doméstica. Na ação de busca e apreensão da União, o juiz federal:
+- deve ordenar o retorno imediato, sem exceções
+* pode negar o retorno se comprovado grave risco à criança, nos termos da Convenção da Haia
+- deve remeter o caso à Justiça estadual
+- deve aguardar decisão do país de origem
+- só pode decidir sobre alimentos
+C: Art. 13, b, da Convenção; competência federal (art. 109, III).
+Q Sentença arbitral proferida na França em disputa entre empresas brasileira e francesa. Para executá-la no Brasil:
+- basta registrá-la em cartório
+* deve ser homologada pelo STJ
+- deve ser homologada pelo STF
+- é executada diretamente na Justiça Federal
+- precisa de exequatur do Itamaraty
+C: Lei 9.307/1996 e art. 105, I, i, da CF.
+Q Estrangeiro condenado por roubo no Brasil, casado com brasileira há 5 anos, é alvo de expulsão. É correto:
+- a expulsão é obrigatória
+* não se procederá à expulsão, pois tem cônjuge residente no Brasil, nos termos da lei
+- a expulsão depende do STF
+- o casamento só impede a expulsão após 10 anos
+- a expulsão converte-se em deportação
+C: Art. 55, II, b, da Lei 13.445/2017.
+Q Os Princípios Orientadores da ONU sobre Empresas e Direitos Humanos (2011):
+- são tratado vinculante ratificado pelo Brasil
+* são instrumento de soft law, e há negociação de um tratado vinculante no Conselho de Direitos Humanos
+- foram adotados pela OMC
+- só se aplicam a empresas estatais
+- substituíram as Diretrizes da OCDE
+C: Endossados pelo Conselho de Direitos Humanos.
+
+FASE mem Conexões da LINDB
+P Capacidade e direitos de família = Lei do domicílio
+P Formalidades do casamento = Lei do local da celebração
+P Regime de bens com domicílios diversos = Primeiro domicílio conjugal
+P Bens imóveis = Lei do lugar da situação
+P Obrigações = Lei do lugar da constituição
+P Contrato entre ausentes = Residência do proponente
+P Sucessão = Domicílio do falecido
+P Pessoa jurídica = Lei do Estado de constituição
+
+FASE boss Chefe final: Internacional

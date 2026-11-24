@@ -1,0 +1,384 @@
+# PACOTE trf5 | TRF5 · Juiz Federal (XVI Concurso)
+TAG TRF5
+
+## TRILHA TRF5 · Direito Empresarial | Direito Empresarial
+BLOCO II
+PRIO 8
+DESTAQUE Prioridade 8: função social e preservação da empresa, sociedade limitada e recuperação judicial com créditos públicos; João Luís Matias ★
+
+FASE quiz Empresa, empresário e estabelecimento
+### Empresário
+- **Art. 966**: atividade econômica **organizada** para produção ou circulação de bens ou serviços. Não é empresário quem exerce profissão **intelectual**, científica, literária ou artística, salvo se constituir **elemento de empresa**.
+- **Registro** antes do início da atividade (art. 967); é requisito de **regularidade**, não de caracterização (Enunciado 199 da Jornada).
+- **Rural** (art. 971): registro facultativo; registrado, equipara-se ao empresário.
+- **Incapaz** pode continuar a empresa antes exercida por ele ou por seus pais, com autorização judicial (art. 974).
+- A EIRELI deixou de existir: as existentes viraram **sociedades limitadas unipessoais** (Lei 14.195/2021).
+
+### Estabelecimento e trespasse
+- Complexo de bens organizado para o exercício da empresa (art. 1.142).
+- **Trespasse**: o adquirente responde pelos débitos anteriores **contabilizados**; o alienante continua **solidário por 1 ano** (art. 1.146).
+- Sem autorização, o alienante não pode concorrer com o adquirente por **5 anos** (art. 1.147).
+- Se não restarem bens suficientes ao alienante, a eficácia depende do pagamento ou do consentimento dos credores em **30 dias** (art. 1.145).
+Q O médico que exerce sozinho a profissão em consultório é empresário.
+= Errado
+C: Atividade intelectual, sem elemento de empresa (art. 966, parágrafo único).
+Q O registro na Junta Comercial é requisito para a caracterização do empresário.
+= Errado
+C: É requisito de regularidade (Enunciado 199).
+Q No trespasse, o alienante permanece solidariamente obrigado pelos débitos anteriores pelo prazo de:
+- 6 meses
+* 1 ano
+- 2 anos
+- 5 anos
+C: Art. 1.146 do CC.
+Q Salvo autorização expressa, o alienante do estabelecimento não pode fazer concorrência ao adquirente nos 2 anos seguintes.
+= Errado
+C: O prazo é de 5 anos (art. 1.147 do CC).
+Q O empresário rural:
+* pode requerer inscrição no Registro Público de Empresas, equiparando-se ao empresário sujeito a registro
+- é obrigado a registrar-se na Junta Comercial
+- não pode ser empresário em nenhuma hipótese
+- registra-se apenas no cartório de imóveis
+C: Art. 971 do CC.
+
+FASE quiz Sociedade limitada ★
+### Regras centrais
+- Responsabilidade de cada sócio restrita ao valor de suas quotas, mas **todos respondem solidariamente pela integralização** do capital (art. 1.052). Vedada a contribuição em **serviços**.
+- Pode ser **unipessoal** (art. 1.052, § 1º).
+- **Administrador não sócio**: unanimidade enquanto o capital não estiver integralizado; **2/3** após a integralização (art. 1.061, Lei 14.451/2022).
+- Deliberações (art. 1.076, Lei 14.451/2022): **mais da metade do capital** para modificar o contrato social, incorporação, fusão e dissolução.
+- **Sócio remisso** (art. 1.058): pode ser excluído ou ter a quota reduzida.
+
+### Exclusão e retirada
+- **Exclusão extrajudicial** (art. 1.085): maioria de **mais da metade do capital**, por atos de **inegável gravidade** que ponham em risco a continuidade da empresa, com **previsão no contrato social** e reunião especialmente convocada, com ciência do acusado para defesa (dispensada a reunião se houver apenas dois sócios).
+- **Exclusão judicial** (art. 1.030): falta grave ou incapacidade superveniente, por iniciativa da maioria dos demais sócios.
+- **Retirada imotivada** em sociedade por prazo indeterminado: notificação com **60 dias** de antecedência (art. 1.029), aplicável à limitada segundo o STJ.
+- **Apuração de haveres**: arts. 599 a 609 do CPC.
+Q Na sociedade limitada, todos os sócios respondem solidariamente pela integralização do capital social.
+= Certo
+C: Art. 1.052 do CC.
+Q Após a Lei 14.451/2022, a modificação do contrato social da limitada exige votos correspondentes a:
+- 3/4 do capital
+- 2/3 do capital
+* mais da metade do capital
+- unanimidade
+C: Art. 1.076, II, do CC.
+Q A exclusão extrajudicial do sócio minoritário por justa causa exige previsão no contrato social.
+= Certo
+C: Art. 1.085 do CC.
+Q Na limitada, é permitida a contribuição do sócio em prestação de serviços.
+= Errado
+C: Art. 1.055, § 2º.
+Q A designação de administrador não sócio, com o capital totalmente integralizado, exige aprovação de:
+- unanimidade
+* 2/3 do capital
+- mais da metade do capital
+- 3/4 do capital
+C: Art. 1.061 do CC.
+
+FASE mem Quóruns da sociedade limitada
+P Modificar o contrato social = Mais da metade do capital
+P Administrador não sócio, capital integralizado = 2/3 do capital
+P Administrador não sócio, capital não integralizado = Unanimidade
+P Exclusão extrajudicial por justa causa = Mais da metade do capital
+P Retirada em sociedade por prazo indeterminado = Notificação com 60 dias
+P Responsabilidade pela integralização = Solidária entre todos os sócios
+P Contribuição em serviços = Vedada
+
+FASE quiz Tipos societários e responsabilidade dos sócios
+### Sociedades não personificadas
+- **Sociedade em comum** (art. 990): sem registro; os sócios respondem **solidária e ilimitadamente**, excluído do benefício de ordem aquele que contratou pela sociedade.
+- **Conta de participação** (art. 991): atividade exercida pelo **sócio ostensivo**, em nome próprio; o **participante** obriga-se só perante o ostensivo. O registro do contrato não confere personalidade.
+
+### Sociedades personificadas
+- **Simples** × **empresária** (art. 982). Independentemente do objeto, a **sociedade anônima** é empresária e a **cooperativa** é simples.
+- **Nome coletivo**: só pessoas físicas, responsabilidade ilimitada. **Comandita simples**: comanditados (ilimitada) e comanditários (limitada).
+- **Desconsideração**: no Código Civil, teoria **maior** (art. 50); no CDC e na legislação ambiental, teoria **menor**.
+Q Na sociedade em comum, o sócio que contratou pela sociedade fica excluído do benefício de ordem.
+= Certo
+C: Art. 990 do CC.
+Q A sociedade em conta de participação adquire personalidade jurídica com o registro do contrato.
+= Errado
+C: Art. 993 do CC.
+Q Independentemente do objeto, considera-se:
+- empresária a cooperativa
+* simples a cooperativa e empresária a sociedade por ações
+- simples a sociedade anônima
+- empresária toda sociedade registrada
+C: Art. 982, parágrafo único.
+Q Na conta de participação, a atividade constitutiva do objeto social é exercida:
+* pelo sócio ostensivo, em seu nome e sob sua responsabilidade
+- por todos os sócios, solidariamente
+- pelo sócio participante
+- pela sociedade, em nome próprio
+C: Art. 991 do CC.
+Q Na sociedade em nome coletivo, somente pessoas físicas podem ser sócias.
+= Certo
+C: Art. 1.039 do CC.
+
+FASE quiz Sociedade anônima e governança
+### Lei 6.404/1976
+- **Aberta** (valores mobiliários negociados no mercado, registro na CVM) ou **fechada**.
+- **Preferenciais sem voto** ou com voto restrito: até **50%** do total de ações.
+- **Voto plural** (Lei 14.195/2021): até **10 votos** por ação ordinária, por prazo de até 7 anos, prorrogável.
+- **Conselho de administração**: obrigatório nas companhias **abertas**, nas de capital autorizado e nas sociedades de economia mista.
+- Deveres dos administradores: **diligência**, **lealdade** e **informar**. A **business judgment rule** (art. 159, § 6º) permite excluir a responsabilidade de quem agiu de boa-fé e no interesse da companhia.
+- **Ação de responsabilidade** contra administradores: deliberada pela assembleia; se não proposta em 3 meses, qualquer acionista pode propor; acionistas com **5%** do capital, se a assembleia rejeitar.
+- **Estatais** (Lei 13.303/2016): regras de governança, requisitos e vedações para a indicação de dirigentes, regime próprio de licitações.
+Q As ações preferenciais sem direito a voto, ou sujeitas a restrição, não podem ultrapassar 50% do total das ações emitidas.
+= Certo
+C: Art. 15, § 2º, da Lei 6.404/1976.
+Q O conselho de administração é obrigatório:
+- em todas as companhias fechadas
+* nas companhias abertas, nas de capital autorizado e nas sociedades de economia mista
+- apenas nas sociedades de economia mista
+- nas limitadas com mais de 10 sócios
+C: Art. 138, § 2º, e art. 239 da Lei 6.404/1976.
+Q O voto plural admite até 20 votos por ação ordinária.
+= Errado
+C: O limite é de 10 votos por ação (art. 110-A da Lei 6.404/1976).
+Q Rejeitada pela assembleia a ação de responsabilidade contra o administrador, ela pode ser proposta por acionistas que representem ao menos:
+- 1% do capital
+* 5% do capital
+- 10% do capital
+- 20% do capital
+C: Art. 159, § 4º.
+Q O administrador que age de boa-fé e no interesse da companhia pode ter sua responsabilidade excluída pelo juiz.
+= Certo
+C: Art. 159, § 6º (business judgment rule).
+
+FASE quiz Títulos de crédito
+### Princípios e institutos
+- **Cartularidade**, **literalidade** e **autonomia** (com abstração e inoponibilidade das exceções pessoais ao terceiro de boa-fé).
+- **Aval**: garantia autônoma, sem benefício de ordem. O CC veda o aval **parcial** (art. 897), mas os títulos regidos por lei especial o admitem. A **outorga conjugal** do art. 1.647, III, não se exige no aval dos títulos regidos por lei especial (STJ).
+- **Endosso**: translativo, mandato ou caução; o endosso **póstumo** (após o protesto ou o prazo) tem efeito de **cessão civil**.
+
+### Cheque e duplicata
+- **Cheque**: apresentação em **30 dias** (mesma praça) ou **60 dias** (praças diferentes); prescrição da execução em **6 meses** após o fim do prazo de apresentação; **monitória** em 5 anos (Súmula 503 do STJ). Apresentação antecipada do **pós-datado** gera dano moral (Súmula 370).
+- **Duplicata**: título **causal**, com aceite obrigatório; admite protesto **por indicações**; a duplicata **escritural** foi regulada pela Lei 13.775/2018.
+- **Nota promissória e letra de câmbio**: execução contra o devedor principal em 3 anos; contra endossantes, 1 ano; regresso, 6 meses.
+Q O aval parcial é vedado em todos os títulos de crédito.
+= Errado
+C: O CC o veda, mas as leis especiais (ex.: cheque, letra, promissória) o admitem.
+Q O prazo de apresentação do cheque emitido na mesma praça de pagamento é de:
+- 15 dias
+* 30 dias
+- 60 dias
+- 6 meses
+C: Art. 33 da Lei 7.357/1985.
+Q A ação monitória fundada em cheque prescrito pode ser ajuizada em 5 anos, contados do dia seguinte à data de emissão.
+= Certo
+C: Súmula 503 do STJ.
+Q O endosso feito após o protesto por falta de pagamento produz efeitos de:
+- endosso pleno
+* cessão de crédito
+- aval
+- endosso-mandato
+C: Endosso póstumo (art. 920 do CC e LUG).
+Q A duplicata é título causal, emitido com base em compra e venda mercantil ou prestação de serviços.
+= Certo
+C: Lei 5.474/1968.
+
+FASE mem Títulos de crédito: prazos
+P Apresentação do cheque na mesma praça = 30 dias
+P Apresentação do cheque em outra praça = 60 dias
+P Execução do cheque = 6 meses após o prazo de apresentação
+P Monitória do cheque prescrito = 5 anos
+P Promissória contra o devedor principal = 3 anos
+P Promissória contra endossantes = 1 ano
+P Ação de regresso entre coobrigados = 6 meses
+
+FASE boss Chefe da metade: Empresarial
+
+FASE quiz Recuperação judicial I ★
+### Requisitos e créditos (Lei 11.101/2005, com a Lei 14.112/2020)
+- **Requisitos** (art. 48): exercer regularmente a atividade há **mais de 2 anos**; não ser falido; não ter obtido RJ há menos de **5 anos**; não ter condenação por crime falimentar.
+- **Competência**: juízo do **principal estabelecimento**, na Justiça **estadual**.
+- **Sujeitam-se** os créditos existentes na data do pedido, ainda que não vencidos; a existência é definida pela data do **fato gerador** (Tema 1.051 do STJ).
+- **Não se sujeitam**: créditos **fiscais**; do proprietário **fiduciário**; arrendamento mercantil; adiantamento de contrato de câmbio (art. 49, §§ 3º e 4º).
+- **Stay period**: **180 dias**, prorrogável **uma vez** por igual prazo.
+- **Plano** em **60 dias** da decisão que defere o processamento; créditos trabalhistas pagos em até **1 ano** (até 2 anos, com condições).
+- **Cram down** (art. 58, § 1º): o juiz concede a RJ mesmo sem aprovação de todas as classes, cumpridos requisitos de quórum alternativo.
+Q Para requerer recuperação judicial, o devedor deve exercer regularmente suas atividades há mais de:
+- 1 ano
+* 2 anos
+- 3 anos
+- 5 anos
+C: Art. 48 da Lei 11.101/2005.
+Q Os créditos tributários se sujeitam à recuperação judicial.
+= Errado
+C: Não se sujeitam; há parcelamento e transação próprios.
+Q Para o STJ, a existência do crédito para fins de sujeição à recuperação judicial é determinada pela data:
+- do vencimento
+- da sentença que o reconhece
+* do fato gerador
+- do pedido de habilitação
+C: Tema 1.051 do STJ.
+Q O stay period de 180 dias pode ser prorrogado sucessivamente até a aprovação do plano.
+= Errado
+C: Prorrogável uma única vez, por igual prazo (art. 6º, § 4º, da Lei 11.101).
+Q O plano de recuperação deve ser apresentado em:
+- 30 dias da distribuição
+* 60 dias da publicação da decisão que deferir o processamento
+- 90 dias da assembleia
+- 180 dias
+C: Art. 53 da Lei 11.101/2005.
+
+FASE quiz Recuperação judicial e Fazenda Pública ★
+### Créditos públicos
+- A **execução fiscal não se suspende** pela RJ, mas o **juízo da recuperação** pode determinar a substituição de constrições sobre **bens de capital essenciais** à atividade, até o fim do processo, por cooperação jurisdicional (art. 6º, § 7º-B).
+- **Regularidade fiscal**: art. 57 da Lei 11.101 e art. 191-A do CTN exigem a prova de quitação ou parcelamento dos tributos para conceder a RJ. Depois da Lei 14.112/2020, que criou parcelamento e **transação** específicos para empresas em recuperação, o STJ passou a exigir essa prova.
+- **Devedor contumaz**: a LC 225/2026 (Código de Defesa do Contribuinte) disciplinou o tema; o material de revisão aponta a ADI 7.943 (devedor contumaz × recuperação) e o Tema 1.391 do STJ: confira o estado desses julgamentos.
+
+### Classificação na falência (art. 83)
+- 1º **trabalhistas** até **150 SM** e acidentes do trabalho; 2º garantia real até o valor do bem; 3º **tributários** (exceto multas); 4º quirografários; 5º multas; 6º subordinados; 7º juros posteriores à decretação.
+- **Extraconcursais** (art. 84) são pagos antes. A Lei 14.112 extinguiu as classes de privilégio especial e geral.
+Q A decretação da recuperação judicial suspende as execuções fiscais contra a empresa.
+= Errado
+C: Não suspende; mas o juízo da RJ pode substituir constrições sobre bens de capital essenciais.
+Q Na falência, os créditos trabalhistas têm prioridade até o limite de:
+- 100 salários mínimos
+* 150 salários mínimos
+- 200 salários mínimos
+- sem limite
+C: Art. 83, I.
+Q Após a Lei 14.112/2020, o STJ passou a exigir a comprovação da regularidade fiscal para a concessão da recuperação judicial.
+= Certo
+C: Arts. 57 da Lei 11.101 e 191-A do CTN, diante dos novos meios de parcelamento e transação.
+Q Na ordem da falência, os créditos tributários (exceto multas) vêm:
+- antes dos trabalhistas
+* depois dos créditos com garantia real, até o valor do bem
+- depois dos quirografários
+- junto com as multas
+C: Art. 83, III.
+Q O juízo da recuperação pode determinar a substituição de penhora, feita em execução fiscal, sobre bem de capital essencial à atividade.
+= Certo
+C: Art. 6º, § 7º-B, da Lei 11.101/2005.
+
+FASE quiz Falência
+### Pedido e efeitos
+- **Impontualidade** (art. 94, I): obrigação líquida em títulos **protestados** acima de **40 SM**. Também execução frustrada e atos de falência.
+- **Depósito elisivo** (art. 98, parágrafo único): afasta a falência; o juiz decide sobre a legitimidade do crédito.
+- Efeitos: vencimento antecipado, suspensão das execuções, arrecadação, afastamento do devedor.
+- **Realização do ativo** independentemente da consolidação do quadro de credores; o arrematante **não sucede** nas obrigações do devedor, inclusive tributárias e trabalhistas (art. 141, II).
+- **Ineficácia objetiva** (art. 129): atos ineficazes independentemente de fraude. **Revocatória** (art. 130): atos com intenção de prejudicar credores, com prova de conluio e prejuízo; prazo de **3 anos** da decretação.
+- **Extinção das obrigações** (art. 158, Lei 14.112): pagamento de mais de **25%** dos quirografários; decurso de **3 anos** da decretação; encerramento da falência (fresh start).
+Q O pedido de falência fundado em impontualidade exige títulos protestados que somem mais de:
+- 20 salários mínimos
+* 40 salários mínimos
+- 60 salários mínimos
+- 100 salários mínimos
+C: Art. 94, I, da Lei 11.101/2005.
+Q O arrematante de bens na falência sucede o devedor nas obrigações tributárias.
+= Errado
+C: Art. 141, II: não há sucessão.
+Q Após a Lei 14.112/2020, as obrigações do falido só se extinguem com o pagamento de mais de 50% dos créditos quirografários.
+= Errado
+C: Basta o pagamento de mais de 25% (art. 158, II).
+Q A ação revocatória deve ser proposta no prazo de:
+- 1 ano da decretação
+- 2 anos
+* 3 anos contados da decretação da falência
+- 5 anos
+C: Art. 132 da Lei 11.101/2005.
+Q O depósito elisivo afasta a decretação da falência requerida com base em impontualidade.
+= Certo
+C: Art. 98, parágrafo único.
+
+FASE mem Recuperação e falência em números
+P Atividade regular para pedir RJ = Mais de 2 anos
+P Intervalo entre recuperações = 5 anos
+P Stay period = 180 dias, prorrogável uma vez
+P Prazo para apresentar o plano = 60 dias
+P Pagamento de créditos trabalhistas no plano = Até 1 ano
+P Falência por impontualidade = Títulos protestados acima de 40 SM
+P Prioridade trabalhista na falência = Até 150 SM
+P Ação revocatória = 3 anos da decretação
+
+FASE quiz Propriedade industrial e contratos empresariais
+### Lei 9.279/1996
+- **Patente de invenção**: **20 anos** do depósito. **Modelo de utilidade**: **15 anos**. O STF declarou inconstitucional o prazo mínimo contado da concessão (art. 40, parágrafo único; ADI 5.529).
+- **Marca**: **10 anos** da concessão, prorrogáveis sucessivamente. **Alto renome**: proteção em **todos os ramos**, declarada pelo INPI. **Notoriamente conhecida** (art. 126): proteção no seu ramo, independentemente de registro no Brasil.
+- **Desenho industrial**: 10 anos, prorrogáveis por 3 períodos de 5 (até 25).
+- **INPI** é autarquia federal: ações de **nulidade** de patente ou de registro de marca correm na **Justiça Federal**, com intervenção do INPI quando não for autor.
+
+### Contratos
+- **Franquia** (Lei 13.966/2019): **Circular de Oferta de Franquia** entregue ao menos **10 dias** antes da assinatura; sem relação de consumo nem vínculo empregatício.
+- **Arrendamento mercantil**, **factoring**, **representação comercial**.
+Q O prazo de vigência da patente de invenção é de:
+- 15 anos da concessão
+* 20 anos do depósito
+- 10 anos prorrogáveis
+- 25 anos do depósito
+C: Art. 40 da Lei 9.279/1996.
+Q A ação de nulidade de registro de marca do INPI tramita na Justiça estadual quando proposta por um particular contra outro.
+= Errado
+C: Tramita na Justiça Federal, com intervenção do INPI (art. 175 da Lei 9.279/1996).
+Q A marca de alto renome tem proteção especial:
+- apenas no ramo de atividade do titular
+* em todos os ramos de atividade
+- só no Mercosul
+- independentemente de registro no Brasil
+C: Art. 125 da Lei 9.279/1996.
+Q O STF declarou inconstitucional a regra que garantia prazo mínimo de vigência das patentes contado da concessão.
+= Certo
+C: ADI 5.529 (2021).
+Q A Circular de Oferta de Franquia deve ser entregue ao candidato com antecedência mínima de:
+- 5 dias
+* 10 dias
+- 30 dias
+- 60 dias
+C: Art. 2º da Lei 13.966/2019.
+
+FASE quiz Apostas da comissão ★
+### Função social e preservação da empresa
+- João Luís Matias: a **função social da empresa** é corolário da função social da propriedade dos bens de produção. Ela justifica a **preservação da empresa** viável (art. 47 da Lei 11.101) e limita o exercício abusivo de poderes de controle.
+- **Empresas e direitos humanos** (Princípios Ruggie): respeitar direitos e exercer devida diligência.
+- **Exclusão de sócio**: proteção da continuidade da empresa contra o sócio que a põe em risco.
+- **RJ e créditos públicos**: tema que une Empresarial, Tributário e Processo Civil.
+Q Sócio majoritário de limitada passa a desviar clientes para empresa concorrente própria. O contrato social prevê exclusão por justa causa. Os demais sócios, titulares de 55% do capital, podem:
+- só pedir a exclusão judicial
+* excluí-lo extrajudicialmente, em reunião convocada para esse fim, com ciência prévia para defesa
+- excluí-lo sem convocar reunião
+- apenas reduzir sua participação
+- dissolver a sociedade de pleno direito
+C: Art. 1.085 do CC; há mais de dois sócios, logo a reunião é necessária.
+Q O fundamento da recuperação judicial, segundo o art. 47 da Lei 11.101/2005, é:
+- proteger exclusivamente os credores com garantia real
+* viabilizar a superação da crise, preservando a empresa, sua função social e o estímulo à atividade econômica
+- liquidar ordenadamente os ativos
+- punir o empresário que deu causa à crise
+- transferir o controle aos credores
+C: Princípio da preservação da empresa.
+Q Empresa em recuperação teve penhorado, em execução fiscal federal, maquinário essencial à produção. É correto:
+- a execução fiscal fica suspensa até o fim da RJ
+* o juízo da recuperação pode determinar a substituição da constrição, em cooperação com o juízo da execução fiscal
+- o juiz federal deve remeter a execução ao juízo da falência
+- a penhora é nula de pleno direito
+- só o STJ pode decidir
+C: Art. 6º, § 7º-B, da Lei 11.101/2005.
+Q Em pedido de recuperação judicial, a empresa não apresenta certidões de regularidade fiscal. À luz da jurisprudência recente do STJ:
+- a exigência é inconstitucional e deve ser dispensada
+* após a Lei 14.112/2020, a comprovação de regularidade fiscal, inclusive por parcelamento ou transação, é exigível para conceder a RJ
+- basta a apresentação do plano aprovado
+- a exigência só vale para empresas de grande porte
+- a Fazenda deve habilitar-se no quadro geral
+C: Mudança de entendimento após os novos meios de regularização.
+Q Ação de nulidade de patente concedida pelo INPI, ajuizada por empresa concorrente:
+- tramita na Justiça estadual, por ser disputa entre particulares
+* tramita na Justiça Federal, com intervenção do INPI
+- é julgada administrativamente pelo INPI, sem via judicial
+- tramita no foro do domicílio do titular, na Justiça estadual
+- é de competência do STJ
+C: Art. 57 da Lei 9.279/1996.
+
+FASE mem Propriedade industrial: prazos
+P Patente de invenção = 20 anos do depósito
+P Modelo de utilidade = 15 anos do depósito
+P Registro de marca = 10 anos, prorrogáveis sucessivamente
+P Desenho industrial = 10 anos + 3 prorrogações de 5
+P Marca de alto renome = Proteção em todos os ramos
+P Marca notoriamente conhecida = Proteção no ramo, sem registro no Brasil
+P Ações de nulidade de patente ou marca = Justiça Federal, com o INPI
+
+FASE boss Chefe final: Empresarial

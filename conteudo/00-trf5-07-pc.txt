@@ -1,0 +1,495 @@
+# PACOTE trf5 | TRF5 · Juiz Federal (XVI Concurso)
+TAG TRF5
+
+## TRILHA TRF5 · Direito Processual Civil | Direito Processual Civil
+BLOCO II
+PRIO 1
+DESTAQUE Prioridades 1 e 3: Fazenda Pública em juízo, JEF e precedentes; caiu em 5 de 5 provas FGV; Leonardo Carneiro da Cunha ★
+
+FASE quiz Normas fundamentais e justiça multiportas
+### Normas fundamentais
+- **Contraditório substancial** e vedação à **decisão surpresa** (art. 10): o juiz não decide com base em fundamento sobre o qual as partes não puderam se manifestar, ainda que a matéria seja conhecível de ofício.
+- **Cooperação** (art. 6º), **boa-fé** (art. 5º), **primazia do julgamento de mérito** (arts. 4º e 139, IX) e ordem cronológica **preferencial** de julgamento (art. 12).
+- **Justiça multiportas** (art. 3º): o Estado promove a solução consensual; conciliação (sem vínculo anterior), mediação (com vínculo anterior), arbitragem.
+- A Administração pode criar **câmaras de prevenção e resolução administrativa de conflitos** (Lei 13.140/2015, art. 32).
+
+### Negócios processuais
+- **Atípicos** (art. 190): partes plenamente capazes, processo sobre direitos que admitam **autocomposição**; o juiz controla a validade e recusa a aplicação em caso de nulidade, inserção abusiva em contrato de adesão ou manifesta vulnerabilidade.
+- **Calendário processual** (art. 191): vincula as partes e o juiz; dispensa intimações para os atos nele previstos.
+- A Fazenda Pública pode celebrar negócios processuais (ex.: negócios na execução fiscal da PGFN).
+Q O juiz pode decidir com base em fundamento conhecível de ofício sem ouvir previamente as partes.
+= Errado
+C: Art. 10 do CPC: vedação à decisão surpresa.
+Q O negócio jurídico processual atípico exige:
+- homologação judicial prévia em todos os casos
+* partes plenamente capazes e processo sobre direitos que admitam autocomposição
+- que nenhuma das partes seja pessoa jurídica de direito público
+- previsão em lei específica
+C: Art. 190 do CPC.
+Q O calendário processual vincula as partes e o juiz e dispensa a intimação para os atos nele previstos.
+= Certo
+C: Art. 191, §§ 1º e 2º.
+Q Nos conflitos em que há vínculo anterior entre as partes, o método consensual indicado é, preferencialmente:
+- a conciliação
+* a mediação
+- a arbitragem
+- a transação penal
+C: Art. 165, §§ 2º e 3º, do CPC.
+Q A Administração Pública pode criar câmaras de prevenção e resolução administrativa de conflitos.
+= Certo
+C: Art. 32 da Lei 13.140/2015.
+
+FASE quiz Competência cível da Justiça Federal
+### Quem vai à Justiça Federal
+- **Art. 109, I**: União, autarquias, fundações e **empresas públicas** federais como autoras, rés, assistentes ou oponentes, exceto falência, acidente do trabalho, Eleitoral e Trabalho.
+- **Conselhos de fiscalização profissional** são autarquias: Justiça Federal (Súmula 66 do STJ, nas execuções). **OAB**: também (Tema 258 do STF).
+- **Sociedade de economia mista**: Justiça estadual, salvo se a União intervier como assistente ou opoente (Súmula 517 do STF).
+- **Foro** (art. 109, § 2º): ação contra a União no domicílio do autor, onde ocorreu o ato ou fato, onde está a coisa ou no DF; vale também para **autarquias** federais (Tema 374 do STF).
+
+### Súmulas de deslocamento
+- Cabe à **Justiça Federal** decidir sobre o interesse jurídico da União (Súmula 150 do STJ).
+- Excluído o ente federal, o juiz federal **restitui** os autos à Justiça estadual, sem suscitar conflito (Súmula 224).
+- A decisão do juiz federal que exclui o ente federal não pode ser reexaminada pelo juízo estadual (Súmula 254).
+Q Execução fiscal proposta por conselho regional de fiscalização profissional tramita na Justiça Federal.
+= Certo
+C: Súmula 66 do STJ.
+Q Ação contra a Ordem dos Advogados do Brasil, seccional ou Conselho Federal, é julgada pela:
+* Justiça Federal
+- Justiça estadual
+- Justiça Federal só se envolver o Conselho Federal
+- Justiça do Trabalho
+C: Tema 258 do STF.
+Q A regra de foro do art. 109, § 2º, da CF aplica-se também às ações contra autarquias federais.
+= Certo
+C: Tema 374 do STF.
+Q Excluído o ente federal do processo, o juiz federal deve:
+- suscitar conflito de competência no STJ
+* restituir os autos à Justiça estadual
+- extinguir o processo
+- julgar o mérito, por perpetuação
+C: Súmula 224 do STJ.
+Q O juiz estadual pode reexaminar a decisão do juiz federal que excluiu a União do processo.
+= Errado
+C: Súmula 254 do STJ.
+
+FASE quiz Juizados Especiais Federais
+### Lei 10.259/2001
+- Causas de até **60 salários mínimos**; competência **absoluta** onde houver vara do JEF. Valor: parcelas vencidas + **12 vincendas**.
+- O autor pode **renunciar** ao excedente para litigar no JEF (Tema 1.030 do STJ).
+- **Excluídas** (art. 3º, § 1º): MS, desapropriação, divisão e demarcação, ações populares, execuções fiscais, improbidade, direitos difusos, coletivos e individuais homogêneos; imóveis da União e entidades federais; anulação de ato administrativo federal, **salvo** os de natureza previdenciária e o lançamento fiscal; sanções disciplinares a servidores.
+- **Autores**: pessoas físicas, microempresas e empresas de pequeno porte. **Réus**: União, autarquias, fundações e empresas públicas federais.
+- Sem **prazo diferenciado** para a Fazenda (art. 9º) e sem **remessa necessária** (art. 13). **RPV** paga em **60 dias** (art. 17).
+
+### Recursos
+- Recurso de sentença e de decisão sobre medida cautelar; **pedido de uniformização** (regional e **TNU**); não cabe **REsp** (Súmula 203 do STJ); cabe **RE**.
+- MS contra ato de juiz do JEF: **Turma Recursal** (Súmula 376 do STJ). Conflito entre JEF e vara federal comum da mesma região: **TRF** (Súmula 428).
+Q Nas causas do JEF, a Fazenda Pública tem prazo em dobro.
+= Errado
+C: Art. 9º da Lei 10.259/2001.
+Q Não se inclui na competência do JEF:
+- ação previdenciária de concessão de benefício
+- ação para anular lançamento fiscal de pequeno valor
+* ação de desapropriação
+- ação de indenização contra a CEF de 30 salários mínimos
+C: Art. 3º, § 1º, I.
+Q Cabe recurso especial contra acórdão de Turma Recursal do JEF.
+= Errado
+C: Súmula 203 do STJ.
+Q O conflito de competência entre juizado especial federal e juízo federal comum da mesma seção judiciária é julgado:
+- pelo STJ
+* pelo TRF
+- pela TNU
+- pela Turma Recursal
+C: Súmula 428 do STJ.
+Q O autor pode renunciar ao valor que exceder 60 salários mínimos, incluídas até 12 parcelas vincendas, para litigar no JEF.
+= Certo
+C: Tema 1.030 do STJ.
+
+FASE mem JEF em números e regras
+P Alçada do JEF = 60 salários mínimos
+P Parcelas vincendas no valor da causa = 12
+P Pagamento da RPV federal = 60 dias
+P Prazo da Fazenda no JEF = Simples, sem dobra
+P Remessa necessária no JEF = Não há
+P MS contra ato de juiz do JEF = Turma Recursal
+P Conflito entre JEF e vara federal comum = TRF
+P Recurso especial contra Turma Recursal = Não cabe
+
+FASE quiz Fazenda Pública em juízo: prerrogativas ★
+### Prerrogativas processuais
+- **Prazo em dobro** para todas as manifestações (art. 183), com **intimação pessoal** (carga, remessa ou meio eletrônico). Não há dobra quando a lei fixa prazo próprio para o ente.
+- **Dispensa de preparo** (art. 1.007, § 1º) e pagamento de despesas ao final (art. 91).
+- Revelia não produz efeito material quando o litígio versa sobre direitos **indisponíveis** (art. 345, II).
+- **Honorários** contra a Fazenda (art. 85, § 3º), por faixas sobre a condenação ou o proveito: até 200 SM, 10% a 20%; de 200 a 2.000, 8% a 10%; de 2.000 a 20.000, 5% a 8%; de 20.000 a 100.000, 3% a 5%; acima, 1% a 3%.
+- **Tema 1.076 do STJ**: é vedada a fixação por **equidade** quando o valor é elevado; equidade só se o proveito for inestimável ou irrisório ou o valor da causa muito baixo.
+
+### Tutela contra a Fazenda
+- Há restrições legais a liminares contra o Poder Público (Leis 8.437/1992 e 9.494/1997).
+- No MS, o STF declarou **inconstitucionais** a vedação de liminares do art. 7º, § 2º, e a oitiva prévia obrigatória no MS coletivo (art. 22, § 2º) (ADI 4.296).
+Q A Fazenda Pública tem prazo em dobro mesmo quando a lei fixa, de forma expressa, prazo próprio para o ente público.
+= Errado
+C: Art. 183, § 2º, do CPC: não há dobra quando a lei fixa prazo próprio.
+Q Condenação da União em 150 salários mínimos. Os honorários sucumbenciais devem ser fixados entre:
+* 10% e 20%
+- 8% e 10%
+- 5% e 8%
+- 1% e 3%
+C: Art. 85, § 3º, I.
+Q Segundo o STJ, quando o valor da condenação é elevado, o juiz pode fixar os honorários por equidade para evitar valores excessivos.
+= Errado
+C: Tema 1.076 do STJ.
+Q Segundo o STF, é constitucional a vedação de liminar em mandado de segurança para compensação de créditos tributários (art. 7º, § 2º, da Lei 12.016).
+= Errado
+C: ADI 4.296 declarou o dispositivo inconstitucional.
+Q A Fazenda Pública está dispensada do preparo dos recursos.
+= Certo
+C: Art. 1.007, § 1º, do CPC.
+
+FASE quiz Remessa necessária ★
+### Art. 496
+- Sujeitas: sentença **contra** União, estados, DF, municípios, autarquias e fundações; e a que julga **procedentes os embargos** à execução fiscal.
+- **Dispensa por valor** (§ 3º): condenação ou proveito inferior a **1.000 SM** (União e suas entidades); **500 SM** (estados, DF, capitais e suas entidades); **100 SM** (demais municípios).
+- **Dispensa por precedente** (§ 4º): súmula de tribunal superior; acórdão de RE ou REsp **repetitivo**; IRDR ou IAC; orientação vinculante **no âmbito administrativo** do próprio ente.
+- O tribunal não pode **agravar** a condenação da Fazenda na remessa (Súmula 45 do STJ). A remessa devolve também os **honorários** (Súmula 325).
+- **Não há** remessa no **JEF**. No **MS**, a sentença concessiva sujeita-se ao duplo grau (art. 14, § 1º). Na **ação popular**, a sujeição é da sentença de **carência ou improcedência** (art. 19 da Lei 4.717).
+Q Sentença condena a União a pagar 800 salários mínimos. Está sujeita à remessa necessária.
+= Errado
+C: Abaixo de 1.000 SM para a União (art. 496, § 3º, I).
+Q Dispensa a remessa necessária a sentença fundada em:
+- doutrina majoritária
+* acórdão do STJ em recurso especial repetitivo
+- precedente de turma do TRF
+- parecer do MP
+C: Art. 496, § 4º, II.
+Q No reexame necessário, é vedado ao tribunal agravar a condenação imposta à Fazenda Pública.
+= Certo
+C: Súmula 45 do STJ.
+Q Na ação popular, está sujeita ao duplo grau obrigatório a sentença que:
+- julga procedente o pedido
+* conclui pela carência ou pela improcedência da ação
+- homologa acordo
+- extingue por desistência
+C: Art. 19 da Lei 4.717/1965.
+Q Sentença de procedência em ação previdenciária no JEF sujeita-se à remessa necessária.
+= Errado
+C: Art. 13 da Lei 10.259/2001.
+
+FASE mem Remessa e honorários em números
+P Remessa dispensada para a União = Condenação abaixo de 1.000 SM
+P Remessa dispensada para estados e capitais = Abaixo de 500 SM
+P Remessa dispensada para demais municípios = Abaixo de 100 SM
+P Honorários contra a Fazenda até 200 SM = 10% a 20%
+P Honorários de 200 a 2.000 SM = 8% a 10%
+P Honorários acima de 100.000 SM = 1% a 3%
+P Honorários por equidade = Só se inestimável, irrisório ou valor muito baixo
+P Ação popular = Remessa da sentença de improcedência ou carência
+
+FASE quiz Precatórios e RPV ★
+### Art. 100 da CF
+- Pagamento em **ordem cronológica**; créditos **alimentares** têm preferência.
+- **Superpreferência**: titulares com **60 anos** ou mais, portadores de **doença grave** ou pessoas com **deficiência**, até o **triplo** do valor da RPV.
+- **RPV federal**: **60 salários mínimos**. Estados e municípios fixam por lei, com piso no maior benefício do RGPS.
+- Vedado o **fracionamento** para enquadrar parte como RPV (§ 8º). Os **honorários** podem ser executados de forma autônoma.
+- Precatórios apresentados até **2 de abril** são pagos até o fim do exercício seguinte (EC 114/2021). Não incidem **juros de mora** nesse período de graça (SV 17).
+- **Atualização** pela **Selic** (EC 113/2021). O STF derrubou o subteto da EC 114 (ADIs 7.047 e 7.064). A EC 136/2025 voltou a mudar o regime: confira as regras de limites e atualização.
+
+### Execução contra a Fazenda
+- **Cumprimento de sentença** (arts. 534 e 535): impugnação em **30 dias**, sem penhora.
+- Cabe **execução por título extrajudicial** contra a Fazenda (Súmula 279 do STJ).
+- Sem impugnação, não há honorários no cumprimento de sentença, ainda que o pagamento seja por RPV (Tema 1.190 do STJ).
+Q O valor da requisição de pequeno valor nas condenações da União é de:
+- 40 salários mínimos
+* 60 salários mínimos
+- 100 salários mínimos
+- 30 salários mínimos
+C: Art. 17, § 1º, da Lei 10.259/2001.
+Q Credor de 65 anos com precatório alimentar tem preferência sobre os demais pelo valor integral do crédito, sem limite.
+= Errado
+C: A superpreferência vai até o triplo da RPV; o restante segue a ordem cronológica (art. 100, § 2º).
+Q Incidem juros de mora sobre o precatório pago no prazo constitucional.
+= Errado
+C: Súmula Vinculante 17.
+Q Na execução contra a Fazenda Pública, o prazo de impugnação ao cumprimento de sentença é de:
+- 15 dias
+* 30 dias
+- 10 dias
+- 60 dias
+C: Art. 535 do CPC.
+Q Não impugnado o cumprimento de sentença, não são devidos honorários advocatícios, ainda que o crédito seja pago por RPV.
+= Certo
+C: Tema 1.190 do STJ.
+
+FASE quiz Tutela, suspensão de liminar e intervenção anômala ★
+### Tutela provisória
+- **Urgência**: probabilidade do direito + perigo de dano ou risco ao resultado; não se concede antecipada com perigo de **irreversibilidade**.
+- **Antecedente e estabilização** (art. 304): estabiliza se **não houver recurso**; qualquer parte pode propor ação para revê-la em **2 anos**.
+- **Evidência** (art. 311): dispensa o perigo; liminar só nos incisos II e III.
+
+### Suspensão de liminar e de segurança
+- Pedida pela **pessoa jurídica de direito público** ou pelo **MP** ao **presidente do tribunal**, para evitar **grave lesão à ordem, à saúde, à segurança e à economia públicas** (Lei 8.437/1992, art. 4º; Lei 12.016, art. 15).
+- Cabe **agravo** em 5 dias; negada ou provido o agravo, cabe **novo pedido** ao presidente do STF ou do STJ.
+- Uma só decisão pode suspender **liminares idênticas**; a suspensão vigora até o **trânsito em julgado** da decisão de mérito.
+- Não discute o mérito: é juízo **político-jurídico** sobre a lesão ao interesse público.
+
+### Intervenção anômala
+- Lei 9.469/1997, art. 5º, parágrafo único: pessoas jurídicas de direito público podem intervir em causas cuja decisão possa ter **reflexos econômicos**, ainda que indiretos, para esclarecer questões e juntar documentos; se **recorrerem**, passam a ser partes.
+Q A tutela antecipada antecedente torna-se estável mesmo que o réu tenha interposto agravo de instrumento.
+= Errado
+C: Só estabiliza se não houver recurso (art. 304 do CPC).
+Q O pedido de suspensão de liminar contra o Poder Público é dirigido:
+- ao relator do agravo de instrumento
+* ao presidente do tribunal competente para o recurso
+- ao juiz que concedeu a liminar
+- ao corregedor
+C: Art. 4º da Lei 8.437/1992.
+Q A suspensão de liminar deferida pelo presidente do tribunal vigora até o trânsito em julgado da decisão de mérito na ação principal.
+= Certo
+C: Art. 4º, § 9º, da Lei 8.437/1992.
+Q Na intervenção anômala, a pessoa jurídica de direito público precisa demonstrar interesse jurídico.
+= Errado
+C: Bastam reflexos econômicos, ainda que indiretos.
+Q A tutela de evidência:
+- exige perigo de dano
+* dispensa a demonstração de perigo de dano ou de risco ao resultado útil do processo
+- só cabe após a contestação, em qualquer hipótese
+- não pode ser concedida contra a Fazenda
+C: Art. 311 do CPC.
+
+FASE mem Fazenda em juízo: prazos e regras
+P Prazo da Fazenda no CPC = Em dobro, com intimação pessoal
+P Agravo contra decisão de suspensão = 5 dias
+P Duração da suspensão de liminar = Até o trânsito da decisão de mérito
+P Revisão da tutela estabilizada = Ação em 2 anos
+P Intervenção anômala = Basta reflexo econômico
+P Precatório apresentado até 2 de abril = Pago até o fim do exercício seguinte
+P Superpreferência no precatório = 60 anos, doença grave ou deficiência
+P Impugnação da Fazenda ao cumprimento = 30 dias
+
+FASE boss Chefe da metade: Processo Civil
+
+FASE quiz Mandado de segurança e tutela coletiva
+### Mandado de segurança
+- **120 dias** (decadencial). Não cabe contra lei em tese (Súmula 266 do STF), contra decisão transitada (268), nem como ação de cobrança (269); efeitos patrimoniais desde a **impetração** (271); **sem honorários** (Súmula 105 do STJ).
+- **Teoria da encampação** (Súmula 628 do STJ): vínculo hierárquico entre a autoridade que prestou informações e a que ordenou o ato, manifestação sobre o mérito e ausência de modificação da competência constitucional.
+
+### Ação civil pública e coletiva
+- Legitimados: MP, **Defensoria**, entes federados, autarquias, empresas públicas, fundações, sociedades de economia mista e **associação** constituída há 1 ano.
+- **Art. 16 da LACP** (limite territorial) é inconstitucional (Tema 1.075 do STF).
+- **Associação** em ação **ordinária** coletiva (representação): precisa de **autorização expressa** dos associados (Tema 82); beneficiários são os residentes na área do órgão julgador, filiados até a propositura e listados na inicial (Tema 499).
+- **Sindicato** atua como **substituto processual** amplo, sem autorização (Tema 823). No **MS coletivo**, a autorização também é dispensada.
+Q Para a teoria da encampação no mandado de segurança, é requisito, entre outros, que a autoridade encampante tenha se manifestado sobre o mérito nas informações.
+= Certo
+C: Súmula 628 do STJ.
+Q Os efeitos patrimoniais da concessão do mandado de segurança alcançam:
+- os 5 anos anteriores à impetração
+* apenas o período a partir da impetração
+- todo o período desde o ato
+- apenas o período após o trânsito em julgado
+C: Súmula 271 do STF.
+Q Associação ajuíza ação ordinária coletiva em nome dos associados. Segundo o STF, é indispensável:
+- registro no Ministério da Justiça
+* autorização expressa dos associados, individual ou em assembleia
+- representação no Congresso Nacional
+- prévia notificação do réu
+C: Tema 82 do STF.
+Q O sindicato tem legitimidade ampla, como substituto processual, para defender direitos da categoria, independentemente de autorização.
+= Certo
+C: Tema 823 do STF.
+Q A Defensoria Pública não tem legitimidade para propor ação civil pública.
+= Errado
+C: Tem legitimidade (art. 5º, II, da Lei 7.347/1985; ADI 3.943).
+
+FASE quiz Precedentes, IRDR e IAC ★
+### Sistema de precedentes
+- **Art. 927**: os juízes observarão decisões do STF em controle concentrado, súmulas vinculantes, acórdãos em **IAC**, **IRDR** e recursos **repetitivos**, súmulas do STF (constitucional) e do STJ (infraconstitucional) e a orientação do plenário ou órgão especial a que estiverem vinculados.
+- **Distinção** (distinguishing) e **superação** (overruling), com possível **modulação** e fundamentação adequada (art. 927, §§ 2º a 4º).
+
+### IRDR (arts. 976 a 987)
+- Requisitos: **efetiva repetição** de processos sobre a mesma questão **unicamente de direito** e **risco à isonomia e à segurança jurídica**. Não cabe se tribunal superior já afetou recurso repetitivo sobre a questão.
+- Instaurado pelo juiz ou relator (ofício), pelas partes, pelo MP ou pela Defensoria. A **desistência** não impede o exame do mérito; o MP intervém obrigatoriamente.
+- Julgamento em **1 ano**; suspensão dos processos na área do tribunal; RE e REsp com **efeito suspensivo** e repercussão geral presumida.
+
+### IAC e reclamação
+- **IAC** (art. 947): relevante questão de direito, com grande repercussão social, **sem repetição** em múltiplos processos.
+- **Reclamação** (art. 988): não cabe para garantir a observância de RE com repercussão geral ou de REsp repetitivo antes de esgotadas as instâncias ordinárias; para o STJ, não cabe reclamação para controlar a aplicação de tese de repetitivo.
+Q O IRDR exige efetiva repetição de processos sobre a mesma questão unicamente de direito.
+= Certo
+C: Art. 976, I, do CPC.
+Q Não cabe IRDR quando:
+- a questão for de direito processual
+* um tribunal superior já tiver afetado recurso para definir a tese sobre a questão
+- houver menos de 100 processos
+- a parte for a Fazenda Pública
+C: Art. 976, § 4º.
+Q A desistência da parte no processo-paradigma impede o exame do mérito do IRDR.
+= Errado
+C: Art. 976, § 1º.
+Q A questão de direito relevante, com grande repercussão social, mas sem repetição em múltiplos processos, comporta:
+- IRDR
+* incidente de assunção de competência
+- recurso repetitivo
+- súmula vinculante
+C: Art. 947 do CPC.
+Q O recurso extraordinário contra o julgamento do mérito do IRDR tem efeito suspensivo e repercussão geral presumida.
+= Certo
+C: Art. 987, § 1º.
+
+FASE quiz Recursos e relevância do recurso especial ★
+### Recursos ordinários
+- **Apelação**: 15 dias; efeito suspensivo como regra, salvo hipóteses do art. 1.012, § 1º.
+- **Agravo de instrumento**: rol de **taxatividade mitigada**: cabe também quando a urgência tornar inútil o exame na apelação (Tema 988 do STJ).
+- **Ampliação do colegiado** (art. 942): apelação não unânime; agravo que reforma decisão parcial de mérito; rescisória procedente por maioria.
+- **Embargos de declaração**: 5 dias; interrompem o prazo. **Prequestionamento ficto** (art. 1.025).
+
+### Relevância (EC 125/2022)
+- O recorrente demonstra a **relevância da questão de direito federal**; o STJ só deixa de conhecer por esse motivo por **2/3** do órgão.
+- **Presumida**: ações penais; improbidade; valor da causa acima de **500 SM**; ações que possam gerar **inelegibilidade**; acórdão contrário à jurisprudência dominante do STJ; outras previstas em lei.
+- O STJ só exige a demonstração após a **lei regulamentadora** (Enunciado Administrativo 8): confira o estado da regulamentação.
+
+### Coisa julgada e precedentes do STF
+- **Tema 100**: não cabe rescisória se o julgado estava em harmonia com o STF à época, ainda que o precedente seja depois superado.
+- **Tema 360**: é constitucional a impugnação ao cumprimento fundada em lei declarada inconstitucional pelo STF **antes** do trânsito em julgado (arts. 525, § 12, e 535, § 5º).
+- **Temas 881 e 885**: em relações tributárias de trato continuado, a coisa julgada cessa com decisão posterior do STF em controle concentrado ou repercussão geral, respeitadas as anterioridades.
+Q Segundo o STJ, o rol do art. 1.015 do CPC é de taxatividade mitigada.
+= Certo
+C: Tema 988 do STJ.
+Q Pela EC 125/2022, presume-se a relevância no recurso especial nas ações com valor da causa superior a:
+- 100 salários mínimos
+- 200 salários mínimos
+* 500 salários mínimos
+- 1.000 salários mínimos
+C: Art. 105, § 3º, III, da CF.
+Q O STJ só pode deixar de conhecer do recurso especial por falta de relevância pela manifestação de:
+- maioria simples
+- maioria absoluta
+* 2/3 dos membros do órgão competente
+- unanimidade
+C: Art. 105, § 2º.
+Q Cabe ação rescisória contra decisão que, à época, estava de acordo com o entendimento do STF, posteriormente superado.
+= Errado
+C: Tema 100 do STF.
+Q Empresa com decisão transitada que a desobrigava de tributo passa a dever o tributo após o STF declarar a validade da cobrança em repercussão geral, observadas as anterioridades.
+= Certo
+C: Temas 881 e 885 do STF.
+
+FASE mem Recursos e precedentes: prazos e quóruns
+P Prazo dos recursos cíveis em geral = 15 dias úteis
+P Embargos de declaração = 5 dias
+P Prazo para julgar o IRDR = 1 ano
+P Recusa da relevância do REsp = 2/3 do órgão
+P Relevância presumida por valor = Acima de 500 SM
+P Rol do agravo de instrumento = Taxatividade mitigada
+P Rescisória contra julgado conforme o STF da época = Não cabe
+
+FASE quiz Execução fiscal e cumprimento: visão processual ★
+### Lei 6.830/1980 no processo
+- **Garantia** do juízo: depósito, fiança bancária, **seguro-garantia**, nomeação ou penhora de bens. **Embargos** em **30 dias** da garantia; a insuficiência da penhora não impede seu recebimento.
+- **Efeito suspensivo** dos embargos: aplica-se o art. 919 do CPC (garantia, requerimento, relevância e risco).
+- **Exceção de pré-executividade**: matérias conhecíveis de ofício que dispensem dilação probatória (Súmula 393 do STJ).
+- **Prescrição intercorrente** (art. 40): 1 ano de suspensão e, depois, 5 anos, automaticamente a partir da ciência da Fazenda da não localização do devedor ou de bens (Temas 566 a 571 do STJ; Tema 390 do STF).
+- **Baixo valor** (Tema 1.184 do STF): é legítima a extinção por falta de interesse de agir; o ajuizamento depende de tentativa de conciliação e de **protesto** prévio, salvo ineficiência comprovada. A Resolução CNJ 547/2024 orienta extinguir execuções abaixo de **R$ 10 mil** sem movimentação útil há mais de 1 ano, sem citação ou sem bens penhoráveis.
+Q Nos embargos à execução fiscal, a insuficiência da penhora impede o recebimento dos embargos.
+= Errado
+C: Entendimento do STJ em repetitivo; a garantia pode ser reforçada.
+Q A exceção de pré-executividade é admitida para matérias conhecíveis de ofício que não demandem dilação probatória.
+= Certo
+C: Súmula 393 do STJ.
+Q Segundo o STF (Tema 1.184), o ajuizamento de execução fiscal de baixo valor depende, em regra, de:
+- prévia inscrição em cadastro de inadimplentes
+* tentativa de conciliação ou solução administrativa e protesto do título, salvo ineficiência comprovada
+- autorização do Tribunal de Contas
+- valor superior a 60 salários mínimos
+C: Tese do Tema 1.184.
+Q O prazo de 1 ano de suspensão do art. 40 da LEF começa automaticamente da ciência da Fazenda sobre a não localização do devedor ou de bens.
+= Certo
+C: Tema 566 do STJ.
+Q O efeito suspensivo dos embargos à execução fiscal é automático.
+= Errado
+C: Aplica-se o art. 919, § 1º, do CPC (Tema 526 do STJ).
+
+FASE quiz Processo eletrônico e Justiça 4.0 ★
+### Citação e intimação eletrônicas
+- **Citação por meio eletrônico** é a preferencial (art. 246); o citando confirma o recebimento em **3 dias úteis**; sem confirmação, cita-se por correio, oficial de justiça ou outro meio. Deixar de confirmar sem justa causa é ato atentatório, com multa de até **5%** do valor da causa.
+- O prazo corre do **5º dia útil** seguinte à confirmação (art. 231, IX).
+- **Lei 11.419/2006**: a intimação no portal considera-se feita no dia da consulta; sem consulta, após **10 dias corridos** (intimação tácita).
+- Duplicidade portal × Diário: o STJ deu prevalência à intimação pelo **portal** (Corte Especial). Com o **Domicílio Judicial Eletrônico** e o **DJEN** (Resoluções CNJ 455/2022 e 569/2024), confira a tese do Tema 1.180 do STJ citada no material.
+
+### Justiça 4.0 (CNJ)
+- **PDPJ-Br** (Res. 335/2020); **Juízo 100% Digital** (Res. 345/2020): escolha do autor na distribuição; o réu pode se opor até a contestação; **Balcão Virtual** (Res. 372/2021); **Núcleos de Justiça 4.0** (Res. 385/2021); audiências por videoconferência (Res. 354/2020).
+- **Inteligência artificial**: Resolução CNJ 615/2025, que substituiu a 332/2020: governança, classificação de riscos, transparência e **supervisão humana**.
+Q A citação eletrônica não confirmada em 5 dias úteis leva à citação por outros meios.
+= Errado
+C: O prazo de confirmação é de 3 dias úteis (art. 246, § 1º-A).
+Q Na citação eletrônica confirmada, o prazo para contestar começa:
+- no dia da confirmação
+* no quinto dia útil seguinte à confirmação
+- 10 dias após o envio
+- na data da juntada do aviso
+C: Art. 231, IX, do CPC.
+Q Pela Lei 11.419/2006, a intimação eletrônica não consultada considera-se realizada após:
+- 5 dias úteis
+* 10 dias corridos do envio
+- 15 dias úteis
+- 30 dias
+C: Art. 5º, § 3º.
+Q No Juízo 100% Digital, a parte ré pode se opor à escolha do autor até a contestação.
+= Certo
+C: Resolução CNJ 345/2020.
+Q A Resolução CNJ 615/2025 trata:
+- do Balcão Virtual
+- dos Núcleos de Justiça 4.0
+* do desenvolvimento, uso e governança de inteligência artificial no Judiciário
+- do Diário de Justiça Eletrônico Nacional
+C: Substituiu a Resolução 332/2020.
+
+FASE mem Processo eletrônico: prazos
+P Confirmar a citação eletrônica = 3 dias úteis
+P Início do prazo após a confirmação = 5º dia útil seguinte
+P Multa por não confirmar sem justa causa = Até 5% do valor da causa
+P Intimação tácita no portal = 10 dias corridos sem consulta
+P Juízo 100% Digital = Escolha do autor; oposição do réu até a contestação
+P Inteligência artificial no Judiciário = Resolução CNJ 615/2025
+P Núcleos de Justiça 4.0 = Resolução CNJ 385/2021
+
+FASE quiz Apostas da comissão ★
+### Temas da obra de Leonardo Cunha
+- **Desapropriação** (DL 3.365/1941): na contestação, só **vício do processo** ou **impugnação do preço**; imissão provisória com **urgência** e **depósito**; juros compensatórios de **6% ao ano** sobre a diferença entre 80% do preço ofertado e o valor fixado na sentença (ADI 2.332); juros moratórios a partir de **1º de janeiro** do exercício seguinte ao do pagamento devido. Caducidade do decreto: 5 anos (utilidade pública) e 2 anos (interesse social).
+- **Direito intertemporal** (art. 14): a lei processual aplica-se imediatamente, respeitados os atos praticados e as situações consolidadas (isolamento dos atos).
+- **Processo estrutural** (novo no edital): litígio sobre estado de desconformidade estrutural; decisão em **etapas**, com **plano**, flexibilidade, cooperação e **monitoramento** (Tema 698 do STF; ADPF 347).
+Q Na ação de desapropriação, a contestação:
+- pode discutir a utilidade pública do bem
+* só pode versar sobre vício do processo judicial ou impugnação do preço
+- pode alegar desvio de finalidade como defesa principal
+- é dispensada se houver depósito
+- pode pedir retrocessão
+C: Art. 20 do DL 3.365/1941; outras questões vão a ação direta.
+Q Segundo o STF (ADI 2.332), os juros compensatórios na desapropriação são de:
+- 12% ao ano sobre o valor total
+* 6% ao ano sobre a diferença entre 80% do preço ofertado e o valor fixado na sentença
+- 1% ao mês desde a imissão
+- Selic sobre a indenização
+- inexistentes após a EC 113
+C: ADI 2.332 (2018).
+Q Lei processual nova entra em vigor durante o prazo de um recurso já aberto. Pela regra do isolamento dos atos:
+- a lei nova rege o recurso já interposto
+* a lei nova aplica-se aos atos futuros, respeitados os atos praticados e as situações consolidadas sob a lei anterior
+- o processo segue integralmente a lei antiga
+- o juiz escolhe a lei aplicável
+- o prazo é reaberto
+C: Art. 14 do CPC.
+Q Em ação estrutural sobre a falta de leitos em hospitais federais, o juiz deve, segundo o Tema 698 do STF, em regra:
+- determinar a compra de leitos específicos em 48 horas
+* apontar as finalidades a serem alcançadas e determinar que a Administração apresente um plano, com monitoramento
+- julgar improcedente pela separação dos Poderes
+- nomear interventor no hospital
+- converter a ação em individual
+C: Lógica das decisões estruturais.
+Q Para requerer a imissão provisória na posse, o expropriante deve:
+* alegar urgência e depositar a quantia arbitrada
+- aguardar o trânsito em julgado
+- depositar o valor de mercado fixado em perícia definitiva
+- obter autorização do Congresso
+- comprovar o registro do decreto
+C: Art. 15 do DL 3.365/1941.
+
+FASE boss Chefe final: Processo Civil

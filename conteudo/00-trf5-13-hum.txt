@@ -1,0 +1,438 @@
+# PACOTE trf5 | TRF5 · Juiz Federal (XVI Concurso)
+TAG TRF5
+
+## TRILHA TRF5 · Noções Gerais e Formação Humanística | Formação Humanística
+BLOCO III
+PRIO 6
+DESTAQUE Prioridades 6 e 7: antidiscriminação, gênero e Direito Digital/IA (itens novos do edital); Joana Carolina, Caroline Maciel e Rubens Canuto ★
+
+FASE quiz Sociologia do Direito
+### Clássicos
+- **Durkheim**: fato social; solidariedade **mecânica** (direito **repressivo**) e **orgânica** (direito **restitutivo**), ligada à divisão do trabalho.
+- **Weber**: tipos de dominação **tradicional**, **carismática** e **racional-legal**; racionalização formal do direito; ação social.
+- **Marx**: o direito como **superestrutura** condicionada pelas relações de produção.
+- **Ehrlich**: **direito vivo**, produzido pela sociedade, além do Estado.
+
+### Contemporâneos
+- **Luhmann**: direito como **sistema autopoiético**, com código **lícito/ilícito**, fechamento operacional e abertura cognitiva.
+- **Habermas**: **agir comunicativo**; legitimidade pelo procedimento discursivo; democracia deliberativa.
+- **Bourdieu**: **campo jurídico**, capital simbólico e habitus.
+- **Boaventura de Sousa Santos**: **pluralismo jurídico** (Pasárgada).
+- **Cappelletti e Garth**: **ondas de acesso à justiça**: assistência judiciária aos pobres; tutela dos interesses difusos; novo enfoque (métodos alternativos e simplificação).
+Q Para Durkheim, a solidariedade orgânica corresponde predominantemente ao direito:
+- repressivo
+* restitutivo
+- natural
+- consuetudinário
+C: Ligada à divisão do trabalho social.
+Q A dominação fundada na crença na legalidade de regras estatuídas é, para Weber, a:
+- tradicional
+- carismática
+* racional-legal
+- patrimonial
+C: Tipo característico do Estado moderno.
+Q Para Luhmann, o direito é um sistema aberto que opera com o código justo/injusto.
+= Errado
+C: É sistema autopoiético, operativamente fechado e cognitivamente aberto, com o código lícito/ilícito.
+Q A primeira onda de acesso à justiça, segundo Cappelletti e Garth, é:
+* a assistência judiciária aos pobres
+- a tutela dos interesses difusos
+- a informalização dos procedimentos
+- a arbitragem
+C: Projeto de Florença.
+Q A ideia de pluralismo jurídico, com o estudo de Pasárgada, é associada a Boaventura de Sousa Santos.
+= Certo
+C: Direito produzido fora do Estado em comunidade urbana.
+
+FASE quiz Psicologia Judiciária e decisão ★
+### Vieses e heurísticas
+- **Kahneman e Tversky**: sistema 1 (rápido, intuitivo) e sistema 2 (lento, deliberado).
+- **Ancoragem**: o primeiro número apresentado (ex.: pedido da inicial) influencia a decisão.
+- **Confirmação**: buscar e valorizar informações que confirmam a hipótese inicial.
+- **Disponibilidade**: superestimar o que vem fácil à memória. **Representatividade**: julgar por estereótipos.
+- **Retrospectivo** (hindsight): após o resultado, achar que era previsível. **Enquadramento** (framing): a forma de apresentar altera a escolha.
+- **Ruído**: variabilidade indesejada entre julgadores diante de casos iguais (Kahneman, Sibony e Sunstein).
+
+### Testemunho e escuta
+- **Falsas memórias** (Elizabeth Loftus): perguntas sugestivas e informação pós-evento alteram a lembrança; daí o cuidado com o reconhecimento de pessoas.
+- **Depoimento especial** (Lei 13.431/2017): escuta protegida de criança e adolescente, em regra uma única vez.
+- Técnicas de mediação e conciliação: escuta ativa, parafraseamento, perguntas abertas e rapport.
+Q O magistrado que fixa a indenização próxima ao valor pedido na inicial, por ter sido o primeiro número apresentado, sofre o viés de:
+- confirmação
+* ancoragem
+- disponibilidade
+- representatividade
+C: O valor inicial funciona como âncora.
+Q O viés retrospectivo leva a considerar previsível um resultado depois que ele já ocorreu.
+= Certo
+C: Hindsight bias, relevante na avaliação de culpa.
+Q As pesquisas de Elizabeth Loftus demonstram que:
+- a memória é registro fiel e imutável
+* perguntas sugestivas e informações posteriores podem criar falsas memórias
+- o reconhecimento por fotografia é infalível
+- testemunhas crianças nunca se enganam
+C: Efeito da desinformação.
+Q Ruído, na obra de Kahneman, Sibony e Sunstein, é a variabilidade indesejada entre julgamentos que deveriam ser iguais.
+= Certo
+C: Diferente do viés, que é erro sistemático.
+Q Valorizar apenas as provas que confirmam a primeira impressão sobre a culpa do réu caracteriza o viés:
+* de confirmação
+- de ancoragem
+- de enquadramento
+- de disponibilidade
+C: Risco típico da fase de instrução.
+
+FASE quiz Assédio, discriminação e saúde no trabalho ★
+### Conceitos
+- **Assédio moral**: conduta abusiva e **reiterada** que atenta contra a dignidade ou a integridade psíquica; vertical (descendente ou ascendente), horizontal ou **organizacional**.
+- **Assédio sexual**: crime do art. 216-A do CP (constranger alguém com o intuito de obter vantagem sexual, prevalecendo-se de **superioridade hierárquica**); o conceito administrativo é mais amplo.
+- **Discriminação**: distinção, exclusão ou preferência que anula ou prejudica a igualdade.
+
+### Normas
+- **Resolução CNJ 351/2020**: política de prevenção e enfrentamento do **assédio moral, do assédio sexual e da discriminação** no Judiciário; comissões, acolhimento e vedação à revitimização.
+- **Convenção 190 da OIT** (2019): violência e assédio no mundo do trabalho.
+- **Lei 14.457/2022**: as CIPAs passaram a atuar também na prevenção do **assédio**.
+- **Lei 14.540/2023**: programa de prevenção ao assédio sexual e demais crimes contra a dignidade sexual na administração pública.
+- **Burnout**: classificado pela OMS (CID-11) como fenômeno ocupacional.
+Q O assédio moral organizacional decorre de práticas de gestão que, de forma sistemática, degradam o ambiente de trabalho.
+= Certo
+C: Não depende de um único agressor identificado.
+Q O crime de assédio sexual do art. 216-A do CP exige:
+- violência ou grave ameaça
+* que o agente se prevaleça de superioridade hierárquica ou ascendência inerente ao cargo
+- conjunção carnal
+- representação do MP
+C: Art. 216-A do CP.
+Q A Resolução CNJ 351/2020 instituiu a política de prevenção e enfrentamento do assédio moral, do assédio sexual e da discriminação no Poder Judiciário.
+= Certo
+C: Com comissões em cada tribunal.
+Q A Convenção 190 da OIT trata de:
+- trabalho infantil
+* violência e assédio no mundo do trabalho
+- igualdade salarial
+- trabalho forçado
+C: Adotada em 2019.
+Q A Lei 14.457/2022 incluiu entre as atribuições das CIPAs a prevenção e o combate ao assédio.
+= Certo
+C: Programa Emprega + Mulheres.
+
+FASE mem Autores e ideias
+P Durkheim = Solidariedade mecânica e orgânica
+P Weber = Dominação tradicional, carismática e racional-legal
+P Luhmann = Sistema autopoiético, código lícito/ilícito
+P Habermas = Agir comunicativo e democracia deliberativa
+P Bourdieu = Campo jurídico e capital simbólico
+P Cappelletti e Garth = Ondas de acesso à justiça
+P Kahneman e Tversky = Heurísticas e vieses
+P Elizabeth Loftus = Falsas memórias
+
+FASE quiz Ética e Estatuto da Magistratura
+### Deveres e vedações
+- **Art. 95, parágrafo único, da CF**: vedado exercer outro cargo, salvo **um de magistério**; receber custas; dedicar-se a atividade **político-partidária**; receber auxílios de pessoas ou entidades, salvo exceções legais; advogar no juízo ou tribunal de que se afastou antes de **3 anos**.
+- **LOMAN** (LC 35/1979, art. 36): vedado manifestar opinião sobre **processo pendente** de julgamento, seu ou de outrem, ou juízo depreciativo sobre decisões de outros órgãos, ressalvada a crítica nos autos, em obras técnicas ou no magistério.
+- Penas (LOMAN): **advertência** e **censura** (só para juízes de 1º grau), remoção compulsória, disponibilidade, aposentadoria compulsória e demissão.
+- **Código de Ética da Magistratura** (CNJ, 2008): independência, imparcialidade, transparência, integridade, dignidade, honra e decoro, prudência, diligência, cortesia, capacitação e sigilo.
+- **Redes sociais** (Resolução CNJ 305/2019): vedadas manifestações de apoio ou crítica político-partidária e opiniões que comprometam a imparcialidade.
+- **PAD** (Resolução CNJ 135/2011): o CNJ tem competência disciplinar **originária e concorrente** (ADI 4.638).
+Q O juiz pode exercer, além da magistratura, um cargo de magistério.
+= Certo
+C: Art. 95, parágrafo único, I, da CF.
+Q A pena de censura, na LOMAN, aplica-se:
+- a desembargadores e juízes
+* somente a juízes de primeiro grau
+- só a ministros
+- a qualquer magistrado vitalício
+C: Art. 42, parágrafo único, da LOMAN.
+Q É vedado ao magistrado manifestar, por qualquer meio de comunicação, opinião sobre processo pendente de julgamento, seu ou de outrem.
+= Certo
+C: Art. 36, III, da LOMAN.
+Q O magistrado aposentado pode advogar imediatamente no tribunal do qual se afastou.
+= Errado
+C: Quarentena de 3 anos (art. 95, parágrafo único, V).
+Q Pela Resolução CNJ 305/2019, nas redes sociais o magistrado:
+- pode apoiar candidatos, desde que fora do expediente
+* deve evitar manifestações político-partidárias e opiniões que comprometam sua imparcialidade
+- está proibido de ter perfil pessoal
+- só pode publicar com autorização do tribunal
+C: Uso de redes sociais por magistrados.
+
+FASE quiz Filosofia do Direito
+### Positivismo
+- **Kelsen**: teoria **pura** do direito; **norma fundamental** pressuposta; escalonamento normativo; a interpretação fixa uma **moldura**, e a escolha dentro dela é **ato de vontade**.
+- **Hart**: regras **primárias** (deveres) e **secundárias** (reconhecimento, alteração e julgamento); **textura aberta**; discricionariedade judicial nos casos difíceis.
+- **Bobbio**: ordenamento com **unidade, coerência e completude**; antinomias resolvidas pelos critérios **hierárquico, cronológico e da especialidade**.
+
+### Pós-positivismo e justiça
+- **Dworkin**: **princípios** distintos de **regras**; juiz **Hércules**; **romance em cadeia**; direito como **integridade**; crítica à discricionariedade de Hart.
+- **Alexy**: princípios como **mandamentos de otimização**; regras como mandamentos definitivos; **proporcionalidade** (adequação, necessidade e proporcionalidade em sentido estrito); lei da ponderação.
+- **Rawls**: **posição original** e **véu da ignorância**; princípios da liberdade igual e da diferença.
+- **Aristóteles**: justiça **distributiva** e **corretiva**; **equidade** corrige a lei em sua generalidade.
+- **Radbruch**: a injustiça **extrema** não é direito.
+- **Perelman**: nova retórica, **auditório universal**. **Viehweg**: tópica.
+Q Para Kelsen, a interpretação judicial revela a única resposta correta contida na norma.
+= Errado
+C: Kelsen vê uma moldura com várias possibilidades, e a escolha é ato de vontade; a única resposta correta é tese de Dworkin.
+Q As regras de reconhecimento, alteração e julgamento são, para Hart, regras:
+- primárias
+* secundárias
+- morais
+- costumeiras
+C: O Conceito de Direito.
+Q Para Alexy, os princípios são:
+- mandamentos definitivos aplicados por subsunção
+* mandamentos de otimização, a serem realizados na maior medida possível
+- normas sem caráter jurídico
+- costumes jurídicos
+C: Teoria dos Direitos Fundamentais.
+Q O véu da ignorância é uma ideia de:
+- Dworkin
+- Habermas
+* Rawls
+- Nozick
+C: Uma Teoria da Justiça.
+Q A metáfora do juiz Hércules e do romance em cadeia pertence a Ronald Dworkin.
+= Certo
+C: Direito como integridade.
+
+FASE mem Filosofia: autores e conceitos
+P Kelsen = Norma fundamental e moldura interpretativa
+P Hart = Regras primárias e secundárias; textura aberta
+P Dworkin = Juiz Hércules e direito como integridade
+P Alexy = Princípios como mandamentos de otimização
+P Rawls = Véu da ignorância e posição original
+P Radbruch = Injustiça extrema não é direito
+P Bobbio = Unidade, coerência e completude do ordenamento
+P Perelman = Nova retórica e auditório universal
+
+FASE boss Chefe da metade: Humanística
+
+FASE quiz Direito Digital e Marco Civil ★
+### Marco Civil da Internet (Lei 12.965/2014)
+- **Neutralidade de rede**; guarda de **registros de conexão** por **1 ano** (provedor de conexão) e de **acesso a aplicações** por **6 meses** (provedor de aplicações), fornecidos mediante ordem judicial.
+- **Tema 987 do STF (2025)**: o art. 19 é **parcialmente inconstitucional**. Regra geral: o provedor responde, após **notificação extrajudicial**, por conteúdos ilícitos de terceiros (regime do art. 21). Nos **crimes contra a honra**, segue exigida ordem judicial, sem prejuízo de remoção por notificação. **Dever de cuidado** quanto a conteúdos graves (atos antidemocráticos, terrorismo, induzimento ao suicídio, discriminação, violência contra a mulher, abuso infantil, tráfico de pessoas), por **falha sistêmica**. **Presunção de responsabilidade** em anúncios e impulsionamentos pagos e em redes artificiais (robôs). E-mail, reuniões fechadas e mensageria privada mantêm o art. 19. Efeitos prospectivos.
+
+### Proteção de dados
+- **EC 115/2022**: proteção de dados pessoais como **direito fundamental**; competência privativa da União para legislar.
+- **LGPD** (Lei 13.709/2018): **10 bases legais** (consentimento, obrigação legal, políticas públicas, pesquisa, contrato, exercício de direitos, proteção da vida, tutela da saúde, legítimo interesse e proteção do crédito); dados **sensíveis** com regime mais restrito; **ANPD** como autoridade fiscalizadora.
+Q O provedor de aplicações deve guardar os registros de acesso a aplicações pelo prazo de:
+- 1 ano
+* 6 meses
+- 3 meses
+- 5 anos
+C: Art. 15 do Marco Civil.
+Q Após o Tema 987 do STF, a regra geral para conteúdos ilícitos de terceiros é a responsabilização do provedor após notificação extrajudicial, mantida a exigência de ordem judicial nos crimes contra a honra.
+= Certo
+C: Julgamento de 2025.
+Q Segundo o STF (Tema 987), há presunção de responsabilidade do provedor quanto a conteúdo ilícito:
+- publicado em qualquer perfil verificado
+* veiculado em anúncio ou impulsionamento pago ou por rede artificial de distribuição
+- enviado por mensagem privada
+- trocado por e-mail
+C: Afastável se o provedor provar que agiu com diligência.
+Q A proteção de dados pessoais é direito fundamental apenas implícito, sem previsão expressa na Constituição.
+= Errado
+C: É expresso desde a EC 115/2022 (art. 5º, LXXIX).
+Q É base legal para o tratamento de dados pessoais na LGPD:
+- o interesse comercial de terceiros, sem limites
+* a proteção do crédito
+- a vontade do controlador, sempre
+- a ausência de oposição do titular
+C: Art. 7º, X, da LGPD.
+
+FASE quiz Inteligência artificial e Justiça 4.0 ★
+### IA no Judiciário
+- **Resolução CNJ 615/2025** (substituiu a 332/2020): diretrizes de desenvolvimento, uso e **governança** de IA; respeito a direitos fundamentais, **não discriminação**, **transparência** e **explicabilidade**; **supervisão humana** efetiva; classificação por **nível de risco**; registro e auditoria; regras para o uso de IA generativa por magistrados e servidores.
+- A responsabilidade pela decisão é sempre do **magistrado**; a IA é ferramenta de apoio.
+- **Marco legal da IA** (PL 2.338/2023): aprovado no Senado em 2024 e em tramitação na Câmara; abordagem baseada em riscos.
+
+### Justiça 4.0
+- **PDPJ-Br** (Res. 335/2020), **Juízo 100% Digital** (Res. 345/2020), **Balcão Virtual** (Res. 372/2021), **Núcleos de Justiça 4.0** (Res. 385/2021), **Domicílio Judicial Eletrônico** e **DJEN** (Res. 455/2022).
+- Rubens Canuto presidiu a Comissão de Tecnologia do CNJ e defendeu a PDPJ e o "juízo 100% digital": tema provável.
+Q Pela Resolução CNJ 615/2025, o uso de inteligência artificial no Judiciário exige supervisão humana e a responsabilidade pela decisão permanece com o magistrado.
+= Certo
+C: A IA é instrumento de apoio.
+Q O Balcão Virtual foi instituído pela Resolução CNJ:
+- 335/2020
+- 345/2020
+* 372/2021
+- 385/2021
+C: Atendimento remoto imediato das secretarias.
+Q A Resolução CNJ 615/2025:
+- proibiu qualquer uso de IA generativa
+* estabeleceu governança da IA com classificação por nível de risco
+- delegou decisões a sistemas automatizados
+- aplica-se só aos tribunais superiores
+C: Substituiu a Resolução 332/2020.
+Q A Plataforma Digital do Poder Judiciário (PDPJ-Br) foi instituída pela Resolução CNJ 615/2025.
+= Errado
+C: Foi a Resolução 335/2020; a 615/2025 trata de inteligência artificial.
+Q O PL 2.338/2023, marco legal da IA, adota modelo regulatório baseado em riscos.
+= Certo
+C: Aprovado no Senado em 2024.
+
+FASE quiz Direito da Antidiscriminação: raça e gênero ★
+### Conceitos
+- Discriminação **direta** (intencional, explícita) e **indireta** (norma aparentemente neutra com **impacto desproporcional** sobre um grupo).
+- **Interseccional** (Kimberlé Crenshaw): sobreposição de raça, gênero, classe e outras marcas. **Estrutural** ou **institucional**: práticas sociais e organizacionais que reproduzem desigualdade.
+- **Racismo recreativo**: humor como veículo de discriminação; a Lei 14.532/2023 aumenta a pena quando há contexto de descontração ou recreação.
+
+### Igualdade material
+- **Ações afirmativas**: cotas raciais nas universidades (ADPF 186) e em concursos (ADC 41), com **heteroidentificação** complementar à autodeclaração.
+- **Lei 15.142/2025**: reserva de **30%** das vagas em concursos federais para pessoas pretas, pardas, indígenas e quilombolas.
+- **Convenção Interamericana contra o Racismo**: aprovada com status de **emenda constitucional** (Decreto 10.932/2022).
+- **Gênero**: Protocolo para Julgamento com Perspectiva de Gênero obrigatório (Res. CNJ 492/2023); **paridade de gênero** nas promoções por merecimento nos tribunais (Res. CNJ 525/2023); igualdade salarial entre mulheres e homens (Lei 14.611/2023).
+Q Norma de edital aparentemente neutra que, na prática, exclui desproporcionalmente mulheres caracteriza discriminação:
+- direta
+* indireta
+- positiva
+- reversa
+C: Teoria do impacto desproporcional.
+Q O conceito de interseccionalidade foi formulado por:
+- Nancy Fraser
+* Kimberlé Crenshaw
+- Angela Davis
+- Axel Honneth
+C: Sobreposição de eixos de opressão.
+Q A Lei 15.142/2025 reserva aos candidatos pretos, pardos, indígenas e quilombolas, nos concursos federais:
+- 20% das vagas
+* 30% das vagas
+- 50% das vagas
+- 10% das vagas
+C: Substituiu a Lei 12.990/2014.
+Q A Convenção Interamericana contra o Racismo foi incorporada com status de emenda constitucional.
+= Certo
+C: Aprovada pelo rito do art. 5º, § 3º.
+Q A Resolução CNJ 525/2023 trata da paridade de gênero no acesso aos tribunais pela promoção por merecimento.
+= Certo
+C: Listas exclusivas de mulheres alternadas com listas mistas.
+
+FASE quiz Antidiscriminação: pessoa com deficiência ★
+### Modelo social
+- **CDPD** (Decreto 6.949/2009), com status de emenda: deficiência resulta da interação entre **impedimentos** e **barreiras**.
+- **Adaptação razoável**: modificações necessárias e adequadas, sem ônus desproporcional; sua **recusa é discriminação** (art. 2º da CDPD; art. 4º, § 1º, da LBI).
+- **Desenho universal** e **tecnologia assistiva**.
+- **Avaliação biopsicossocial** (art. 2º, § 1º, da LBI).
+
+### Regras e julgados
+- Educação **inclusiva**: escolas particulares devem matricular sem cobrança adicional (ADI 5.357). O STF suspendeu decreto que incentivava classes e escolas especializadas segregadas (ADI 6.590).
+- Pessoa com **TEA** é pessoa com deficiência (Lei 12.764/2012); **visão monocular** é deficiência sensorial (Lei 14.126/2021; Súmula 377 do STJ).
+- **Acessibilidade no Judiciário**: Resolução CNJ 401/2021. A comissão inclui quem preside ações de acessibilidade no TRF5 (Joana Carolina).
+Q A recusa de adaptação razoável constitui discriminação em razão da deficiência.
+= Certo
+C: Art. 2º da CDPD e art. 4º, § 1º, da LBI.
+Q Segundo o STF (ADI 5.357), as escolas particulares:
+- podem cobrar valor adicional pela matrícula de estudante com deficiência
+* devem matricular estudantes com deficiência sem cobrança adicional
+- podem recusar a matrícula por falta de estrutura
+- estão dispensadas da educação inclusiva
+C: A LBI aplica-se às instituições privadas.
+Q A visão monocular não dá direito às vagas reservadas a pessoas com deficiência.
+= Errado
+C: Lei 14.126/2021 e Súmula 377 do STJ: é deficiência sensorial.
+Q O modelo adotado pela CDPD para definir deficiência é o:
+- médico
+* social, resultante da interação entre impedimentos e barreiras
+- assistencialista
+- caritativo
+C: Preâmbulo e art. 1º.
+Q A pessoa com transtorno do espectro autista é considerada pessoa com deficiência para todos os efeitos legais.
+= Certo
+C: Art. 1º, § 2º, da Lei 12.764/2012.
+
+FASE mem Normas da antidiscriminação
+P Protocolo de gênero obrigatório = Resolução CNJ 492/2023
+P Paridade de gênero nas promoções = Resolução CNJ 525/2023
+P Assédio e discriminação no Judiciário = Resolução CNJ 351/2020
+P Acessibilidade no Judiciário = Resolução CNJ 401/2021
+P Cotas em concursos federais = 30% para negros, indígenas e quilombolas
+P Igualdade salarial = Lei 14.611/2023
+P Recusa de adaptação razoável = Discriminação
+P Visão monocular = Deficiência sensorial
+
+FASE quiz Teoria Geral do Direito e da Política
+### Norma e ordenamento
+- **Reale**: teoria **tridimensional** (fato, valor e norma).
+- **Lacunas** (Bobbio): normativas, ontológicas e axiológicas; integração por **analogia**, **costumes** e **princípios gerais** (art. 4º da LINDB). A **equidade** só quando a lei permitir (art. 140, parágrafo único, do CPC).
+- **Antinomia aparente** (resolvida pelos critérios) e **real** (critérios insuficientes ou em conflito: antinomia de 2º grau).
+- Interpretação **declarativa**, **restritiva** e **extensiva**; **autêntica** (pelo próprio legislador).
+
+### Teoria política
+- **Hobbes** (contrato para sair do estado de guerra), **Locke** (direitos naturais e governo limitado), **Rousseau** (vontade geral), **Montesquieu** (separação dos Poderes).
+- **Estado de Direito**: submissão do poder à lei e garantia de direitos; **Estado Democrático de Direito**: soberania popular e direitos fundamentais.
+Q Para Miguel Reale, o direito integra fato, valor e norma.
+= Certo
+C: Teoria tridimensional.
+Q O juiz só decide por equidade:
+- sempre que achar justo
+* nos casos previstos em lei
+- na falta de analogia
+- quando as partes silenciarem
+C: Art. 140, parágrafo único, do CPC.
+Q A antinomia em que os próprios critérios de solução entram em conflito é chamada de:
+- aparente
+* de segundo grau
+- imprópria
+- axiológica
+C: Bobbio.
+Q A noção de vontade geral é central na obra de:
+- Hobbes
+- Locke
+* Rousseau
+- Montesquieu
+C: Do Contrato Social.
+Q A interpretação autêntica é aquela feita pelo próprio órgão que editou a norma.
+= Certo
+C: Classificação quanto à origem.
+
+FASE quiz Apostas da comissão ★
+### Casos no estilo da prova
+- **IA** no gabinete: supervisão humana, transparência e responsabilidade do juiz.
+- **Assédio** no tribunal: acolhimento, apuração e não revitimização.
+- **Perspectiva de gênero** e **antidiscriminação** no julgamento.
+- **Adaptação razoável** para candidatos e partes com deficiência.
+- **Vieses** na decisão.
+Q Juiz federal usa ferramenta de IA generativa para minutar sentença e assina sem revisar, e a minuta cita precedente inexistente. À luz da Resolução CNJ 615/2025:
+- a responsabilidade é do fornecedor da ferramenta
+* o magistrado responde pela decisão, pois a IA é apoio e exige supervisão humana efetiva
+- o uso de IA anula automaticamente a sentença
+- o servidor que operou a ferramenta responde sozinho
+- não há irregularidade
+C: Supervisão humana e responsabilidade do magistrado.
+Q Servidora relata assédio sexual praticado por superior no tribunal. Pela Resolução CNJ 351/2020, o tribunal deve:
+- exigir prova testemunhal antes de qualquer acolhimento
+* oferecer acolhimento e escuta qualificada, apurar o caso e evitar a revitimização
+- transferir a servidora de ofício
+- arquivar se não houver boletim de ocorrência
+- submeter o caso apenas ao Ministério Público
+C: Política de prevenção e enfrentamento do assédio.
+Q Candidata surda a concurso pede intérprete de Libras na prova oral. A comissão nega por falta de previsão no edital. A recusa:
+- é válida, pela vinculação ao edital
+* configura discriminação por recusa de adaptação razoável
+- só é ilegal se houver lei estadual
+- é válida se a prova for gravada
+- deve ser compensada com pontuação extra
+C: CDPD e LBI.
+Q Em ação de violência contra mulher, o juiz desconsidera a palavra da vítima por ela ter demorado a denunciar. À luz do Protocolo de Gênero do CNJ:
+- a decisão é correta, pois a demora indica falsidade
+* o juiz deve considerar as dinâmicas da violência de gênero, que explicam a demora, sem estereótipos
+- a palavra da vítima nunca basta
+- o protocolo só vale para a Justiça estadual
+- a demora gera presunção de consentimento
+C: Resolução CNJ 492/2023.
+Q Ao condenar, o juiz parte do valor do pedido inicial e ajusta pouco, mesmo diante de provas que indicavam valor muito menor. Esse comportamento ilustra:
+- o viés de disponibilidade
+* a heurística da ancoragem
+- o efeito halo
+- o viés de autoridade
+C: Kahneman e Tversky.
+
+FASE mem Direito digital: números e regras
+P Registros de conexão = Guarda por 1 ano
+P Registros de acesso a aplicações = Guarda por 6 meses
+P Bases legais da LGPD = 10
+P Crimes contra a honra na internet = Remoção por ordem judicial (Tema 987)
+P Anúncio pago com conteúdo ilícito = Presunção de responsabilidade do provedor
+P Mensagens privadas e e-mail = Continuam sob o art. 19
+P IA no Judiciário = Resolução CNJ 615/2025
+
+FASE boss Chefe final: Humanística

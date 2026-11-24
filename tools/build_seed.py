@@ -14,6 +14,10 @@ Formato dos arquivos:
   C: <comentario>
   P <item> = <resposta>  (pares do jogo da memoria: prazos, quoruns, competencias...)
   PESO <n>               (numero de questoes da materia na prova; usado no painel do ENAC)
+  BLOCO <I|II|III>       (bloco da prova objetiva; usado no painel do TRF5)
+  PRIO <n>               (prioridade do mapa de estudo, 1 = maior; usado no painel do TRF5)
+  DESTAQUE <texto>       (por que a materia pesa: aparece no painel do TRF5)
+  TAG <nome>             (antes do primeiro bloco: tag aplicada a todos os cards do pacote)
   FASE boss sem questoes = chefe montado com 10 questoes das fases de perguntas anteriores.
   FASE prova = questoes reais de provas (4 vidas).
 
@@ -102,6 +106,8 @@ def parse(path):
         if ln.startswith('# PACOTE '):
             pid, title = [x.strip() for x in ln[9:].split('|', 1)]
             pack = {'id': pid, 'title': title}
+        elif ln.startswith('TAG ') and cur is None and pack:
+            pack['tag'] = ln[4:].strip()
         elif ln.startswith('## DOC ') or ln.startswith('## TRILHA '):
             end_card(); end_lesson(); end_q() if phase else None
             kind = 'doc' if ln.startswith('## DOC ') else 'trail'
@@ -134,6 +140,15 @@ def parse(path):
             if t.startswith('PESO '):
                 cur[1]['peso'] = int(t[5:])
                 continue
+            if t.startswith('BLOCO '):
+                cur[1]['bloco'] = t[6:].strip()
+                continue
+            if t.startswith('PRIO '):
+                cur[1]['prio'] = int(t[5:])
+                continue
+            if t.startswith('DESTAQUE '):
+                cur[1]['dest'] = t[9:].strip()
+                continue
             if t.startswith('FASE '):
                 end_q()
                 _, tipo, titulo = t.split(' ', 2)
@@ -164,14 +179,14 @@ def parse(path):
 
     def key(s):
         s = re.sub(r'[^a-z0-9]+', '-', s.lower().encode('ascii', 'ignore').decode()).strip('-')
-        if pack['id'] == 'enac' and len(s) > 40:  # titulos longos: evita colisao sem mudar as chaves antigas
+        if pack['id'] in ('enac', 'trf5') and len(s) > 40:  # titulos longos: evita colisao sem mudar as chaves antigas
             s = s[:32] + '-' + hashlib.md5(s.encode()).hexdigest()[:7]
         return pack['id'] + '-' + s[:40]
 
     lesson_trails = [t for t in trails.values() if t.get('lessons')]
     pack['docs'] = [dict({'key': key(d['title']), 'title': d['title'], 'subj': d['subj'], 'cards': d['cards']}, **({'trail': ''} if lesson_trails else {})) for d in docs.values()]
     pack['docs'] += [{'key': key(t['title']), 'title': t['title'], 'subj': t['subj'], 'cards': t['lessons'], 'trail': key(t['title'])} for t in lesson_trails]
-    pack['trails'] = [dict({'key': key(t['title']), 'titulo': t['title'], 'subj': t['subj'], 'fases': t['fases']}, **({'peso': t['peso']} if t.get('peso') else {})) for t in trails.values()]
+    pack['trails'] = [dict({'key': key(t['title']), 'titulo': t['title'], 'subj': t['subj'], 'fases': t['fases']}, **{k: t[k] for k in ('peso', 'bloco', 'prio', 'dest') if t.get(k)}) for t in trails.values()]
     for t in pack['trails']:
         rnd = random.Random(t['key'])
         for i, f in enumerate(t['fases']):

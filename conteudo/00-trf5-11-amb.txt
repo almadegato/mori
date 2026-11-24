@@ -1,0 +1,402 @@
+# PACOTE trf5 | TRF5 · Juiz Federal (XVI Concurso)
+TAG TRF5
+
+## TRILHA TRF5 · Direito Ambiental | Direito Ambiental
+BLOCO III
+DESTAQUE Sustentabilidade e clima (Joana Carolina ★); competência federal, responsabilidade ambiental e súmulas do STJ
+
+FASE quiz Princípios e o art. 225
+### Princípios
+- **Prevenção** (risco conhecido) e **precaução** (incerteza científica não justifica a inação).
+- **Poluidor-pagador**, **usuário-pagador** e **protetor-recebedor** (pagamento por serviços ambientais).
+- **Desenvolvimento sustentável**, **solidariedade intergeracional** e **vedação ao retrocesso** ambiental.
+- A **inversão do ônus da prova** aplica-se às ações de degradação ambiental (Súmula 618 do STJ).
+
+### Art. 225
+- Meio ambiente ecologicamente equilibrado: bem de **uso comum do povo**, direito de 3ª dimensão.
+- **EIA**, com publicidade, para obra ou atividade potencialmente causadora de **significativa** degradação.
+- Espaços territoriais protegidos: alteração e supressão **só por lei**.
+- **Tríplice responsabilidade** (§ 3º): penal, administrativa e civil, independentes.
+- **Patrimônio nacional** (§ 4º): Floresta Amazônica, Mata Atlântica, Serra do Mar, Pantanal e Zona Costeira. Cerrado e Caatinga **não** constam.
+- Usinas nucleares: localização definida em **lei federal** (§ 6º). Práticas desportivas com animais que sejam manifestação cultural registrada não são cruéis (§ 7º, EC 96/2017).
+Q A inversão do ônus da prova aplica-se às ações de degradação ambiental.
+= Certo
+C: Súmula 618 do STJ.
+Q Integra o patrimônio nacional, nos termos do art. 225, § 4º, da CF:
+- o Cerrado
+- a Caatinga
+* a Zona Costeira
+- o Pampa
+C: Rol do § 4º.
+Q O princípio que autoriza medidas protetivas mesmo diante de incerteza científica sobre o dano é o da:
+- prevenção
+* precaução
+- poluidor-pagador
+- protetor-recebedor
+C: Princípio 15 da Declaração do Rio.
+Q O EIA é exigido para toda e qualquer atividade com algum impacto ambiental.
+= Errado
+C: Só para obra ou atividade potencialmente causadora de significativa degradação.
+Q As responsabilidades penal, administrativa e civil por dano ambiental são independentes.
+= Certo
+C: Art. 225, § 3º.
+
+FASE quiz Competências e licenciamento (LC 140/2011)
+### Competência comum
+- Licenciamento por **um único ente**; os demais podem se manifestar sem caráter vinculante.
+- **União** licencia empreendimentos: em país limítrofe ou desenvolvidos conjuntamente com ele; no **mar territorial**, plataforma continental ou ZEE; em **terras indígenas**; em **UCs federais** (exceto APA); em **2 ou mais estados**; de caráter militar; nucleares; e por tipologia definida pelo Executivo.
+- **Municípios**: impacto **local**. **Estados**: competência residual.
+- **Fiscalização**: qualquer ente pode agir diante de iminência ou ocorrência de dano; prevalece o **auto de infração** do ente **licenciador** (art. 17, § 3º).
+- **Atuação supletiva** (substitui o ente omisso) e **subsidiária** (apoio, quando solicitado).
+- Licenças: **prévia**, de **instalação** e de **operação**. A Lei Geral do Licenciamento (Lei 15.190/2025) criou novas modalidades e regras: confira a versão vigente após os vetos.
+Q Compete ao estado licenciar empreendimento localizado em terra indígena.
+= Errado
+C: Compete à União (art. 7º, XIV, c, da LC 140/2011).
+Q Empreendimento localizado em Área de Proteção Ambiental federal é licenciado, em regra:
+- sempre pela União
+* pelo critério geral da LC 140, pois a APA é exceção à regra das UCs federais
+- pelo município
+- pelo ICMBio, em qualquer caso
+C: Art. 7º, XIV, d, e art. 12 da LC 140/2011.
+Q Na fiscalização ambiental, prevalece o auto de infração lavrado pelo órgão que detém a atribuição de licenciamento.
+= Certo
+C: Art. 17, § 3º, da LC 140/2011.
+Q Atuação supletiva é a ação do ente que se substitui ao originariamente detentor das atribuições, nas hipóteses da lei.
+= Certo
+C: Art. 2º, II, da LC 140/2011.
+Q Empreendimento que se estende por dois estados é licenciado:
+- pelo estado onde estiver a maior parte
+* pela União
+- por ambos os estados, em conjunto
+- pelo município sede
+C: Art. 7º, XIV, e.
+
+FASE mem Quem licencia
+P Empreendimento em terra indígena = União
+P Empreendimento no mar territorial = União
+P Empreendimento em dois ou mais estados = União
+P Empreendimento em UC federal (exceto APA) = União
+P Impacto ambiental local = Município
+P Competência residual = Estados
+P Auto de infração que prevalece = O do ente licenciador
+
+FASE quiz Política Nacional do Meio Ambiente (Lei 6.938/1981)
+### SISNAMA e conceitos
+- **SISNAMA**: CONAMA (órgão **consultivo e deliberativo**), Ministério do Meio Ambiente, **Ibama** e **ICMBio** (executores federais), órgãos estaduais e municipais.
+- **Poluidor**: pessoa física ou jurídica, de direito público ou privado, responsável **direta ou indiretamente** por atividade causadora de degradação.
+- **Responsabilidade objetiva** do poluidor por danos ao meio ambiente e a terceiros (art. 14, § 1º); o MP tem legitimidade para a ação de responsabilidade.
+
+### Instrumentos (art. 9º)
+- Padrões de qualidade, **zoneamento ambiental**, **avaliação de impactos**, **licenciamento**, espaços protegidos, cadastro técnico federal, penalidades e instrumentos econômicos (concessão florestal, **servidão ambiental**, seguro ambiental).
+- **TCFA** (taxa de controle e fiscalização ambiental do Ibama): constitucional, por remunerar o poder de polícia.
+- **Pagamento por Serviços Ambientais** (Lei 14.119/2021): aplica o princípio do protetor-recebedor.
+Q O CONAMA é o órgão executor do SISNAMA.
+= Errado
+C: É consultivo e deliberativo; os executores federais são o Ibama e o ICMBio.
+Q Para a Lei 6.938/1981, poluidor é o responsável, direta ou indiretamente, por atividade causadora de degradação ambiental.
+= Certo
+C: Art. 3º, IV.
+Q A responsabilidade civil do poluidor na Lei 6.938/1981 é:
+- subjetiva
+* objetiva, independentemente de culpa
+- subsidiária
+- só administrativa
+C: Art. 14, § 1º.
+Q É instrumento econômico da Política Nacional do Meio Ambiente:
+- o tombamento
+* a servidão ambiental
+- a desapropriação confiscatória
+- a ação popular
+C: Art. 9º, XIII.
+Q O pagamento por serviços ambientais concretiza o princípio:
+- do poluidor-pagador
+- do usuário-pagador
+* do protetor-recebedor
+- da precaução
+C: Lei 14.119/2021.
+
+FASE quiz Responsabilidade civil ambiental
+### Regras do STJ e do STF
+- **Objetiva**, pela teoria do **risco integral**: não admite excludentes como caso fortuito ou fato de terceiro.
+- Obrigações ambientais são **propter rem**: podem ser cobradas do proprietário ou possuidor **atual ou dos anteriores**, à escolha do credor (Súmula 623 do STJ).
+- **Cumulação** de obrigação de fazer ou não fazer com indenização (Súmula 629).
+- Não se aplica a **teoria do fato consumado** (Súmula 613).
+- **Imprescritível** a reparação civil do dano ambiental (Tema 999 do STF).
+- **Omissão na fiscalização**: responsabilidade da Administração **solidária**, mas de **execução subsidiária** (Súmula 652).
+- **Poluidor indireto** também responde; cabe **dano moral coletivo**.
+Q A responsabilidade civil por dano ambiental admite a excludente de fato de terceiro.
+= Errado
+C: Teoria do risco integral.
+Q O adquirente de imóvel desmatado pelo antigo dono:
+* pode ser obrigado a recuperar a área, pois a obrigação é propter rem
+- só responde se tiver participado do desmatamento
+- não responde, pelo princípio da intranscendência
+- responde só por multa administrativa
+C: Súmula 623 do STJ.
+Q É imprescritível a pretensão de reparação civil de dano ambiental.
+= Certo
+C: Tema 999 do STF.
+Q A responsabilidade do Estado por omissão no dever de fiscalizar dano ambiental é:
+- inexistente
+- subsidiária, na formação do título
+* solidária, mas de execução subsidiária
+- exclusiva, afastando o poluidor
+C: Súmula 652 do STJ.
+Q Em tema ambiental, admite-se a teoria do fato consumado para manter construção antiga em área de preservação.
+= Errado
+C: Súmula 613 do STJ.
+
+FASE quiz Responsabilidade administrativa e penal
+### Administrativa
+- Infração administrativa ambiental (Lei 9.605, art. 70; Decreto 6.514/2008): para o STJ, a responsabilidade administrativa é **subjetiva** (exige dolo ou culpa e a conduta do infrator), diferentemente da civil.
+- Multas de R$ 50 a R$ 50 milhões; prescrição da pretensão punitiva em 5 anos.
+
+### Penal (Lei 9.605/1998)
+- **Pessoa jurídica** responde penalmente; o STF dispensou a **dupla imputação** (RE 548.181).
+- Penas da PJ: multa, restritivas de direitos e prestação de serviços à comunidade.
+- **Transação penal** exige prévia **composição do dano** ambiental, salvo impossibilidade (art. 27).
+- **Desconsideração** da PJ sempre que for obstáculo ao ressarcimento (art. 4º): teoria **menor**.
+- **Competência**: em regra estadual; federal se houver lesão a bens, serviços ou interesse da União (ex.: unidade de conservação federal) ou crime transnacional com fauna protegida (Tema 648 do STF).
+Q Para o STJ, a responsabilidade administrativa ambiental é objetiva, como a civil.
+= Errado
+C: É subjetiva (EREsp 1.318.051).
+Q Segundo o STF, a responsabilidade penal da pessoa jurídica por crime ambiental:
+- depende da imputação simultânea a pessoa física
+* independe da responsabilização concomitante de pessoa física
+- não existe no direito brasileiro
+- só cabe para multas
+C: RE 548.181 (dispensa da dupla imputação).
+Q Na Lei 9.605/1998, a transação penal depende de prévia composição do dano ambiental, salvo comprovada impossibilidade.
+= Certo
+C: Art. 27.
+Q A Lei 9.605/1998 adota, para desconsiderar a pessoa jurídica, a teoria:
+- maior
+* menor
+- da confusão patrimonial
+- do desvio de finalidade
+C: Art. 4º: basta o obstáculo ao ressarcimento.
+Q Desmatamento no interior de parque nacional é julgado pela Justiça Federal.
+= Certo
+C: Lesão a bem e interesse da União (UC federal).
+
+FASE mem Súmulas e teses ambientais
+P Inversão do ônus da prova = Aplica-se à degradação ambiental
+P Obrigação ambiental = Propter rem, atual ou anteriores
+P Fazer e indenizar = Cumuláveis
+P Fato consumado = Inaplicável
+P Reparação civil do dano ambiental = Imprescritível
+P Omissão estatal na fiscalização = Solidária, execução subsidiária
+P Responsabilidade civil ambiental = Objetiva, risco integral
+P Responsabilidade administrativa ambiental = Subjetiva
+
+FASE boss Chefe da metade: Ambiental
+
+FASE quiz Código Florestal (Lei 12.651/2012)
+### APP e Reserva Legal
+- **APP de rios** (largura do curso): até 10 m, faixa de **30 m**; 10 a 50 m, **50 m**; 50 a 200 m, **100 m**; 200 a 600 m, **200 m**; acima de 600 m, **500 m**. Nascentes: raio de **50 m**. Encostas acima de **45°**, restingas, manguezais e veredas.
+- Intervenção em APP só por **utilidade pública**, **interesse social** ou **baixo impacto** (art. 8º).
+- **Reserva Legal**: na Amazônia Legal, **80%** (floresta), **35%** (cerrado) e **20%** (campos gerais); nas demais regiões, **20%**.
+- **CAR** obrigatório; **área rural consolidada**: ocupação anterior a **22/7/2008**.
+- O STF validou a maior parte da lei (ADC 42 e ADIs), com interpretações conformes.
+- **APP urbana**: o STJ aplicou as faixas do Código Florestal (Tema 1.010); a Lei 14.285/2021 passou a permitir que o município defina faixas próprias em áreas urbanas consolidadas, ouvidos os conselhos.
+Q Para curso d'água de menos de 10 metros de largura, a APP marginal é de:
+- 15 metros
+* 30 metros
+- 50 metros
+- 100 metros
+C: Art. 4º, I, a, do Código Florestal.
+Q A Reserva Legal de imóvel em área de floresta na Amazônia Legal é de:
+- 20%
+- 35%
+- 50%
+* 80%
+C: Art. 12, I, a.
+Q A área rural consolidada considera a ocupação antrópica preexistente a 5 de outubro de 1988.
+= Errado
+C: O marco é 22 de julho de 2008 (art. 3º, IV, do Código Florestal).
+Q A intervenção em APP é admitida em qualquer caso, desde que haja compensação.
+= Errado
+C: Só por utilidade pública, interesse social ou baixo impacto.
+Q O raio mínimo de APP no entorno de nascentes e olhos d'água perenes é de:
+- 30 metros
+* 50 metros
+- 100 metros
+- 15 metros
+C: Art. 4º, IV.
+
+FASE quiz Unidades de conservação (SNUC)
+### Lei 9.985/2000
+- **Proteção integral**: Estação Ecológica, Reserva Biológica, Parque Nacional, Monumento Natural e Refúgio de Vida Silvestre.
+- **Uso sustentável**: APA, ARIE, Floresta Nacional, Reserva Extrativista, Reserva de Fauna, RDS e RPPN.
+- **Criação** por ato do Poder Público, precedida de estudos técnicos e **consulta pública** (dispensada para Estação Ecológica e Reserva Biológica).
+- **Desafetação ou redução** só por **lei**; a ampliação sem reduzir limites pode ser feita por ato do mesmo nível, com consulta.
+- **Zona de amortecimento**: exigida, exceto em APA e RPPN.
+- **Compensação ambiental** (art. 36): o STF afastou o piso de 0,5% dos custos; o valor é proporcional ao impacto (ADI 3.378).
+- UCs federais são geridas pelo **ICMBio** (autarquia federal).
+Q A consulta pública para criar unidade de conservação é dispensada para:
+- Parque Nacional e APA
+* Estação Ecológica e Reserva Biológica
+- Reserva Extrativista e RDS
+- todas as unidades de uso sustentável
+C: Art. 22, § 4º, da Lei 9.985/2000.
+Q A redução dos limites de unidade de conservação criada por decreto pode ser feita por outro decreto.
+= Errado
+C: Só por lei específica (art. 22, § 7º).
+Q É unidade de proteção integral:
+- Floresta Nacional
+- Reserva Extrativista
+* Monumento Natural
+- Área de Proteção Ambiental
+C: Art. 8º da Lei 9.985/2000.
+Q Segundo o STF, a compensação ambiental do SNUC tem piso obrigatório de 0,5% dos custos do empreendimento.
+= Errado
+C: A ADI 3.378 afastou o piso; o valor é proporcional ao impacto.
+Q A Área de Proteção Ambiental exige zona de amortecimento.
+= Errado
+C: Art. 25: APA e RPPN dispensam.
+
+FASE quiz Clima e sustentabilidade ★
+### Mudança do clima
+- **PNMC** (Lei 12.187/2009) e **Acordo de Paris** (NDCs; limitar o aquecimento a bem menos de 2 °C, buscando 1,5 °C).
+- **ADPF 708** (Fundo Clima): o STF afirmou o dever de operar o Fundo e vedou o contingenciamento de seus recursos; tratados ambientais são espécie de **tratados de direitos humanos** (status supralegal).
+- **ADPF 760**: o STF determinou à União a retomada efetiva do plano de combate ao desmatamento na Amazônia (PPCDAm).
+- **2025**: a Corte Internacional de Justiça emitiu parecer consultivo sobre as obrigações dos Estados quanto à mudança do clima, e a Corte IDH também se pronunciou sobre a emergência climática.
+
+### Sustentabilidade no Judiciário
+- A comissão inclui quem preside ações de **sustentabilidade** no TRF5 (Joana Carolina): o CNJ tem política de sustentabilidade do Judiciário, com **Planos de Logística Sustentável**, e política nacional para o meio ambiente.
+Q Segundo o STF (ADPF 708), os tratados de direito ambiental são espécie de tratados de direitos humanos e gozam de status supralegal.
+= Certo
+C: Julgamento do Fundo Clima (2022).
+Q Na ADPF 708, o STF considerou que os recursos do Fundo Clima:
+- podem ser livremente contingenciados
+* não podem ser contingenciados, por haver dever constitucional de proteção do clima
+- devem ser devolvidos ao Tesouro
+- só podem ser usados por estados
+C: Dever de operar e de alocar os recursos.
+Q O Acordo de Paris funciona por contribuições nacionalmente determinadas (NDCs) definidas por cada país.
+= Certo
+C: Art. 4º do Acordo.
+Q A Política Nacional sobre Mudança do Clima foi instituída pela:
+- Lei 9.605/1998
+* Lei 12.187/2009
+- Lei 12.651/2012
+- LC 140/2011
+C: PNMC.
+Q Na ADPF 760, o STF determinou à União a retomada do plano de prevenção e controle do desmatamento na Amazônia.
+= Certo
+C: Julgamento de 2024.
+
+FASE quiz Recursos hídricos, mineração, resíduos e patrimônio
+### Águas e minérios
+- **Lei 9.433/1997**: a água é bem de **domínio público**, recurso limitado e dotado de **valor econômico**; gestão por **bacia hidrográfica**, descentralizada e participativa; em escassez, prioridade ao **consumo humano** e à **dessedentação de animais**; outorga e cobrança.
+- **Rios da União**: os que banham mais de um estado, servem de limite com outro país ou se estendem a território estrangeiro.
+- **Recursos minerais** são bens da União; quem explora deve recuperar o ambiente degradado (art. 225, § 2º). A Lei 14.066/2020 proibiu barragens de rejeitos pelo método **a montante**.
+
+### Resíduos e patrimônio
+- **PNRS** (Lei 12.305/2010): **responsabilidade compartilhada** pelo ciclo de vida e **logística reversa**.
+- **Patrimônio cultural** (art. 216): tombamento (DL 25/1937), registro, inventário, vigilância e desapropriação; o **IPHAN** é autarquia federal.
+Q Em situação de escassez, o uso prioritário dos recursos hídricos é o consumo humano e a dessedentação de animais.
+= Certo
+C: Art. 1º, III, da Lei 9.433/1997.
+Q Rio que banha mais de um estado é bem:
+- do estado de maior extensão
+* da União
+- dos municípios ribeirinhos
+- dos estados em condomínio
+C: Art. 20, III, da CF.
+Q A Lei 14.066/2020 proibiu as barragens de mineração construídas pelo método a montante.
+= Certo
+C: Alteração da Política Nacional de Segurança de Barragens.
+Q A unidade territorial de gestão dos recursos hídricos é:
+- o município
+- o estado
+* a bacia hidrográfica
+- a região metropolitana
+C: Art. 1º, V, da Lei 9.433/1997.
+Q A Política Nacional de Resíduos Sólidos adota a responsabilidade compartilhada pelo ciclo de vida dos produtos.
+= Certo
+C: Art. 30 da Lei 12.305/2010.
+
+FASE quiz Biodiversidade, patrimônio genético e biossegurança
+### Patrimônio genético (Lei 13.123/2015)
+- Acesso ao **patrimônio genético** e ao **conhecimento tradicional associado** exige cadastro (SisGen) e, quanto ao conhecimento de origem identificável, **consentimento prévio informado** da comunidade.
+- **Repartição de benefícios** da exploração econômica de produto acabado ou material reprodutivo.
+- Base internacional: **Convenção sobre Diversidade Biológica** (1992) e **Protocolo de Nagoya** (ratificado pelo Brasil em 2021).
+
+### Biossegurança e Mata Atlântica
+- **Lei 11.105/2005**: CTNBio avalia organismos geneticamente modificados; o STF validou a pesquisa com **células-tronco embrionárias** (ADI 3.510).
+- **Mata Atlântica** (Lei 11.428/2006): supressão de vegetação **primária** só em caráter excepcional (utilidade pública); regras mais restritivas conforme o estágio de regeneração.
+Q O acesso ao conhecimento tradicional associado de origem identificável depende do consentimento prévio informado da comunidade.
+= Certo
+C: Art. 9º da Lei 13.123/2015.
+Q A repartição de benefícios na Lei 13.123/2015 decorre:
+* da exploração econômica de produto acabado ou material reprodutivo oriundo do acesso
+- de qualquer pesquisa acadêmica
+- do simples cadastro no SisGen
+- da importação de sementes
+C: Art. 17.
+Q O Protocolo de Nagoya complementa a Convenção sobre Diversidade Biológica quanto ao acesso e à repartição de benefícios.
+= Certo
+C: Ratificado pelo Brasil em 2021.
+Q Segundo o STF, a pesquisa com células-tronco embrionárias prevista na Lei de Biossegurança é:
+- inconstitucional, por violar o direito à vida
+* constitucional
+- permitida só com autorização judicial
+- vedada em instituições privadas
+C: ADI 3.510.
+Q A supressão de vegetação primária de Mata Atlântica é livre mediante compensação.
+= Errado
+C: Só em caráter excepcional, por utilidade pública (Lei 11.428/2006).
+
+FASE quiz Apostas da comissão ★
+### Casos no estilo da prova
+- **Competência**: Justiça Federal quando a lesão atinge bem da União (UC federal, terra indígena, mar territorial, rio federal) ou há interesse federal no licenciamento.
+- **Responsabilidade**: propter rem, risco integral, solidariedade com execução subsidiária do Estado omisso.
+- **Clima e sustentabilidade**: Fundo Clima, PPCDAm, Acordo de Paris.
+Q Empresa compra fazenda com área de APP desmatada pelo antigo proprietário. O MPF ajuíza ação contra a empresa para recompor a vegetação e indenizar. É correto:
+- a empresa não responde, por não ter causado o dano
+* a empresa responde pela recomposição, e as obrigações de fazer e de indenizar podem ser cumuladas
+- só o antigo proprietário responde
+- a pretensão está prescrita após 5 anos
+- cabe a teoria do fato consumado
+C: Súmulas 623 e 629 do STJ; Tema 999 do STF.
+Q Indústria polui rio federal. O MPF inclui o Ibama no polo passivo por omissão na fiscalização. Condenados ambos, a execução contra o Ibama:
+- é solidária e imediata
+* é subsidiária, só se o poluidor direto não cumprir
+- não é possível
+- depende de culpa grave do servidor
+- é exclusiva do Ibama
+C: Súmula 652 do STJ.
+Q Empreendimento de mineração atinge parte de terra indígena e de outro estado. O licenciamento compete:
+* à União
+- ao estado onde está a maior parte da lavra
+- ao município
+- à Funai
+- aos dois estados, em conjunto
+C: Art. 7º, XIV, da LC 140/2011.
+Q Município edita lei que reduz a faixa de APP em área urbana consolidada às margens de rio. Após a Lei 14.285/2021:
+- a lei é sempre inválida, pelo Código Florestal
+* o município pode definir faixas próprias em área urbana consolidada, ouvidos os conselhos, observados os requisitos legais
+- a faixa mínima passa a ser de 5 metros em todo o país
+- depende de autorização do Ibama
+- só vale para rios intermitentes
+C: Art. 4º, § 10, do Código Florestal.
+Q Empresa ré em ação penal ambiental alega que não pode responder porque o MP não denunciou nenhum diretor. Segundo o STF:
+- a alegação procede
+* a pessoa jurídica pode responder independentemente da imputação a pessoa física
+- a denúncia deve ser rejeitada
+- só cabe multa administrativa
+- a ação deve ir à Justiça estadual
+C: RE 548.181.
+
+FASE mem APP, Reserva Legal e unidades de conservação
+P APP de rio com menos de 10 m = 30 metros
+P APP de rio com mais de 600 m = 500 metros
+P APP de nascente = Raio de 50 metros
+P Reserva Legal na floresta amazônica = 80%
+P Reserva Legal no cerrado amazônico = 35%
+P Reserva Legal fora da Amazônia Legal = 20%
+P Reduzir unidade de conservação = Só por lei
+P Unidades sem zona de amortecimento = APA e RPPN
+
+FASE boss Chefe final: Ambiental

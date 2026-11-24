@@ -1,0 +1,430 @@
+# PACOTE trf5 | TRF5 · Juiz Federal (XVI Concurso)
+TAG TRF5
+
+## TRILHA TRF5 · Direito Constitucional | Direito Constitucional
+BLOCO I
+PRIO 4
+DESTAQUE Prioridade 4: leis estaduais × competência da União, julgadas pelo STF toda semana; a FGV cobra em todas as provas
+
+FASE quiz Poder constituinte e eficácia das normas
+### Poder constituinte
+- **Originário**: inicial, autônomo, ilimitado juridicamente e incondicionado. Não há direito adquirido contra ele.
+- **Derivado reformador** (emendas, art. 60): limites **formais** (iniciativa, 3/5 em 2 turnos nas duas Casas, promulgação pelas Mesas, vedação de reapresentar matéria rejeitada na mesma sessão legislativa), **circunstanciais** (intervenção federal, estado de defesa e estado de sítio) e **materiais** (cláusulas pétreas: forma federativa; voto direto, secreto, universal e periódico; separação dos Poderes; direitos e garantias individuais).
+- Limites **implícitos**: não se altera o titular do poder constituinte nem o próprio procedimento de reforma (vedada a dupla revisão).
+- **Revisor** (art. 3º do ADCT): uma única revisão, em sessão unicameral, por maioria absoluta. Eficácia **exaurida**.
+- **Decorrente**: Constituições estaduais, sujeitas à simetria.
+- **Difuso**: mutação constitucional, mudança de sentido sem alteração do texto.
+
+### Eficácia e direito intertemporal
+- José Afonso da Silva: **plena** (aplicação direta, imediata e integral), **contida** (direta e imediata, mas a lei pode restringir; ex.: liberdade de profissão, art. 5º, XIII) e **limitada** (depende de lei: institutivas ou programáticas).
+- **Recepção**: só importa a compatibilidade **material**. Lei ordinária anterior pode ser recebida como lei complementar (ex.: CTN).
+- Norma anterior incompatível não é "inconstitucional": é **não recepcionada** (revogada). Impugna-se por **ADPF**.
+- **Repristinação** não é automática; só se expressa. Não se adota a **desconstitucionalização**.
+Q A Constituição de 1988 adotou a desconstitucionalização automática das normas da Constituição anterior compatíveis com ela.
+= Errado
+C: A desconstitucionalização só ocorre se houver previsão expressa, o que não aconteceu em 1988.
+Q A norma que garante a liberdade de profissão, "atendidas as qualificações profissionais que a lei estabelecer", tem eficácia:
+- plena
+* contida
+- limitada de princípio institutivo
+- limitada programática
+C: Aplica-se de imediato, mas a lei pode restringir seu alcance (art. 5º, XIII).
+Q Lei ordinária anterior à Constituição que trata de matéria hoje reservada a lei complementar é recepcionada com status de lei complementar.
+= Certo
+C: Na recepção importa o conteúdo; foi o que ocorreu com o CTN.
+Q É limitação circunstancial ao poder de reforma:
+- a iniciativa restrita da proposta
+- a votação em dois turnos
+* a vigência de estado de sítio
+- a proteção da forma federativa
+C: Art. 60, § 1º: intervenção federal, estado de defesa ou estado de sítio.
+Q A revisão constitucional do art. 3º do ADCT pode ser convocada novamente por emenda, em sessão unicameral.
+= Errado
+C: Foi realizada uma única vez (1993-1994); sua eficácia está exaurida.
+
+FASE quiz Competências legislativas: União × estados
+### Repartição de competências
+- Critério: **predominância do interesse** (nacional, regional, local).
+- **Privativa da União** (art. 22): direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho; desapropriação; águas, energia, telecomunicações e radiodifusão; serviço postal; trânsito e transporte; jazidas e minas; nacionalidade; seguridade social; diretrizes e bases da educação; registros públicos; normas gerais de licitação; **proteção e tratamento de dados pessoais** (EC 115/2022). Lei complementar pode autorizar os estados a legislar sobre **questões específicas**.
+- **Concorrente** (art. 24): tributário, financeiro, penitenciário, econômico, urbanístico; produção e **consumo**; meio ambiente; educação e desporto; **procedimentos** em matéria processual; proteção da pessoa com deficiência; infância e juventude. União edita **normas gerais**; estados suplementam; sem lei federal, exercem competência **plena**; a lei federal superveniente **suspende a eficácia** da estadual no que for contrária.
+- **Municípios** (art. 30): interesse local e suplementação. **Estados**: competência remanescente (art. 25, § 1º).
+
+### Padrões do STF nas ADIs contra leis estaduais
+- **Inconstitucionais**: porte de arma a categorias locais (material bélico e Estatuto do Desarmamento são da União); regras de trânsito; obrigações a operadoras de telecomunicações; cláusulas de contratos de plano de saúde e seguro (direito civil e securitário); definição de crimes de responsabilidade.
+- **Constitucionais** em regra: informação e proteção do **consumidor** que não interfiram no núcleo do contrato regido por lei federal; proteção ambiental mais rigorosa, respeitadas as normas gerais.
+- **Vício de iniciativa**: lei de iniciativa parlamentar sobre regime de servidores ou estrutura do Executivo é inconstitucional, e a **sanção não convalida** o vício. Criar despesa, por si só, não é vício (Tema 917).
+Q Lei do Estado Alfa concede porte de arma de fogo a agentes socioeducativos estaduais. Segundo o STF, a lei é:
+- constitucional, por tratar de segurança pública estadual
+- constitucional, por ser competência concorrente
+* inconstitucional, pois a matéria é de competência da União
+- inconstitucional apenas se criar despesa
+C: Material bélico e porte de arma são da União (arts. 21, VI, e 22, I e XXI; Estatuto do Desarmamento).
+Q Na competência concorrente, inexistindo lei federal sobre normas gerais, os estados exercem a competência legislativa plena.
+= Certo
+C: Art. 24, § 3º.
+Q Legislar sobre proteção e tratamento de dados pessoais é competência:
+- concorrente
+- comum
+* privativa da União
+- dos estados, por interesse regional
+C: Art. 22, XXX, incluído pela EC 115/2022.
+Q A sanção do governador a projeto de iniciativa parlamentar sobre o regime jurídico dos servidores convalida o vício de iniciativa.
+= Errado
+C: O vício de iniciativa não se convalida com a sanção (Súmula 5 do STF superada).
+Q Lei estadual que define os crimes de responsabilidade do governador e o rito de julgamento é:
+- válida, por simetria com a Constituição estadual
+* inconstitucional, pois a definição e as normas de processo são da União
+- válida, se aprovada por maioria absoluta
+- válida, por ser matéria de interesse regional
+C: Súmula Vinculante 46.
+
+FASE mem Quem legisla sobre o quê
+P Proteção de dados pessoais = Privativa da União
+P Produção e consumo = Concorrente: União, estados e DF
+P Crimes de responsabilidade = União
+P Horário do comércio local = Município
+P Procedimentos em matéria processual = Concorrente
+P Porte de arma de fogo = União
+P Serviços locais de gás canalizado = Estados, diretamente ou por concessão
+P Estado sem lei federal de normas gerais = Competência legislativa plena
+
+FASE quiz Controle difuso e reserva de plenário
+### Controle difuso
+- Feito por qualquer juiz ou tribunal, no caso concreto, como questão **incidental**. Efeitos, em regra, **inter partes** e **ex tunc**.
+- **Reserva de plenário** (art. 97): tribunais só declaram inconstitucionalidade pela **maioria absoluta** do pleno ou do órgão especial. **SV 10**: viola a cláusula a decisão de órgão fracionário que, sem declarar, **afasta** a incidência da lei.
+- Dispensa (CPC, art. 949, parágrafo único): já houver pronunciamento do **plenário do tribunal** ou do **STF**.
+- Não se aplica ao juízo de **não recepção** de norma anterior à Constituição, nem às **turmas recursais**.
+- **Art. 52, X**: para o STF (ADIs 3.406 e 3.470), a declaração incidental pelo plenário já tem eficácia **erga omnes**; o Senado apenas dá **publicidade** (mutação constitucional).
+- **RE**: cabível contra decisão de única ou última instância, inclusive de **turma recursal** (Súmula 640). A **repercussão geral** só é recusada por **2/3** dos ministros.
+Q A cláusula de reserva de plenário se aplica ao juízo de não recepção de norma anterior à Constituição.
+= Errado
+C: Não recepção é revogação, não declaração de inconstitucionalidade.
+Q Órgão fracionário do TRF pode declarar a inconstitucionalidade de lei sem remeter a questão ao plenário quando:
+- a lei for estadual
+- houver urgência na tutela
+* já houver pronunciamento do plenário do tribunal ou do STF sobre a questão
+- as partes concordarem
+C: Art. 949, parágrafo único, do CPC.
+Q Não cabe recurso extraordinário contra acórdão de turma recursal de juizado especial federal, por não se tratar de tribunal.
+= Errado
+C: Súmula 640 do STF: cabe RE contra decisão de última instância, ainda que de juizado.
+Q A recusa de repercussão geral pelo STF exige:
+- maioria simples
+- maioria absoluta
+* manifestação de 2/3 dos ministros
+- unanimidade
+C: Art. 102, § 3º, da CF.
+Q Segundo o STF, a declaração incidental de inconstitucionalidade pelo seu plenário tem eficácia erga omnes, cabendo ao Senado dar publicidade à decisão.
+= Certo
+C: ADIs 3.406 e 3.470 (mutação do art. 52, X).
+
+FASE quiz Controle concentrado: ADI, ADC, ADO e ADPF
+### Ações do controle concentrado
+- **Legitimados** (art. 103). **Especiais**, que demonstram **pertinência temática**: Mesa de Assembleia ou da CLDF, governador, confederação sindical ou entidade de classe nacional. Os demais são **universais** (inclusive **partido** com representação no Congresso, aferida na propositura; a perda posterior não prejudica a ação).
+- **ADI**: lei ou ato normativo federal ou estadual. Lei do **DF** editada no exercício de competência **municipal** não cabe (Súmula 642).
+- **ADC**: lei ou ato normativo **federal**; exige **controvérsia judicial relevante**.
+- **ADO**: dá ciência ao Poder omisso; a órgão administrativo, prazo de **30 dias**. Há fungibilidade com a ADI.
+- **ADPF**: **subsidiária**; alcança atos concretos, leis **municipais** e normas **pré-constitucionais**.
+- Não cabem desistência, intervenção de terceiros (salvo **amicus curiae**) nem ação rescisória.
+- **Cautelar em ADI**: maioria absoluta; efeitos **ex nunc** em regra e **efeito repristinatório** da legislação anterior.
+- **Efeito vinculante**: Judiciário e Administração, não o Legislativo na função de legislar. Descumprimento: **reclamação**.
+Q Entre os legitimados abaixo, não precisa demonstrar pertinência temática:
+- governador de estado
+- Mesa de Assembleia Legislativa
+- confederação sindical
+* partido político com representação no Congresso Nacional
+C: Partido é legitimado universal.
+Q A ação declaratória de constitucionalidade pode ter por objeto lei estadual.
+= Errado
+C: Só lei ou ato normativo federal (art. 102, I, a); exige controvérsia judicial relevante.
+Q Cabe ADI contra lei distrital editada no exercício de competência municipal.
+= Errado
+C: Súmula 642 do STF.
+Q Concedida medida cautelar em ADI, em regra:
+* produz efeitos ex nunc e torna aplicável a legislação anterior, salvo manifestação em contrário
+- produz efeitos ex tunc e afasta a legislação anterior
+- vincula o Poder Legislativo
+- depende de referendo do Senado
+C: Lei 9.868/1999, art. 11, §§ 1º e 2º.
+Q A perda superveniente de representação do partido no Congresso prejudica a ADI já ajuizada.
+= Errado
+C: A legitimidade é aferida no momento da propositura.
+
+FASE mem Quóruns do controle de constitucionalidade
+P Sessão de julgamento de ADI = 8 ministros presentes
+P Declaração de inconstitucionalidade no STF = 6 votos (maioria absoluta)
+P Modulação dos efeitos = 2/3 dos ministros
+P Recusa da repercussão geral = 2/3 dos ministros
+P Cautelar em ADI = Maioria absoluta do tribunal
+P Aprovação de súmula vinculante = 2/3 dos ministros
+P Reserva de plenário nos tribunais = Maioria absoluta do pleno ou do órgão especial
+P Prazo ao órgão administrativo omisso na ADO = 30 dias
+
+FASE boss Chefe da metade: Constitucional
+
+FASE quiz Remédios constitucionais
+### Mandado de segurança
+- Protege **direito líquido e certo** contra ato de autoridade. Prazo **decadencial de 120 dias**, constitucional (Súmula 632).
+- Não cabe contra **lei em tese** (Súmula 266) nem contra decisão judicial **transitada em julgado** (Súmula 268); não substitui ação de cobrança (Súmula 269); efeitos patrimoniais só a partir da **impetração** (Súmula 271); **sem honorários** (Súmula 512; art. 25 da Lei 12.016).
+- **Coletivo** (art. 21 da Lei 12.016): partido com representação no Congresso; organização sindical, entidade de classe ou associação **legalmente constituída e em funcionamento há pelo menos 1 ano**. Dispensa autorização dos associados (Súmula 629) e pode tutelar parte da categoria (Súmula 630).
+
+### Habeas data, injunção e ação popular
+- **Habeas data** (Lei 9.507/1997): conhecer ou retificar dados pessoais em bancos de caráter público; exige prova da **recusa administrativa** (Súmula 2 do STJ). Gratuito.
+- **Mandado de injunção** (Lei 13.300/2016): falta de norma que inviabilize direito. A decisão fixa prazo e condições; eficácia **inter partes**, podendo ser **ultra partes** ou **erga omnes**. O coletivo pode ser proposto por MP, partido, sindicato ou associação e Defensoria.
+- **Ação popular**: legitimidade do **cidadão** (eleitor); pessoa jurídica não pode propor (Súmula 365). Isenta de custas, salvo má-fé. O MP não propõe, mas pode assumir a ação abandonada.
+Q Pessoa jurídica tem legitimidade para propor ação popular.
+= Errado
+C: Súmula 365 do STF: só o cidadão.
+Q Associação impetra mandado de segurança coletivo. É requisito:
+- autorização expressa de cada associado
+- lista nominal dos substituídos com a inicial
+* estar legalmente constituída e em funcionamento há pelo menos um ano
+- representação no Congresso Nacional
+C: Art. 5º, LXX, b, da CF; dispensada a autorização (Súmula 629).
+Q O prazo de 120 dias para impetrar mandado de segurança é decadencial e compatível com a Constituição.
+= Certo
+C: Súmula 632 do STF.
+Q O habeas data exige:
+- o esgotamento das instâncias judiciais
+* a prova da recusa de acesso ou de retificação na via administrativa
+- o pagamento prévio de custas
+- a representação por advogado público
+C: Súmula 2 do STJ e art. 8º da Lei 9.507/1997.
+Q A decisão em mandado de injunção pode ter eficácia ultra partes ou erga omnes quando isso for inerente ao exercício do direito.
+= Certo
+C: Art. 9º, § 1º, da Lei 13.300/2016.
+
+FASE quiz Nacionalidade e direitos políticos
+### Nacionalidade
+- **Natos**: nascidos no Brasil (salvo filhos de estrangeiros **a serviço de seu país**); nascidos no exterior de pai ou mãe brasileiros **a serviço do Brasil**; ou registrados em repartição brasileira, ou que venham residir no Brasil e **optem** após a maioridade. A ação de opção é da **Justiça Federal** (art. 109, X).
+- **Naturalização**: de país de língua portuguesa, 1 ano de residência e idoneidade moral; **extraordinária**: 15 anos ininterruptos e sem condenação penal.
+- **Português** com residência permanente, havendo reciprocidade, tem os direitos do brasileiro, salvo os casos da Constituição.
+- **Perda (EC 131/2023)**: cancelamento da naturalização por **fraude** ou atentado à ordem democrática; ou **pedido expresso**, ressalvada a **apatridia**. Adquirir outra nacionalidade não faz perder a brasileira.
+- **Extradição**: nato nunca; naturalizado só por crime comum anterior à naturalização ou por tráfico de drogas.
+
+### Direitos políticos
+- Idades: **35** (Presidente, Vice, Senador), **30** (Governador e Vice), **21** (deputados, prefeito, vice, juiz de paz), **18** (vereador).
+- **Inelegibilidade reflexa**: cônjuge e parentes até o 2º grau do chefe do Executivo, no território, salvo candidato à reeleição. A dissolução do vínculo no mandato não afasta (SV 18).
+- **Art. 15**: vedada a cassação; perda ou suspensão por cancelamento da naturalização, incapacidade civil absoluta, condenação criminal transitada (inclusive a pena restritiva, Tema 370), recusa de obrigação a todos imposta e improbidade.
+- **Anterioridade eleitoral** (art. 16): a lei que altera o processo eleitoral não se aplica à eleição que ocorra até 1 ano de sua vigência.
+Q Português com residência permanente no Brasil, havendo reciprocidade em favor de brasileiros:
+- torna-se brasileiro nato
+* recebe os direitos inerentes ao brasileiro, salvo os casos previstos na Constituição
+- pode ocupar qualquer cargo público
+- dispensa naturalização para ser ministro do STF
+C: Art. 12, § 1º (quase-nacionalidade).
+Q A ação de opção de nacionalidade é de competência da Justiça estadual do domicílio do optante.
+= Errado
+C: É da Justiça Federal (art. 109, X, da CF).
+Q A idade mínima para concorrer a governador é de:
+- 21 anos
+* 30 anos
+- 35 anos
+- 25 anos
+C: Art. 14, § 3º, VI, b.
+Q A condenação criminal transitada em julgado a pena restritiva de direitos não suspende os direitos políticos.
+= Errado
+C: Tema 370 do STF: a suspensão vale também para a pena restritiva.
+Q O brasileiro naturalizado pode ser extraditado por comprovado envolvimento em tráfico ilícito de drogas, ainda que posterior à naturalização.
+= Certo
+C: Art. 5º, LI.
+
+FASE quiz Poder Legislativo: CPI, imunidades e foro
+### CPI
+- Requerimento de **1/3** dos membros; **fato determinado**; **prazo certo**; poderes de investigação próprios das autoridades judiciais. A minoria tem direito à instalação.
+- **Pode**: quebrar sigilos bancário, fiscal e de registros telefônicos, por decisão fundamentada; convocar testemunhas; requisitar documentos.
+- **Não pode** (reserva de jurisdição): interceptação telefônica, busca domiciliar, prisão (salvo flagrante), indisponibilidade de bens.
+
+### Imunidades e foro
+- **Material** (art. 53): opiniões, palavras e votos, com nexo com o mandato.
+- **Formal**: prisão só em **flagrante de crime inafiançável**, com autos à Casa em **24 horas**, que decide pela **maioria de seus membros**; sustação do processo por crime posterior à diplomação, a pedido de partido, por maioria absoluta (suspende a prescrição).
+- Deputados estaduais têm as mesmas regras; **vereadores** só têm imunidade **material**, na circunscrição do município.
+- **Foro**: AP 937 (2018) restringiu o foro a crimes praticados **no cargo e em razão dele**. Em 2025 (HC 232.627), o STF decidiu que esse foro **subsiste após a saída do cargo**.
+Q CPI pode determinar a interceptação de comunicações telefônicas do investigado.
+= Errado
+C: Interceptação depende de ordem judicial (reserva de jurisdição).
+Q CPI pode determinar, por decisão fundamentada, a quebra dos sigilos bancário e fiscal do investigado.
+= Certo
+C: Poderes de investigação próprios das autoridades judiciais (art. 58, § 3º).
+Q Deputado federal preso em flagrante de crime inafiançável:
+- é solto de imediato, pois não pode ser preso
+* tem os autos remetidos em 24 horas à Câmara, que resolve sobre a prisão pelo voto da maioria de seus membros
+- é mantido preso até decisão do STF, sem participação da Câmara
+- só pode ser preso após autorização prévia da Mesa
+C: Art. 53, § 2º.
+Q Vereador tem imunidade formal quanto à prisão.
+= Errado
+C: Só imunidade material, na circunscrição do município (art. 29, VIII).
+Q Segundo o entendimento firmado pelo STF em 2025, ex-parlamentar investigado por crime praticado no exercício do mandato e em razão dele:
+- perde o foro e responde no primeiro grau
+* mantém o foro no STF, ainda que já tenha deixado o cargo
+- só mantém o foro se a instrução estiver encerrada
+- pode escolher o juízo
+C: HC 232.627: o foro subsiste após o afastamento do cargo.
+
+FASE quiz Poder Judiciário, CNJ e Justiça Federal
+### Magistratura e CNJ
+- Ingresso por concurso com participação da OAB; **3 anos de atividade jurídica**.
+- Garantias: **vitaliciedade** (após 2 anos no 1º grau), **inamovibilidade** (remoção por interesse público pela maioria absoluta do tribunal ou do CNJ) e **irredutibilidade**.
+- Vedações: outro cargo, salvo um de magistério; custas; atividade político-partidária; auxílios de pessoas ou entidades; **quarentena de 3 anos**.
+- **Quinto**: membros do MP e advogados com **mais de 10 anos**; lista sêxtupla, tríplice e nomeação pelo Executivo em 20 dias.
+- **TRF**: no mínimo 7 juízes; **mais de 30 e menos de 70 anos** (EC 122/2022).
+- **CNJ**: 15 membros, presidido pelo Presidente do STF; controle **administrativo, financeiro e disciplinar**; não revê decisões jurisdicionais e não controla o STF (ADI 3.367); competência disciplinar **originária e concorrente** (ADI 4.638); pode editar atos normativos com base direta na Constituição (ADC 12).
+
+### Competência da Justiça Federal (art. 109)
+- **I**: União, autarquias e **empresas públicas** federais, exceto falência, acidente do trabalho, Eleitoral e Trabalho. **Sociedade de economia mista** vai à Justiça estadual (Súmula 556 do STF).
+- **II e III**: Estado estrangeiro ou organismo internacional × município ou pessoa no Brasil; causas fundadas em tratado da União.
+- **X**: carta rogatória após o exequatur, sentença estrangeira após a homologação, nacionalidade e naturalização. **XI**: disputa sobre direitos indígenas.
+- **§ 3º**: competência delegada previdenciária só em comarca a mais de **70 km** de vara federal (Lei 13.876/2019). **§ 5º**: IDC.
+Q Ação de indenização contra o Banco do Brasil (sociedade de economia mista) tramita na:
+- Justiça Federal
+* Justiça estadual
+- Justiça Federal, se o valor superar 60 salários mínimos
+- Justiça do Trabalho
+C: Súmula 556 do STF e Súmula 42 do STJ.
+Q O CNJ pode rever decisões jurisdicionais dos tribunais.
+= Errado
+C: O controle do CNJ é administrativo, financeiro e disciplinar.
+Q A execução de carta rogatória, após o exequatur, compete:
+- ao STJ
+* ao juiz federal
+- ao juiz estadual do domicílio do réu
+- ao TRF
+C: Art. 109, X.
+Q Após a EC 122/2022, os juízes do TRF devem ter mais de 30 e menos de 65 anos na nomeação.
+= Errado
+C: A EC 122/2022 elevou o limite para menos de 70 anos (art. 107).
+Q A competência disciplinar do CNJ é subsidiária e depende da inércia das corregedorias locais.
+= Errado
+C: ADI 4.638: competência originária e concorrente.
+
+FASE mem Magistratura e Justiça Federal em números
+P Vitaliciedade no 1º grau = Após 2 anos de exercício
+P Atividade jurídica para o ingresso = 3 anos
+P Quarentena do magistrado = 3 anos
+P Quinto constitucional = Mais de 10 anos de carreira ou de prática
+P Composição do CNJ = 15 membros, presidido pelo Presidente do STF
+P Delegação previdenciária = Comarca a mais de 70 km de vara federal
+P Idade para nomeação ao TRF = Mais de 30 e menos de 70 anos
+P Sociedade de economia mista federal = Justiça estadual
+
+FASE quiz Ordem social: saúde e políticas públicas
+### Saúde no STF
+- **Tema 793**: responsabilidade **solidária** dos entes; o juiz direciona o cumprimento conforme a repartição de competências e determina o ressarcimento.
+- **Tema 500**: medicamento **sem registro** na Anvisa: em regra, não. Exceção: mora irrazoável da Anvisa, registro em agências estrangeiras renomadas e falta de substituto. Ações contra a **União**.
+- **Tema 6** e **SV 61**: medicamento **registrado e não incorporado**. Requisitos cumulativos: negativa administrativa; ilegalidade da não incorporação, ausência de pedido ou mora da Conitec; impossibilidade de substituição; eficácia e segurança por **medicina baseada em evidências**; imprescindibilidade; **incapacidade financeira**.
+- **Tema 1.234** e **SV 60**: acordos interfederativos homologados pelo STF. Medicamento não incorporado com custo anual **igual ou superior a 210 salários mínimos**: **Justiça Federal**, com custeio pela União.
+
+### Políticas públicas (Tema 698)
+- A intervenção judicial diante de **ausência ou deficiência grave** do serviço não viola a separação dos Poderes.
+- Em regra, a decisão deve apontar **finalidades** e determinar que a Administração apresente um **plano** e os meios, em vez de medidas pontuais: lógica do **processo estrutural**.
+Q Pelo Tema 6, a concessão judicial de medicamento registrado e não incorporado exige, entre outros requisitos, evidência científica de alto nível e incapacidade financeira do paciente.
+= Certo
+C: Requisitos cumulativos; SV 61.
+Q Ação pede medicamento não incorporado ao SUS com custo anual de 300 salários mínimos. Segundo o Tema 1.234:
+* tramita na Justiça Federal, com custeio pela União
+- tramita na Justiça estadual, com custeio pelo estado
+- tramita no foro que o autor escolher
+- exige litisconsórcio de todos os entes
+C: Faixa igual ou superior a 210 salários mínimos por ano.
+Q Em regra, o Estado deve fornecer medicamento experimental sem registro na Anvisa.
+= Errado
+C: Tema 500: regra é a negativa; exceções restritas.
+Q Pelo Tema 698, a decisão judicial em política pública deve, em regra:
+- fixar medidas pontuais e detalhadas
+* apontar as finalidades e determinar que a Administração apresente um plano
+- substituir o gestor na escolha das prioridades
+- limitar-se a declarar a omissão
+C: Modelo de decisão estrutural.
+Q A responsabilidade dos entes federados nas demandas de saúde é solidária, cabendo ao juiz direcionar o cumprimento conforme as regras de repartição.
+= Certo
+C: Tema 793.
+
+FASE quiz Teses recentes do STF
+### Para revisar na reta final
+- **Foro** (2025): subsiste após a saída do cargo para crimes cometidos no exercício e em razão das funções.
+- **Denúncia de tratados** (ADC 39, 2023): exige aprovação do Congresso, com efeitos prospectivos.
+- **Marco temporal** indígena rejeitado (Tema 1.031, 2023).
+- **Juiz das garantias** (ADIs 6.298 e outras, 2023): constitucional e obrigatório; sua competência cessa com o **oferecimento** da denúncia.
+- **ADPF 347** (2023): estado de coisas inconstitucional do sistema prisional; plano nacional (Pena Justa).
+- **Tema 987** (2025): art. 19 do Marco Civil parcialmente inconstitucional.
+- **SVs 60 e 61** (2024): saúde.
+
+### Para conferir no portal do STF
+- Citados no material de revisão do TRF5 como recentes: ADPF 973 (racismo estrutural), ADIs 7.927 a 7.930 (cotas em Santa Catarina), ADI 7.401, Tema 1.412 e AR 2.876 QO.
+- Antes da prova, leia a redação literal das teses de 2025 e 2026: a FGV monta o caso concreto a partir dela.
+Q Para o STF, a denúncia de tratado internacional pelo Presidente da República exige a anuência do Congresso Nacional.
+= Certo
+C: ADC 39, com efeitos prospectivos.
+Q O STF adotou a tese do marco temporal para a demarcação de terras indígenas.
+= Errado
+C: Tema 1.031: a tese foi rejeitada.
+Q Na ADPF 347, o STF:
+- negou a existência de falhas estruturais no sistema prisional
+* reconheceu o estado de coisas inconstitucional do sistema prisional e determinou a elaboração de plano nacional
+- determinou a soltura de todos os presos provisórios
+- transferiu a gestão dos presídios à União
+C: Julgamento de mérito em 2023.
+Q O foro por prerrogativa de função cessa sempre que o agente deixa o cargo, ainda que o crime tenha sido praticado no exercício e em razão das funções.
+= Errado
+C: Entendimento firmado em 2025 (HC 232.627).
+Q No julgamento do juiz das garantias, o STF definiu que a competência dele cessa com:
+- o encerramento do inquérito
+* o oferecimento da denúncia
+- o recebimento da denúncia
+- a audiência de instrução
+C: O STF deu interpretação conforme ao art. 3º-C do CPP.
+
+FASE quiz Apostas da comissão ★
+### Por que estes temas
+- A comissão reúne um ex-conselheiro do CNJ (Rubens Canuto), uma magistrada ligada à **acessibilidade** (Joana Carolina), uma procuradora que preside comissões de **gênero e raça** (Caroline Maciel) e o autor de *A Fazenda Pública em Juízo* (Leonardo Cunha).
+- No Constitucional, isso puxa: **CNJ** e governança; **competência da Justiça Federal**; **pessoa com deficiência** (CDPD com status de emenda, art. 5º, § 3º); **igualdade racial** (ADPF 186 e ADC 41: cotas e heteroidentificação); igualdade de gênero.
+- ADC 41: cotas raciais em concursos são constitucionais; a **heteroidentificação** é critério complementar à autodeclaração, com respeito à dignidade e garantia de contraditório e ampla defesa.
+- ADC 12: o CNJ pode editar atos normativos com fundamento direto na Constituição (resolução do nepotismo).
+Q Lei federal reserva vagas em concursos para pessoas negras e prevê comissão de heteroidentificação. Segundo o STF, a lei é:
+- inconstitucional, por violar a igualdade formal
+- constitucional, mas a heteroidentificação é vedada
+* constitucional, sendo a heteroidentificação critério complementar à autodeclaração, com respeito à dignidade e garantia de contraditório e ampla defesa
+- constitucional apenas para cargos de nível superior
+- inconstitucional, por exigir lei complementar
+C: ADC 41.
+Q A Convenção sobre os Direitos das Pessoas com Deficiência foi aprovada pelo rito do art. 5º, § 3º. Por isso:
+- tem status supralegal
+- tem status de lei ordinária
+* equivale a emenda constitucional e serve de parâmetro de controle de constitucionalidade
+- depende de lei para produzir efeitos
+- só vincula a União
+C: Decreto 6.949/2009; primeiro tratado com esse status.
+Q Resolução do CNJ veda o nepotismo nos tribunais. Um tribunal alega que o CNJ não pode editar normas primárias. Segundo o STF:
+- a resolução é inválida, pois só a lei pode tratar do tema
+* o CNJ pode editar atos normativos com fundamento direto nos princípios do art. 37 da Constituição
+- a resolução só vale para tribunais federais
+- a resolução depende de referendo do Senado
+- o tema é privativo dos regimentos internos
+C: ADC 12.
+Q Em ação entre particulares na Justiça estadual, a União pede para intervir alegando interesse jurídico. O juiz estadual deve:
+- decidir se há interesse da União
+- extinguir o processo
+* remeter os autos à Justiça Federal, a quem cabe decidir sobre o interesse da União
+- suscitar conflito no STF
+- negar a intervenção por preclusão
+C: Súmula 150 do STJ.
+Q Lei de iniciativa parlamentar cria despesa para a Administração, sem tratar de estrutura, atribuições de órgãos ou regime de servidores. Segundo o STF:
+- é inconstitucional por vício de iniciativa
+* não usurpa a iniciativa privativa do Chefe do Executivo
+- só é válida se sancionada
+- depende de lei complementar
+- é inconstitucional por criar despesa
+C: Tema 917 do STF.
+
+FASE mem Regras que a FGV adora
+P Nepotismo = Vedado até o 3º grau, inclusive o cruzado
+P Prisão do depositário infiel = Ilícita em qualquer modalidade
+P Falta de vaga no regime adequado = Não autoriza regime mais gravoso
+P Depósito prévio para recurso administrativo = Inconstitucional
+P Exame psicotécnico em concurso = Só com previsão em lei
+P Tratado de direitos humanos sem rito de emenda = Status supralegal
+P Tratado de direitos humanos com rito de emenda = Equivale a emenda constitucional
+P Iluminação pública = Não se cobra por taxa
+
+FASE boss Chefe final: Constitucional

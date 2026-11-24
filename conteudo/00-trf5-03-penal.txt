@@ -1,0 +1,383 @@
+# PACOTE trf5 | TRF5 · Juiz Federal (XVI Concurso)
+TAG TRF5
+
+## TRILHA TRF5 · Direito Penal | Direito Penal
+BLOCO I
+DESTAQUE Crimes federais, crimes contra a ordem tributária e previdenciária e antidiscriminação (gênero e raça); Caroline Maciel ★
+
+FASE quiz Aplicação da lei penal e insignificância
+### Lei penal no tempo e no espaço
+- **Legalidade** e **anterioridade**; a lei mais benéfica **retroage**, mesmo após o trânsito em julgado.
+- Crime **continuado ou permanente**: aplica-se a lei mais grave se sua vigência for anterior à cessação (Súmula 711 do STF).
+- Leis **excepcionais e temporárias** são ultra-ativas.
+- **Tempo**: teoria da atividade. **Lugar**: ubiquidade.
+- **Extraterritorialidade incondicionada** (art. 7º, I): crimes contra a vida ou a liberdade do Presidente; contra o patrimônio ou a fé pública da União e de suas entidades; contra a administração pública por quem está a seu serviço; genocídio por brasileiro ou domiciliado no Brasil.
+
+### Insignificância
+- Vetores do STF: **mínima ofensividade**, nenhuma **periculosidade social**, **reduzido grau de reprovabilidade** e **inexpressividade da lesão**.
+- **Descaminho**: até **R$ 20 mil** de tributos (STJ, Tema 157 revisto).
+- **Contrabando**: em regra não se aplica; exceção para cigarros até **1.000 maços** (Tema 1.143 do STJ).
+- Não se aplica: crimes contra a administração pública (Súmula 599 do STJ), **moeda falsa** e violência doméstica contra a mulher.
+Q A lei penal mais grave aplica-se ao crime permanente se a sua vigência é anterior à cessação da permanência.
+= Certo
+C: Súmula 711 do STF.
+Q Crime contra o patrimônio da União praticado no exterior submete-se à lei brasileira:
+- só se o agente entrar no território nacional
+* incondicionalmente, ainda que absolvido ou condenado no estrangeiro
+- só mediante requisição do Ministro da Justiça
+- apenas se houver dupla tipicidade
+C: Art. 7º, I, b, e § 1º, do CP.
+Q Segundo o STJ, aplica-se a insignificância ao descaminho quando o tributo iludido não ultrapassa:
+- R$ 10 mil
+* R$ 20 mil
+- R$ 50 mil
+- um salário mínimo
+C: Tema 157 do STJ, com base nas portarias do Ministério da Fazenda.
+Q Aplica-se o princípio da insignificância ao crime de moeda falsa quando o valor da cédula é pequeno.
+= Errado
+C: O bem jurídico é a fé pública; a insignificância não se aplica.
+Q A insignificância é aplicável ao contrabando de cigarros quando a quantidade apreendida não ultrapassa 1.000 maços.
+= Certo
+C: Tema 1.143 do STJ.
+
+FASE quiz Teoria do crime
+### Tipicidade, tentativa e arrependimento
+- **Tentativa** (art. 14): pena reduzida de **1/3 a 2/3**, conforme a proximidade da consumação.
+- **Desistência voluntária** e **arrependimento eficaz** (art. 15): o agente responde só pelos atos já praticados.
+- **Arrependimento posterior** (art. 16): crime **sem violência ou grave ameaça**, reparação ou restituição voluntária **até o recebimento da denúncia**: redução de 1/3 a 2/3.
+- **Crime impossível** (art. 17): ineficácia absoluta do meio ou impropriedade absoluta do objeto. Sistema de vigilância ou segurança no estabelecimento não torna o furto impossível (Súmula 567 do STJ).
+- **Erro de tipo** essencial: exclui o dolo (inevitável exclui também a culpa). **Erro de proibição** inevitável isenta de pena; evitável reduz de 1/6 a 1/3.
+
+### Ilicitude, culpabilidade e concurso de pessoas
+- Excludentes de ilicitude: estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito.
+- Culpabilidade: imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.
+- Concurso de pessoas: teoria **monista** (art. 29), com exceções pluralistas (ex.: corrupção ativa e passiva). **Domínio do fato** para definir autoria.
+Q Na tentativa, a pena é reduzida de:
+- 1/6 a 1/3
+* 1/3 a 2/3
+- metade
+- 1/6 a 2/3
+C: Art. 14, parágrafo único, do CP.
+Q No arrependimento posterior, a reparação do dano deve ocorrer até:
+- a sentença
+* o recebimento da denúncia ou da queixa
+- o oferecimento da denúncia
+- o trânsito em julgado
+C: Art. 16 do CP; o crime não pode ter violência ou grave ameaça.
+Q A existência de sistema de vigilância eletrônica no estabelecimento torna impossível a configuração do furto.
+= Errado
+C: Súmula 567 do STJ.
+Q Na desistência voluntária, o agente responde pela tentativa do crime que pretendia cometer.
+= Errado
+C: Responde só pelos atos já praticados (art. 15 do CP).
+Q O erro de proibição evitável:
+- exclui o dolo
+- isenta de pena
+* reduz a pena de 1/6 a 1/3
+- transforma o crime em culposo
+C: Art. 21 do CP.
+
+FASE mem Frações e marcos da parte geral
+P Tentativa = Redução de 1/3 a 2/3
+P Arrependimento posterior = Redução de 1/3 a 2/3, até o recebimento da denúncia
+P Erro de proibição evitável = Redução de 1/6 a 1/3
+P Reincidência deixa de valer = Após 5 anos do cumprimento ou extinção da pena
+P Desistência voluntária = Responde só pelos atos praticados
+P Erro de tipo inevitável = Exclui dolo e culpa
+P Semi-imputável = Redução de 1/3 a 2/3
+
+FASE quiz Penas, regimes e substituição
+### Dosimetria e regime
+- Sistema **trifásico**: pena-base (art. 59), agravantes e atenuantes, causas de aumento e diminuição.
+- Atenuante não reduz a pena **abaixo do mínimo** (Súmula 231 do STJ). Inquéritos e ações em curso não agravam a pena-base (Súmula 444 do STJ).
+- **Regime inicial** (art. 33): mais de 8 anos, fechado; mais de 4 até 8, semiaberto (não reincidente); até 4, aberto (não reincidente). Reincidente com pena até 4 anos pode ir ao semiaberto se favoráveis as circunstâncias (Súmula 269 do STJ).
+- Gravidade **abstrata** não justifica regime mais severo (Súmula 440 do STJ; Súmulas 718 e 719 do STF).
+
+### Substituição, sursis e livramento
+- **Restritivas de direitos** (art. 44): pena até **4 anos** e crime sem violência ou grave ameaça, ou crime **culposo** (qualquer pena); não reincidente em crime doloso; circunstâncias favoráveis.
+- **Sursis**: pena até **2 anos** (período de prova de 2 a 4 anos); etário ou humanitário até 4 anos.
+- **Livramento condicional** (art. 83): pena de 2 anos ou mais; mais de **1/3** (não reincidente em doloso e com bons antecedentes), mais de **1/2** (reincidente em doloso) ou mais de **2/3** (hediondo, se não reincidente específico).
+Q A incidência de atenuante pode conduzir a pena abaixo do mínimo legal.
+= Errado
+C: Súmula 231 do STJ.
+Q Réu primário condenado a 6 anos tem como regime inicial, em regra:
+- fechado
+* semiaberto
+- aberto
+- o que o juiz escolher livremente
+C: Art. 33, § 2º, b, do CP.
+Q A pena privativa de liberdade de crime culposo pode ser substituída por restritivas de direitos qualquer que seja a pena aplicada.
+= Certo
+C: Art. 44, I, do CP.
+Q Inquéritos policiais e ações penais em curso podem ser usados para agravar a pena-base.
+= Errado
+C: Súmula 444 do STJ.
+Q O livramento condicional para o condenado reincidente em crime doloso exige o cumprimento de mais de:
+- 1/3 da pena
+* 1/2 da pena
+- 2/3 da pena
+- 1/6 da pena
+C: Art. 83, II, do CP.
+
+FASE quiz Prescrição e extinção da punibilidade
+### Prescrição
+- Tabela do **art. 109** (pela pena máxima em abstrato ou pela pena aplicada): mais de 12 anos, **20**; mais de 8 até 12, **16**; mais de 4 até 8, **12**; mais de 2 até 4, **8**; de 1 até 2, **4**; menos de 1 ano, **3**.
+- Reduz-se pela **metade** se o agente tinha menos de **21 anos** na data do fato ou mais de **70** na data da sentença.
+- A prescrição **retroativa** não pode ter termo inicial anterior à denúncia ou queixa (Lei 12.234/2010). **Prescrição virtual** é inadmissível (Súmula 438 do STJ).
+- **Interrupção** (art. 117): recebimento da denúncia; pronúncia e sua confirmação; publicação da sentença ou do **acórdão condenatório** recorrível (inclusive o que confirma a condenação, STF, HC 176.473); início ou continuação do cumprimento; reincidência.
+- **Multa** isolada: prescreve em 2 anos.
+- Imprescritíveis: **racismo** e ação de grupos armados contra a ordem constitucional (art. 5º, XLII e XLIV).
+Q Crime com pena máxima de 6 anos prescreve, pela pena em abstrato, em:
+- 8 anos
+* 12 anos
+- 16 anos
+- 10 anos
+C: Art. 109, III, do CP.
+Q O prazo prescricional é reduzido pela metade quando o agente tinha, na data do fato, mais de 70 anos.
+= Errado
+C: Os 70 anos contam na data da sentença; os 21, na data do fato (art. 115 do CP).
+Q Admite-se a prescrição em perspectiva, com base na pena que provavelmente seria aplicada.
+= Errado
+C: Súmula 438 do STJ.
+Q Segundo o STF, o acórdão que confirma a sentença condenatória:
+- não interrompe a prescrição
+* interrompe a prescrição
+- só interrompe se aumentar a pena
+- suspende a prescrição
+C: HC 176.473 (2020).
+Q O crime de tortura é imprescritível.
+= Errado
+C: É inafiançável e insuscetível de graça ou anistia, mas não imprescritível. Imprescritíveis: racismo e ação de grupos armados.
+
+FASE mem Tabela da prescrição
+P Pena máxima superior a 12 anos = 20 anos
+P Pena superior a 8 e até 12 anos = 16 anos
+P Pena superior a 4 e até 8 anos = 12 anos
+P Pena superior a 2 e até 4 anos = 8 anos
+P Pena de 1 a 2 anos = 4 anos
+P Pena inferior a 1 ano = 3 anos
+P Multa como única pena = 2 anos
+P Menor de 21 no fato ou maior de 70 na sentença = Prazo reduzido pela metade
+
+FASE boss Chefe da metade: Penal
+
+FASE quiz Crimes contra a Administração e a fé pública
+### Crimes funcionais e aduaneiros
+- **Peculato culposo** (art. 312, § 3º): a reparação **antes da sentença irrecorrível** extingue a punibilidade; depois, reduz a pena pela metade.
+- **Concussão**: exigir. **Corrupção passiva**: solicitar, receber ou aceitar promessa. **Prevaricação**: satisfazer interesse ou sentimento pessoal.
+- **Descaminho** (art. 334): iludir tributo de mercadoria **permitida**; crime **formal**, independe da constituição definitiva do crédito. **Contrabando** (art. 334-A): mercadoria **proibida**.
+- Competência: juízo federal do **lugar da apreensão** (Súmula 151 do STJ).
+
+### Fé pública e estelionato
+- **Moeda falsa** (art. 289): Justiça Federal; falsificação **grosseira** configura estelionato, da Justiça estadual (Súmula 73 do STJ).
+- **Uso de documento falso**: competência definida pelo órgão a quem o documento foi apresentado (Súmula 546 do STJ).
+- **Estelionato contra o INSS**: aplica-se o aumento de 1/3 do § 3º do art. 171 (Súmula 24 do STJ). Para o **beneficiário**, crime **permanente** (prescrição a partir da cessação); para o **terceiro** que faz a fraude, instantâneo de efeitos permanentes.
+Q No peculato doloso, a reparação do dano antes da sentença irrecorrível extingue a punibilidade.
+= Errado
+C: A regra vale só para o peculato culposo (art. 312, § 3º).
+Q A falsificação grosseira de cédula, apta a enganar apenas pessoas desatentas, configura:
+- moeda falsa, de competência federal
+* estelionato, de competência da Justiça estadual
+- fato atípico
+- petrecho para falsificação
+C: Súmula 73 do STJ.
+Q Para o STJ, o descaminho é crime formal e a ação penal independe da constituição definitiva do crédito tributário.
+= Certo
+C: Entendimento consolidado; diferente dos crimes materiais contra a ordem tributária.
+Q Particular apresenta CNH falsa à Polícia Rodoviária Federal em fiscalização. A competência é:
+- da Justiça estadual, pois a CNH é emitida pelo Detran
+* da Justiça Federal, pois o documento foi apresentado a órgão federal
+- do juízo do domicílio do réu
+- da Justiça Militar
+C: Súmula 546 do STJ.
+Q Para o beneficiário que recebe indevidamente benefício previdenciário, o estelionato é crime:
+- instantâneo de efeitos permanentes
+* permanente, contando-se a prescrição da cessação do recebimento
+- formal
+- habitual
+C: Jurisprudência do STF e do STJ.
+
+FASE quiz Ordem tributária, sistema financeiro e lavagem
+### Ordem tributária (Lei 8.137/1990)
+- **SV 24**: crime material do art. 1º, I a IV, só se tipifica após o **lançamento definitivo**.
+- **Não recolhimento de ICMS** declarado e cobrado do adquirente, com **contumácia e dolo de apropriação**, é crime (art. 2º, II; STF, RHC 163.334).
+- **Parcelamento** formalizado antes do recebimento da denúncia suspende a pretensão punitiva; o **pagamento integral** extingue a punibilidade.
+- **Previdenciários** (CP): apropriação indébita previdenciária (art. 168-A) e sonegação previdenciária (art. 337-A); a jurisprudência trata o art. 168-A como omissivo **material**, exigindo a constituição definitiva do crédito.
+
+### Sistema financeiro e lavagem
+- **Lei 7.492/1986**: gestão fraudulenta e temerária; **evasão de divisas** (art. 22). Ação penal pelo MPF perante a **Justiça Federal** (art. 26).
+- **Lavagem** (Lei 9.613/1998, com a Lei 12.683/2012): **qualquer infração penal** antecedente; processo **autônomo**; pena de 3 a 10 anos. Justiça Federal se a antecedente for federal ou se houver lesão a bens, serviços ou interesses da União, ao sistema financeiro ou à ordem econômico-financeira.
+Q Não se tipifica crime material contra a ordem tributária antes do lançamento definitivo do tributo.
+= Certo
+C: Súmula Vinculante 24.
+Q Segundo o STF, o contribuinte que deixa de recolher ICMS declarado e cobrado do adquirente comete crime quando:
+- deixa de pagar uma única vez
+* age de forma contumaz e com dolo de apropriação
+- não apresenta a declaração
+- há qualquer inadimplemento
+C: RHC 163.334 (2019).
+Q Após a Lei 12.683/2012, a lavagem de dinheiro exige que a infração antecedente conste de rol taxativo.
+= Errado
+C: Qualquer infração penal pode ser antecedente.
+Q Os crimes contra o sistema financeiro nacional da Lei 7.492/1986 são julgados pela:
+* Justiça Federal
+- Justiça estadual, salvo prejuízo à União
+- Justiça Federal apenas se houver instituição pública envolvida
+- Justiça estadual, com recurso ao TRF
+C: Art. 26 da Lei 7.492/1986.
+Q O processo por lavagem de dinheiro depende de condenação prévia pela infração antecedente.
+= Errado
+C: Autonomia (art. 2º, II, da Lei 9.613/1998); bastam indícios suficientes da antecedente.
+
+FASE quiz Crimes federais: drogas, armas, fauna e trabalho escravo
+### Competência e crimes em espécie
+- **Tráfico transnacional** (art. 33 c/c art. 40, I, da Lei 11.343): Justiça Federal (Súmula 522 do STF). A majorante dispensa a efetiva transposição da fronteira (Súmula 607 do STJ).
+- **Tráfico privilegiado** (§ 4º): redução de 1/6 a 2/3; **não é hediondo**.
+- **Tráfico internacional de arma** (art. 18 do Estatuto do Desarmamento): Justiça Federal.
+- **Fauna**: crime ambiental é, em regra, da Justiça estadual; é **federal** quando transnacional e envolve animais silvestres, ameaçados ou protegidos por tratados (Tema 648 do STF).
+- **Redução à condição análoga à de escravo** (art. 149): Justiça Federal (crime contra a organização do trabalho).
+- **Pornografia infantil pela internet** (arts. 241-A e 241-B do ECA): Justiça Federal (Tema 393 do STF).
+- **Indígenas**: crime em que indígena é autor ou vítima é, em regra, da Justiça estadual (Súmula 140 do STJ); é federal se envolver **disputa sobre direitos indígenas** (art. 109, XI).
+Q A majorante da transnacionalidade no tráfico de drogas exige a efetiva transposição da fronteira.
+= Errado
+C: Súmula 607 do STJ: basta a prova da destinação internacional.
+Q O tráfico privilegiado (art. 33, § 4º, da Lei 11.343) é crime hediondo.
+= Errado
+C: Art. 112, § 5º, da LEP.
+Q O crime de redução à condição análoga à de escravo é julgado pela:
+- Justiça estadual
+* Justiça Federal
+- Justiça do Trabalho
+- Justiça estadual, salvo se houver estrangeiro
+C: STF, RE 398.041 e RE 459.510.
+Q Homicídio praticado por indígena contra outro indígena, sem relação com disputa de terras ou direitos indígenas, é julgado pela:
+* Justiça estadual
+- Justiça Federal
+- Justiça Federal, se a vítima for aldeada
+- Funai, administrativamente
+C: Súmula 140 do STJ.
+Q Compete à Justiça Federal julgar crime ambiental transnacional que envolva animais silvestres ameaçados de extinção.
+= Certo
+C: Tema 648 do STF.
+
+FASE quiz Antidiscriminação: raça e gênero no Penal ★
+### Raça e orientação sexual
+- **Racismo** (Lei 7.716/1989): imprescritível e inafiançável.
+- **Injúria racial** (Lei 14.532/2023): passou ao art. 2º-A da Lei 7.716, com pena de **2 a 5 anos**, imprescritível. Penas aumentadas no racismo **recreativo** e quando praticado por funcionário público.
+- **Homotransfobia** (ADO 26 e MI 4.733): enquadrada na Lei 7.716 até lei específica.
+
+### Violência contra a mulher
+- **Feminicídio**: crime autônomo (art. 121-A, Lei 14.994/2024), pena de **20 a 40 anos**.
+- Lei Maria da Penha: lesão corporal é ação pública **incondicionada** (Súmula 542 do STJ); não cabem transação nem suspensão condicional (Súmula 536); não cabe substituição por restritiva em crime com violência ou grave ameaça (Súmula 588); não se aplica insignificância (Súmula 589); dispensa coabitação (Súmula 600).
+- **Legítima defesa da honra**: inconstitucional (ADPF 779).
+- Tipos recentes: **perseguição** (art. 147-A), **violência psicológica** (art. 147-B), **importunação sexual** (art. 215-A).
+Q Após a Lei 14.532/2023, a injúria racial passou a ter pena de 2 a 5 anos e é imprescritível.
+= Certo
+C: Art. 2º-A da Lei 7.716/1989.
+Q Desde a Lei 14.994/2024, o feminicídio:
+- é qualificadora do homicídio, com pena de 12 a 30 anos
+* é crime autônomo, com pena de 20 a 40 anos
+- deixou de ser hediondo
+- só se aplica a violência doméstica
+C: Art. 121-A do CP.
+Q No crime de lesão corporal praticado contra a mulher no âmbito doméstico, a ação penal é pública condicionada à representação.
+= Errado
+C: Súmula 542 do STJ: incondicionada.
+Q Segundo o STF, a tese da legítima defesa da honra:
+- é admissível no júri
+* é inconstitucional e não pode ser sustentada
+- só é vedada nos crimes de feminicídio consumado
+- depende de prova pericial
+C: ADPF 779.
+Q A aplicação da Lei Maria da Penha exige coabitação entre agressor e vítima.
+= Errado
+C: Súmula 600 do STJ.
+
+FASE mem Antidiscriminação no Penal
+P Racismo = Imprescritível e inafiançável
+P Injúria racial = 2 a 5 anos, equiparada ao racismo
+P Homotransfobia = Enquadrada na Lei do Racismo
+P Feminicídio = Crime autônomo, 20 a 40 anos
+P Lesão corporal doméstica contra a mulher = Ação pública incondicionada
+P Transação e suspensão do processo na Lei Maria da Penha = Não cabem
+P Legítima defesa da honra = Inconstitucional
+
+FASE quiz Lei de Drogas e crimes hediondos
+### Drogas
+- **Porte para consumo** (art. 28): o STF (Tema 506, 2024) afastou a natureza penal do porte de **maconha** para uso próprio, mantidas as sanções administrativas; presume-se usuário quem porta até **40 g** ou **6 plantas-fêmeas**, presunção que admite prova em contrário.
+- Atenuante da **confissão** no tráfico exige que o réu admita a traficância, não bastando a posse para uso (Súmula 630 do STJ).
+- **Associação para o tráfico** (art. 35) não é hedionda.
+
+### Hediondos e equiparados
+- Tráfico, tortura e terrorismo são **equiparados**: inafiançáveis e insuscetíveis de graça ou anistia (art. 5º, XLIII).
+- Rol da Lei 8.072: homicídio qualificado, latrocínio, extorsão mediante sequestro, estupro e estupro de vulnerável, entre outros; também posse ou porte de arma de **uso proibido**.
+Q Segundo o STF, o porte de qualquer droga para consumo próprio deixou de ser crime.
+= Errado
+C: O Tema 506 tratou só da maconha; as demais drogas seguem no art. 28 da Lei 11.343/2006.
+Q Para a atenuante da confissão no tráfico de drogas, basta o réu admitir a posse da droga para uso próprio.
+= Errado
+C: Súmula 630 do STJ.
+Q São equiparados a hediondos:
+* tráfico de drogas, tortura e terrorismo
+- tráfico, roubo e furto qualificado
+- tortura, estelionato e lavagem
+- terrorismo, corrupção e peculato
+C: Art. 5º, XLIII, da CF e art. 2º da Lei 8.072/1990.
+Q A associação para o tráfico (art. 35 da Lei 11.343) é crime hediondo.
+= Errado
+C: Não consta do rol; o STJ afasta a hediondez.
+Q A redução do tráfico privilegiado exige agente primário, de bons antecedentes, que não se dedique a atividades criminosas nem integre organização criminosa.
+= Certo
+C: Art. 33, § 4º, da Lei 11.343/2006.
+
+FASE quiz Apostas da comissão ★
+### Crimes que mais aparecem na Justiça Federal
+- **Previdenciários**: estelionato contra o INSS, apropriação indébita e sonegação previdenciárias.
+- **Cibernéticos**: invasão de dispositivo (art. 154-A); **fraude eletrônica** (art. 171, § 2º-A: 4 a 8 anos). Estelionato por depósito, transferência ou cheque sem fundos: competência do **domicílio da vítima** (art. 70, § 4º, do CPP).
+- **Pessoa com deficiência**: discriminar em razão da deficiência é crime (art. 88 do Estatuto da Pessoa com Deficiência: 1 a 3 anos e multa).
+- Atuação da procuradoria regional no 2º grau (Caroline Maciel): espere casos de competência, prescrição e dosimetria em recursos.
+Q Fraude eletrônica cometida com informações fornecidas pela vítima induzida a erro por mensagem falsa tem pena de:
+- 1 a 5 anos
+* 4 a 8 anos
+- 2 a 6 anos
+- 6 meses a 2 anos
+C: Art. 171, § 2º-A, do CP (Lei 14.155/2021).
+Q Estelionato cometido mediante transferência de valores pela vítima é processado, em regra, no foro:
+- do local da agência beneficiária
+* do domicílio da vítima
+- do local do saque
+- do domicílio do réu
+C: Art. 70, § 4º, do CPP.
+Q Servidor do INSS insere dados falsos para conceder benefício a terceiro, que o recebe por anos. Sobre a prescrição:
+- para ambos, conta do primeiro pagamento
+- para ambos, conta do último pagamento
+* para o servidor, conta do primeiro pagamento; para o beneficiário, da cessação do recebimento
+- o crime é imprescritível
+- a prescrição só corre após o processo administrativo
+C: Instantâneo de efeitos permanentes para o terceiro; permanente para o beneficiário.
+Q Empresa recusa candidato por ser pessoa com deficiência. A conduta:
+- é mero ilícito trabalhista
+* configura crime de discriminação previsto no Estatuto da Pessoa com Deficiência
+- só é crime se houver ofensa verbal
+- é atípica se a vaga for de confiança
+- configura injúria racial
+C: Art. 88 da Lei 13.146/2015.
+Q Empresário deixa de repassar à Previdência contribuições descontadas dos empregados. Segundo a jurisprudência dominante, a ação penal por apropriação indébita previdenciária:
+- independe de qualquer apuração administrativa
+* exige a constituição definitiva do crédito
+- depende de representação do INSS
+- só cabe se o valor superar R$ 20 mil
+- é de competência estadual
+C: Crime omissivo material; aplica-se a lógica da SV 24.
+
+FASE mem Crimes federais e competência
+P Moeda falsa = Justiça Federal
+P Falsificação grosseira de moeda = Estelionato, Justiça estadual
+P Contrabando e descaminho = Juízo federal do lugar da apreensão
+P Redução à condição análoga à de escravo = Justiça Federal
+P Indígena autor ou vítima, sem disputa de direitos = Justiça estadual
+P Tráfico transnacional de drogas = Justiça Federal
+P Pornografia infantil pela internet = Justiça Federal
+P Estelionato por transferência bancária = Foro do domicílio da vítima
+
+FASE boss Chefe final: Penal

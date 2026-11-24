@@ -1,0 +1,412 @@
+# PACOTE trf5 | TRF5 · Juiz Federal (XVI Concurso)
+TAG TRF5
+
+## TRILHA TRF5 · Direitos Humanos | Direitos Humanos
+BLOCO III
+PRIO 6
+DESTAQUE Prioridade 6: gênero, raça e pessoa com deficiência; sistema interamericano e casos brasileiros; Joana Carolina e Caroline Maciel ★
+
+FASE quiz Teoria geral e controle de convencionalidade
+### Características e marcos
+- **Universalidade**, **indivisibilidade**, **interdependência**, inalienabilidade, imprescritibilidade, historicidade e **proibição de retrocesso**.
+- **DUDH** (1948): resolução da Assembleia Geral; base do sistema global. **Conferência de Viena** (1993): reafirmou a universalidade e a indivisibilidade e levou à criação do Alto Comissariado (ACNUDH).
+- **Princípio pro persona**: aplica-se a norma mais favorável à pessoa, seja interna ou internacional.
+
+### Hierarquia e controle
+- Tratados de direitos humanos: com rito do art. 5º, § 3º, **equivalentes a emendas**; sem o rito, **supralegais** (RE 466.343).
+- Com status de emenda: **CDPD** e seu Protocolo, **Tratado de Marraqueche** e **Convenção Interamericana contra o Racismo**.
+- **Controle de convencionalidade**: compatibilidade das normas internas com os tratados. A Corte IDH (Almonacid Arellano, 2006) exige que os juízes o façam, inclusive **de ofício**.
+Q O princípio pro persona determina a aplicação da norma mais favorável à pessoa, seja ela interna ou internacional.
+= Certo
+C: Também chamado pro homine.
+Q Tem status equivalente a emenda constitucional:
+- o Pacto de San José da Costa Rica
+- o Pacto Internacional dos Direitos Civis e Políticos
+* o Tratado de Marraqueche
+- a Convenção sobre os Direitos da Criança
+C: Aprovado pelo rito do art. 5º, § 3º (Decreto 9.522/2018).
+Q Segundo a Corte Interamericana, os juízes nacionais devem exercer o controle de convencionalidade, inclusive de ofício.
+= Certo
+C: Almonacid Arellano e Trabajadores Cesados del Congreso (2006).
+Q A Declaração Universal dos Direitos Humanos foi adotada como:
+* resolução da Assembleia Geral da ONU
+- tratado ratificado pelos Estados
+- emenda à Carta da ONU
+- decisão do Conselho de Segurança
+C: 1948; hoje parte dela é tida como costume internacional.
+Q A Conferência de Viena de 1993 afirmou que os direitos humanos são universais, indivisíveis, interdependentes e inter-relacionados.
+= Certo
+C: Declaração e Programa de Ação de Viena.
+
+FASE quiz Sistema global da ONU
+### Mecanismos
+- **Convencionais** (treaty bodies): Comitê de Direitos Humanos (PIDCP), CERD, CEDAW, CAT, Comitê dos Direitos da Criança, Comitê da CDPD, entre outros. Instrumentos: **relatórios periódicos**, **comunicações individuais** (se o Estado aceitou) e investigações.
+- **Extraconvencionais**: **Conselho de Direitos Humanos** (47 membros, criado em 2006 no lugar da Comissão), com a **Revisão Periódica Universal** e os **procedimentos especiais** (relatores).
+
+### Tratados centrais
+- **PIDCP** e **PIDESC** (1966): o PIDESC prevê realização **progressiva**.
+- **CERD** (1965), **CEDAW** (1979), **CAT** (1984), **Convenção sobre os Direitos da Criança** (1989), **CDPD** (2006), **Desaparecimento Forçado** (2006).
+- O **Protocolo Facultativo à CAT** criou o **Subcomitê de Prevenção**; no Brasil, o Mecanismo Nacional de Prevenção e Combate à Tortura (Lei 12.847/2013).
+Q A Revisão Periódica Universal é mecanismo:
+- convencional, previsto no PIDCP
+* extraconvencional, conduzido pelo Conselho de Direitos Humanos
+- da Corte Internacional de Justiça
+- da OEA
+C: Avalia todos os Estados-membros da ONU.
+Q O Conselho de Direitos Humanos da ONU é órgão do Conselho de Segurança, com 15 membros.
+= Errado
+C: É órgão subsidiário da Assembleia Geral, com 47 membros, criado em 2006.
+Q O PIDESC prevê a realização progressiva dos direitos econômicos, sociais e culturais, até o máximo dos recursos disponíveis.
+= Certo
+C: Art. 2.1 do PIDESC.
+Q O Subcomitê de Prevenção da Tortura foi criado:
+- pela Convenção contra a Tortura de 1984
+* pelo Protocolo Facultativo à Convenção contra a Tortura
+- pelo Estatuto de Roma
+- pela Convenção Interamericana para Prevenir a Tortura
+C: Visitas preventivas a locais de privação de liberdade.
+Q A CEDAW é a convenção sobre a eliminação de todas as formas de discriminação racial.
+= Errado
+C: A CEDAW trata da discriminação contra a mulher; a racial é a CERD.
+
+FASE mem Tratados e órgãos de monitoramento
+P PIDCP = Comitê de Direitos Humanos
+P Discriminação racial = CERD
+P Discriminação contra a mulher = CEDAW
+P Tortura = CAT e Subcomitê de Prevenção
+P Pessoas com deficiência = Comitê da CDPD
+P Revisão Periódica Universal = Conselho de Direitos Humanos
+P Membros do Conselho de Direitos Humanos = 47
+
+FASE quiz Sistema interamericano: a Comissão
+### OEA e instrumentos
+- **Declaração Americana** (1948); **Convenção Americana** (Pacto de San José, 1969; Brasil, 1992); **Protocolo de San Salvador** (direitos econômicos, sociais e culturais: só os **direitos sindicais** e a **educação** admitem petição individual).
+- **Convenção de Belém do Pará** (1994): violência contra a mulher.
+
+### Comissão Interamericana (CIDH)
+- Sede em **Washington**; **7 membros**.
+- **Petições**: qualquer pessoa, grupo ou ONG legalmente reconhecida pode peticionar (legitimidade ampla), mesmo sem ser a vítima.
+- **Admissibilidade** (art. 46): **esgotamento dos recursos internos**; prazo de **6 meses** da decisão definitiva; ausência de litispendência internacional. Exceções ao esgotamento: falta de devido processo, negativa de acesso aos recursos ou **demora injustificada**.
+- Emite **medidas cautelares** e relatórios (arts. 50 e 51) e pode submeter o caso à Corte.
+Q Só a própria vítima pode apresentar petição à Comissão Interamericana.
+= Errado
+C: Qualquer pessoa, grupo ou ONG legalmente reconhecida pode peticionar (art. 44).
+Q A petição à CIDH deve ser apresentada no prazo de:
+- 3 meses da violação
+* 6 meses da notificação da decisão definitiva
+- 1 ano da violação
+- 2 anos do esgotamento
+C: Art. 46.1, b, da Convenção Americana.
+Q Dispensa-se o esgotamento dos recursos internos quando houver demora injustificada na decisão.
+= Certo
+C: Art. 46.2, c.
+Q Pelo Protocolo de San Salvador, admitem petição individual ao sistema interamericano:
+- todos os direitos sociais
+* os direitos sindicais e o direito à educação
+- os direitos à saúde e à moradia
+- apenas o direito ao trabalho
+C: Art. 19.6 do Protocolo.
+Q A Comissão Interamericana tem sede em San José da Costa Rica.
+= Errado
+C: A Comissão fica em Washington; a Corte, em San José.
+
+FASE quiz Corte Interamericana
+### Competência e funcionamento
+- Sede em **San José**; **7 juízes**, mandato de **6 anos**, uma reeleição.
+- **Contenciosa**: só **Estados-partes** e a **Comissão** submetem casos; o indivíduo não. O Brasil reconheceu a competência em **10/12/1998** (Decreto 4.463/2002), para fatos posteriores.
+- **Consultiva**: pode ser pedida por qualquer Estado-membro da OEA e por seus órgãos.
+- **Medidas provisórias** em casos de extrema gravidade e urgência.
+- Sentença **definitiva e inapelável**; pedido de interpretação em **90 dias**. A parte **indenizatória** executa-se no país pelo procedimento de execução contra o Estado (art. 68.2); a sentença internacional **não** depende de homologação pelo STJ.
+Q O indivíduo pode submeter diretamente um caso à Corte Interamericana.
+= Errado
+C: Só os Estados-partes e a Comissão (art. 61).
+Q A Corte Interamericana é composta por:
+- 11 juízes
+* 7 juízes, com mandato de 6 anos
+- 15 juízes, com mandato de 9 anos
+- 5 juízes vitalícios
+C: Arts. 52 e 54 da Convenção Americana.
+Q A sentença da Corte Interamericana depende de homologação pelo STJ para ser cumprida no Brasil.
+= Errado
+C: Sentença internacional não é sentença estrangeira.
+Q O Brasil reconheceu a competência contenciosa da Corte Interamericana para fatos posteriores a:
+- 1992
+* 10 de dezembro de 1998
+- 2002
+- 1988
+C: Decreto 4.463/2002.
+Q A parte da sentença da Corte que determina indenização compensatória pode ser executada no país pelo procedimento interno de execução de sentenças contra o Estado.
+= Certo
+C: Art. 68.2 da Convenção Americana.
+
+FASE mem Casos brasileiros na Corte IDH
+P Ximenes Lopes (2006) = Morte em clínica psiquiátrica; saúde mental
+P Gomes Lund (2010) = Guerrilha do Araguaia; Lei de Anistia
+P Fazenda Brasil Verde (2016) = Trabalho escravo e discriminação estrutural
+P Favela Nova Brasília (2017) = Violência policial e sexual
+P Povo Xucuru (2018) = Propriedade coletiva indígena
+P Herzog (2018) = Crime contra a humanidade, imprescritível
+P Fábrica de Fogos (2020) = Discriminação interseccional
+P Barbosa de Souza (2021) = Feminicídio e imunidade parlamentar
+
+FASE boss Chefe da metade: Direitos Humanos
+
+FASE quiz Mulheres e gênero ★
+### Marcos
+- **CEDAW**: admite **medidas especiais temporárias** para acelerar a igualdade (art. 4º).
+- **Convenção de Belém do Pará**: violência contra a mulher na esfera **pública e privada**.
+- **Caso Maria da Penha** (CIDH, Relatório 54/2001): responsabilidade do Brasil por tolerância e omissão; origem da Lei 11.340/2006.
+- **Barbosa de Souza vs. Brasil** (Corte IDH, 2021): uso indevido da imunidade parlamentar e estereótipos de gênero no feminicídio.
+
+### Lei Maria da Penha e jurisprudência
+- Formas de violência: **física, psicológica, sexual, patrimonial e moral** (art. 7º).
+- **Medidas protetivas** (Lei 14.550/2023): concedidas independentemente da tipificação penal, de ação, inquérito ou boletim de ocorrência; vigoram enquanto houver risco.
+- Aplica-se a **mulheres trans** (STJ, REsp 1.977.124).
+- **Legítima defesa da honra** é inconstitucional (ADPF 779); é vedado desqualificar a vítima de crime sexual por sua vida pregressa (ADPF 1.107).
+- **Participação política**: cota de 30% de candidaturas por sexo e de 30% dos recursos do fundo partidário e do fundo eleitoral para candidatas (EC 117/2022).
+Q As medidas protetivas de urgência da Lei Maria da Penha podem ser concedidas independentemente de inquérito, ação penal ou boletim de ocorrência.
+= Certo
+C: Lei 14.550/2023.
+Q Para o STJ, a Lei Maria da Penha aplica-se à mulher trans vítima de violência doméstica.
+= Certo
+C: REsp 1.977.124 (2022).
+Q O caso Maria da Penha foi decidido:
+- pela Corte Interamericana, com sentença condenatória
+* pela Comissão Interamericana, em relatório que responsabilizou o Brasil
+- pelo Comitê CEDAW
+- pelo STF
+C: Relatório 54/2001.
+Q A violência patrimonial está entre as formas de violência doméstica previstas na Lei Maria da Penha.
+= Certo
+C: Art. 7º, IV.
+Q Segundo o STF (ADPF 1.107), em crimes sexuais é permitido questionar a vida sexual pregressa da vítima para avaliar sua credibilidade.
+= Errado
+C: Prática inconstitucional, por violar a dignidade e reforçar estereótipos.
+
+FASE quiz Raça, povos indígenas e comunidades tradicionais ★
+### Igualdade racial
+- **CERD** e **Convenção Interamericana contra o Racismo** (status de emenda, 2022).
+- **Estatuto da Igualdade Racial** (Lei 12.288/2010): população negra = pretos e pardos, segundo a autodeclaração do IBGE.
+- Ações afirmativas: **ADPF 186** (universidades) e **ADC 41** (concursos); **Lei 15.142/2025** (30% nos concursos federais).
+- **Fazenda Brasil Verde** e **Fábrica de Fogos**: discriminação **estrutural** e **interseccional** contra pessoas pobres e negras.
+
+### Povos indígenas e tradicionais
+- **Convenção 169 da OIT**: **consulta prévia, livre e informada** e **autoidentificação**.
+- **Declaração da ONU sobre os Direitos dos Povos Indígenas** (2007).
+- Art. 231 da CF: direitos **originários** sobre as terras tradicionalmente ocupadas; **marco temporal** rejeitado (Tema 1.031).
+- **ADPF 709**: proteção dos povos indígenas na pandemia, com atenção aos povos **isolados e de recente contato**.
+- **Quilombolas**: autoatribuição válida (ADI 3.239).
+Q A Convenção 169 da OIT assegura aos povos indígenas e tribais o direito à consulta prévia, livre e informada sobre medidas que os afetem.
+= Certo
+C: Art. 6º.
+Q O critério fundamental para determinar a quem se aplica a Convenção 169 da OIT é:
+- o laudo antropológico oficial
+* a consciência da identidade indígena ou tribal (autoidentificação)
+- o registro na Funai
+- a residência em terra demarcada
+C: Art. 1.2.
+Q O Estatuto da Igualdade Racial define a população negra como as pessoas que se autodeclaram pretas, excluídas as pardas.
+= Errado
+C: População negra = pretos e pardos (art. 1º, IV, da Lei 12.288/2010).
+Q Na ADPF 709, o STF determinou medidas de proteção aos povos indígenas durante a pandemia, inclusive barreiras sanitárias para povos isolados.
+= Certo
+C: Julgamento iniciado em 2020.
+Q Para o STF, os direitos indígenas sobre as terras tradicionalmente ocupadas dependem da ocupação na data de 5 de outubro de 1988.
+= Errado
+C: Tema 1.031: o marco temporal foi rejeitado.
+
+FASE quiz Pessoas com deficiência, LGBTQIA+ e população de rua ★
+### Pessoa com deficiência
+- **CDPD** e Protocolo Facultativo (petições ao Comitê da CDPD), com status de emenda; **modelo social**; **adaptação razoável**.
+- **Ximenes Lopes** (2006): primeira condenação do Brasil na Corte IDH; pessoa com deficiência mental morta em clínica conveniada ao SUS.
+
+### Diversidade sexual e de gênero
+- **ADI 4.275** (2018): alteração de prenome e gênero no registro civil **sem cirurgia** e **sem autorização judicial**, pela autodeclaração.
+- **ADO 26**: homotransfobia enquadrada na Lei do Racismo.
+- **Opinião Consultiva 24/2017** da Corte IDH: identidade de gênero e reconhecimento dos vínculos de casais do mesmo sexo.
+- **Princípios de Yogyakarta** (soft law).
+
+### População em situação de rua
+- **ADPF 976** (2023): o STF impôs medidas de proteção e vedou o recolhimento forçado de bens e pertences e a remoção compulsória.
+- **Lei 14.489/2022**: veda a **arquitetura hostil** em espaços livres de uso público.
+Q Segundo o STF, a alteração de prenome e gênero da pessoa trans no registro civil depende de cirurgia.
+= Errado
+C: ADI 4.275: sem cirurgia e sem autorização judicial.
+Q O caso Ximenes Lopes envolveu:
+- trabalho escravo em fazenda
+* a morte de pessoa com deficiência mental em clínica psiquiátrica conveniada ao SUS
+- desaparecimentos na Guerrilha do Araguaia
+- violência policial em favela
+C: Primeira condenação do Brasil (2006).
+Q A Lei 14.489/2022 vedou o emprego de técnicas construtivas hostis em espaços livres de uso público.
+= Certo
+C: Proteção à população em situação de rua.
+Q Os Princípios de Yogyakarta são:
+- tratado vinculante ratificado pelo Brasil
+* documento de soft law sobre orientação sexual e identidade de gênero
+- resolução do Conselho de Segurança
+- protocolo da Convenção Americana
+C: Elaborados por especialistas em 2006.
+Q Na ADPF 976, o STF vedou o recolhimento forçado de bens e pertences de pessoas em situação de rua.
+= Certo
+C: Julgamento de 2023.
+
+FASE quiz Direitos humanos e sistema de justiça
+### Tortura, custódia e prisões
+- **Tortura** (Lei 9.455/1997): **inafiançável** e insuscetível de graça ou anistia (art. 5º, XLIII), mas **não** imprescritível pela Constituição.
+- **Audiência de custódia**: art. 7.5 da Convenção Americana; Resolução CNJ 213/2015.
+- **ADPF 347**: estado de coisas inconstitucional do sistema prisional.
+
+### IDC e trabalho escravo
+- **IDC** (art. 109, V-A e § 5º): grave violação de direitos humanos, risco de descumprimento de obrigações internacionais e **incapacidade** das instâncias locais; suscitado pelo **PGR** no **STJ**. O IDC 1 (Dorothy Stang) foi negado; o IDC 2 (Manoel Mattos) foi o primeiro deferido.
+- **Trabalho escravo**: crime do art. 149 do CP, de competência federal; **cadastro de empregadores** ("lista suja") constitucional (ADPF 509); expropriação de imóveis (art. 243).
+- **Tráfico de pessoas**: art. 149-A do CP (Lei 13.344/2016), em linha com o Protocolo de Palermo.
+- **Tutela coletiva do cidadão**: o MPF atua por meio da **Procuradoria Federal dos Direitos do Cidadão** e das procuradorias regionais (LC 75/1993).
+Q O crime de tortura é imprescritível por força do texto constitucional.
+= Errado
+C: A Constituição o torna inafiançável e insuscetível de graça ou anistia; imprescritíveis são racismo e ação de grupos armados.
+Q O primeiro incidente de deslocamento de competência deferido pelo STJ foi o do caso:
+- Dorothy Stang
+* Manoel Mattos
+- Carandiru
+- Eldorado dos Carajás
+C: IDC 2 (2010).
+Q Segundo o STF, o cadastro de empregadores flagrados com trabalho escravo é inconstitucional por violar a presunção de inocência.
+= Errado
+C: ADPF 509: o cadastro é constitucional.
+Q São requisitos do IDC, segundo o STJ, a grave violação de direitos humanos, o risco de responsabilização internacional e a incapacidade das instâncias locais.
+= Certo
+C: Construção do STJ a partir do art. 109, § 5º.
+Q A audiência de custódia decorre, no plano internacional, do art. 7.5 da Convenção Americana.
+= Certo
+C: Direito de ser levado sem demora à presença de um juiz.
+
+FASE mem Direitos humanos em números
+P Membros da Comissão Interamericana = 7
+P Juízes da Corte Interamericana = 7, com mandato de 6 anos
+P Prazo para petição à CIDH = 6 meses da decisão definitiva
+P Pedido de interpretação da sentença da Corte = 90 dias
+P Competência da Corte para o Brasil = Fatos após 10/12/1998
+P Primeira condenação do Brasil na Corte IDH = Ximenes Lopes (2006)
+P IDC = PGR suscita perante o STJ
+P Tortura = Inafiançável, sem graça ou anistia
+
+FASE quiz Empresas e direitos humanos ★
+### Marco Ruggie e além
+- **Princípios Orientadores da ONU** (2011): **proteger** (Estado), **respeitar** (empresas) e **reparar** (vítimas).
+- **Devida diligência** em direitos humanos: identificar, prevenir, mitigar e prestar contas dos impactos, inclusive na **cadeia de valor**.
+- **Mecanismos de reparação**: judiciais, extrajudiciais estatais e não estatais (inclusive os das próprias empresas).
+- **Diretrizes da OCDE** para empresas multinacionais, com os **Pontos de Contato Nacionais**.
+- **Tratado vinculante** em negociação no Conselho de Direitos Humanos desde 2014.
+- **Decreto 9.571/2018**: diretrizes nacionais sobre empresas e direitos humanos, de adoção **voluntária** pelas empresas.
+- **União Europeia**: diretiva de devida diligência das empresas em sustentabilidade (2024).
+- **Fazenda Brasil Verde**: o Estado responde por não prevenir o trabalho escravo praticado por particulares.
+Q Pelos Princípios Orientadores da ONU, o dever de proteger os direitos humanos contra abusos de empresas cabe:
+* ao Estado
+- às próprias empresas
+- às organizações não governamentais
+- à OIT
+C: Primeiro pilar.
+Q A devida diligência em direitos humanos alcança os impactos na cadeia de valor da empresa, e não só suas operações diretas.
+= Certo
+C: Princípio 17.
+Q O Decreto 9.571/2018 estabeleceu diretrizes nacionais sobre empresas e direitos humanos:
+- de cumprimento obrigatório, com multas
+* de adoção voluntária pelas empresas
+- aplicáveis só a estatais
+- que internalizaram tratado vinculante
+C: Art. 1º, § 2º.
+Q Os Pontos de Contato Nacionais estão ligados às Diretrizes da OCDE para empresas multinacionais.
+= Certo
+C: Mecanismo de reclamação não judicial.
+Q No caso Fazenda Brasil Verde, a Corte Interamericana:
+- isentou o Brasil por se tratar de conduta de particulares
+* responsabilizou o Brasil por não prevenir e não punir o trabalho escravo, reconhecendo discriminação estrutural histórica
+- limitou-se a recomendar medidas
+- tratou de violência policial
+C: Sentença de 2016.
+
+FASE quiz Teses recentes e para conferir
+### Para revisar
+- **ADPF 1.107** (2024): vedado desqualificar a vítima de crime sexual por sua vida pregressa.
+- **Lei 14.994/2024**: feminicídio como crime autônomo.
+- **Lei 15.142/2025**: cotas de 30% em concursos federais.
+- **Resolução CNJ 492/2023**: protocolo de gênero obrigatório.
+- **HC 208.240** (2024): busca pessoal motivada por raça é ilícita.
+- **2025**: pareceres consultivos da Corte Internacional de Justiça e da Corte Interamericana sobre obrigações dos Estados diante da mudança do clima.
+
+### Para conferir (citados no material de revisão do TRF5)
+- **ADPF 973** (racismo estrutural), **ADIs 7.927 a 7.930** (cotas em Santa Catarina), **ADI 7.401** e **Tema 1.412** do STF. Leia as teses no portal do STF antes da prova.
+Q Segundo o STF, a busca pessoal fundada na raça ou na cor da pele do abordado é ilícita.
+= Certo
+C: HC 208.240 (2024).
+Q Sobre o feminicídio após a Lei 14.994/2024, é correto afirmar que:
+* é crime autônomo, com pena de 20 a 40 anos
+- deixou de ser hediondo
+- é qualificadora do homicídio, com pena de 12 a 30
+- só se aplica a crimes domésticos
+C: Art. 121-A do CP.
+Q O Protocolo para Julgamento com Perspectiva de Gênero é de observância obrigatória no Judiciário.
+= Certo
+C: Resolução CNJ 492/2023.
+Q A Lei 15.142/2025 restringiu as cotas raciais aos cargos de nível superior.
+= Errado
+C: Reserva 30% das vagas para pretos, pardos, indígenas e quilombolas nos concursos federais.
+Q Em crime sexual, o juiz permite perguntas sobre a vida sexual pregressa da vítima. À luz do STF, a conduta:
+- é válida, em nome da ampla defesa
+* é inconstitucional, por reforçar estereótipos e violar a dignidade da vítima
+- é válida se a vítima concordar
+- só é vedada no júri
+C: ADPF 1.107.
+
+FASE quiz Apostas da comissão ★
+### Casos no estilo da prova
+- **Caroline Maciel** foi procuradora regional dos direitos do cidadão e preside comissões de **gênero, raça** e enfrentamento ao **assédio**: espere tutela coletiva, discriminação e casos da Corte IDH.
+- **Joana Carolina**: **acessibilidade** e pessoa com deficiência.
+- Ligações com o direito interno: controle de convencionalidade, IDC, competência federal (art. 109, V-A) e execução de sentenças internacionais.
+Q Sentença da Corte Interamericana condena o Brasil a indenizar vítimas e a reformar procedimento policial. Sobre o cumprimento:
+- depende de homologação pelo STJ
+* a parte indenizatória pode ser executada pelo procedimento interno contra o Estado, e as demais medidas vinculam o Brasil
+- a sentença é mera recomendação
+- só o Congresso pode cumpri-la, por lei
+- depende de referendo do STF
+C: Art. 68 da Convenção Americana.
+Q Juiz federal deixa de aplicar lei interna incompatível com a Convenção Americana. Ele exerceu:
+- controle concentrado de constitucionalidade
+* controle difuso de convencionalidade
+- juízo de delibação
+- controle político
+C: Dever reconhecido pela Corte IDH.
+Q Grave violação de direitos humanos não é apurada pelas autoridades estaduais, com risco de responsabilização internacional do Brasil. O instrumento adequado é:
+- a ação civil pública na Justiça estadual
+* o incidente de deslocamento de competência, suscitado pelo PGR no STJ
+- o mandado de injunção
+- a reclamação constitucional ao STF
+- a intervenção federal automática
+C: Art. 109, § 5º, da CF.
+Q Mulher negra e pobre, trabalhadora informal, morre em explosão de fábrica clandestina sem fiscalização estatal. À luz do caso Fábrica de Fogos (Corte IDH, 2020), a análise deve considerar:
+- apenas a responsabilidade do dono da fábrica
+* a discriminação interseccional (raça, gênero e pobreza) e o dever estatal de fiscalizar
+- só a culpa da vítima
+- apenas o direito do trabalho interno
+- a imunidade do Estado por ato de particular
+C: Discriminação estrutural e interseccional.
+Q Pessoa com deficiência mental morre por maus-tratos em clínica privada conveniada ao SUS. Segundo a Corte IDH (Ximenes Lopes):
+- o Estado não responde, por se tratar de entidade privada
+* o Estado responde, pois tem o dever de regular e fiscalizar a prestação de serviços de saúde, inclusive por particulares
+- só responde o médico
+- a competência é exclusiva do sistema global
+- o caso depende de prévia condenação penal
+C: Primeira condenação do Brasil na Corte IDH.
+
+FASE mem Gênero e raça: normas e julgados
+P Medidas protetivas sem inquérito ou BO = Lei 14.550/2023
+P Igualdade salarial entre mulheres e homens = Lei 14.611/2023
+P Cotas de 30% em concursos federais = Lei 15.142/2025
+P Injúria racial equiparada ao racismo = Lei 14.532/2023
+P Feminicídio autônomo = Lei 14.994/2024
+P Legítima defesa da honra = Inconstitucional
+P Nome e gênero de pessoa trans = Alteração sem cirurgia nem ordem judicial
+P Recursos eleitorais para candidatas = Mínimo de 30%
+
+FASE boss Chefe final: Direitos Humanos

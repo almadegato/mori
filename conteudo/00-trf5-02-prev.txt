@@ -1,0 +1,419 @@
+# PACOTE trf5 | TRF5 · Juiz Federal (XVI Concurso)
+TAG TRF5
+
+## TRILHA TRF5 · Direito Previdenciário | Direito Previdenciário
+BLOCO I
+PRIO 5
+DESTAQUE Prioridade 5: matéria típica da 5ª Região (JEF e segurado especial rural); Joana Carolina ★
+
+FASE quiz Seguridade social: princípios e custeio
+### Princípios da seguridade (art. 194)
+- Seguridade = **saúde** (universal, sem contribuição) + **assistência** (a quem dela necessitar, sem contribuição) + **previdência** (contributiva e de filiação obrigatória).
+- Objetivos: **universalidade** da cobertura e do atendimento; **uniformidade e equivalência** entre populações urbanas e rurais; **seletividade e distributividade**; **irredutibilidade** do valor dos benefícios; **equidade** no custeio; **diversidade da base** de financiamento; gestão **quadripartite** (trabalhadores, empregadores, aposentados e Governo).
+
+### Custeio (art. 195)
+- Fontes: empregador (folha, receita ou faturamento, lucro), trabalhador, concursos de prognósticos e importador.
+- **Contrapartida** (§ 5º): nenhum benefício será criado, majorado ou estendido sem a fonte de custeio total.
+- **Anterioridade nonagesimal** (§ 6º): contribuições sociais só podem ser exigidas 90 dias após a lei; não se aplica a anterioridade de exercício.
+- **Imunidade** das entidades beneficentes de assistência social (§ 7º), regulada pela LC 187/2021.
+- **Segurado especial** contribui sobre o resultado da **comercialização da produção** (§ 8º).
+Q A saúde, como a previdência, depende de contribuição do beneficiário.
+= Errado
+C: A saúde é universal e independe de contribuição (art. 196); só a previdência é contributiva.
+Q A regra que proíbe criar ou majorar benefício sem a correspondente fonte de custeio total é chamada de:
+- seletividade
+* contrapartida (precedência da fonte de custeio)
+- irredutibilidade
+- equidade no custeio
+C: Art. 195, § 5º.
+Q As contribuições para a seguridade social se submetem à anterioridade de exercício e à nonagesimal.
+= Errado
+C: Só à nonagesimal (art. 195, § 6º).
+Q A gestão da seguridade social é:
+- tripartite, entre União, estados e municípios
+* quadripartite, com trabalhadores, empregadores, aposentados e Governo
+- exclusiva do INSS
+- paritária entre empregados e empregadores
+C: Art. 194, parágrafo único, VII.
+Q O segurado especial contribui mediante aplicação de alíquota sobre o resultado da comercialização da produção.
+= Certo
+C: Art. 195, § 8º.
+
+FASE quiz Segurados, filiação e qualidade de segurado
+### Segurados
+- **Obrigatórios**: empregado, empregado doméstico, contribuinte individual, trabalhador avulso e **segurado especial**.
+- **Facultativo**: maior de 16 anos sem atividade que o filie obrigatoriamente. É vedado ao participante de regime próprio (art. 201, § 5º).
+- **Segurado especial**: produtor rural, pescador artesanal e assemelhado, em regime de **economia familiar**, em área de até **4 módulos fiscais**; cônjuge e filhos maiores de 16 anos que trabalhem com o grupo.
+- Filiação do obrigatório decorre do **exercício da atividade**; a do facultativo, da inscrição e do primeiro pagamento.
+
+### Período de graça (art. 15 da Lei 8.213)
+- Sem limite: em gozo de benefício (exceto auxílio-acidente).
+- **12 meses** após cessar as contribuições; **+12** se tiver mais de 120 contribuições sem perder a qualidade; **+12** se desempregado (o registro no Ministério do Trabalho pode ser suprido por outras provas).
+- 12 meses após a segregação compulsória e após o livramento do recluso; **3 meses** após o licenciamento do militar; **6 meses** para o facultativo.
+- Perdida a qualidade, as contribuições anteriores voltam a contar para a carência após o recolhimento de **metade** da carência exigida.
+Q O participante de regime próprio de previdência pode filiar-se ao RGPS como segurado facultativo.
+= Errado
+C: Vedação do art. 201, § 5º, da CF.
+Q O período de graça do segurado facultativo é de:
+- 3 meses
+* 6 meses
+- 12 meses
+- 24 meses
+C: Art. 15, VI, da Lei 8.213/1991.
+Q Para o segurado obrigatório, o período de graça de 12 meses é acrescido de 12 meses se ele tiver pago mais de 120 contribuições mensais sem perda da qualidade.
+= Certo
+C: Art. 15, § 1º.
+Q Integra o grupo de segurados especiais:
+- o produtor rural que explora área de 10 módulos fiscais com empregados permanentes
+* o pescador artesanal que trabalha em regime de economia familiar
+- o empresário rural pessoa jurídica
+- o trabalhador rural com carteira assinada
+C: Art. 11, VII, da Lei 8.213/1991.
+Q A falta de registro do desemprego no órgão do Ministério do Trabalho pode ser suprida por outros meios de prova para estender o período de graça.
+= Certo
+C: Entendimento consolidado do STJ.
+
+FASE mem Período de graça e carências
+P Segurado em gozo de benefício = Mantém a qualidade sem limite de prazo
+P Após cessar as contribuições = 12 meses de período de graça
+P Mais de 120 contribuições sem perda = Mais 12 meses
+P Segurado desempregado = Mais 12 meses
+P Facultativo = 6 meses de período de graça
+P Militar licenciado = 3 meses após o licenciamento
+P Benefícios por incapacidade = Carência de 12 contribuições, salvo acidente
+P Auxílio-reclusão = Carência de 24 contribuições
+
+FASE quiz Benefícios por incapacidade
+### Auxílio por incapacidade temporária e aposentadoria por incapacidade permanente
+- Carência de **12 contribuições**, dispensada em acidente de qualquer natureza, doença profissional ou do trabalho e nas doenças da lista oficial.
+- Doença ou lesão **preexistente** à filiação não dá direito, salvo se a incapacidade decorrer de **progressão ou agravamento**.
+- **Temporária**: para o empregado, a partir do **16º dia** (os 15 primeiros são pagos pela empresa); renda de **91%** do salário de benefício, limitada à média dos 12 últimos salários de contribuição. Sem data de cessação fixada, cessa em **120 dias**, salvo pedido de prorrogação.
+- **Permanente** (após a EC 103): 60% + 2% por ano que exceder 20 anos (homem) ou 15 (mulher); **100%** se acidentária. Adicional de **25%** só para quem precisa de assistência permanente nessa aposentadoria (STF, Tema 1.095).
+
+### Auxílio-acidente
+- Natureza **indenizatória**: sequela que reduz a capacidade para o trabalho habitual, após consolidação das lesões.
+- **50%** do salário de benefício; **sem carência**; devido até a véspera de qualquer aposentadoria.
+- Pode ser **inferior ao salário mínimo**, porque não substitui a renda do segurado.
+Q A doença preexistente à filiação dá direito ao benefício por incapacidade quando a incapacidade decorre de progressão ou agravamento.
+= Certo
+C: Art. 59, § 1º, e art. 42, § 2º, da Lei 8.213.
+Q Para o segurado empregado, o auxílio por incapacidade temporária é devido a partir:
+- do primeiro dia de afastamento
+* do 16º dia de afastamento
+- do 30º dia de afastamento
+- da data da perícia
+C: Os 15 primeiros dias são pagos pela empresa.
+Q O adicional de 25% por necessidade de assistência permanente pode ser estendido a todas as espécies de aposentadoria.
+= Errado
+C: STF, Tema 1.095: só a aposentadoria por incapacidade permanente.
+Q O auxílio-acidente:
+- substitui a renda e não pode ser inferior ao salário mínimo
+* tem natureza indenizatória e dispensa carência
+- é vitalício e acumulável com aposentadoria
+- exige 12 contribuições
+C: Art. 86 da Lei 8.213/1991.
+Q Sem data de cessação fixada, o auxílio por incapacidade temporária cessa após 60 dias, salvo pedido de prorrogação.
+= Errado
+C: O prazo é de 120 dias (art. 60, § 9º, da Lei 8.213/1991).
+
+FASE quiz Aposentadorias após a EC 103/2019
+### Regras permanentes
+- **Programada**: 65 anos (homem) e 62 (mulher), com 20 anos de contribuição (homem) e 15 (mulher). Homem filiado antes da EC 103 cumpre 15 anos.
+- **Cálculo**: média de **100%** dos salários de contribuição desde julho de 1994; renda de **60% + 2%** por ano que exceder 20 anos (homem) ou 15 (mulher).
+- **Professor** da educação básica: 60 (homem) e 57 (mulher), com 25 anos de magistério.
+- **Especial**: idade mínima de 55, 58 ou 60 anos conforme a atividade (15, 20 ou 25 anos de exposição). Vedada a **conversão de tempo especial em comum** após 13/11/2019; vedada a caracterização por categoria profissional.
+- **Tema 709 do STF**: o aposentado especial que continua em atividade nociva tem o benefício cessado.
+
+### Transição (quem já era filiado)
+- **Pontos**: idade + tempo; começou em 86/96 (2019) e sobe 1 ponto por ano até 100 (mulher) e 105 (homem).
+- **Idade mínima progressiva**: começou em 56/61 e sobe 6 meses por ano até 62/65.
+- **Pedágio de 50%**: para quem estava a até 2 anos de completar o tempo; com fator previdenciário.
+- **Pedágio de 100%**: idade de 57 (mulher) e 60 (homem) + pedágio de 100% do tempo que faltava; renda de 100% da média.
+- **Revisão da vida toda**: inviabilizada pelo STF nas ADIs 2.110 e 2.111 (2024), que declararam obrigatória a regra de transição do art. 3º da Lei 9.876/1999.
+Q Pelas regras permanentes da EC 103/2019, a renda da aposentadoria programada da mulher é de 60% da média, com acréscimo de 2% por ano que exceder:
+- 20 anos de contribuição
+* 15 anos de contribuição
+- 25 anos de contribuição
+- 30 anos de contribuição
+C: Art. 26, § 5º, da EC 103/2019.
+Q Após a EC 103/2019, é vedada a conversão de tempo especial em comum para o trabalho exercido após a sua vigência.
+= Certo
+C: Art. 25, § 2º, da EC 103/2019.
+Q O aposentado especial pode continuar trabalhando na mesma atividade nociva sem consequência para o benefício.
+= Errado
+C: Tema 709 do STF: o benefício é cessado.
+Q Na transição do pedágio de 100%, a renda corresponde a:
+- 60% da média + 2% por ano
+* 100% da média dos salários de contribuição
+- média com fator previdenciário obrigatório
+- um salário mínimo
+C: Art. 20 da EC 103/2019.
+Q Nas ADIs 2.110 e 2.111 (2024), o STF declarou obrigatória a regra de transição do art. 3º da Lei 9.876/1999, o que inviabilizou a revisão da vida toda.
+= Certo
+C: A regra deixou de ser opcional para o segurado.
+
+FASE mem Aposentadorias em números
+P Aposentadoria programada do homem = 65 anos e 20 anos de contribuição
+P Aposentadoria programada da mulher = 62 anos e 15 anos de contribuição
+P Renda após a EC 103 = 60% da média + 2% por ano excedente
+P Professora da educação básica = 57 anos e 25 anos de magistério
+P Pontos ao fim da transição = 100 (mulher) e 105 (homem)
+P Pedágio de 50% = Faltando até 2 anos; com fator previdenciário
+P Pedágio de 100% = 57 (mulher) e 60 (homem) + 100% do tempo faltante
+P Especial de 25 anos = Idade mínima de 60 anos
+
+FASE quiz Pensão por morte e auxílio-reclusão
+### Pensão por morte
+- **Sem carência**. Dependentes: **classe I** (cônjuge, companheiro, filho menor de 21 ou inválido ou com deficiência intelectual, mental ou grave), com dependência **presumida**; **classe II** (pais); **classe III** (irmão menor de 21 ou inválido). A classe anterior exclui a seguinte.
+- **EC 103**: cota familiar de **50% + 10%** por dependente, até 100%; cotas **não reversíveis**; 100% se houver dependente inválido ou com deficiência grave.
+- Cônjuge ou companheiro: só **4 meses** se o óbito ocorrer antes de **18 contribuições** ou antes de **2 anos** de casamento ou união estável (salvo acidente ou doença profissional). Com esses requisitos, a duração depende da idade: menos de 22 anos, 3 anos; 22 a 27, 6; 28 a 30, 10; 31 a 41, 15; 42 a 44, 20; 45 ou mais, **vitalícia**.
+- **Acumulação** com aposentadoria: recebe o mais vantajoso integral e parte do outro, em faixas (80% até 1 salário mínimo, 60% entre 1 e 2, 40% entre 2 e 3, 20% entre 3 e 4).
+- STF (Tema 529): não se reconhece união estável **simultânea** a casamento ou outra união para fins previdenciários.
+
+### Auxílio-reclusão
+- Dependentes do segurado de **baixa renda** recolhido em **regime fechado**; carência de **24 contribuições**; valor limitado a **1 salário mínimo** até que lei disponha.
+Q A pensão por morte exige carência de 12 contribuições.
+= Errado
+C: Não há carência; mas as 18 contribuições afetam a duração para o cônjuge.
+Q Pela EC 103/2019, a pensão por morte de segurado que deixa dois dependentes corresponde a:
+- 100% da aposentadoria
+- 60% da aposentadoria
+* 70% da aposentadoria a que teria direito
+- 50% da aposentadoria
+C: 50% + 10% por dependente; com dois, 70%.
+Q Viúva de 40 anos, casada há 10 anos com segurado que tinha mais de 18 contribuições, recebe pensão vitalícia.
+= Errado
+C: Entre 31 e 41 anos, a pensão dura 15 anos; é vitalícia só a partir dos 45.
+Q O auxílio-reclusão é devido aos dependentes do segurado de baixa renda recolhido em:
+- qualquer regime prisional
+* regime fechado
+- regime semiaberto ou fechado
+- prisão domiciliar
+C: Lei 13.846/2019.
+Q Segundo o STF, a existência de casamento impede o reconhecimento de união estável simultânea no mesmo período, inclusive para fins previdenciários.
+= Certo
+C: Tema 529.
+
+FASE boss Chefe da metade: Previdenciário
+
+FASE quiz Segurado especial e prova do trabalho rural
+### Prova do trabalho rural
+- Exige **início de prova material**, corroborado por testemunhas: prova exclusivamente testemunhal não basta (Súmula 149 do STJ).
+- É possível reconhecer tempo rural **anterior ao documento mais antigo**, com prova testemunhal convincente (Súmula 577 do STJ).
+- Documentos em nome do **cônjuge ou dos pais** servem de início de prova material.
+- O trabalho **urbano** de um membro da família não descaracteriza, por si só, a condição de segurado especial dos demais; verifica-se se o trabalho rural era indispensável (Tema 532 do STJ).
+- **Boia-fria**: a prova é abrandada, mas o início de prova material continua exigido.
+- Lei 13.846/2019: **autodeclaração** ratificada por entidades públicas e cruzamento com o CNIS.
+
+### Aposentadoria rural e híbrida
+- **Por idade rural**: 60 anos (homem) e 55 (mulher), com 15 anos de atividade rural, ainda que descontínua.
+- O segurado especial deve estar no campo ao completar a idade ou ao requerer, ressalvado o direito adquirido (Tema 642 do STJ).
+- **Híbrida** (art. 48, § 3º): idade urbana, somando períodos rurais e urbanos. O tempo rural **remoto**, mesmo sem contribuição, conta, qualquer que seja a atividade na data do requerimento (Tema 1.007 do STJ).
+Q A prova exclusivamente testemunhal basta para comprovar a atividade rural.
+= Errado
+C: Súmula 149 do STJ.
+Q Certidão de casamento que qualifica o marido como lavrador:
+* pode servir como início de prova material para a esposa
+- só serve para o marido
+- é prova plena, dispensando testemunhas
+- é inválida se anterior a 1991
+C: Documentos em nome de membros do grupo familiar são aceitos.
+Q O trabalho urbano do marido descaracteriza automaticamente a condição de segurada especial da esposa.
+= Errado
+C: Tema 532 do STJ: analisa-se a indispensabilidade do trabalho rural.
+Q Na aposentadoria híbrida, o tempo rural remoto, ainda que sem contribuições:
+- não pode ser computado
+- só conta se o segurado estiver no campo no requerimento
+* pode ser computado, qualquer que seja a atividade exercida na data do requerimento
+- conta apenas para a carência
+C: Tema 1.007 do STJ.
+Q É possível reconhecer tempo rural anterior ao documento mais antigo apresentado, desde que amparado por prova testemunhal convincente.
+= Certo
+C: Súmula 577 do STJ.
+
+FASE quiz Assistência social: BPC
+### Benefício de Prestação Continuada (Lei 8.742/1993)
+- 1 salário mínimo à **pessoa idosa (65 anos ou mais)** ou à **pessoa com deficiência** que não possua meios de prover a manutenção nem de tê-la provida pela família.
+- Deficiência: impedimento de **longo prazo** (mínimo de **2 anos**), aferido por avaliação **biopsicossocial**.
+- Renda per capita familiar de até **1/4 do salário mínimo**; o STF declarou o critério defasado (RE 567.985 e 580.963), admitindo outros meios de prova da miserabilidade. A lei admite ampliar até **1/2 salário mínimo** conforme critérios.
+- BPC ou benefício previdenciário de até 1 salário mínimo de outro idoso ou pessoa com deficiência da família **não entra** no cálculo da renda.
+- Não gera **pensão**, não tem **13º**, é revisto a cada 2 anos; exige inscrição no **CadÚnico**. Operado pelo INSS: ações na **Justiça Federal**.
+- **Auxílio-inclusão**: devido à pessoa com deficiência moderada ou grave que recebe BPC e passa a exercer atividade remunerada.
+Q A idade mínima para o BPC da pessoa idosa é de:
+- 60 anos
+* 65 anos
+- 62 anos
+- 70 anos
+C: Art. 20 da Lei 8.742/1993.
+Q O critério de 1/4 do salário mínimo de renda per capita é absoluto e impede a prova da miserabilidade por outros meios.
+= Errado
+C: O STF reconheceu a defasagem do critério; admite-se outra prova.
+Q O BPC recebido por outro idoso da família entra no cálculo da renda per capita familiar.
+= Errado
+C: Não entra no cálculo (art. 20, § 14, da Lei 8.742/1993).
+Q Sobre o BPC, é correto afirmar:
+- gera pensão por morte aos dependentes
+- é pago com 13º
+* exige impedimento de longo prazo, de no mínimo 2 anos, para a pessoa com deficiência
+- é benefício previdenciário contributivo
+C: Art. 20, § 10.
+Q O auxílio-inclusão é devido à pessoa com deficiência moderada ou grave que recebe BPC e passa a exercer atividade remunerada.
+= Certo
+C: Lei 14.176/2021.
+
+FASE quiz Processo previdenciário e JEF
+### Acesso à Justiça e prazos
+- **Prévio requerimento administrativo** (Tema 350 do STF): necessário para concessão; dispensado quando o entendimento do INSS for notoriamente contrário; revisão e restabelecimento em regra dispensam.
+- **Decadência de 10 anos** para revisar o ato de **concessão** (art. 103); alcança benefícios anteriores a 1997, contados de 1º/8/1997 (Tema 313). Não há decadência para o **indeferimento** (ADI 6.096).
+- **Prescrição quinquenal** das parcelas (Súmula 85 do STJ).
+- **Acidente do trabalho** contra o INSS: **Justiça estadual** (Súmula 15 do STJ e 501 do STF).
+- **Competência delegada**: comarca a mais de **70 km** de vara federal; recurso ao **TRF**.
+
+### Restituição de valores
+- Tutela revogada (Tema 692 do STJ): o segurado devolve os valores, por desconto de até **30%** do benefício em manutenção.
+- Pagamento por **erro administrativo** (Tema 979 do STJ): devolução, salvo boa-fé objetiva comprovada.
+Q O ajuizamento de ação de concessão de benefício exige, em regra, prévio requerimento administrativo.
+= Certo
+C: Tema 350 do STF.
+Q O prazo decadencial de 10 anos do art. 103 da Lei 8.213 alcança:
+* a revisão do ato de concessão do benefício
+- o pedido de benefício indeferido
+- a cobrança de parcelas vencidas
+- o restabelecimento de benefício cessado
+C: ADI 6.096 afastou a decadência para o indeferimento.
+Q A ação de concessão de benefício acidentário contra o INSS tramita na Justiça Federal.
+= Errado
+C: Justiça estadual (art. 109, I, da CF).
+Q Revogada a tutela que concedeu benefício, os valores recebidos:
+- são irrepetíveis, por terem natureza alimentar
+* devem ser devolvidos, podendo o desconto alcançar até 30% do benefício em manutenção
+- só são devolvidos se houver má-fé
+- são compensados com honorários
+C: Tema 692 do STJ (revisto em 2022).
+Q Prescrevem as parcelas vencidas há mais de cinco anos do ajuizamento, sem prescrição do fundo de direito.
+= Certo
+C: Súmula 85 do STJ.
+
+FASE mem Prazos do processo previdenciário
+P Revisão do ato de concessão = Decadência de 10 anos
+P Parcelas vencidas = Prescrição de 5 anos
+P Desconto para devolver tutela revogada = Até 30% do benefício
+P Competência delegada = Comarca a mais de 70 km de vara federal
+P Acidente do trabalho contra o INSS = Justiça estadual
+P Valor de alçada do JEF = 60 salários mínimos
+P Benefício indeferido = Não há decadência
+P Revisão do BPC = A cada 2 anos
+
+FASE quiz Custeio: contribuições e jurisprudência
+### Contribuições
+- **Segurado empregado** (EC 103): alíquotas **progressivas** de 7,5%, 9%, 12% e 14%, por faixa.
+- **Contribuinte individual**: 20% (11% no plano simplificado, sem aposentadoria por tempo); **facultativo de baixa renda** e **MEI**: 5%.
+- **Empresa**: 20% sobre a folha + RAT (1%, 2% ou 3%) ajustado pelo **FAP** (0,5 a 2).
+- Decadência e prescrição: 5 anos, pelo CTN. Os arts. 45 e 46 da Lei 8.212 (10 anos) são inconstitucionais (**SV 8**).
+
+### O que incide e o que não incide
+- **Incide**: terço constitucional de férias (Tema 985 do STF).
+- **Não incide**: salário-maternidade, na contribuição patronal (Tema 72 do STF); aviso prévio indenizado (Tema 478 do STJ).
+Q As contribuições previdenciárias se sujeitam ao prazo de 10 anos de decadência e prescrição previsto na Lei 8.212/1991.
+= Errado
+C: SV 8: o prazo é o do CTN (5 anos).
+Q Segundo o STF, incide contribuição previdenciária patronal sobre:
+- o salário-maternidade
+* o terço constitucional de férias
+- o aviso prévio indenizado
+- o auxílio-doença dos 15 primeiros dias
+C: Tema 985 do STF.
+Q Não incide contribuição previdenciária patronal sobre o salário-maternidade.
+= Certo
+C: Tema 72 do STF.
+Q A alíquota do facultativo de baixa renda sem renda própria, dedicado ao trabalho doméstico na própria residência, é de:
+- 11%
+- 20%
+* 5%
+- 7,5%
+C: Art. 21, § 2º, II, b, da Lei 8.212.
+Q Após a EC 103/2019, as alíquotas do segurado empregado são progressivas, de 7,5% a 14%.
+= Certo
+C: Art. 28 da EC 103/2019.
+
+FASE quiz Teses que a FGV cobra
+### Teses consolidadas
+- **ADI 2.110** (2024): inconstitucional a carência de 10 contribuições para o **salário-maternidade** da contribuinte individual, da segurada especial e da facultativa (isonomia com a empregada, que não cumpre carência).
+- **Tema 709 do STF**: aposentado especial que volta à atividade nociva tem o benefício cessado.
+- **Tema 1.095 do STF**: adicional de 25% só na aposentadoria por incapacidade permanente.
+- **Tema 998 do STJ**: o período em auxílio por incapacidade (previdenciário ou acidentário) conta como tempo especial se o segurado exercia atividade especial.
+- **Tema 1.007 do STJ**: tempo rural remoto na aposentadoria híbrida.
+
+### Para conferir (citados no material de revisão do TRF5)
+- STF: ADI 6.309 e Temas 1.209, 1.300 e 1.370. STJ: Temas 1.124, 1.157, 1.307, 1.352, 1.360 e 1.421.
+- Leia a tese literal no portal de cada tribunal antes da prova: são os julgados mais recentes da matéria.
+Q Segundo o STF, a exigência de carência para o salário-maternidade da contribuinte individual é inconstitucional.
+= Certo
+C: ADI 2.110 (2024): ofensa à isonomia.
+Q Segurado que exercia atividade especial recebe auxílio por incapacidade temporária. Segundo o STJ, esse período:
+- não conta como tempo de contribuição
+- conta só como tempo comum
+* conta como tempo especial
+- conta como especial apenas se acidentário
+C: Tema 998 do STJ.
+Q A segurada empregada precisa cumprir 10 contribuições de carência para o salário-maternidade.
+= Errado
+C: A empregada não cumpre carência (art. 26, VI, da Lei 8.213/1991).
+Q O salário-maternidade da segurada empregada é pago diretamente pelo INSS em todos os casos.
+= Errado
+C: Em regra, a empresa paga e compensa; o INSS paga diretamente em casos como a adoção e a doméstica.
+Q Sobre a aposentadoria híbrida, é correto:
+- exige que o segurado esteja no campo na data do requerimento
+* usa a idade da aposentadoria urbana e soma períodos rurais e urbanos
+- usa a idade da aposentadoria rural reduzida
+- não admite tempo rural anterior a 1991
+C: Art. 48, § 3º, da Lei 8.213/1991.
+
+FASE quiz Apostas da comissão ★
+### Pessoa com deficiência e gênero no RGPS
+- **LC 142/2013** (aposentadoria da pessoa com deficiência): por **tempo**, 25 anos (homem) e 20 (mulher) na deficiência grave; 29 e 24 na moderada; 33 e 28 na leve. Por **idade**: 60 (homem) e 55 (mulher), com 15 anos de contribuição na condição de deficiência.
+- Avaliação **biopsicossocial** (LBI, art. 2º, § 1º): modelo social da deficiência.
+- **Salário-maternidade**: 120 dias; devido também na adoção. O STF fixou o termo inicial na **alta hospitalar** da mãe ou do recém-nascido, quando a internação for longa (ADI 6.327).
+- **Pai monoparental**: tem direito à licença-maternidade (Tema 1.182 do STF, no regime dos servidores federais).
+- A comissão tem histórico em **JEF** e Turma Recursal (Joana Carolina): espere casos práticos de benefício por incapacidade, BPC e trabalho rural.
+Q Segurado com deficiência grave pode se aposentar por tempo de contribuição, pela LC 142/2013, com:
+- 20 anos, se homem
+* 25 anos, se homem, e 20, se mulher
+- 30 anos, se homem
+- 15 anos, qualquer que seja o sexo
+C: Art. 3º, I, da LC 142/2013.
+Q Na LC 142/2013, a aposentadoria por idade da pessoa com deficiência é devida a:
+- 65 anos para homens e 62 para mulheres
+* 60 anos para homens e 55 para mulheres, com 15 anos de contribuição na condição de deficiência
+- 55 anos para ambos os sexos
+- qualquer idade, com 25 anos de contribuição
+C: Art. 3º, IV.
+Q Mãe e bebê ficam internados por 40 dias após o parto. Segundo o STF, a licença e o salário-maternidade:
+- começam no parto, sem prorrogação
+* têm termo inicial na alta hospitalar
+- são reduzidos em 40 dias
+- só são devidos após 120 dias de carência
+- dependem de lei estadual
+C: ADI 6.327.
+Q Segurado especial com deficiência moderada pede BPC e aposentadoria rural. O juiz verifica que a renda familiar per capita supera 1/4 do salário mínimo. Para o BPC:
+- o pedido deve ser indeferido de plano
+* a miserabilidade pode ser demonstrada por outros meios de prova
+- a deficiência moderada impede o benefício
+- o BPC é acumulável com a aposentadoria rural
+- a competência é da Justiça estadual
+C: Critério de renda relativizado pelo STF; o BPC não se acumula com outro benefício.
+Q A avaliação da deficiência para fins previdenciários e assistenciais segue o modelo biopsicossocial.
+= Certo
+C: LBI, art. 2º, § 1º.
+
+FASE mem Pessoa com deficiência no RGPS
+P Deficiência grave, homem = 25 anos de contribuição
+P Deficiência grave, mulher = 20 anos de contribuição
+P Deficiência moderada = 29 anos (homem) e 24 (mulher)
+P Deficiência leve = 33 anos (homem) e 28 (mulher)
+P Aposentadoria por idade da pessoa com deficiência = 60 (homem) e 55 (mulher), com 15 anos
+P Impedimento de longo prazo no BPC = Mínimo de 2 anos
+P Salário-maternidade = 120 dias
+P Avaliação da deficiência = Biopsicossocial
+
+FASE boss Chefe final: Previdenciário

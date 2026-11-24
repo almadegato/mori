@@ -1,0 +1,383 @@
+# PACOTE trf5 | TRF5 · Juiz Federal (XVI Concurso)
+TAG TRF5
+
+## TRILHA TRF5 · Direito Econômico e do Consumidor | Direito Econômico e do Consumidor
+BLOCO I
+PRIO 8
+DESTAQUE Prioridade 8: ordem econômica, concorrência e análise econômica do direito; João Luís Matias ★
+
+FASE quiz Ordem econômica constitucional
+### Art. 170
+- **Fundamentos**: valorização do trabalho humano e **livre iniciativa**. **Fim**: existência digna, conforme os ditames da justiça social.
+- **Princípios**: soberania nacional; propriedade privada; **função social da propriedade**; livre concorrência; defesa do consumidor; defesa do meio ambiente (inclusive tratamento diferenciado conforme o impacto ambiental); redução das desigualdades; busca do pleno emprego; tratamento favorecido às empresas de pequeno porte.
+- É assegurado o livre exercício de qualquer atividade econômica, independentemente de autorização, salvo nos casos previstos em lei.
+
+### Estado na economia
+- **Art. 173**: exploração direta só por **imperativos da segurança nacional** ou **relevante interesse coletivo**, definidos em lei. Estatais sujeitas ao regime das empresas privadas, inclusive quanto a obrigações trabalhistas e tributárias (Lei 13.303/2016).
+- **Art. 174**: Estado como agente **normativo e regulador**: fiscalização, incentivo e planejamento, este **determinante** para o setor público e **indicativo** para o privado.
+- **Art. 175**: serviços públicos, diretamente ou por concessão ou permissão, **sempre por licitação**.
+- **Art. 177**: monopólio da União sobre petróleo, gás natural e minérios nucleares (exceto radioisótopos para pesquisa, uso médico, agrícola e industrial).
+Q O planejamento econômico do Estado é determinante para o setor público e indicativo para o setor privado.
+= Certo
+C: Art. 174 da CF.
+Q A exploração direta de atividade econômica pelo Estado só é permitida quando necessária:
+- ao equilíbrio orçamentário
+* aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei
+- à concorrência com empresas estrangeiras
+- à geração de empregos, por decreto
+C: Art. 173 da CF.
+Q A defesa do meio ambiente é princípio da ordem econômica e admite tratamento diferenciado conforme o impacto ambiental de produtos e serviços.
+= Certo
+C: Art. 170, VI.
+Q A prestação de serviço público por concessão:
+- dispensa licitação se o concessionário for estatal
+* exige sempre licitação
+- é vedada nos serviços essenciais
+- depende de lei complementar
+C: Art. 175 da CF.
+Q As empresas estatais que exploram atividade econômica podem gozar de privilégios fiscais não extensivos ao setor privado.
+= Errado
+C: Art. 173, § 2º.
+
+FASE quiz Intervenção, regulação e liberdade econômica
+### Formas de intervenção (Eros Grau)
+- **Por absorção ou participação**: o Estado atua como agente (monopólio ou concorrência com particulares).
+- **Por direção**: impõe comportamentos (normas de comando, controle de preços).
+- **Por indução**: estimula ou desestimula (incentivos fiscais, tributação extrafiscal).
+
+### Agências reguladoras (Lei 13.848/2019)
+- Autarquias de regime especial: autonomia **funcional, decisória, administrativa e financeira**; ausência de tutela ou subordinação hierárquica.
+- Dirigentes com **mandato de 5 anos**, não coincidentes, **vedada a recondução**; quarentena de 6 meses.
+- **Análise de Impacto Regulatório (AIR)** antes de atos normativos de interesse geral.
+
+### Lei de Liberdade Econômica (Lei 13.874/2019)
+- Presunção de **boa-fé** e de liberdade; intervenção **subsidiária e excepcional**.
+- Atividade de **baixo risco** dispensa atos públicos de liberação.
+- **Abuso do poder regulatório** (art. 4º): criar reserva de mercado, barreiras à entrada, exigir especificação técnica desnecessária etc.
+- **Aprovação tácita** quando a Administração não responde no prazo fixado.
+Q A concessão de incentivo fiscal para estimular investimentos em região menos desenvolvida é intervenção:
+- por absorção
+- por direção
+* por indução
+- por participação
+C: Classificação de Eros Grau.
+Q Os dirigentes das agências reguladoras federais têm mandato de 4 anos, admitida uma recondução.
+= Errado
+C: Mandato de 5 anos, vedada a recondução (Lei 13.848/2019).
+Q Pela Lei de Liberdade Econômica, a atividade de baixo risco depende de licença prévia de funcionamento.
+= Errado
+C: Dispensa atos públicos de liberação.
+Q Configura abuso do poder regulatório, segundo a Lei 13.874/2019:
+* criar reserva de mercado em favor de determinado grupo econômico
+- exigir alvará de atividade de alto risco
+- fiscalizar a atividade a posteriori
+- fixar normas técnicas de segurança comprovadamente necessárias
+C: Art. 4º, I.
+Q A Análise de Impacto Regulatório deve preceder a edição de atos normativos de interesse geral pelas agências.
+= Certo
+C: Art. 6º da Lei 13.848/2019.
+
+FASE mem Ordem econômica: conceitos
+P Planejamento econômico = Determinante ao setor público, indicativo ao privado
+P Intervenção por indução = Incentivos e desestímulos
+P Intervenção por direção = Comandos e controle de preços
+P Mandato nas agências reguladoras = 5 anos, sem recondução
+P Quarentena de dirigente de agência = 6 meses
+P Atividade de baixo risco = Dispensa ato público de liberação
+P Exploração direta pelo Estado = Segurança nacional ou relevante interesse coletivo
+
+FASE quiz Direito da concorrência (Lei 12.529/2011)
+### SBDC e infrações
+- **CADE**: Tribunal Administrativo, Superintendência-Geral e Departamento de Estudos Econômicos. A SEAE faz **advocacia da concorrência**.
+- **Infração** (art. 36): atos que tenham **por objeto ou possam produzir** os efeitos de limitar a concorrência, dominar mercado relevante, aumentar lucros arbitrariamente ou exercer abuso de posição dominante, **independentemente de culpa**.
+- Posição dominante presumida com **20%** do mercado relevante. A conquista de mercado por **maior eficiência** não é ilícita.
+- Multa de 0,1% a 20% do faturamento bruto. Decisões do CADE são título executivo extrajudicial, executado na **Justiça Federal** do DF ou da sede do executado.
+
+### Concentrações e leniência
+- **Controle prévio** de atos de concentração: notificação obrigatória quando um grupo fatura ao menos **R$ 750 milhões** e outro ao menos **R$ 75 milhões** no Brasil. Consumar antes da aprovação é **gun jumping**.
+- **Acordo de leniência** (art. 86): ao primeiro que se apresenta e coopera; cumprido, extingue a punibilidade dos crimes contra a ordem econômica (cartel) e correlatos. **TCC** (termo de compromisso de cessação) também é possível.
+Q A responsabilidade por infração à ordem econômica independe de culpa.
+= Certo
+C: Art. 36 da Lei 12.529/2011.
+Q Presume-se posição dominante quando a empresa controla, no mercado relevante, ao menos:
+- 10%
+* 20%
+- 30%
+- 50%
+C: Art. 36, § 2º.
+Q A conquista de mercado resultante de processo natural fundado na maior eficiência caracteriza abuso de posição dominante.
+= Errado
+C: Art. 36, § 1º.
+Q Cumprido o acordo de leniência celebrado com o CADE, quanto aos crimes contra a ordem econômica:
+- a pena é reduzida de 1/3
+* extingue-se a punibilidade
+- o MP pode denunciar normalmente
+- só há redução da multa administrativa
+C: Art. 87, parágrafo único.
+Q A execução das decisões do CADE é promovida na Justiça estadual do domicílio do executado.
+= Errado
+C: Na Justiça Federal do DF ou da sede do executado (art. 97 da Lei 12.529/2011).
+
+FASE quiz Análise econômica do direito ★
+### Conceitos
+- **Teorema de Coase**: se os custos de transação forem nulos, as partes negociam até a alocação eficiente, qualquer que seja a atribuição inicial dos direitos. Como há custos, o direito importa.
+- **Eficiência de Pareto**: ninguém melhora sem que outro piore. **Kaldor-Hicks**: os ganhos dos beneficiados poderiam compensar os prejudicados.
+- **Externalidades**: custos ou benefícios que recaem sobre terceiros; Pigou propõe tributos corretivos.
+- **Falhas de mercado**: poder de mercado, externalidades, bens públicos e **assimetria de informação** (seleção adversa, de Akerlof, e risco moral).
+- **Dilema do prisioneiro**: explica a instabilidade dos cartéis e a eficácia da **leniência**.
+- **Quebra eficiente do contrato** (efficient breach): descumprir e indenizar pode ser eficiente quando o ganho supera a indenização devida; tema de artigo de João Luís Matias, que o analisa à luz da **função social** e da boa-fé.
+Q Segundo o teorema de Coase, na ausência de custos de transação, a alocação eficiente independe da atribuição inicial dos direitos.
+= Certo
+C: Por isso, com custos de transação, a regra jurídica importa.
+Q A seleção adversa decorre de:
+- externalidade negativa
+* assimetria de informação antes da contratação
+- monopólio natural
+- bens públicos
+C: Akerlof, "The Market for Lemons".
+Q O critério de eficiência que admite melhora de uns às custas de outros, desde que os ganhos possam compensar as perdas, é o de:
+- Pareto
+* Kaldor-Hicks
+- Coase
+- Pigou
+C: Compensação potencial.
+Q A teoria da quebra eficiente sustenta que descumprir o contrato e indenizar pode gerar mais bem-estar que cumpri-lo.
+= Certo
+C: Efficient breach, associada a Posner.
+Q O programa de leniência é eficaz contra cartéis porque explora a lógica:
+- do teorema de Coase
+* do dilema do prisioneiro
+- da seleção adversa
+- do monopólio natural
+C: Incentiva a delação entre os membros do cartel.
+
+FASE mem Análise econômica: conceitos
+P Teorema de Coase = Sem custos de transação, a atribuição inicial não altera a eficiência
+P Eficiência de Pareto = Ninguém melhora sem que outro piore
+P Kaldor-Hicks = Ganhos poderiam compensar as perdas
+P Seleção adversa = Assimetria de informação antes do contrato
+P Risco moral = Mudança de conduta após o contrato
+P Externalidade = Efeito sobre terceiros fora do preço
+P Quebra eficiente = Descumprir e indenizar quando é mais vantajoso
+
+FASE boss Chefe da metade: Econômico e Consumidor
+
+FASE quiz Função social da empresa e direitos humanos ★
+### Função social
+- Tese de João Luís Matias: a **função social da empresa** é corolário da **função social da propriedade** (art. 170, III), aplicada aos bens de produção.
+- Manifestações: **preservação da empresa** na recuperação judicial (art. 47 da Lei 11.101), função social do contrato (art. 421 do CC), proteção ao consumidor, ao meio ambiente e ao trabalho.
+- **Tutela externa do crédito**: o terceiro que induz o inadimplemento contratual responde (**terceiro ofensor**; Enunciado 21 da Jornada de Direito Civil; art. 608 do CC).
+
+### Empresas e direitos humanos
+- **Princípios Orientadores da ONU** (John Ruggie, 2011): **proteger** (dever do Estado), **respeitar** (responsabilidade das empresas, com **devida diligência** em direitos humanos) e **reparar** (acesso a mecanismos de reparação).
+- No Brasil, o Decreto 9.571/2018 traz diretrizes nacionais sobre empresas e direitos humanos, de adoção **voluntária** pelas empresas.
+Q Para a doutrina citada, a função social da empresa decorre da função social da propriedade dos bens de produção.
+= Certo
+C: Art. 170, III, da CF.
+Q Os três pilares dos Princípios Orientadores da ONU sobre empresas e direitos humanos são:
+* proteger, respeitar e reparar
+- prevenir, punir e reparar
+- regular, fiscalizar e sancionar
+- informar, consultar e indenizar
+C: Marco "Proteger, Respeitar e Reparar" (Ruggie).
+Q Pelos Princípios Orientadores, a responsabilidade das empresas de respeitar direitos humanos inclui:
+- só cumprir a lei do país-sede
+* adotar processos de devida diligência em direitos humanos
+- substituir o Estado na proteção
+- apenas reparar danos já causados
+C: Princípios 15 e 17.
+Q O terceiro que alicia prestador de serviços para que descumpra contrato escrito não responde perante o contratante prejudicado, por não ser parte do contrato.
+= Errado
+C: Art. 608 do CC: tutela externa do crédito.
+Q A preservação da empresa, sua função social e o estímulo à atividade econômica são objetivos expressos da recuperação judicial.
+= Certo
+C: Art. 47 da Lei 11.101/2005.
+
+FASE quiz CDC: relação de consumo e direitos básicos
+### Quem é consumidor
+- **Consumidor** (art. 2º): destinatário final. O STJ adota o **finalismo aprofundado**: a pessoa jurídica ou profissional pode ser consumidor se comprovada a **vulnerabilidade**.
+- **Equiparados**: coletividade (art. 2º, parágrafo único), vítimas do acidente de consumo (**bystander**, art. 17) e expostos às práticas comerciais (art. 29).
+- **CDC aplica-se**: instituições financeiras (Súmula 297 do STJ); entidades **abertas** de previdência complementar, não às fechadas (Súmula 563); planos de saúde, salvo **autogestão** (Súmula 608).
+
+### Direitos básicos (art. 6º)
+- Informação adequada, proteção contra publicidade enganosa e abusiva, modificação de cláusulas desproporcionais e revisão por fatos supervenientes.
+- **Inversão do ônus da prova** a critério do juiz (**ope judicis**), quando verossímil a alegação ou hipossuficiente o consumidor.
+- Lei 14.181/2021: garantia de práticas de crédito responsável e preservação do **mínimo existencial**.
+Q O CDC aplica-se às entidades fechadas de previdência complementar.
+= Errado
+C: Súmula 563 do STJ: só às entidades abertas.
+Q A inversão do ônus da prova do art. 6º, VIII, do CDC é:
+- automática em toda relação de consumo
+* decidida pelo juiz quando verossímil a alegação ou hipossuficiente o consumidor
+- vedada nas ações contra bancos
+- possível só em ações coletivas
+C: Inversão ope judicis.
+Q Pedestre atingido por explosão de botijão vendido a terceiro é consumidor por equiparação.
+= Certo
+C: Art. 17 do CDC (bystander).
+Q O CDC aplica-se aos planos de saúde, exceto:
+- os coletivos empresariais
+* os administrados por entidades de autogestão
+- os contratados antes de 1998
+- os odontológicos
+C: Súmula 608 do STJ.
+Q Para o STJ, a pessoa jurídica pode ser considerada consumidora quando demonstrada sua vulnerabilidade, ainda que use o produto em sua atividade.
+= Certo
+C: Finalismo aprofundado (mitigado).
+
+FASE quiz Responsabilidade civil no CDC
+### Fato e vício
+- **Fato do produto ou serviço** (arts. 12 a 14): responsabilidade **objetiva**; o comerciante responde **subsidiariamente** (art. 13). **Profissional liberal**: responsabilidade **subjetiva** (art. 14, § 4º).
+- **Vício** (arts. 18 a 20): responsabilidade **solidária** de toda a cadeia; o fornecedor tem **30 dias** para sanar; depois, o consumidor escolhe entre substituição, restituição ou abatimento.
+- **Prazos**: decadência de **30 dias** (não duráveis) e **90 dias** (duráveis) para reclamar do vício; aparente, desde a entrega; oculto, desde que evidenciado. **Prescrição de 5 anos** para a reparação pelo fato.
+- **Fortuito interno**: fraudes e delitos de terceiros em operações bancárias não afastam a responsabilidade (Súmula 479 do STJ).
+- **Desconsideração** (art. 28, § 5º): **teoria menor**, basta o obstáculo ao ressarcimento.
+Q O comerciante responde solidariamente, em qualquer caso, pelo fato do produto.
+= Errado
+C: Responde subsidiariamente, nas hipóteses do art. 13.
+Q O prazo para reclamar de vício aparente em produto durável é de:
+- 30 dias
+* 90 dias
+- 1 ano
+- 5 anos
+C: Art. 26, II, do CDC.
+Q As instituições financeiras respondem objetivamente pelos danos de fraudes praticadas por terceiros em operações bancárias.
+= Certo
+C: Súmula 479 do STJ (fortuito interno).
+Q A responsabilidade pessoal do profissional liberal pelo fato do serviço é:
+- objetiva
+* subjetiva, apurada mediante culpa
+- inexistente
+- solidária com o hospital, sempre objetiva
+C: Art. 14, § 4º.
+Q O CDC adota a teoria menor da desconsideração da personalidade jurídica.
+= Certo
+C: Art. 28, § 5º.
+
+FASE mem Prazos do CDC
+P Vício em produto não durável = 30 dias para reclamar
+P Vício em produto durável = 90 dias para reclamar
+P Prazo do fornecedor para sanar o vício = 30 dias
+P Reparação pelo fato do produto = Prescrição de 5 anos
+P Direito de arrependimento = 7 dias, fora do estabelecimento
+P Cadastro negativo = Até 5 anos
+P Vício oculto = Prazo conta de quando se evidencia
+
+FASE quiz Práticas, contratos e superendividamento
+### Práticas e cláusulas
+- **Oferta** vincula (art. 30). **Venda casada** é abusiva (art. 39, I). Produto enviado sem solicitação equivale a **amostra grátis**.
+- **Cobrança indevida**: repetição **em dobro** (art. 42, parágrafo único) quando a cobrança contraria a **boa-fé objetiva**, independentemente de má-fé (STJ, EAREsp 676.608).
+- **Cláusulas abusivas** são nulas (art. 51), mas, nos contratos **bancários**, o juiz não as conhece de ofício (Súmula 381 do STJ).
+- **Arrependimento** (art. 49): 7 dias para compras fora do estabelecimento.
+- **Cadastros** (art. 43): comunicação prévia ao consumidor, a cargo do mantenedor (Súmula 359); anotação legítima preexistente afasta o dano moral (Súmula 385).
+
+### Superendividamento (Lei 14.181/2021)
+- Impossibilidade manifesta de pagar dívidas de consumo sem comprometer o **mínimo existencial**.
+- Processo de **repactuação** com todos os credores em audiência conciliatória; plano de até 5 anos.
+Q Nos contratos bancários, o julgador pode conhecer de ofício da abusividade das cláusulas.
+= Errado
+C: Súmula 381 do STJ.
+Q Para o STJ, a repetição em dobro do indébito no CDC:
+- exige prova de má-fé do fornecedor
+* cabe quando a cobrança indevida contraria a boa-fé objetiva, independentemente de má-fé
+- nunca cabe em serviços públicos
+- depende de ação autônoma
+C: EAREsp 676.608 (Corte Especial).
+Q O direito de arrependimento nas compras pela internet é de 30 dias.
+= Errado
+C: O prazo é de 7 dias (art. 49 do CDC).
+Q A notificação prévia do consumidor antes da inscrição em cadastro de inadimplentes cabe:
+- ao credor
+* ao órgão mantenedor do cadastro
+- ao juiz
+- ao Procon
+C: Súmula 359 do STJ.
+Q A repactuação de dívidas no superendividamento busca preservar o mínimo existencial do consumidor.
+= Certo
+C: Lei 14.181/2021.
+
+FASE quiz Consumidor na Justiça Federal e tutela coletiva
+### Competência
+- Ações contra a **CEF** (empresa pública): Justiça Federal; o CDC se aplica (Súmula 297).
+- Consumidor × concessionária de **telefonia**: Justiça **estadual**, se a Anatel não for litisconsorte necessária, assistente ou opoente (**SV 27**).
+- A CEF responde por vícios de construção quando atua como **agente executora** de políticas habitacionais federais (não como mero agente financeiro).
+
+### Tutela coletiva (CDC)
+- Interesses **difusos** (indivisíveis, titulares indeterminados ligados por circunstância de fato), **coletivos** (indivisíveis, grupo ligado por relação jurídica base) e **individuais homogêneos** (divisíveis, origem comum).
+- Associação constituída há **1 ano** (requisito dispensável pelo juiz).
+- **Coisa julgada** secundum eventum litis; a ação coletiva não induz litispendência para as individuais (art. 104).
+- **Art. 16 da Lei 7.347/1985** (limite territorial da sentença) é inconstitucional (Tema 1.075 do STF).
+Q Ação de consumidor contra concessionária de telefonia, sem participação da Anatel, tramita na:
+* Justiça estadual
+- Justiça Federal
+- Justiça Federal, por envolver serviço público federal
+- Justiça do DF
+C: Súmula Vinculante 27.
+Q Direitos individuais homogêneos são indivisíveis e têm titulares indeterminados.
+= Errado
+C: São divisíveis e de origem comum; a descrição corresponde aos difusos (art. 81 do CDC).
+Q A sentença de procedência em ação civil pública fica limitada à competência territorial do órgão prolator.
+= Errado
+C: Tema 1.075 do STF: o art. 16 da LACP é inconstitucional.
+Q O requisito de pré-constituição há um ano para a associação propor ação coletiva:
+- é absoluto
+* pode ser dispensado pelo juiz quando houver manifesto interesse social
+- não existe no CDC
+- só vale para o MP
+C: Art. 82, § 1º, do CDC.
+Q A ação coletiva induz litispendência para as ações individuais com o mesmo objeto.
+= Errado
+C: Art. 104 do CDC.
+
+FASE quiz Apostas da comissão ★
+### Casos no estilo da prova
+- **Concorrência**: cartel, leniência, controle prévio de concentrações, mercado relevante.
+- **AED**: Coase, falhas de mercado, quebra eficiente e incentivos.
+- **Função social da empresa** e **empresas e direitos humanos**: devida diligência, cadeia produtiva, trabalho escravo.
+- **Consumidor e Justiça Federal**: CEF, programas habitacionais, Correios e agências.
+Q Duas empresas com faturamento no Brasil de R$ 900 milhões e R$ 80 milhões anunciam fusão e integram as operações antes da decisão do CADE. A conduta:
+- é lícita, pois o controle é posterior
+* caracteriza gun jumping, sujeito a sanção
+- dispensa notificação por envolver só duas empresas
+- só é ilícita se houver aumento de preços
+- é crime de cartel
+C: Controle prévio obrigatório (art. 88 da Lei 12.529/2011).
+Q Uma das empresas de um cartel procura o CADE, confessa e coopera antes das demais. Ela pode:
+- obter apenas redução da multa à metade
+* celebrar acordo de leniência, que, cumprido, extingue a punibilidade pelos crimes contra a ordem econômica
+- ficar imune só na esfera penal
+- negociar com o MP, mas não com o CADE
+- obter perdão judicial automático
+C: Arts. 86 e 87 da Lei 12.529/2011.
+Q Uma indústria compra insumos de fornecedores flagrados usando trabalho análogo ao de escravo. Pelos Princípios Orientadores da ONU, ela:
+- não tem responsabilidade, por não ser empregadora
+* deve exercer devida diligência em sua cadeia e agir para prevenir e mitigar os impactos
+- responde apenas se houver lei nacional específica
+- deve aguardar a atuação estatal
+- só responde perante a OIT
+C: Responsabilidade corporativa de respeitar os direitos humanos.
+Q Uma empresa descumpre contrato de fornecimento porque recebeu proposta muito melhor de terceiro e oferece pagar perdas e danos. À luz da análise econômica e da função social, é correto:
+- a conduta é sempre ilícita e nula
+* a análise econômica a vê como possível quebra eficiente, mas o direito brasileiro a limita pela boa-fé e pela função social, podendo responsabilizar também o terceiro que induziu o inadimplemento
+- o terceiro nunca responde
+- o contrato se extingue sem indenização
+- só cabe execução específica
+C: Tensão entre efficient breach, boa-fé e tutela externa do crédito.
+Q Mutuário do programa habitacional federal, em que a CEF atuou como executora da política, encontra vícios de construção. A CEF:
+- nunca responde, por ser só financiadora
+* pode responder pelos vícios, e a ação tramita na Justiça Federal
+- responde só se houver culpa grave
+- só responde na Justiça estadual
+- responde apenas pelo seguro
+C: Jurisprudência do STJ sobre a atuação da CEF como agente executora.
+
+FASE mem Concorrência em números
+P Posição dominante presumida = 20% do mercado relevante
+P Multa por infração à ordem econômica = 0,1% a 20% do faturamento bruto
+P Concentração com notificação obrigatória = Grupos com R$ 750 milhões e R$ 75 milhões
+P Consumar a fusão antes do CADE = Gun jumping
+P Leniência cumprida = Extingue a punibilidade dos crimes de cartel
+P Execução das decisões do CADE = Justiça Federal
+P Associação na ação coletiva = Constituída há 1 ano, requisito dispensável
+
+FASE boss Chefe final: Econômico e Consumidor
