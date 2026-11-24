@@ -19,6 +19,7 @@ Formato dos arquivos:
   DESTAQUE <texto>       (por que a materia pesa: aparece no painel do TRF5)
   TAG <nome>             (antes do primeiro bloco: tag aplicada a todos os cards do pacote)
   FASE boss sem questoes = chefe montado com 10 questoes das fases de perguntas anteriores.
+  FASE bossec <titulo>   (chefe de secao: sem questoes, sorteia 10 das fases de perguntas da secao atual)
   FASE prova = questoes reais de provas (4 vidas).
   FASE erros = questoes que o usuario errou em simulados (como "prova", com outro texto de abertura).
   | <linha>              (logo depois de Q: continua o enunciado em nova linha, ex.: itens I, II, III)
@@ -169,12 +170,14 @@ def parse(path):
             if t.startswith('FASE '):
                 end_q()
                 _, tipo, titulo = t.split(' ', 2)
-                tp = {'mem': 'memoria', 'boss': 'chefe', 'prova': 'prova', 'erros': 'prova', 'quiz': 'quiz'}.get(tipo)
+                tp = {'mem': 'memoria', 'boss': 'chefe', 'bossec': 'chefe', 'prova': 'prova', 'erros': 'prova', 'quiz': 'quiz'}.get(tipo)
                 if not tp:
                     sys.exit('%s: tipo de fase desconhecido: %s' % (path, t))
                 phase = {'tipo': tp, 'titulo': titulo, 'questoes': [], 'pares': []}
                 if tipo == 'erros':
                     phase['erros'] = 1
+                if tipo == 'bossec':
+                    phase['_sec'] = 1
                 if sec:
                     phase['secao'] = sec
                     sec = None
@@ -214,8 +217,12 @@ def parse(path):
     for t in pack['trails']:
         rnd = random.Random(t['key'])
         for i, f in enumerate(t['fases']):
+            so_secao = f.pop('_sec', 0)
+            if so_secao:
+                f['so_secao'] = 1
             if f['tipo'] == 'chefe' and not f['questoes']:
-                pool = [q for g in t['fases'][:i] if g['tipo'] == 'quiz' or g.get('erros') for q in g['questoes']]
+                ini = max([j for j in range(i + 1) if t['fases'][j].get('secao')] or [0]) if so_secao else 0
+                pool = [q for g in t['fases'][ini:i] if g['tipo'] == 'quiz' or g.get('erros') for q in g['questoes']]
                 f['questoes'] = rnd.sample(pool, min(10, len(pool)))
             if f['tipo'] in ('chefe', 'prova') and not f['questoes']:
                 sys.exit('%s: fase sem questoes em %s' % (path, t['titulo']))
