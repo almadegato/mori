@@ -3,6 +3,7 @@ TAG TRF5
 
 ## TRILHA TRF5 · Direito Financeiro e Tributário | Direito Tributário
 BLOCO II
+DATA 2026-12-20
 PRIO 2
 DESTAQUE Prioridades 2 e 9: execução fiscal (Rubens Canuto e Joana Carolina ★) e reforma tributária (itens novos e detalhados no edital)
 

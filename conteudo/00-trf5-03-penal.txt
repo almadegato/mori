@@ -3,6 +3,7 @@ TAG TRF5
 
 ## TRILHA TRF5 · Direito Penal | Direito Penal
 BLOCO I
+DATA 2026-12-20
 DESTAQUE Crimes federais, crimes contra a ordem tributária e previdenciária e antidiscriminação (gênero e raça); Caroline Maciel ★
 
 FASE quiz Aplicação da lei penal e insignificância

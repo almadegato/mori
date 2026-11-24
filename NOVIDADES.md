@@ -1,3 +1,32 @@
+## Mori 10.0 — Trilhas do TRF5 (Juiz Federal, XVI Concurso)
+
+**14 trilhas, uma por matéria do edital**, no grupo "TRF5 · Juiz Federal", no topo de Trilhas:
+- Bloco I: Constitucional, Previdenciário, Penal, Processo Penal, Econômico e Consumidor.
+- Bloco II: Civil, Processo Civil, Empresarial, Financeiro e Tributário.
+- Bloco III: Administrativo, Ambiental, Internacional, Humanística e Direitos Humanos.
+
+Cada trilha tem de **16 a 20 fases**: perguntas com card de lição, jogos da memória (prazos, quóruns e regras), um **chefe na metade** e um **chefe final**, além das fases "Teses recentes" e "Apostas da comissão ★", ligadas ao perfil dos membros da banca. Ao todo: 237 fases, 770 questões, 271 cards de lição e 55 jogos da memória. Processo Civil e Tributário (execução fiscal e reforma tributária) são as mais longas, por serem as prioridades 1 e 2 do mapa de estudo.
+
+**Cards liberados pelas trilhas:** cada fase concluída libera no topo do feed os cards de lição e as questões dela, marcados com a tag **#TRF5** (use o filtro para estudar só o TRF5). Logo depois deles vem o convite para a próxima fase.
+
+**TRF5 em destaque:**
+- Chip **⚖️ TRF5** no topo do feed, com os dias que faltam para a prova (20/12/2026).
+- Card do TRF5 abrindo o feed, com a próxima fase e o atalho para o painel.
+- **Painel TRF5**: domínio por bloco com a marca do mínimo de acertos (12, 9 e 9), ordem sugerida de estudo (peso do bloco, prioridade do mapa e o que falta dominar), o "por que" de cada matéria e o ritmo de fases por dia para terminar até a prova.
+- O mapa de cada trilha mostra a contagem regressiva.
+
+O foco nos concursos atuais (TRF5 e ENAC) continua escondendo TJMG e Resumos FGV; o seu conteúdo segue sempre no feed.
+
+## Mori 9.2 — Revisão de véspera do ENAC e visual novo
+
+**Trilha "Véspera do ENAC"** (no topo de Trilhas, com contagem regressiva até a prova de 23/11/2026): 25 fases em 7 seções (Regra de ouro, Protesto, Marco Legal das Garantias, Registro de Imóveis, Registro Civil, Notas/RTD/teoria geral e Reta final), feitas a partir do resumo de véspera.
+- **9 jogos da memória**: livros do RI, do Registro Civil e do RTD/RCPJ/Notas; prazos do protesto, arquivos e livros do protesto, prazos das garantias (DL 911 e Lei 14.711), números da Lei 4.591, prazos do Registro Civil e números da teoria geral.
+- **9 fases "Seus erros"** com as 81 questões que você errou nos simulados (sem repetições e sem a de direito sanitário), cada uma com um comentário curto. Valem 5 vidas, e as que você errar de novo ficam na revisão dos erros.
+- **6 fases de perguntas** sobre os gatilhos que mais caem e **18 cards de lição**, liberados no topo do feed quando você conclui a fase.
+- Todas as fases ficam abertas: siga a ordem ou pule direto para o que precisa. O chefe final mistura perguntas e erros de toda a trilha.
+
+**Visual novo**: superfícies em camadas com bordas finas, cabeçalho e barra de navegação em vidro (a navegação virou um dock flutuante), botões e opções mais leves, modais que sobem com desfoque do fundo, mapa das trilhas com caminho desenhado entre as fases, divisórias de seção e cor por tipo de fase (perguntas em dourado, memória em violeta, erros em vermelho, questões reais em verde-água, chefe em roxo), selo de concluída e cartas do jogo da memória que giram em 3D.
+
 ## Mori 9.1 — Gabaritos oficiais, painel do edital e revisão dos erros
 
 **Questões reais conferidas com os gabaritos oficiais** do ENAC 2025.1, 2025.2 e 2026.1: respostas corrigidas onde divergiam, questões anuladas retiradas e mais questões incluídas (218 no total). Cards e perguntas das trilhas foram ajustados ao entendimento da banca.

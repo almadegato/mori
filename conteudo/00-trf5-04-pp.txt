@@ -3,6 +3,7 @@ TAG TRF5
 
 ## TRILHA TRF5 · Direito Processual Penal | Direito Processual Penal
 BLOCO I
+DATA 2026-12-20
 PRIO 10
 DESTAQUE Prioridade 10: prova penal (reconhecimento, prova digital, busca pessoal) e execução penal federal; caiu em 5 de 5 provas FGV
 

@@ -3,6 +3,7 @@ TAG TRF5
 
 ## TRILHA TRF5 · Direitos Humanos | Direitos Humanos
 BLOCO III
+DATA 2026-12-20
 PRIO 6
 DESTAQUE Prioridade 6: gênero, raça e pessoa com deficiência; sistema interamericano e casos brasileiros; Joana Carolina e Caroline Maciel ★
 

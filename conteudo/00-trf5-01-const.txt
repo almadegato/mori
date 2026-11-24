@@ -3,6 +3,7 @@ TAG TRF5
 
 ## TRILHA TRF5 · Direito Constitucional | Direito Constitucional
 BLOCO I
+DATA 2026-12-20
 PRIO 4
 DESTAQUE Prioridade 4: leis estaduais × competência da União, julgadas pelo STF toda semana; a FGV cobra em todas as provas
 

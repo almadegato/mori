@@ -3,6 +3,7 @@ TAG TRF5
 
 ## TRILHA TRF5 · Noções Gerais e Formação Humanística | Formação Humanística
 BLOCO III
+DATA 2026-12-20
 PRIO 6
 DESTAQUE Prioridades 6 e 7: antidiscriminação, gênero e Direito Digital/IA (itens novos do edital); Joana Carolina, Caroline Maciel e Rubens Canuto ★
 

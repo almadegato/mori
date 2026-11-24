@@ -3,6 +3,7 @@ TAG TRF5
 
 ## TRILHA TRF5 · Direito Previdenciário | Direito Previdenciário
 BLOCO I
+DATA 2026-12-20
 PRIO 5
 DESTAQUE Prioridade 5: matéria típica da 5ª Região (JEF e segurado especial rural); Joana Carolina ★
 

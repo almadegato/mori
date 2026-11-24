@@ -3,6 +3,7 @@ TAG TRF5
 
 ## TRILHA TRF5 · Direito Processual Civil | Direito Processual Civil
 BLOCO II
+DATA 2026-12-20
 PRIO 1
 DESTAQUE Prioridades 1 e 3: Fazenda Pública em juízo, JEF e precedentes; caiu em 5 de 5 provas FGV; Leonardo Carneiro da Cunha ★
 

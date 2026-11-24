@@ -3,6 +3,7 @@ TAG TRF5
 
 ## TRILHA TRF5 · Direito Empresarial | Direito Empresarial
 BLOCO II
+DATA 2026-12-20
 PRIO 8
 DESTAQUE Prioridade 8: função social e preservação da empresa, sociedade limitada e recuperação judicial com créditos públicos; João Luís Matias ★
 

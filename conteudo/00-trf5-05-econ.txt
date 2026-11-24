@@ -3,6 +3,7 @@ TAG TRF5
 
 ## TRILHA TRF5 · Direito Econômico e do Consumidor | Direito Econômico e do Consumidor
 BLOCO I
+DATA 2026-12-20
 PRIO 8
 DESTAQUE Prioridade 8: ordem econômica, concorrência e análise econômica do direito; João Luís Matias ★
 
