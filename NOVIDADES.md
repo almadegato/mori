@@ -1,3 +1,23 @@
+## Mori 11.0 — Memento: modo claro e noturno
+
+**Visual novo, sóbrio e editorial ("página de livro")**, com a caveira como assinatura discreta:
+- **Modo claro e noturno** com o mesmo layout. Em Menu › Aparência: Automático (acompanha o aparelho em tempo real), Claro ou Escuro. O tema é aplicado antes da primeira pintura, sem piscar, e as barras do Android acompanham a escolha.
+- Tipografia Literata (títulos e enunciados) e Source Sans 3 (texto), com fontes do sistema quando estiver offline.
+- **Barra de navegação inferior**: Feed, Trilhas, Adicionar, Favoritos e Menu. O cabeçalho mostra só a marca; nas telas internas vira voltar · título · ação.
+- Cards como páginas com moldura fina, metadados em linha (NOVO · Matéria · 3 min), coração e ícones em traço (sem emojis), ornamento com caveira no fim do card e mapa mental com ramos coloridos nos dois temas.
+- Questões com ✓ e ✕ nas alternativas, "Você marcou B. Gabarito: C" e a caveira só no erro.
+- Modais como folhas que sobem do rodapé; Menu organizado em Aparência, Estudo, Inteligência artificial, Biblioteca e Backup.
+- Estado vazio, loader e festa com a caveira em traço; o confete respeita a opção de animações.
+
+**Trilhas por matéria** (a partir do seu próprio conteúdo, sem pedir nada novo):
+- Uma trilha por matéria; cada documento é uma etapa (I, II, III...) com Leitura, Mapa mental, Questões e um **Desafio final**.
+- Caminho em zigue-zague com estrada, nós concluídos, atual (com anel de progresso) e ainda não liberados (que podem ser abertos mesmo assim), balão "Agora" e rolagem até onde você parou.
+- Cada parte abre uma **sessão de estudo** com os mesmos cards do feed, contador e card de conclusão com "Próxima parte".
+- Cartão **Continuar** no topo de Trilhas, para a trilha em que você estudou por último.
+- Em Menu › Biblioteca, as setas mudam a ordem das etapas da matéria.
+
+As trilhas de fases (TRF5, ENAC, véspera e as criadas por você) continuam iguais, agora no mesmo caminho visual. Backups antigos importam normalmente; os campos novos (ordem das etapas e desafio concluído) são opcionais.
+
 ## Mori 10.0 — Trilhas do TRF5 (Juiz Federal, XVI Concurso)
 
 **14 trilhas, uma por matéria do edital**, no grupo "TRF5 · Juiz Federal", no topo de Trilhas:

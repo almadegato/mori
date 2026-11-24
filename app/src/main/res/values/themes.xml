@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <style name="MoriTheme" parent="@android:style/Theme.Material.NoActionBar">
+  <!-- Tema claro (Memento). Com um tema claro/noturno, o WebView informa ao app o modo do sistema (prefers-color-scheme). -->
+  <style name="MoriTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
     <item name="android:windowBackground">@color/mori_bg</item>
     <item name="android:statusBarColor">@color/mori_bg</item>
     <item name="android:navigationBarColor">@color/mori_bg</item>
+    <item name="android:windowLightStatusBar">true</item>
   </style>
 </resources>
