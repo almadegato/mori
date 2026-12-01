@@ -8,37 +8,37 @@ PRIO 8
 DESTAQUE Prioridade 8: ordem econômica, concorrência e análise econômica do direito; João Luís Matias ★
 
 FASE quiz Ordem econômica constitucional
-### Art. 170
+### Art. 170 da CF
 - **Fundamentos**: valorização do trabalho humano e **livre iniciativa**. **Fim**: existência digna, conforme os ditames da justiça social.
 - **Princípios**: soberania nacional; propriedade privada; **função social da propriedade**; livre concorrência; defesa do consumidor; defesa do meio ambiente (inclusive tratamento diferenciado conforme o impacto ambiental); redução das desigualdades; busca do pleno emprego; tratamento favorecido às empresas de pequeno porte.
 - É assegurado o livre exercício de qualquer atividade econômica, independentemente de autorização, salvo nos casos previstos em lei.
 
 ### Estado na economia
-- **Art. 173**: exploração direta só por **imperativos da segurança nacional** ou **relevante interesse coletivo**, definidos em lei. Estatais sujeitas ao regime das empresas privadas, inclusive quanto a obrigações trabalhistas e tributárias (Lei 13.303/2016).
-- **Art. 174**: Estado como agente **normativo e regulador**: fiscalização, incentivo e planejamento, este **determinante** para o setor público e **indicativo** para o privado.
-- **Art. 175**: serviços públicos, diretamente ou por concessão ou permissão, **sempre por licitação**.
-- **Art. 177**: monopólio da União sobre petróleo, gás natural e minérios nucleares (exceto radioisótopos para pesquisa, uso médico, agrícola e industrial).
+- **Art. 173 da CF**: exploração direta só por **imperativos da segurança nacional** ou **relevante interesse coletivo**, definidos em lei. Estatais sujeitas ao regime das empresas privadas, inclusive quanto a obrigações trabalhistas e tributárias (Lei 13.303/2016).
+- **Art. 174 da CF**: Estado como agente **normativo e regulador**: fiscalização, incentivo e planejamento, este **determinante** para o setor público e **indicativo** para o privado.
+- **Art. 175 da CF**: serviços públicos, diretamente ou por concessão ou permissão, **sempre por licitação**.
+- **Art. 177 da CF**: monopólio da União sobre petróleo, gás natural e minérios nucleares (exceto radioisótopos para pesquisa, uso médico, agrícola e industrial).
 Q O planejamento econômico do Estado é determinante para o setor público e indicativo para o setor privado.
 = Certo
-C: Art. 174 da CF.
+C: Art. 174 da CF: como agente normativo e regulador da atividade econômica, o Estado exercerá, na forma da lei, as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor público e indicativo para o setor privado.
 Q A exploração direta de atividade econômica pelo Estado só é permitida quando necessária:
 - ao equilíbrio orçamentário
 * aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei
 - à concorrência com empresas estrangeiras
 - à geração de empregos, por decreto
-C: Art. 173 da CF.
+C: Art. 173 da CF: ressalvados os casos previstos na Constituição, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei.
 Q A defesa do meio ambiente é princípio da ordem econômica e admite tratamento diferenciado conforme o impacto ambiental de produtos e serviços.
 = Certo
-C: Art. 170, VI.
+C: Art. 170, VI, da CF: é princípio da ordem econômica a defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto ambiental dos produtos e serviços e de seus processos de elaboração e prestação.
 Q A prestação de serviço público por concessão:
 - dispensa licitação se o concessionário for estatal
 * exige sempre licitação
 - é vedada nos serviços essenciais
 - depende de lei complementar
-C: Art. 175 da CF.
+C: Art. 175 da CF: incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre através de licitação, a prestação de serviços públicos.
 Q As empresas estatais que exploram atividade econômica podem gozar de privilégios fiscais não extensivos ao setor privado.
 = Errado
-C: Art. 173, § 2º.
+C: Art. 173, § 2º, da CF: as empresas públicas e as sociedades de economia mista não poderão gozar de privilégios fiscais não extensivos às do setor privado.
 
 FASE quiz Intervenção, regulação e liberdade econômica
 ### Formas de intervenção (Eros Grau)
@@ -54,7 +54,7 @@ FASE quiz Intervenção, regulação e liberdade econômica
 ### Lei de Liberdade Econômica (Lei 13.874/2019)
 - Presunção de **boa-fé** e de liberdade; intervenção **subsidiária e excepcional**.
 - Atividade de **baixo risco** dispensa atos públicos de liberação.
-- **Abuso do poder regulatório** (art. 4º): criar reserva de mercado, barreiras à entrada, exigir especificação técnica desnecessária etc.
+- **Abuso do poder regulatório** (art. 4º da Lei 13.874/2019): criar reserva de mercado, barreiras à entrada, exigir especificação técnica desnecessária etc.
 - **Aprovação tácita** quando a Administração não responde no prazo fixado.
 Q A concessão de incentivo fiscal para estimular investimentos em região menos desenvolvida é intervenção:
 - por absorção
@@ -73,10 +73,10 @@ Q Configura abuso do poder regulatório, segundo a Lei 13.874/2019:
 - exigir alvará de atividade de alto risco
 - fiscalizar a atividade a posteriori
 - fixar normas técnicas de segurança comprovadamente necessárias
-C: Art. 4º, I.
+C: Art. 4º, I, da Lei 13.874/2019: é dever da administração pública evitar o abuso do poder regulatório de maneira a, indevidamente, criar reserva de mercado ao favorecer, na regulação, grupo econômico ou profissional, em prejuízo dos demais concorrentes.
 Q A Análise de Impacto Regulatório deve preceder a edição de atos normativos de interesse geral pelas agências.
 = Certo
-C: Art. 6º da Lei 13.848/2019.
+C: Art. 6º da Lei 13.848/2019: a adoção e as propostas de alteração de atos normativos de interesse geral dos agentes econômicos, consumidores ou usuários dos serviços prestados serão, nos termos de regulamento, precedidas da realização de Análise de Impacto Regulatório (AIR).
 
 FASE mem Ordem econômica: conceitos
 P Planejamento econômico = Determinante ao setor público, indicativo ao privado
@@ -90,31 +90,31 @@ P Exploração direta pelo Estado = Segurança nacional ou relevante interesse c
 FASE quiz Direito da concorrência (Lei 12.529/2011)
 ### SBDC e infrações
 - **CADE**: Tribunal Administrativo, Superintendência-Geral e Departamento de Estudos Econômicos. A SEAE faz **advocacia da concorrência**.
-- **Infração** (art. 36): atos que tenham **por objeto ou possam produzir** os efeitos de limitar a concorrência, dominar mercado relevante, aumentar lucros arbitrariamente ou exercer abuso de posição dominante, **independentemente de culpa**.
+- **Infração** (art. 36 da Lei 12.529/2011): atos que tenham **por objeto ou possam produzir** os efeitos de limitar a concorrência, dominar mercado relevante, aumentar lucros arbitrariamente ou exercer abuso de posição dominante, **independentemente de culpa**.
 - Posição dominante presumida com **20%** do mercado relevante. A conquista de mercado por **maior eficiência** não é ilícita.
 - Multa de 0,1% a 20% do faturamento bruto. Decisões do CADE são título executivo extrajudicial, executado na **Justiça Federal** do DF ou da sede do executado.
 
 ### Concentrações e leniência
 - **Controle prévio** de atos de concentração: notificação obrigatória quando um grupo fatura ao menos **R$ 750 milhões** e outro ao menos **R$ 75 milhões** no Brasil. Consumar antes da aprovação é **gun jumping**.
-- **Acordo de leniência** (art. 86): ao primeiro que se apresenta e coopera; cumprido, extingue a punibilidade dos crimes contra a ordem econômica (cartel) e correlatos. **TCC** (termo de compromisso de cessação) também é possível.
+- **Acordo de leniência** (art. 86 da Lei 12.529/2011): ao primeiro que se apresenta e coopera; cumprido, extingue a punibilidade dos crimes contra a ordem econômica (cartel) e correlatos. **TCC** (termo de compromisso de cessação) também é possível.
 Q A responsabilidade por infração à ordem econômica independe de culpa.
 = Certo
-C: Art. 36 da Lei 12.529/2011.
+C: Art. 36 da Lei 12.529/2011: constituem infração da ordem econômica, independentemente de culpa, os atos sob qualquer forma manifestados que tenham por objeto ou possam produzir os efeitos de limitar a concorrência, dominar mercado relevante, aumentar arbitrariamente os lucros ou exercer de forma abusiva posição dominante, ainda que tais efeitos não sejam alcançados.
 Q Presume-se posição dominante quando a empresa controla, no mercado relevante, ao menos:
 - 10%
 * 20%
 - 30%
 - 50%
-C: Art. 36, § 2º.
+C: Art. 36, § 2º, da Lei 12.529/2011: presume-se posição dominante sempre que uma empresa ou grupo de empresas for capaz de alterar unilateral ou coordenadamente as condições de mercado ou quando controlar 20% ou mais do mercado relevante, podendo o CADE alterar esse percentual para setores específicos.
 Q A conquista de mercado resultante de processo natural fundado na maior eficiência caracteriza abuso de posição dominante.
 = Errado
-C: Art. 36, § 1º.
+C: Art. 36, § 1º, da Lei 12.529/2011: a conquista de mercado resultante de processo natural fundado na maior eficiência de agente econômico em relação a seus competidores não caracteriza o ilícito de dominar mercado relevante.
 Q Cumprido o acordo de leniência celebrado com o CADE, quanto aos crimes contra a ordem econômica:
 - a pena é reduzida de 1/3
 * extingue-se a punibilidade
 - o MP pode denunciar normalmente
 - só há redução da multa administrativa
-C: Art. 87, parágrafo único.
+C: Art. 87, parágrafo único, da Lei 12.529/2011: cumprido o acordo de leniência pelo agente, extingue-se automaticamente a punibilidade dos crimes contra a ordem econômica (Lei 8.137/1990) e dos demais crimes diretamente relacionados à prática de cartel.
 Q A execução das decisões do CADE é promovida na Justiça estadual do domicílio do executado.
 = Errado
 C: Na Justiça Federal do DF ou da sede do executado (art. 97 da Lei 12.529/2011).
@@ -165,7 +165,7 @@ FASE boss Chefe da metade: Econômico e Consumidor
 
 FASE quiz Função social da empresa e direitos humanos ★
 ### Função social
-- Tese de João Luís Matias: a **função social da empresa** é corolário da **função social da propriedade** (art. 170, III), aplicada aos bens de produção.
+- Tese de João Luís Matias: a **função social da empresa** é corolário da **função social da propriedade** (art. 170, III, da CF), aplicada aos bens de produção.
 - Manifestações: **preservação da empresa** na recuperação judicial (art. 47 da Lei 11.101), função social do contrato (art. 421 do CC), proteção ao consumidor, ao meio ambiente e ao trabalho.
 - **Tutela externa do crédito**: o terceiro que induz o inadimplemento contratual responde (**terceiro ofensor**; Enunciado 21 da Jornada de Direito Civil; art. 608 do CC).
 
@@ -174,7 +174,7 @@ FASE quiz Função social da empresa e direitos humanos ★
 - No Brasil, o Decreto 9.571/2018 traz diretrizes nacionais sobre empresas e direitos humanos, de adoção **voluntária** pelas empresas.
 Q Para a doutrina citada, a função social da empresa decorre da função social da propriedade dos bens de produção.
 = Certo
-C: Art. 170, III, da CF.
+C: Art. 170, III, da CF: a ordem econômica observa o princípio da função social da propriedade, que a doutrina estende aos bens de produção e, por consequência, à empresa.
 Q Os três pilares dos Princípios Orientadores da ONU sobre empresas e direitos humanos são:
 * proteger, respeitar e reparar
 - prevenir, punir e reparar
@@ -192,15 +192,15 @@ Q O terceiro que alicia prestador de serviços para que descumpra contrato escri
 C: Art. 608 do CC: tutela externa do crédito.
 Q A preservação da empresa, sua função social e o estímulo à atividade econômica são objetivos expressos da recuperação judicial.
 = Certo
-C: Art. 47 da Lei 11.101/2005.
+C: Art. 47 da Lei 11.101/2005: a recuperação judicial tem por objetivo viabilizar a superação da crise econômico-financeira do devedor, a fim de permitir a manutenção da fonte produtora, do emprego dos trabalhadores e dos interesses dos credores, promovendo a preservação da empresa, sua função social e o estímulo à atividade econômica.
 
 FASE quiz CDC: relação de consumo e direitos básicos
 ### Quem é consumidor
-- **Consumidor** (art. 2º): destinatário final. O STJ adota o **finalismo aprofundado**: a pessoa jurídica ou profissional pode ser consumidor se comprovada a **vulnerabilidade**.
-- **Equiparados**: coletividade (art. 2º, parágrafo único), vítimas do acidente de consumo (**bystander**, art. 17) e expostos às práticas comerciais (art. 29).
+- **Consumidor** (art. 2º do CDC): destinatário final. O STJ adota o **finalismo aprofundado**: a pessoa jurídica ou profissional pode ser consumidor se comprovada a **vulnerabilidade**.
+- **Equiparados**: coletividade (art. 2º, parágrafo único, do CDC), vítimas do acidente de consumo (**bystander**, art. 17 do CDC) e expostos às práticas comerciais (art. 29 do CDC).
 - **CDC aplica-se**: instituições financeiras (Súmula 297 do STJ); entidades **abertas** de previdência complementar, não às fechadas (Súmula 563); planos de saúde, salvo **autogestão** (Súmula 608).
 
-### Direitos básicos (art. 6º)
+### Direitos básicos (art. 6º do CDC)
 - Informação adequada, proteção contra publicidade enganosa e abusiva, modificação de cláusulas desproporcionais e revisão por fatos supervenientes.
 - **Inversão do ônus da prova** a critério do juiz (**ope judicis**), quando verossímil a alegação ou hipossuficiente o consumidor.
 - Lei 14.181/2021: garantia de práticas de crédito responsável e preservação do **mínimo existencial**.
@@ -221,27 +221,27 @@ Q O CDC aplica-se aos planos de saúde, exceto:
 * os administrados por entidades de autogestão
 - os contratados antes de 1998
 - os odontológicos
-C: Súmula 608 do STJ.
+C: Súmula 608 do STJ: aplica-se o CDC aos contratos de plano de saúde, salvo os administrados por entidades de autogestão.
 Q Para o STJ, a pessoa jurídica pode ser considerada consumidora quando demonstrada sua vulnerabilidade, ainda que use o produto em sua atividade.
 = Certo
 C: Finalismo aprofundado (mitigado).
 
 FASE quiz Responsabilidade civil no CDC
 ### Fato e vício
-- **Fato do produto ou serviço** (arts. 12 a 14): responsabilidade **objetiva**; o comerciante responde **subsidiariamente** (art. 13). **Profissional liberal**: responsabilidade **subjetiva** (art. 14, § 4º).
-- **Vício** (arts. 18 a 20): responsabilidade **solidária** de toda a cadeia; o fornecedor tem **30 dias** para sanar; depois, o consumidor escolhe entre substituição, restituição ou abatimento.
+- **Fato do produto ou serviço** (arts. 12 a 14 do CDC): responsabilidade **objetiva**; o comerciante responde **subsidiariamente** (art. 13 do CDC). **Profissional liberal**: responsabilidade **subjetiva** (art. 14, § 4º, do CDC).
+- **Vício** (arts. 18 a 20 do CDC): responsabilidade **solidária** de toda a cadeia; o fornecedor tem **30 dias** para sanar; depois, o consumidor escolhe entre substituição, restituição ou abatimento.
 - **Prazos**: decadência de **30 dias** (não duráveis) e **90 dias** (duráveis) para reclamar do vício; aparente, desde a entrega; oculto, desde que evidenciado. **Prescrição de 5 anos** para a reparação pelo fato.
 - **Fortuito interno**: fraudes e delitos de terceiros em operações bancárias não afastam a responsabilidade (Súmula 479 do STJ).
-- **Desconsideração** (art. 28, § 5º): **teoria menor**, basta o obstáculo ao ressarcimento.
+- **Desconsideração** (art. 28, § 5º, do CDC): **teoria menor**, basta o obstáculo ao ressarcimento.
 Q O comerciante responde solidariamente, em qualquer caso, pelo fato do produto.
 = Errado
-C: Responde subsidiariamente, nas hipóteses do art. 13.
+C: O comerciante responde subsidiariamente. Art. 13 do CDC: o comerciante é igualmente responsável quando o fabricante, o construtor, o produtor ou o importador não puderem ser identificados, quando o produto for fornecido sem identificação clara desses sujeitos ou quando não conservar adequadamente os produtos perecíveis.
 Q O prazo para reclamar de vício aparente em produto durável é de:
 - 30 dias
 * 90 dias
 - 1 ano
 - 5 anos
-C: Art. 26, II, do CDC.
+C: Art. 26, II, do CDC: o direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em 90 dias, tratando-se de fornecimento de serviço e de produtos duráveis.
 Q As instituições financeiras respondem objetivamente pelos danos de fraudes praticadas por terceiros em operações bancárias.
 = Certo
 C: Súmula 479 do STJ (fortuito interno).
@@ -250,10 +250,10 @@ Q A responsabilidade pessoal do profissional liberal pelo fato do serviço é:
 * subjetiva, apurada mediante culpa
 - inexistente
 - solidária com o hospital, sempre objetiva
-C: Art. 14, § 4º.
+C: Art. 14, § 4º, do CDC: a responsabilidade pessoal dos profissionais liberais será apurada mediante a verificação de culpa.
 Q O CDC adota a teoria menor da desconsideração da personalidade jurídica.
 = Certo
-C: Art. 28, § 5º.
+C: Art. 28, § 5º, do CDC: também poderá ser desconsiderada a pessoa jurídica sempre que sua personalidade for, de alguma forma, obstáculo ao ressarcimento de prejuízos causados aos consumidores (teoria menor).
 
 FASE mem Prazos do CDC
 P Vício em produto não durável = 30 dias para reclamar
@@ -266,18 +266,18 @@ P Vício oculto = Prazo conta de quando se evidencia
 
 FASE quiz Práticas, contratos e superendividamento
 ### Práticas e cláusulas
-- **Oferta** vincula (art. 30). **Venda casada** é abusiva (art. 39, I). Produto enviado sem solicitação equivale a **amostra grátis**.
-- **Cobrança indevida**: repetição **em dobro** (art. 42, parágrafo único) quando a cobrança contraria a **boa-fé objetiva**, independentemente de má-fé (STJ, EAREsp 676.608).
-- **Cláusulas abusivas** são nulas (art. 51), mas, nos contratos **bancários**, o juiz não as conhece de ofício (Súmula 381 do STJ).
-- **Arrependimento** (art. 49): 7 dias para compras fora do estabelecimento.
-- **Cadastros** (art. 43): comunicação prévia ao consumidor, a cargo do mantenedor (Súmula 359); anotação legítima preexistente afasta o dano moral (Súmula 385).
+- **Oferta** vincula (art. 30 do CDC). **Venda casada** é abusiva (art. 39, I, do CDC). Produto enviado sem solicitação equivale a **amostra grátis**.
+- **Cobrança indevida**: repetição **em dobro** (art. 42, parágrafo único, do CDC) quando a cobrança contraria a **boa-fé objetiva**, independentemente de má-fé (STJ, EAREsp 676.608).
+- **Cláusulas abusivas** são nulas (art. 51 do CDC), mas, nos contratos **bancários**, o juiz não as conhece de ofício (Súmula 381 do STJ).
+- **Arrependimento** (art. 49 do CDC): 7 dias para compras fora do estabelecimento.
+- **Cadastros** (art. 43 do CDC): comunicação prévia ao consumidor, a cargo do mantenedor (Súmula 359); anotação legítima preexistente afasta o dano moral (Súmula 385).
 
 ### Superendividamento (Lei 14.181/2021)
 - Impossibilidade manifesta de pagar dívidas de consumo sem comprometer o **mínimo existencial**.
 - Processo de **repactuação** com todos os credores em audiência conciliatória; plano de até 5 anos.
 Q Nos contratos bancários, o julgador pode conhecer de ofício da abusividade das cláusulas.
 = Errado
-C: Súmula 381 do STJ.
+C: Súmula 381 do STJ: nos contratos bancários, é vedado ao julgador conhecer, de ofício, da abusividade das cláusulas.
 Q Para o STJ, a repetição em dobro do indébito no CDC:
 - exige prova de má-fé do fornecedor
 * cabe quando a cobrança indevida contraria a boa-fé objetiva, independentemente de má-fé
@@ -292,10 +292,10 @@ Q A notificação prévia do consumidor antes da inscrição em cadastro de inad
 * ao órgão mantenedor do cadastro
 - ao juiz
 - ao Procon
-C: Súmula 359 do STJ.
+C: Súmula 359 do STJ: cabe ao órgão mantenedor do cadastro de proteção ao crédito a notificação do devedor antes de proceder à inscrição.
 Q A repactuação de dívidas no superendividamento busca preservar o mínimo existencial do consumidor.
 = Certo
-C: Lei 14.181/2021.
+C: Lei 14.181/2021 (arts. 104-A a 104-C do CDC): na repactuação de dívidas do consumidor superendividado, o plano de pagamento preserva o mínimo existencial, nos termos da regulamentação, com prazo máximo de 5 anos.
 
 FASE quiz Consumidor na Justiça Federal e tutela coletiva
 ### Competência
@@ -306,14 +306,14 @@ FASE quiz Consumidor na Justiça Federal e tutela coletiva
 ### Tutela coletiva (CDC)
 - Interesses **difusos** (indivisíveis, titulares indeterminados ligados por circunstância de fato), **coletivos** (indivisíveis, grupo ligado por relação jurídica base) e **individuais homogêneos** (divisíveis, origem comum).
 - Associação constituída há **1 ano** (requisito dispensável pelo juiz).
-- **Coisa julgada** secundum eventum litis; a ação coletiva não induz litispendência para as individuais (art. 104).
+- **Coisa julgada** secundum eventum litis; a ação coletiva não induz litispendência para as individuais (art. 104 do CDC).
 - **Art. 16 da Lei 7.347/1985** (limite territorial da sentença) é inconstitucional (Tema 1.075 do STF).
 Q Ação de consumidor contra concessionária de telefonia, sem participação da Anatel, tramita na:
 * Justiça estadual
 - Justiça Federal
 - Justiça Federal, por envolver serviço público federal
 - Justiça do DF
-C: Súmula Vinculante 27.
+C: Súmula Vinculante 27: compete à Justiça estadual julgar causas entre consumidor e concessionária de serviço público de telefonia, quando a Anatel não seja litisconsorte passiva necessária, assistente nem opoente.
 Q Direitos individuais homogêneos são indivisíveis e têm titulares indeterminados.
 = Errado
 C: São divisíveis e de origem comum; a descrição corresponde aos difusos (art. 81 do CDC).
@@ -325,10 +325,10 @@ Q O requisito de pré-constituição há um ano para a associação propor açã
 * pode ser dispensado pelo juiz quando houver manifesto interesse social
 - não existe no CDC
 - só vale para o MP
-C: Art. 82, § 1º, do CDC.
+C: Art. 82, § 1º, do CDC: o requisito da pré-constituição pode ser dispensado pelo juiz, nas ações coletivas, quando haja manifesto interesse social evidenciado pela dimensão ou característica do dano, ou pela relevância do bem jurídico a ser protegido.
 Q A ação coletiva induz litispendência para as ações individuais com o mesmo objeto.
 = Errado
-C: Art. 104 do CDC.
+C: Art. 104 do CDC: as ações coletivas não induzem litispendência para as ações individuais, mas os efeitos da coisa julgada coletiva não beneficiarão os autores das ações individuais se não for requerida a suspensão destas no prazo de 30 dias, a contar da ciência, nos autos, do ajuizamento da ação coletiva.
 
 FASE quiz Apostas da comissão ★
 ### Casos no estilo da prova
@@ -349,7 +349,7 @@ Q Uma das empresas de um cartel procura o CADE, confessa e coopera antes das dem
 - ficar imune só na esfera penal
 - negociar com o MP, mas não com o CADE
 - obter perdão judicial automático
-C: Arts. 86 e 87 da Lei 12.529/2011.
+C: Arts. 86 e 87 da Lei 12.529/2011: o CADE pode celebrar acordo de leniência com a empresa que for a primeira a se qualificar e cooperar efetivamente com as investigações; cumprido o acordo, extingue-se automaticamente a punibilidade dos crimes contra a ordem econômica e dos diretamente relacionados ao cartel.
 Q Uma indústria compra insumos de fornecedores flagrados usando trabalho análogo ao de escravo. Pelos Princípios Orientadores da ONU, ela:
 - não tem responsabilidade, por não ser empregadora
 * deve exercer devida diligência em sua cadeia e agir para prevenir e mitigar os impactos

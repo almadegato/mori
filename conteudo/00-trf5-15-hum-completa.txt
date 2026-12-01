@@ -212,7 +212,7 @@ Q A palavra "direito" é termo equívoco, pois designa realidades sem qualquer r
 C: É análogo: plurívoco, mas com ponto de conexão entre os sentidos.
 Q Pelo CPC, o juiz pode decidir por equidade sempre que entender que a lei leva a resultado injusto.
 = Errado
-C: Art. 140, parágrafo único: só nos casos previstos em lei.
+C: Art. 140, parágrafo único, do CPC: o juiz só decidirá por equidade nos casos previstos em lei.
 
 FASE quiz Interpretação: do silogismo à lógica do razoável
 ### Hermenêutica, interpretação e silogismo
@@ -554,7 +554,7 @@ FASE quiz Opinião pública, mídia e redes sociais
 - Vale para magistrados **afastados ou em disponibilidade**; **não** se aplica a dirigentes de **associações de classe** durante o mandato.
 Q A Resolução CNJ 305/2019 se aplica também aos magistrados afastados por questões disciplinares ou em disponibilidade.
 = Certo
-C: Art. 5º. Não se aplica aos dirigentes de associações de classe, no exercício do mandato.
+C: Art. 5º da Res. CNJ 305/2019: as regras se aplicam também aos magistrados afastados ou em disponibilidade, mas não aos dirigentes de associações de classe, no exercício do mandato.
 Q O uso de pseudônimo nas redes sociais afasta a incidência das limitações éticas do magistrado.
 = Errado
 C: Pseudônimo não isenta dos limites éticos nem das normas vigentes.
@@ -563,7 +563,7 @@ Q Segundo a Resolução CNJ 305/2019, é permitido ao magistrado nas redes socia
 - receber patrocínio para divulgar produto, se fora do horário de expediente
 * manifestar-se sobre projetos e programas de governo e processos legislativos, sem caráter político-partidário
 - comentar decisão de colega em processo ainda pendente
-C: Art. 4º, § 1º. As demais condutas são vedadas.
+C: Art. 4º, § 1º, da Res. CNJ 305/2019: não caracteriza atividade político-partidária a manifestação sobre projetos e programas de governo, processos legislativos ou outras questões de interesse público, desde que sem caráter político-partidário. As demais condutas são vedadas.
 Q Para a sociologia jurídica, a opinião pública é a soma aritmética das opiniões individuais e deve orientar a decisão judicial.
 = Errado
 C: É um produto coletivo estabilizado, distinto da soma; o juiz não se submete a ela.
@@ -722,7 +722,7 @@ Q O modelo multiportas (multi-door courthouse) foi proposto por Frank Sander, em
 C: Adotado no Brasil pela Res. CNJ 125/2010 e pelo CPC/2015.
 Q Os CEJUSCs devem abranger obrigatoriamente os setores de solução pré-processual, processual e de cidadania.
 = Certo
-C: Res. CNJ 125/2010, art. 10.
+C: Art. 10 da Res. CNJ 125/2010: cada CEJUSC deverá obrigatoriamente abranger setor de solução de conflitos pré-processual, setor de solução de conflitos processual e setor de cidadania.
 Q O pluralismo jurídico, estudado por Boaventura de Sousa Santos em Pasárgada, reafirma o monopólio estatal da produção do direito.
 = Errado
 C: Ao contrário: reconhece normas não estatais coexistindo com as estatais.
@@ -787,7 +787,7 @@ FASE quiz Psicologia, psiquiatria e o juiz
 ### Psicologia jurídica, judiciária e psiquiatria forense
 - **Psicologia jurídica** (ou forense): campo amplo de interseção entre psicologia e direito (avaliações, perícias, pareceres, políticas preventivas).
 - **Psicologia judiciária**: ramo da jurídica voltado ao **comportamento dos sujeitos no processo** (juiz, partes, advogados, testemunhas).
-- **Psiquiatria**: especialidade **médica**; diagnostica, trata e **prescreve**. A **psiquiatria forense** traduz o quadro psicopatológico para o direito (imputabilidade, CP art. 26; estado puerperal no infanticídio, art. 123).
+- **Psiquiatria**: especialidade **médica**; diagnostica, trata e **prescreve**. A **psiquiatria forense** traduz o quadro psicopatológico para o direito (imputabilidade, CP art. 26; estado puerperal no infanticídio, art. 123 do CP).
 - **Psicanálise** (Freud): método de investigação do inconsciente.
 - O laudo **subsidia, mas não substitui** a decisão: a conclusão jurídica sobre a imputabilidade é do **juiz**. **Não há prevalência abstrata** da prova técnica sobre a testemunhal.
 
@@ -795,7 +795,7 @@ FASE quiz Psicologia, psiquiatria e o juiz
 - O juiz não atua no vazio social: tem experiências, valores e vieses. Não se exige **neutralidade** (mito iluminista do juiz "boca da lei"), mas **imparcialidade**. A **consciência dos próprios vieses** protege a imparcialidade.
 - Imparcialidade **subjetiva** (foro íntimo, ausência de pré-juízos) e **objetiva** (garantias visíveis que afastem dúvida razoável).
 - Relação com a mídia: **transparência**, consciência do **papel contramajoritário** e observância dos **deveres legais**.
-- Código de Ética, art. 12: com a imprensa, conduta **prudente e equitativa**; não opinar sobre **processo pendente**, seu ou de outrem, nem depreciar decisões, salvo crítica nos autos, doutrinária ou no magistério (também LOMAN, art. 36, III). Art. 13: evitar a busca **desmesurada por reconhecimento social** e a **autopromoção**.
+- Código de Ética, art. 12: com a imprensa, conduta **prudente e equitativa**; não opinar sobre **processo pendente**, seu ou de outrem, nem depreciar decisões, salvo crítica nos autos, doutrinária ou no magistério (também LOMAN, art. 36, III). Art. 13 do Código de Ética da Magistratura: evitar a busca **desmesurada por reconhecimento social** e a **autopromoção**.
 Q A psicologia judiciária é ramo da psicologia jurídica que estuda o comportamento dos sujeitos no processo judicial.
 = Certo
 C: A psicologia jurídica é o campo mais amplo de interseção com o direito.
@@ -813,7 +813,7 @@ Q Do juiz se exige neutralidade absoluta, entendida como ausência de valores e 
 C: A neutralidade é mito; exige-se imparcialidade, apoiada na consciência dos próprios vieses.
 Q Segundo o Código de Ética da Magistratura, o magistrado pode, em entrevista, criticar a sentença de colega em processo ainda pendente, desde que de forma respeitosa.
 = Errado
-C: Art. 12, II: só a crítica nos autos, doutrinária ou no magistério.
+C: Art. 12, II, do Código de Ética da Magistratura Nacional: o magistrado deve abster-se de emitir opinião sobre processo pendente de julgamento, seu ou de outrem, ou juízo depreciativo sobre despachos, votos, sentenças ou acórdãos, ressalvada a crítica nos autos, doutrinária ou no exercício do magistério.
 
 FASE quiz Antimanicomial e execução penal
 ### Política antimanicomial (Res. CNJ 487/2023) ★
@@ -825,7 +825,7 @@ FASE quiz Antimanicomial e execução penal
 ### Psicologia na execução penal
 - Individualização da pena vai até o fim da execução. **Comissão Técnica de Classificação** (LEP, art. 7º): diretor, 2 chefes de serviço, **psiquiatra, psicólogo e assistente social**.
 - **Exame criminológico** (LEP, art. 8º): obrigatório para o regime **fechado** na classificação; facultativo no semiaberto.
-- **Lei 14.843/2024**: o art. 112, § 1º, passou a exigir os **resultados do exame criminológico** para a **progressão**. Norma mais gravosa: **não retroage** a fatos anteriores. STF, **Tema 1.408** (RE 1.536.743), mérito pendente.
+- **Lei 14.843/2024**: o art. 112, § 1º, da LEP, passou a exigir os **resultados do exame criminológico** para a **progressão**. Norma mais gravosa: **não retroage** a fatos anteriores. STF, **Tema 1.408** (RE 1.536.743), mérito pendente.
 - Para fatos anteriores: exame só por **decisão fundamentada** no caso concreto (**SV 26**; **Súmula 439 do STJ**).
 Q A Resolução CNJ 487/2023, que instituiu a Política Antimanicomial do Poder Judiciário, tem origem no cumprimento da sentença da Corte IDH no caso:
 - Gomes Lund
@@ -835,7 +835,7 @@ Q A Resolução CNJ 487/2023, que instituiu a Política Antimanicomial do Poder 
 C: Primeira condenação do Brasil pela Corte IDH, envolvendo morte em clínica psiquiátrica.
 Q Pela política antimanicomial, a internação é medida excepcional, preferencialmente em leito de saúde mental de hospital geral, e não em instituição asilar.
 = Certo
-C: Lei 10.216/2001 e Res. CNJ 487/2023.
+C: Lei 10.216/2001 (art. 4º): a internação só é indicada quando os recursos extra-hospitalares se mostrarem insuficientes, e é vedada em instituições com características asilares. A Res. CNJ 487/2023 aplica essa política antimanicomial ao processo penal.
 Q A exigência de exame criminológico para a progressão, trazida pela Lei 14.843/2024, aplica-se aos crimes cometidos antes da sua vigência, por ser norma processual.
 = Errado
 C: Tem natureza mista e é mais gravosa: não retroage. Tema 1.408 do STF.
@@ -844,7 +844,7 @@ Q Para fatos anteriores à Lei 14.843/2024, o exame criminológico pode ser exig
 * pelas peculiaridades do caso, em decisão motivada
 - apenas a pedido do Ministério Público
 - nunca, por ter sido abolido em 2003
-C: Súmula 439 do STJ e Súmula Vinculante 26.
+C: Súmula 439 do STJ: admite-se o exame criminológico pelas peculiaridades do caso, desde que em decisão motivada. Súmula Vinculante 26: na progressão de regime por crime hediondo ou equiparado, o juízo da execução observará a inconstitucionalidade do art. 2º da Lei 8.072/1990, podendo determinar, de modo fundamentado, a realização de exame criminológico.
 Q Integram a Comissão Técnica de Classificação, entre outros, um psiquiatra, um psicólogo e um assistente social.
 = Certo
 C: LEP, art. 7º, para condenados a pena privativa de liberdade.
@@ -854,7 +854,7 @@ FASE quiz Alienação parental e depoimento especial
 - Interferência na **formação psicológica** da criança, promovida ou induzida por **genitor, avós** ou quem tenha a guarda, para que **repudie** o outro genitor ou prejudique o vínculo.
 - Formas exemplificativas: campanha de desqualificação, dificultar contato e convivência, omitir informações escolares e médicas, **falsa denúncia**, mudança injustificada de domicílio.
 - Indício: tramitação **prioritária**, medidas provisórias urgentes, **visitação assistida** mínima (salvo risco atestado). **Perícia psicológica ou biopsicossocial** em **90 dias**.
-- Medidas (art. 6º): advertência, ampliar a convivência do alienado, **multa**, acompanhamento psicológico, guarda **compartilhada ou invertida**, fixação cautelar do domicílio. A **suspensão da autoridade parental** saiu do rol com a **Lei 14.340/2022**.
+- Medidas (art. 6º da Lei 12.318/2010): advertência, ampliar a convivência do alienado, **multa**, acompanhamento psicológico, guarda **compartilhada ou invertida**, fixação cautelar do domicílio. A **suspensão da autoridade parental** saiu do rol com a **Lei 14.340/2022**.
 - É **ilícito civil**, não crime. Recurso: decisão **incidental** no curso do processo → **agravo de instrumento**; decidida na sentença → **apelação** (STJ: erro grosseiro trocar).
 - STF (2024): é constitucional lei municipal de iniciativa parlamentar sobre políticas de combate à alienação parental.
 
@@ -865,10 +865,10 @@ FASE quiz Alienação parental e depoimento especial
 - Formas de violência: física, psicológica (inclui **alienação parental** e exposição a crime violento contra a família), sexual, **institucional** (inclusive a **revitimização**) e patrimonial.
 Q Declarado indício de alienação parental, o perito tem prazo de 90 dias para apresentar o laudo, prorrogável só por autorização judicial justificada.
 = Certo
-C: Lei 12.318/2010, art. 5º, § 3º.
+C: Art. 5º, § 3º, da Lei 12.318/2010: o perito ou a equipe multidisciplinar terá prazo de 90 dias para apresentar o laudo, prorrogável exclusivamente por autorização judicial baseada em justificativa circunstanciada.
 Q A alienação parental é crime previsto no Código Penal, punido com detenção.
 = Errado
-C: É ilícito civil, que fere o direito à convivência familiar saudável e autoriza medidas do art. 6º.
+C: É ilícito civil, que fere o direito à convivência familiar saudável e autoriza as medidas do art. 6º da Lei 12.318/2010.
 Q A decisão que resolve incidentalmente, no curso do processo, a alegação de alienação parental é impugnável por:
 - apelação
 * agravo de instrumento
@@ -883,7 +883,7 @@ Q Para a Lei 13.431/2017, a revitimização praticada por instituição pública
 - patrimonial
 * institucional
 - moral
-C: Art. 4º, IV.
+C: Art. 4º, IV, da Lei 13.431/2017: violência institucional é a praticada por instituição pública ou conveniada, inclusive quando gerar revitimização.
 
 FASE quiz Assédio sexual, assédio moral e bullying
 ### Assédio sexual
@@ -909,7 +909,7 @@ Q O assédio moral em que o subordinado hostiliza o superior é chamado de:
 C: O descendente parte do chefe; o horizontal, de colegas.
 Q A violência vicária, incluída na Lei Maria da Penha em 2026, é a praticada contra filhos, parentes ou rede de apoio da mulher com o objetivo de atingi-la.
 = Certo
-C: Art. 7º, VI, da Lei 11.340/2006 (Lei 15.384/2026).
+C: Art. 7º, VI, da Lei 11.340/2006 (incluído pela Lei 15.384/2026): violência vicária é a praticada contra filhos, parentes ou pessoas da rede de apoio da mulher com o objetivo de atingi-la.
 Q A Lei 13.185/2015 privilegia a punição dos agressores como principal forma de combate ao bullying.
 = Errado
 C: Busca evitar, tanto quanto possível, a punição, privilegiando a responsabilização e a mudança de comportamento.
@@ -923,16 +923,16 @@ FASE quiz Resolução CNJ 351/2020 e a reforma de 2026
 - **Assédio moral organizacional**: processo contínuo de condutas abusivas amparado em **estratégias organizacionais ou métodos gerenciais** (engajamento intensivo ou exclusão).
 - **Assédio sexual**: conduta de conotação sexual **contra a vontade** de alguém (verbal, não verbal ou física).
 - **Discriminação**: distinção, exclusão, restrição ou preferência por raça, gênero, religião, deficiência, orientação sexual etc.
-- A notícia pode ser feita por **qualquer pessoa** (vítima ou quem saiba dos fatos). Resguarda-se **sigilo e confidencialidade**; **vedado o anonimato** (art. 14).
+- A notícia pode ser feita por **qualquer pessoa** (vítima ou quem saiba dos fatos). Resguarda-se **sigilo e confidencialidade**; **vedado o anonimato** (art. 14 da Res. CNJ 351/2020).
 - **Comissões** de prevenção e enfrentamento em cada tribunal; capacitação contínua.
 ▸ Reforma da Res. CNJ 671/2026
 - **Amplitude**: alcança estagiários, aprendizes, voluntários e **terceirizados**, por qualquer meio.
 - **Notícia**: qualquer comunicação, **formal ou informal**, de **qualquer pessoa**.
 - Vítima e noticiado em instâncias distintas: a comissão da instância da **vítima** faz o **acolhimento inicial**.
-- **Vedação à retaliação** (art. 21) contra noticiante, vítima e testemunha de boa-fé (lotação, avaliação, PAD sem indícios). Havendo **indícios objetivos** de retaliação, a **Administração** deve provar motivação legítima.
+- **Vedação à retaliação** (art. 21 da Res. CNJ 351/2020) contra noticiante, vítima e testemunha de boa-fé (lotação, avaliação, PAD sem indícios). Havendo **indícios objetivos** de retaliação, a **Administração** deve provar motivação legítima.
 Q Segundo a Resolução CNJ 351/2020, o assédio moral se configura independentemente da intenção do agente.
 = Certo
-C: Art. 2º, I (redação da Res. 518/2023).
+C: Art. 2º, I, da Res. CNJ 351/2020 (redação da Res. CNJ 518/2023): o assédio moral se configura independentemente da intenção do agente.
 Q A notícia de assédio no Poder Judiciário pode ser apresentada:
 - só pela vítima, por escrito
 - só pelo superior hierárquico da vítima
@@ -965,8 +965,8 @@ FASE quiz Conflito, negociação e a Resolução 125
 ### Resolução CNJ 125/2010
 - Política Judiciária Nacional de **tratamento adequado dos conflitos**: acesso à **ordem jurídica justa**.
 - **NUPEMEC** (núcleo central) e **CEJUSC**. A **Res. 672/2026** reforçou os CEJUSCs como **unidades judiciárias especializadas**, integradas aos sistemas eletrônicos, com **plano de gestão** aprovado pelo NUPEMEC.
-- STF: é constitucional o art. 11, que admite membros do MP, defensores, procuradores e advogados nos CEJUSCs.
-- CPC: o Estado promoverá, **sempre que possível**, a solução consensual (art. 3º, §§ 2º e 3º).
+- STF: é constitucional o art. 11 da Res. CNJ 125/2010, que admite membros do MP, defensores, procuradores e advogados nos CEJUSCs.
+- CPC: o Estado promoverá, **sempre que possível**, a solução consensual (art. 3º, §§ 2º e 3º, do CPC).
 Q Na negociação distributiva, as partes buscam ampliar os ganhos de ambas, numa lógica cooperativa.
 = Errado
 C: Distributiva é barganha por bem fixo (ganha-perde). A cooperativa é a integrativa.
@@ -994,16 +994,16 @@ FASE quiz Mediação, conciliação e arbitragem
 
 ### Lei de Mediação (Lei 13.140/2015)
 - Mediação: atividade técnica de **terceiro imparcial sem poder decisório**.
-- Princípios (art. 2º): **imparcialidade**, **isonomia**, **oralidade**, **informalidade**, **autonomia da vontade**, **busca do consenso**, **confidencialidade** e **boa-fé**. Ninguém é obrigado a permanecer em mediação.
-- Objeto (art. 3º): direitos **disponíveis** ou **indisponíveis que admitam transação** (o acordo sobre indisponíveis transigíveis exige homologação judicial e oitiva do MP).
-- Mediador **designado pelo tribunal ou escolhido pelas partes** (art. 4º). Aplicam-se a ele os **impedimentos e suspeições do juiz**; deve **revelar** antes qualquer fato que gere dúvida sobre sua imparcialidade (art. 5º). Quarentena de 1 ano para assessorar as partes.
+- Princípios (art. 2º da Lei 13.140/2015): **imparcialidade**, **isonomia**, **oralidade**, **informalidade**, **autonomia da vontade**, **busca do consenso**, **confidencialidade** e **boa-fé**. Ninguém é obrigado a permanecer em mediação.
+- Objeto (art. 3º da Lei 13.140/2015): direitos **disponíveis** ou **indisponíveis que admitam transação** (o acordo sobre indisponíveis transigíveis exige homologação judicial e oitiva do MP).
+- Mediador **designado pelo tribunal ou escolhido pelas partes** (art. 4º da Lei 13.140/2015). Aplicam-se a ele os **impedimentos e suspeições do juiz**; deve **revelar** antes qualquer fato que gere dúvida sobre sua imparcialidade (art. 5º da Lei 13.140/2015). Quarentena de 1 ano para assessorar as partes.
 
 ### Arbitragem (Lei 9.307/1996)
 - **Heterocomposição privada**, para direitos **patrimoniais disponíveis**; sentença arbitral é **título executivo** e não se sujeita a recurso nem homologação judicial.
 - Vantagens: especialização, sigilo, rapidez, flexibilidade. A instauração **interrompe a prescrição**, retroagindo à data do requerimento (Lei 13.129/2015).
 Q Segundo o CPC, o conciliador atua preferencialmente nos casos em que não houver vínculo anterior entre as partes e pode sugerir soluções.
 = Certo
-C: Art. 165, § 2º. O mediador atua onde há vínculo anterior (§ 3º).
+C: Art. 165, §§ 2º e 3º, do CPC: o conciliador atua preferencialmente onde não houver vínculo anterior entre as partes; o mediador, onde houver vínculo anterior.
 Q Entre os princípios da mediação previstos na Lei 13.140/2015 está a forma escrita como requisito de validade.
 = Errado
 C: Um dos princípios é justamente a oralidade, ao lado da informalidade.
@@ -1012,13 +1012,13 @@ Q Pode ser objeto de mediação o conflito sobre:
 * direitos disponíveis ou indisponíveis que admitam transação
 - quaisquer direitos indisponíveis, admitam ou não transação
 - apenas direitos patrimoniais
-C: Art. 3º da Lei 13.140/2015.
+C: Art. 3º da Lei 13.140/2015: pode ser objeto de mediação o conflito que verse sobre direitos disponíveis ou sobre direitos indisponíveis que admitam transação; o consenso sobre indisponíveis transigíveis deve ser homologado em juízo, exigida a oitiva do MP (§ 2º).
 Q O mediador é terceiro imparcial com poder decisório, escolhido ou aceito pelas partes.
 = Errado
 C: O mediador não tem poder decisório.
 Q Aplicam-se ao mediador as mesmas hipóteses de impedimento e suspeição do juiz.
 = Certo
-C: Art. 5º; ele deve revelar antes qualquer fato que gere dúvida sobre sua imparcialidade.
+C: Art. 5º da Lei 13.140/2015: aplicam-se ao mediador as mesmas hipóteses legais de impedimento e suspeição do juiz; ele deve revelar às partes, antes de aceitar a função, qualquer fato ou circunstância que possa suscitar dúvida justificada sobre sua imparcialidade (parágrafo único).
 
 FASE mem Autocomposição: princípios e técnicas I
 P Confidencialidade = Sigilo sobre o que surge na sessão
@@ -1074,21 +1074,21 @@ Q (ENAM V, 2026.1) À luz da Lei 13.140/2015 e das técnicas de mediação, assi
 - Pode ser objeto de mediação o conflito sobre direitos disponíveis ou indisponíveis, admitam ou não transação.
 - A mediação é atividade técnica de terceiro imparcial, com poder decisório, que auxilia as partes.
 * Aplicam-se ao mediador as hipóteses de impedimento e suspeição do juiz, devendo revelar previamente às partes fato que possa gerar dúvida sobre sua imparcialidade, podendo ser recusado por qualquer delas.
-C: Art. 5º. A FGV corrigiu de ofício o gabarito para esta alternativa; a que admitia indisponíveis sem transação contraria o art. 3º.
+C: Art. 5º da Lei 13.140/2015: impedimento e suspeição do mediador e dever de revelação. A FGV corrigiu de ofício o gabarito para esta alternativa; a que admitia indisponíveis sem transação contraria o art. 3º da Lei 13.140/2015.
 Q (TJGO 2023, FGV) Um juiz soube de possível assédio moral na estrutura do Judiciário da comarca. Segundo as orientações do CNJ, a conduta pode ser noticiada por:
 - apenas a vítima, pessoalmente
 - apenas a chefia imediata da vítima
 * qualquer pessoa que se perceba vítima ou que tenha conhecimento dos fatos
 - apenas a comissão de prevenção ao assédio
 - apenas o Ministério Público
-C: Res. CNJ 351/2020, art. 12.
+C: Art. 12 da Res. CNJ 351/2020: o assédio ou a discriminação pode ser noticiado por qualquer pessoa que se perceba vítima ou que tenha conhecimento dos fatos.
 Q (Mege, autoral) Sobre a Resolução CNJ 351/2020, é correto afirmar:
 - aplica-se só a magistrados
 - define assédio moral apenas como conduta repetida
 - a vítima deve primeiro buscar conciliação com o agressor
 * devem ser resguardados o sigilo e a confidencialidade da notícia de assédio ou discriminação, vedado o anonimato
 - não prevê capacitação de servidores e magistrados
-C: Art. 14.
+C: Art. 14 da Res. CNJ 351/2020: devem ser resguardados o sigilo e a confidencialidade da notícia de assédio ou discriminação, vedado o anonimato.
 Q (Mege, autoral) Sobre mediação e conciliação, é correto afirmar:
 - mediação e conciliação têm princípios distintos, e a mediação é vedada em conflitos de consumo
 - ao mediador é vedada qualquer sugestão, sob pena de usurpar a função das partes
@@ -1105,13 +1105,13 @@ FASE quiz Direito objetivo, subjetivo e fontes
 - **Direito objetivo** (norma agendi): conjunto de normas vigentes que a todos se dirige e a todos vincula.
 - **Direito subjetivo** (facultas agendi): prerrogativa, amparada pelo direito objetivo, de exigir o cumprimento de uma norma. Teoria **circular**: um não existe sem o outro; o objetivo **contempla** o subjetivo (espelho TJPR 2017).
 - Teorias do direito subjetivo: **vontade** (Windscheid), **interesse** juridicamente protegido (Ihering), **mista** (Jellinek), **negativistas** (Duguit; Kelsen o reduz ao reflexo de um dever jurídico).
-- A CF chama de **direito público subjetivo** o acesso ao ensino obrigatório e gratuito (art. 208, § 1º).
+- A CF chama de **direito público subjetivo** o acesso ao ensino obrigatório e gratuito (art. 208, § 1º, da CF).
 
 ### Fontes do direito
 - **Materiais** (fatores sociais, econômicos e valores que inspiram a norma) × **formais** (modos de expressão: lei, costume, jurisprudência...).
 - **Lei**: fonte primária no sistema romano-germânico. **Costume**: uso reiterado (elemento objetivo) + convicção de obrigatoriedade (**opinio necessitatis**, elemento subjetivo); pode ser **secundum legem**, **praeter legem** (supre lacunas) ou **contra legem** (não revoga lei; o **desuso** não revoga).
 - **Doutrina**: fonte indireta, de influência. **Princípios gerais do direito**: integração (LINDB, art. 4º: analogia, costumes e princípios gerais).
-- **Jurisprudência**: com o CPC/2015, **precedentes obrigatórios** (art. 927): o juiz deve observá-los, superando-os só por distinção ou superação fundamentadas.
+- **Jurisprudência**: com o CPC/2015, **precedentes obrigatórios** (art. 927 do CPC): o juiz deve observá-los, superando-os só por distinção ou superação fundamentadas.
 Q Para a teoria do interesse, de Ihering, o direito subjetivo é o interesse juridicamente protegido.
 = Certo
 C: Windscheid: teoria da vontade. Jellinek: mista.
@@ -1143,7 +1143,7 @@ FASE quiz Súmula vinculante e jurisprudência
 - Súmula vinculante **não é lei**: tem efeito vinculante próprio.
 Q A súmula vinculante depende de decisão de dois terços dos membros do STF, após reiteradas decisões sobre matéria constitucional.
 = Certo
-C: CF, art. 103-A; Lei 11.417/2006, art. 2º, § 3º.
+C: Art. 103-A da CF: o STF poderá, de ofício ou por provocação, mediante decisão de 2/3 dos seus membros, após reiteradas decisões sobre matéria constitucional, aprovar súmula com efeito vinculante; o art. 2º, § 3º, da Lei 11.417/2006 repete o quórum de 2/3.
 Q A súmula vinculante obriga o Poder Legislativo, que não pode legislar em sentido contrário.
 = Errado
 C: Vincula o Judiciário e a administração pública; o Legislativo pode legislar e provocar a revisão.
@@ -1152,10 +1152,10 @@ Q O Município pode propor a edição de súmula vinculante:
 * incidentalmente, em processo em que seja parte, sem suspensão do processo
 - só por meio da confederação dos municípios
 - nunca, por falta de legitimidade
-C: Lei 11.417/2006, art. 3º, § 1º.
+C: Art. 3º, § 1º, da Lei 11.417/2006: o município poderá propor, incidentalmente ao curso de processo em que seja parte, a edição, a revisão ou o cancelamento de enunciado de súmula vinculante, o que não autoriza a suspensão do processo.
 Q Contra ato administrativo que contrarie súmula vinculante, a reclamação ao STF só é admitida após o esgotamento das vias administrativas.
 = Certo
-C: Lei 11.417/2006, art. 7º, § 1º.
+C: Art. 7º, § 1º, da Lei 11.417/2006: contra omissão ou ato da administração pública, o uso da reclamação só será admitido após o esgotamento das vias administrativas.
 
 FASE quiz Lei no tempo e no espaço
 ### Vigência e revogação (LINDB)
@@ -1163,7 +1163,7 @@ FASE quiz Lei no tempo e no espaço
 - Correção do texto antes da vigência: novo prazo; depois, é **lei nova**.
 - Revogação **expressa** ou **tácita** (incompatibilidade ou regulação inteira da matéria). LC 95/1998 manda a cláusula de revogação **enumerar expressamente** as leis revogadas.
 - Lei nova geral não revoga nem modifica a especial (e vice-versa) por si só.
-- **Repristinação** só se **expressa**: a lei revogada não se restaura porque a revogadora perdeu a vigência (art. 2º, § 3º).
+- **Repristinação** só se **expressa**: a lei revogada não se restaura porque a revogadora perdeu a vigência (art. 2º, § 3º, da LINDB).
 - Antinomias: critérios **hierárquico**, **especialidade** e **cronológico**; aparente (resolúvel) × real. **LC e LO não têm hierarquia**: diferem por **matéria reservada** e **quórum** (maioria absoluta).
 
 ### Direito intertemporal
@@ -1184,7 +1184,7 @@ Q Segundo o CPC/2015, a norma processual:
 - alcança os atos já praticados sob a lei anterior
 * não retroage e se aplica imediatamente aos processos em curso, respeitados os atos praticados e as situações consolidadas
 - só se aplica se houver ausência de prejuízo às partes
-C: Art. 14 (TRF2 2026, FGV).
+C: Art. 14 do CPC: a norma processual não retroagirá e será aplicável imediatamente aos processos em curso, respeitados os atos processuais praticados e as situações jurídicas consolidadas sob a vigência da norma revogada (TRF2 2026, FGV).
 Q Nova lei trabalhista mais rigorosa não alcança os empregados que já haviam preenchido todos os requisitos da lei anterior, pois têm direito adquirido.
 = Certo
 C: TJPA 2026 (FGV).
@@ -1270,8 +1270,8 @@ FASE quiz ONU e Declaração Universal
 - Natureza: **resolução**, não tratado; não é ratificada. Formalmente **soft law**, mas hoje vista como **costume internacional** e princípios gerais (jus cogens em parte).
 - Une direitos **civis e políticos** e **econômicos, sociais e culturais**: indivisibilidade (concepção contemporânea, reafirmada em **Viena, 1993**).
 - Precursores: Magna Carta (1215), Bill of Rights (1689), Declaração de Virgínia (1776), **Declaração dos Direitos do Homem e do Cidadão** (1789), Nuremberg.
-- Educação (art. 26): instrução **gratuita pelo menos nos graus elementares e fundamentais**; elementar **obrigatória**; técnico-profissional **acessível a todos**; superior baseada no **mérito**; promove amizade entre nações e grupos raciais; **pais têm prioridade** na escolha do gênero de instrução.
-- Art. 27: direito de participar do **progresso científico**.
+- Educação (art. 26 da DUDH): instrução **gratuita pelo menos nos graus elementares e fundamentais**; elementar **obrigatória**; técnico-profissional **acessível a todos**; superior baseada no **mérito**; promove amizade entre nações e grupos raciais; **pais têm prioridade** na escolha do gênero de instrução.
+- Art. 27 da DUDH: direito de participar do **progresso científico**.
 Q A Declaração Universal dos Direitos Humanos é tratado internacional ratificado pelo Brasil, com status de emenda constitucional.
 = Errado
 C: É resolução da Assembleia Geral (1948), não tratado; vale como costume e princípio.
@@ -1283,10 +1283,10 @@ Q A DUDH foi aprovada:
 C: Resolução 217-A (III), de 10/12/1948.
 Q Pela DUDH, a instrução será gratuita, pelo menos nos graus elementares e fundamentais, e a instrução elementar será obrigatória.
 = Certo
-C: Art. 26.1 (ENAM 2025.2).
+C: Art. 26.1 da DUDH: a instrução será gratuita, pelo menos nos graus elementares e fundamentais; a instrução elementar será obrigatória; a técnico-profissional será acessível a todos, e a superior, baseada no mérito (ENAM 2025.2).
 Q Segundo a DUDH, o Estado tem prioridade sobre os pais na escolha do gênero de instrução dos filhos.
 = Errado
-C: Os pais têm prioridade (art. 26.3).
+C: Os pais têm prioridade. Art. 26.3 da DUDH: os pais têm prioridade de direito na escolha do gênero de instrução que será ministrada a seus filhos.
 Q A DUDH reúne direitos civis e políticos e direitos econômicos, sociais e culturais, em concepção indivisível.
 = Certo
 C: Base da concepção contemporânea dos direitos humanos.
@@ -1427,14 +1427,14 @@ Q (TRF6 2025, FGV) À luz das metas do ODS 17 (parcerias e meios de implementaç
 - isentar de tarifas todos os produtos de países emergentes
 - transferir tecnologia patenteada sem custo à América Latina e à África
 - unificar os sistemas de patentes na OMC
-C: Meta 17.2.
+C: Meta 17.2 da Agenda 2030 (ODS 17): os países desenvolvidos devem cumprir integralmente seus compromissos de Assistência Oficial ao Desenvolvimento, incluindo alocar 0,7% da renda nacional bruta em AOD aos países em desenvolvimento.
 Q (ENAM 2025.2, FGV) Sobre gênero, patriarcado, raça e o Protocolo do CNJ, é correto afirmar:
 - O patriarcado foi superado no Brasil com a Constituição de 1988.
 - A perspectiva de gênero exige só a igualdade formal, sem considerar interseccionalidades.
 - A discriminação de gênero se restringe ao mercado de trabalho.
 * O Protocolo orienta a magistratura a identificar estereótipos e padrões discriminatórios, garantindo decisões sensíveis às desigualdades estruturais de gênero.
 - As desigualdades de gênero são episódicas e não estruturais.
-C: Resolução CNJ 492/2023.
+C: Resolução CNJ 492/2023: torna obrigatórias, para todo o Poder Judiciário, as diretrizes do Protocolo para Julgamento com Perspectiva de Gênero, que considera as desigualdades estruturais e as interseccionalidades de gênero e raça.
 
 FASE bossec Chefe · Teoria Geral e Política
 
@@ -1448,7 +1448,7 @@ FASE quiz Ingresso, quinto e carreira
 
 ### Cargos isolados e quinto constitucional
 - Cargos isolados: tribunais superiores e vagas do **quinto**.
-- **Quinto** (art. 94): 1/5 dos **TRFs, TJs** (e TRTs) para membros do **MP** com mais de **10 anos de carreira** e **advogados** com notório saber, reputação ilibada e mais de **10 anos** de atividade.
+- **Quinto** (art. 94 da CF): 1/5 dos **TRFs, TJs** (e TRTs) para membros do **MP** com mais de **10 anos de carreira** e **advogados** com notório saber, reputação ilibada e mais de **10 anos** de atividade.
 - Rito: **lista sêxtupla** da classe → **lista tríplice** do tribunal → escolha pelo **Executivo em 20 dias**.
 - Quem entra pelo quinto adquire **vitaliciedade na posse**.
 Q A comprovação dos três anos de atividade jurídica para o ingresso na magistratura deve ocorrer na data da posse.
@@ -1462,7 +1462,7 @@ Q No concurso da magistratura (Res. CNJ 75/2009), a prova de títulos tem carát
 C: A sindicância da vida pregressa e os exames são só eliminatórios.
 Q No quinto constitucional, o órgão de classe forma lista sêxtupla, o tribunal forma lista tríplice e o Executivo escolhe um nome em 20 dias.
 = Certo
-C: CF, art. 94, parágrafo único.
+C: Art. 94, parágrafo único, da CF: recebidas as indicações em lista sêxtupla pelos órgãos de representação das classes, o tribunal formará lista tríplice e a enviará ao Poder Executivo, que, nos 20 dias subsequentes, escolherá um de seus integrantes para nomeação.
 Q O desembargador nomeado pelo quinto constitucional adquire a vitaliciedade após dois anos de exercício.
 = Errado
 C: Nos tribunais, a vitaliciedade vem com a posse.
@@ -1491,7 +1491,7 @@ Q Para concorrer à promoção por merecimento, o juiz precisa, em regra:
 C: Salvo se ninguém com tais requisitos aceitar o lugar vago.
 Q É obrigatória a promoção do juiz que figure por três vezes consecutivas ou cinco alternadas em lista de merecimento.
 = Certo
-C: CF, art. 93, II, "a".
+C: Art. 93, II, a, da CF: é obrigatória a promoção do juiz que figure por 3 vezes consecutivas ou 5 alternadas em lista de merecimento.
 Q Segundo o STF (ADI 6.757), a remoção precede a promoção apenas quando o critério for o merecimento.
 = Errado
 C: Precede tanto no merecimento quanto na antiguidade (TJCE 2025, FGV).
@@ -1509,13 +1509,13 @@ FASE quiz Garantias da magistratura
 - Garantias são da **função**, não privilégios pessoais: asseguram a **independência**.
 Q O juiz de primeiro grau adquire a vitaliciedade após dois anos de exercício, e, depois disso, só perde o cargo por sentença judicial transitada em julgado.
 = Certo
-C: CF, art. 95, I.
+C: Art. 95, I, da CF: os juízes gozam de vitaliciedade, que, no primeiro grau, só será adquirida após 2 anos de exercício, dependendo a perda do cargo, nesse período, de deliberação do tribunal e, nos demais casos, de sentença judicial transitada em julgado.
 Q A remoção do magistrado por interesse público exige decisão:
 - de dois terços do tribunal
 * da maioria absoluta do tribunal ou do CNJ, assegurada a ampla defesa
 - unânime do órgão especial
 - do corregedor-geral, sem contraditório
-C: CF, art. 93, VIII (EC 45/2004).
+C: Art. 93, VIII, da CF: o ato de remoção ou de disponibilidade do magistrado, por interesse público, fundar-se-á em decisão por voto da maioria absoluta do respectivo tribunal ou do CNJ, assegurada ampla defesa.
 Q A irredutibilidade de subsídio dos magistrados é real, garantindo reposição automática da inflação.
 = Errado
 C: É nominal, conforme a jurisprudência do STF.
@@ -1538,7 +1538,7 @@ FASE quiz Prerrogativas, direitos e vedações
 - Magistério: com **correlação de matérias e compatibilidade de horários**; vedada **função de direção** administrativa ou técnica em escola (exceto em escola da magistratura).
 Q Segundo a LOMAN, o magistrado só pode ser preso por ordem escrita do tribunal competente, salvo em flagrante de crime inafiançável.
 = Certo
-C: Art. 33, II.
+C: Art. 33, II, da LOMAN (LC 35/1979): é prerrogativa do magistrado não ser preso senão por ordem escrita do tribunal ou do órgão especial competente, salvo em flagrante de crime inafiançável, caso em que a autoridade fará imediata comunicação e apresentação do magistrado ao presidente do tribunal.
 Q Ao magistrado é vedado participar de sociedade empresária, mesmo como acionista ou quotista sem poder de gestão.
 = Errado
 C: Pode ser acionista ou quotista, sem controle nem gerência.
@@ -1560,7 +1560,7 @@ FASE quiz Deveres e Código de Ética
 - Cumprir e fazer cumprir as disposições legais com **independência, serenidade e exatidão**; não exceder **injustificadamente os prazos**; determinar providências para os atos no prazo; tratar com **urbanidade** partes, advogados, MP, servidores; **residir na sede** da comarca, salvo autorização do tribunal; comparecer pontualmente; fiscalizar subordinados; manter **conduta irrepreensível na vida pública e particular**.
 
 ### Código de Ética da Magistratura (Res. CNJ 60/2008)
-- Princípios (art. 1º): **independência, imparcialidade, conhecimento e capacitação, cortesia, transparência, segredo profissional, prudência, diligência, integridade profissional e pessoal, dignidade, honra e decoro**.
+- Princípios (art. 1º do Código de Ética da Magistratura): **independência, imparcialidade, conhecimento e capacitação, cortesia, transparência, segredo profissional, prudência, diligência, integridade profissional e pessoal, dignidade, honra e decoro**.
 - **Independência**: não interferir na atuação jurisdicional de colega; **denunciar** interferências; não participar de atividade político-partidária.
 - **Imparcialidade**: busca a verdade nas provas com objetividade, mantém **distância equivalente** das partes, evita favoritismo e preconceito.
 - **Transparência**: documentar os atos **sempre que possível, mesmo sem previsão legal**, mas **respeitado o sigilo** legal.
@@ -1571,7 +1571,7 @@ Q O Código de Ética da Magistratura determina que o juiz documente seus atos s
 C: A transparência se dá respeitado o sigilo legal (ENAM 2025.2: alternativa incorreta).
 Q Segundo o Código de Ética, o magistrado imparcial mantém, ao longo do processo, distância equivalente das partes e evita comportamentos que reflitam favoritismo ou preconceito.
 = Certo
-C: Art. 8º.
+C: Art. 8º do Código de Ética da Magistratura Nacional: o magistrado imparcial busca nas provas a verdade dos fatos, com objetividade e fundamento, mantendo ao longo de todo o processo uma distância equivalente das partes, e evita todo tipo de comportamento que possa refletir favoritismo, predisposição ou preconceito.
 Q O dever de residir na sede da comarca pode ser excepcionado por autorização do tribunal.
 = Certo
 C: LOMAN, art. 35, V; CF, art. 93, VII.
@@ -1624,7 +1624,7 @@ FASE quiz Corregedorias, ouvidorias e CNJ
 - Crimes de responsabilidade dos conselheiros: **Senado**. STF revisa só legalidade e razoabilidade.
 Q O CNJ é órgão do Poder Judiciário de natureza administrativa e não exerce função jurisdicional.
 = Certo
-C: ADI 3.367.
+C: ADI 3.367 (STF): o CNJ é órgão interno de controle administrativo, financeiro e disciplinar da magistratura, integrante do Poder Judiciário e sem função jurisdicional; sua criação pela EC 45/2004 é constitucional.
 Q O CNJ compõe-se de:
 - 11 membros, com mandato de 4 anos
 * 15 membros, com mandato de 2 anos, admitida uma recondução
@@ -1639,15 +1639,15 @@ Q A competência disciplinar do CNJ é subsidiária, só atuando após a inérci
 C: É originária e concorrente (ADI 4.638); o CNJ pode avocar processos.
 Q É inconstitucional a criação, por Constituição estadual, de órgão de controle administrativo do Judiciário com representantes de outros poderes.
 = Certo
-C: Súmula 649 do STF.
+C: Súmula 649 do STF: é inconstitucional a criação, por Constituição estadual, de órgão de controle administrativo do Poder Judiciário do qual participem representantes de outros Poderes ou entidades.
 
 FASE quiz O novo regime disciplinar de 2026 ★
 ### Fim da aposentadoria compulsória como pena
 - **STF, AO 2.870** (1ª Turma, rel. Flávio Dino; embargos da PGR rejeitados em 30/6/2026): após a **EC 103/2019**, a **aposentadoria compulsória** deixou de existir como **sanção disciplinar**.
 - **Res. CNJ 693/2026** (5/8/2026) alterou a Res. 135/2011. Novo rol de penas: **advertência**, **censura**, **remoção compulsória**, **disponibilidade**, **disponibilidade com proposta de perda do cargo** (novidade) e **demissão** (só para o **não vitalício**).
 - Advertência e censura só se aplicam a **juízes de 1º grau**.
-- Hipóteses da disponibilidade com proposta de perda (art. 7º): negligência manifesta; conduta incompatível com dignidade, honra e decoro; capacidade de trabalho escassa; exercer outra função (salvo magistério); receber custas; atividade político-partidária.
-- Efeitos (art. 22-A): **afastamento imediato**, **vencimentos proporcionais** ao tempo de contribuição até o trânsito da ação civil e **vacância** da unidade.
+- Hipóteses da disponibilidade com proposta de perda (art. 7º da Res. CNJ 135/2011): negligência manifesta; conduta incompatível com dignidade, honra e decoro; capacidade de trabalho escassa; exercer outra função (salvo magistério); receber custas; atividade político-partidária.
+- Efeitos (art. 22-A da Res. CNJ 135/2011): **afastamento imediato**, **vencimentos proporcionais** ao tempo de contribuição até o trânsito da ação civil e **vacância** da unidade.
 - Decisão de TJ, TRF, TRT, TJM, CSJT ou CJF: **reexame necessário pelo CNJ**; até a confirmação, ficam suspensas a vacância e a remessa à AGU.
 - Sequência: **PAD → disponibilidade com proposta de perda → reexame pelo CNJ → AGU (30 dias) → ação civil de perda do cargo no STF → perda definitiva**.
 - O CNJ **não** passou a demitir vitalício: a perda continua **judicial**.
@@ -1667,7 +1667,7 @@ Q Aplicada por TRF a pena de disponibilidade com proposta de perda do cargo, esg
 * há remessa obrigatória ao CNJ, para reexame necessário
 - o juiz perde o cargo de imediato
 - o STF julga recurso ordinário
-C: Res. 135/2011, art. 22-B (Res. 693/2026).
+C: Art. 22-B da Res. CNJ 135/2011 (incluído pela Res. CNJ 693/2026): aplicada a pena de disponibilidade com proposta de perda do cargo e esgotados os recursos administrativos, os autos seguem obrigatoriamente ao CNJ, para reexame necessário.
 Q As penas de advertência e censura não se aplicam a desembargadores.
 = Certo
 C: Só a juízes de primeiro grau (cobrado no TJDFT 2023).
@@ -1704,16 +1704,16 @@ FASE quiz Responsabilidade, gestão e planejamento
 - Modernização: Justiça 4.0, Juízo 100% Digital, Laboratórios de Inovação.
 Q O juiz responde civilmente, de forma regressiva, quando no exercício de suas funções proceder com dolo ou fraude.
 = Certo
-C: CPC, art. 143, I.
+C: Art. 143, I, do CPC: o juiz responderá, civil e regressivamente, por perdas e danos quando, no exercício de suas funções, proceder com dolo ou fraude.
 Q A responsabilidade do juiz por retardar providência só se configura depois que a parte requerer a providência e o pedido não for apreciado em:
 - 5 dias
 * 10 dias
 - 30 dias
 - 60 dias
-C: CPC, art. 143, parágrafo único.
+C: Art. 143, parágrafo único, do CPC: a hipótese do inciso II (recusar, omitir ou retardar providência) só se verifica depois que a parte requerer ao juiz que determine a providência e o requerimento não for apreciado no prazo de 10 dias.
 Q Juiz federal acusado de crime comum é julgado originariamente pelo Tribunal Regional Federal da sua área.
 = Certo
-C: CF, art. 108, I, "a".
+C: Art. 108, I, a, da CF: compete aos TRFs processar e julgar, originariamente, os juízes federais da área de sua jurisdição, nos crimes comuns e de responsabilidade, ressalvada a competência da Justiça Eleitoral.
 Q A Estratégia Nacional do Poder Judiciário para 2027-2032 foi instituída pela Resolução CNJ 692/2026.
 = Certo
 C: A Res. 325/2020 rege o ciclo 2021-2026.
@@ -1738,7 +1738,7 @@ Q (TJCE 2025, FGV) João, juiz de segunda entrância no primeiro quinto da lista
 - a promoção só antecede a remoção no critério de merecimento
 - a promoção só antecede a remoção na antiguidade, aferida em todas as entrâncias
 * a remoção deve anteceder a promoção, tanto na antiguidade como no merecimento, sendo a antiguidade aferida na entrância do interessado
-C: STF, ADI 6.757.
+C: ADI 6.757 (STF): a remoção deve anteceder a promoção, tanto na antiguidade quanto no merecimento, e a antiguidade é aferida na entrância do interessado.
 Q (TJSP 192º, Vunesp) Sindicância contra magistrado empossado há um ano apura condutas diversas. É correto afirmar:
 - a instauração de PAD não suspende o prazo de vitaliciamento
 - é vedada ao magistrado a participação como quotista em sociedade de ensino
@@ -1766,7 +1766,7 @@ FASE quiz Formalismo e pragmatismo jurídico
 - Três características: **antifundacionalismo** (recusa verdades preconcebidas; todo princípio é hipótese a testar), **contextualismo** (as circunstâncias dimensionam o problema) e **consequencialismo** (o que importa são os efeitos da decisão).
 - Valores: **falibilismo** e **investigação coletiva**. Desafios: **segurança** e **previsibilidade**.
 - Pragmatismo não é método fechado de ideias como fim em si (TJSC 2022: falso).
-- No Brasil, o **consequencialismo** entrou na **LINDB** (Lei 13.655/2018): não decidir com base em **valores jurídicos abstratos** sem considerar as **consequências práticas** (art. 20); a motivação demonstra **necessidade e adequação**, inclusive **diante das possíveis alternativas** (art. 20, parágrafo único); a invalidação indica as consequências e pode ser **modulada** (art. 21).
+- No Brasil, o **consequencialismo** entrou na **LINDB** (Lei 13.655/2018): não decidir com base em **valores jurídicos abstratos** sem considerar as **consequências práticas** (art. 20 da LINDB); a motivação demonstra **necessidade e adequação**, inclusive **diante das possíveis alternativas** (art. 20, parágrafo único, da LINDB); a invalidação indica as consequências e pode ser **modulada** (art. 21 da LINDB).
 Q Para o pragmatismo jurídico, a validade de uma proposição depende das suas consequências práticas, e todo princípio é hipótese a ser testada.
 = Certo
 C: Antifundacionalismo e consequencialismo (TJPE 2022, FGV).
@@ -1778,10 +1778,10 @@ Q São características do pragmatismo jurídico:
 C: Valores: falibilismo e investigação coletiva.
 Q Pela LINDB, a motivação da decisão que impõe medida ou invalida ato demonstrará sua necessidade e adequação, inclusive em face das possíveis alternativas.
 = Certo
-C: Art. 20, parágrafo único (ENAM 2025.2, FGV).
+C: Art. 20, parágrafo único, da LINDB: a motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas (ENAM 2025.2, FGV).
 Q Segundo a LINDB, a decisão judicial pode se fundar exclusivamente em valores jurídicos abstratos quando a urgência o exigir.
 = Errado
-C: Art. 20: não se decide com base em valores abstratos sem considerar as consequências práticas.
+C: Art. 20 da LINDB: nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão.
 Q O realismo jurídico norte-americano, com Holmes, foi uma das correntes críticas ao formalismo jurídico.
 = Certo
 C: O direito como previsão do que os tribunais efetivamente farão.
@@ -1970,16 +1970,16 @@ FASE quiz Governança, compliance e whistleblower
 - **Recompensa** de até **5% do valor recuperado**, quando o relato levar à recuperação de produto de crime contra a administração.
 Q A Lei 12.846/2013 prevê a responsabilização objetiva, administrativa e civil, da pessoa jurídica por atos lesivos à administração pública.
 = Certo
-C: Arts. 1º e 2º; não exclui a responsabilidade individual dos dirigentes.
+C: Arts. 1º e 2º da Lei 12.846/2013: as pessoas jurídicas respondem objetivamente, nos âmbitos administrativo e civil, pelos atos lesivos praticados em seu interesse ou benefício; a responsabilização da pessoa jurídica não exclui a responsabilidade individual de seus dirigentes (art. 3º da mesma lei).
 Q Pela Lei 13.608/2018, a identidade do informante pode ser revelada por interesse público relevante independentemente de sua concordância.
 = Errado
-C: Exige comunicação prévia e concordância formal do informante (art. 4º-B, parágrafo único).
+C: Art. 4º-B, parágrafo único, da Lei 13.608/2018: a revelação da identidade do informante somente será efetivada mediante comunicação prévia ao informante e com sua concordância formal.
 Q Os danos materiais causados ao informante por retaliação serão ressarcidos:
 - pelo valor simples
 * em dobro, sem prejuízo dos danos morais
 - em triplo
 - apenas se houver condenação penal
-C: Art. 4º-C, § 2º.
+C: Art. 4º-C, § 2º, da Lei 13.608/2018: os danos materiais causados ao informante por ações ou omissões retaliatórias serão ressarcidos em dobro, sem prejuízo de danos morais.
 Q O whistleblower é, em regra, um insider, empregado que reporta às autoridades condutas ilícitas praticadas na instituição onde trabalha.
 = Certo
 C: TJMS 2023 (FGV).
@@ -2075,7 +2075,7 @@ Q A aplicação de modelos estatísticos para compreender processos e fatos jur�
 C: Associação Brasileira de Jurimetria.
 Q No Juízo 100% Digital, a adoção do modelo é uma opção das partes.
 = Certo
-C: Res. CNJ 345/2020.
+C: Res. CNJ 345/2020: a escolha pelo Juízo 100% Digital é facultativa, feita pela parte autora na distribuição, e a parte demandada pode se opor até a contestação.
 
 FASE quiz Inteligência artificial e a Resolução CNJ 615/2025
 ### IA: conceitos e marcos
@@ -2104,7 +2104,7 @@ Q Quando o juiz usa IA generativa para auxiliar na redação de ato judicial, a 
 * registro automático no sistema interno do tribunal, sendo a menção na decisão facultativa
 - autorização prévia do corregedor
 - consentimento das partes
-C: Art. 19, § 6º (TJSP 192).
+C: Art. 19, § 6º, da Res. CNJ 615/2025: o uso de IA generativa como apoio na redação de ato judicial deve ser registrado automaticamente no sistema interno do tribunal; a menção no corpo da decisão é facultativa. (TJSP 192).
 Q Verificado viés discriminatório numa solução de IA, o tribunal deve adotar medidas corretivas, como suspensão, correção ou até eliminação da solução.
 = Certo
 C: ENAM 2025.2 (FGV).
@@ -2117,7 +2117,7 @@ FASE quiz Crimes digitais e cibersegurança
 - **Próprios** (puros): o sistema informático é o **bem protegido**; só existem no meio digital (ex.: **invasão de dispositivo informático**, CP art. 154-A, Lei 12.737/2012 "Carolina Dieckmann"; penas elevadas pela Lei 14.155/2021).
 - **Impróprios** (impuros): a tecnologia é **meio** para crime comum (estelionato, crimes contra a honra). Lei 14.155/2021: **furto mediante fraude eletrônica** e **estelionato eletrônico**.
 - Classificação (Robson Ferreira): computador como **alvo**, como **instrumento** ou **incidental**.
-- Novidades: induzimento ao suicídio ou automutilação pela **rede**: pena até o **dobro**; em **dobro** se o autor administra o grupo (Lei 14.811/2024). **Bullying** e **cyberbullying** (CP art. 146-A, Lei 14.811/2024). **Violência psicológica contra a mulher** (art. 147-B) com aumento de **metade** se usada **IA** ou recurso que altere imagem ou som (Lei 15.123/2025).
+- Novidades: induzimento ao suicídio ou automutilação pela **rede**: pena até o **dobro**; em **dobro** se o autor administra o grupo (Lei 14.811/2024). **Bullying** e **cyberbullying** (CP art. 146-A, Lei 14.811/2024). **Violência psicológica contra a mulher** (art. 147-B do CP) com aumento de **metade** se usada **IA** ou recurso que altere imagem ou som (Lei 15.123/2025).
 - **Lei 13.642/2018**: a **Polícia Federal** investiga crimes na internet que difundam conteúdo **misógino**.
 - **ECA Digital** (Lei 15.211/2025, em vigor desde 17/3/2026): proteção de crianças e adolescentes em ambientes digitais. **Lei 15.487/2026**: violência sexual infantil no ambiente digital, inclusive conteúdo **gerado por IA**; infiltração virtual ampliada.
 - **PNCiber** (Decreto 11.856/2023): Política Nacional de Cibersegurança.
@@ -2133,7 +2133,7 @@ Q Estelionato praticado por meio de rede social é crime digital:
 C: A tecnologia é só o meio para um crime comum.
 Q Pela Lei 15.123/2025, a violência psicológica contra a mulher tem pena aumentada de metade se cometida com uso de inteligência artificial que altere imagem ou som da vítima.
 = Certo
-C: CP, art. 147-B, parágrafo único.
+C: Art. 147-B, parágrafo único, do CP (incluído pela Lei 15.123/2025): a pena é aumentada de metade se o crime é cometido mediante uso de inteligência artificial ou de qualquer outro recurso tecnológico que altere imagem ou som da vítima.
 Q Deep web e dark web são sinônimos: ambas reúnem apenas conteúdos ilícitos.
 = Errado
 C: A deep web é o conteúdo não indexado, em geral lícito; a dark web é a camada oculta e anonimizada.
@@ -2201,7 +2201,7 @@ Q A principal característica dos smart contracts é:
 C: Código que se executa quando ocorre a condição.
 Q Pela LGPD, o titular pode pedir a revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses.
 = Certo
-C: Art. 20.
+C: Art. 20 da LGPD: o titular dos dados tem direito a solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses, incluídas as que definem seu perfil pessoal, profissional, de consumo e de crédito ou aspectos de sua personalidade.
 
 FASE quiz LGPD: conceitos, agentes e ANPD
 ### Conceitos (Lei 13.709/2018)
@@ -2209,7 +2209,7 @@ FASE quiz LGPD: conceitos, agentes e ANPD
 - **Dado sensível**: origem racial ou étnica, convicção religiosa, opinião política, filiação sindical ou a organização religiosa, filosófica ou política, saúde, vida sexual, **genético ou biométrico**.
 - **Anonimizado**: não permite identificação por meios razoáveis; **não é dado pessoal** (salvo se revertido). **Pseudonimizado**: só se identifica com informação mantida à parte; **continua dado pessoal**.
 - **Crianças e adolescentes**: no **melhor interesse**; dados de criança com **consentimento específico** de pelo menos **um dos pais** ou responsável.
-- Não se aplica: uso **particular não econômico**, fins **jornalísticos, artísticos e acadêmicos** (estes com as bases dos arts. 7º e 11), **segurança pública, defesa, segurança do Estado e investigação penal** (lei própria), dados de fora do país não compartilhados aqui.
+- Não se aplica: uso **particular não econômico**, fins **jornalísticos, artísticos e acadêmicos** (estes com as bases dos arts. 7º e 11 da LGPD), **segurança pública, defesa, segurança do Estado e investigação penal** (lei própria), dados de fora do país não compartilhados aqui.
 
 ### Agentes e ANPD
 - **Controlador**: a quem competem as **decisões** sobre o tratamento. **Operador**: trata **em nome** do controlador, segundo as **instruções dele**. **Encarregado (DPO)**: canal com titulares e ANPD; **indicado pelo controlador**, identidade pública.
@@ -2237,19 +2237,19 @@ Q A Lei 15.352/2026 transformou a ANPD em autarquia de natureza especial vincula
 C: Agência Nacional de Proteção de Dados.
 
 FASE quiz LGPD: princípios, bases legais e poder público
-### Princípios (art. 6º): boa-fé e mais dez
+### Princípios (art. 6º da LGPD): boa-fé e mais dez
 - **Finalidade** (propósitos legítimos, específicos e informados), **adequação** (compatibilidade com as finalidades informadas), **necessidade** (mínimo necessário), **livre acesso**, **qualidade dos dados**, **transparência**, **segurança**, **prevenção**, **não discriminação** e **responsabilização e prestação de contas**.
 
 ### Bases legais
-- Dados pessoais (art. 7º): **consentimento**, obrigação legal, **políticas públicas**, **estudos por órgão de pesquisa**, contrato, exercício de direitos em processo, vida, **tutela da saúde**, **legítimo interesse** e **proteção do crédito**.
-- Dados sensíveis (art. 11): consentimento **específico e destacado** ou hipóteses sem consentimento (obrigação legal, políticas públicas, pesquisa, direitos em processo, vida, saúde, prevenção à fraude). **Não** há legítimo interesse nem proteção ao crédito. Ou seja: sensível **não exige sempre** consentimento.
-- **Pesquisa em saúde pública** (art. 13): órgãos de pesquisa podem acessar bases, em ambiente controlado e seguro, com anonimização ou pseudonimização sempre que possível.
+- Dados pessoais (art. 7º da LGPD): **consentimento**, obrigação legal, **políticas públicas**, **estudos por órgão de pesquisa**, contrato, exercício de direitos em processo, vida, **tutela da saúde**, **legítimo interesse** e **proteção do crédito**.
+- Dados sensíveis (art. 11 da LGPD): consentimento **específico e destacado** ou hipóteses sem consentimento (obrigação legal, políticas públicas, pesquisa, direitos em processo, vida, saúde, prevenção à fraude). **Não** há legítimo interesse nem proteção ao crédito. Ou seja: sensível **não exige sempre** consentimento.
+- **Pesquisa em saúde pública** (art. 13 da LGPD): órgãos de pesquisa podem acessar bases, em ambiente controlado e seguro, com anonimização ou pseudonimização sempre que possível.
 
 ### Poder público
 - Tratamento para atender sua **finalidade pública** e competências legais.
 - **Cartórios** (serviços notariais e de registro): mesmo tratamento das **pessoas jurídicas de direito público**.
 - **Empresas estatais** em **concorrência**: tratamento de **pessoa privada**; quando executam **políticas públicas**: tratamento de órgão público.
-- Compartilhar dados públicos com **pessoa privada** (art. 27): **informar à ANPD** e **depende do consentimento**, **salvo** as dispensas legais (hipóteses sem consentimento, uso compartilhado com publicidade, exceções do art. 26).
+- Compartilhar dados públicos com **pessoa privada** (art. 27 da LGPD): **informar à ANPD** e **depende do consentimento**, **salvo** as dispensas legais (hipóteses sem consentimento, uso compartilhado com publicidade, exceções do art. 26 da LGPD).
 Q O princípio da LGPD que exige a compatibilidade do tratamento com as finalidades informadas ao titular é o da:
 * adequação
 - finalidade
@@ -2258,10 +2258,10 @@ Q O princípio da LGPD que exige a compatibilidade do tratamento com as finalida
 C: TJDFT 2023 (Cebraspe).
 Q Pela LGPD, dados pessoais sensíveis só podem ser tratados com o consentimento do titular.
 = Errado
-C: O art. 11 prevê hipóteses sem consentimento (obrigação legal, políticas públicas, saúde, pesquisa...).
+C: O art. 11 da LGPD prevê hipóteses de tratamento de dados sensíveis sem consentimento (cumprimento de obrigação legal, políticas públicas, estudos por órgão de pesquisa, tutela da saúde, entre outras).
 Q Os serviços notariais e de registro recebem, na LGPD, o mesmo tratamento das pessoas jurídicas de direito público.
 = Certo
-C: Art. 23, § 4º (TJGO 2021, FCC).
+C: Art. 23, § 4º, da LGPD: os serviços notariais e de registro exercidos em caráter privado, por delegação do Poder Público, terão o mesmo tratamento dispensado às pessoas jurídicas de direito público (TJGO 2021, FCC).
 Q O compartilhamento de dados pessoais do poder público com pessoa jurídica de direito privado:
 - é expressamente vedado
 - depende só da conveniência da Administração
@@ -2270,7 +2270,7 @@ Q O compartilhamento de dados pessoais do poder público com pessoa jurídica de
 C: LGPD, art. 27 (TJTO 2025, FGV).
 Q Empresa pública que atua em regime de concorrência recebe, na LGPD, o tratamento de pessoa jurídica de direito privado.
 = Certo
-C: Art. 24; se executa política pública, é tratada como órgão público.
+C: Art. 24 da LGPD: as empresas públicas e as sociedades de economia mista que atuam em regime de concorrência recebem o tratamento das pessoas jurídicas de direito privado; quando operacionalizam políticas públicas, recebem o tratamento dos órgãos públicos (parágrafo único).
 
 FASE mem LGPD e Marco Civil I
 P Quem decide sobre o tratamento = Controlador
@@ -2286,19 +2286,19 @@ P Guarda de registros de acesso a aplicações = 6 meses
 P Base legal vedada para dado sensível = Legítimo interesse
 P Neutralidade de rede = Tratamento isonômico de pacotes, sem discriminar aplicações
 
-FASE quiz Marco Civil da Internet e o art. 19 no STF
+FASE quiz Marco Civil da Internet e o art. 19 da Lei 12.965/2014 no STF
 ### Marco Civil (Lei 12.965/2014)
 - Fundamentos e princípios: **liberdade de expressão**, privacidade, proteção de dados, **neutralidade de rede** (tratamento isonômico dos pacotes; o provedor não pode discriminar ou bloquear aplicações por conteúdo, origem ou serviço).
 - Guarda: **registros de conexão** pelo provedor de conexão por **1 ano**; **registros de acesso a aplicações** pelo provedor de aplicação por **6 meses**; fornecimento só por **ordem judicial**.
-- **Art. 21**: conteúdo de **nudez ou ato sexual privado** sem autorização: o provedor responde se não remover após **notificação** da vítima.
+- **Art. 21 da Lei 12.965/2014**: conteúdo de **nudez ou ato sexual privado** sem autorização: o provedor responde se não remover após **notificação** da vítima.
 
 ### STF, Temas 987 e 533 (junho de 2025) ★
-- O **art. 19** (responsabilidade só após **ordem judicial** específica) é **parcialmente inconstitucional**: não protege suficientemente direitos fundamentais e a democracia.
+- O **art. 19 da Lei 12.965/2014** (responsabilidade só após **ordem judicial** específica) é **parcialmente inconstitucional**: não protege suficientemente direitos fundamentais e a democracia.
 - **Crimes contra a honra**: mantém-se a exigência de **ordem judicial** para indenizar (a plataforma pode remover por notificação). Conteúdo ofensivo já reconhecido judicialmente e **replicado**: remoção por simples **notificação**.
-- **Crimes em geral e atos ilícitos** (e contas falsas): responsabilidade **solidária**, nos termos do **art. 21**, se não remover após **notificação**, salvo **dúvida razoável** sobre a ilicitude após **diligência qualificada** (redação fixada nos embargos, junho de 2026).
+- **Crimes em geral e atos ilícitos** (e contas falsas): responsabilidade **solidária**, nos termos do **art. 21 da Lei 12.965/2014**, se não remover após **notificação**, salvo **dúvida razoável** sobre a ilicitude após **diligência qualificada** (redação fixada nos embargos, junho de 2026).
 - **Crimes graves** (golpe de Estado, terrorismo, racismo, homofobia, crimes contra mulheres e crianças, induzimento ao suicídio): dever de agir **imediatamente**; responde por **falha sistêmica** na prevenção ou remoção.
-- Art. 19 continua para **e-mail**, **mensageria** (comunicações interpessoais sigilosas) e **reuniões fechadas**. Plataformas devem ter **autorregulação** (notificações, devido processo, relatórios de transparência).
-Q Segundo o STF (2025), o art. 19 do Marco Civil é parcialmente inconstitucional, e, nos crimes em geral, o provedor responde se, notificado, não remover o conteúdo, salvo dúvida razoável sobre a ilicitude.
+- Art. 19 da Lei 12.965/2014 continua para **e-mail**, **mensageria** (comunicações interpessoais sigilosas) e **reuniões fechadas**. Plataformas devem ter **autorregulação** (notificações, devido processo, relatórios de transparência).
+Q Segundo o STF (2025), o art. 19 da Lei 12.965/2014 (Marco Civil da Internet) é parcialmente inconstitucional, e, nos crimes em geral, o provedor responde se, notificado, não remover o conteúdo, salvo dúvida razoável sobre a ilicitude.
 = Certo
 C: Temas 987 e 533; redação ajustada nos embargos de 2026.
 Q Nos crimes contra a honra, após o julgamento do STF, basta a notificação extrajudicial para responsabilizar o provedor que não remova o conteúdo.
@@ -2321,13 +2321,13 @@ Q (ENAM 2025.2, FGV) Tribunal desenvolve IA generativa para minutar decisões e 
 * verificado viés discriminatório ou incompatibilidade com os princípios, devem ser adotadas medidas corretivas, incluindo suspensão, correção ou eliminação da solução ou do viés
 - os processos de segurança podem prescindir do incentivo a APIs de interoperabilidade
 - antes da produção, a IA de alto risco deve priorizar soluções interoperáveis, como medida de governança
-C: A última não está entre as medidas do art. 13 para o alto risco.
+C: A última não está entre as medidas de governança do art. 13 da Res. CNJ 615/2025 para as soluções de alto risco.
 Q (TJSP 192, Vunesp) Segundo a Res. CNJ 615/2025, é correto afirmar:
 - admite-se LLM privado para juízos conclusivos sobre a aplicação da norma a fatos concretos, em ações não criminais
 * o emprego de IA generativa na redação de ato judicial deve ser registrado automaticamente no sistema interno do tribunal
 - é vedado usar dados sigilosos, mesmo anonimizados na origem, para treinar modelos
 - admite-se IA interna de biometria para reconhecimento de emoções
-C: Art. 19, § 6º; a menção na decisão é facultativa.
+C: Art. 19, § 6º, da Res. CNJ 615/2025: o uso de IA generativa como apoio na redação de ato judicial deve ser registrado automaticamente no sistema interno do tribunal; a menção no corpo da decisão é facultativa.
 Q (TJSP 192, Vunesp) Sobre assinaturas eletrônicas, é correto afirmar:
 - a assinatura simples não é admitida nas interações com o poder público
 - a assinatura de mais alto nível de confiança é a avançada, como a do gov.br
@@ -2347,7 +2347,7 @@ Q (TJES 2023, FGV) Sobre a LGPD, é correto afirmar:
 - é sempre vedado ao poder público transferir dados a entidades privadas
 - o operador indica o encarregado
 - o incidente relevante deve ser comunicado em 48 horas
-C: Art. 12, § 2º.
+C: Art. 12, § 2º, da LGPD: poderão ser igualmente considerados como dados pessoais aqueles utilizados para formação do perfil comportamental de determinada pessoa natural, se identificada.
 Q (TRF3 2022) Pesquisadores de universidade federal pedem acesso à base do SUS, inclusive origem racial, para estudar o impacto desigual da covid-19. É correto afirmar:
 - por ser dado sensível, só com consentimento de cada indivíduo
 * em estudos de saúde pública, órgãos de pesquisa podem acessar bases de dados pessoais, inclusive sensíveis, em ambiente controlado e seguro, com anonimização ou pseudonimização sempre que possível
@@ -2368,7 +2368,7 @@ SECAO Ponto 8 · Direito da Antidiscriminação
 FASE quiz Fundamentos e modalidades de discriminação
 ### Origem e conceito
 - Dois eixos: **direitos humanos** (plano internacional, todo ser humano) e **direitos fundamentais** (positivados na Constituição de um Estado). Pós-guerra: o ser humano não pode ser tratado como **coisa**.
-- O direito antidiscriminatório é a **evolução da igualdade** constitucional (CF, art. 3º, IV, e art. 5º).
+- O direito antidiscriminatório é a **evolução da igualdade** constitucional (CF, art. 3º, IV, e art. 5º da CF).
 - **Preconceito**: juízo prévio, sem exame crítico (atitude). **Discriminação**: o **tratamento** diferenciado que exclui (ato). Discriminação é **gênero**: raça, cor, etnia, religião, origem, gênero, orientação sexual, idade, deficiência.
 - **OIT, Convenção 111 (1958)**: toda distinção, exclusão ou preferência fundada em raça, cor, sexo, religião, opinião política, ascendência nacional ou origem social que destrua ou altere a igualdade de oportunidades no emprego.
 
@@ -2410,7 +2410,7 @@ FASE quiz Legislação antidiscriminatória
 - **Lei Caó** (Lei **7.716/1989**): **crimes** resultantes de preconceito de raça, cor, etnia, religião e procedência nacional (mandado de criminalização da CF, art. 5º, XLII).
 - Lei 9.459/1997: criou a **injúria qualificada** (CP, art. 140, § 3º).
 - **Estatuto da Igualdade Racial** (Lei 12.288/2010).
-- **Lei 14.532/2023**: **injúria racial** passa à Lei 7.716 (art. 2º-A, reclusão de 2 a 5 anos); **racismo recreativo** (aumento); racismo no esporte e em cultos; o juiz considera discriminatória atitude que cause constrangimento que não se dispensaria a outros grupos (art. 20-C); vítima acompanhada de **advogado ou defensor** (art. 20-D).
+- **Lei 14.532/2023**: **injúria racial** passa à Lei 7.716 (art. 2º-A da Lei 7.716/1989, reclusão de 2 a 5 anos); **racismo recreativo** (aumento); racismo no esporte e em cultos; o juiz considera discriminatória atitude que cause constrangimento que não se dispensaria a outros grupos (art. 20-C da Lei 7.716/1989); vítima acompanhada de **advogado ou defensor** (art. 20-D da Lei 7.716/1989).
 ▸ Internacional
 - DUDH (1948); **CERD** (Convenção contra a Discriminação Racial, 1965; Decreto 65.810/1969); PIDCP e PIDESC (1966, ratificados em 1992); **CEDAW** (1979); **Belém do Pará** (1994); CDPD.
 - **Convenção Interamericana contra o Racismo** (2013): promulgada pelo **Decreto 10.932/2022**, com **equivalência de emenda constitucional**.
@@ -2425,10 +2425,10 @@ Q A primeira norma brasileira de caráter punitivo contra o preconceito de raça
 C: A Lei Caó (1989) é que tipificou crimes.
 Q A Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Conexas de Intolerância tem, no Brasil, equivalência de emenda constitucional.
 = Certo
-C: Aprovada pelo rito do art. 5º, § 3º; Decreto 10.932/2022.
+C: Aprovada pelo rito do art. 5º, § 3º, da CF (Decreto 10.932/2022).
 Q Com a Lei 14.532/2023, a injúria racial deixou o Código Penal e passou a ser tipificada na Lei 7.716/1989.
 = Certo
-C: Art. 2º-A, reclusão de 2 a 5 anos.
+C: Art. 2º-A da Lei 7.716/1989 (incluído pela Lei 14.532/2023): injúria racial, com pena de reclusão de 2 a 5 anos, e multa.
 
 FASE quiz Racismo estrutural
 ### Silvio Almeida (Racismo estrutural, 2019)
@@ -2457,7 +2457,7 @@ Q Para o racismo estrutural, a presença de pessoas negras em espaços de poder 
 C: A representatividade é essencial, mas não basta sem mecanismos efetivos de promoção da igualdade.
 Q Raça, para a ciência contemporânea e para o STF (caso Ellwanger), não é conceito biológico, mas construção histórico-social.
 = Certo
-C: HC 82.424.
+C: HC 82.424 (STF, caso Ellwanger): raça não é conceito biológico, mas construção histórico-social; a publicação de obras antissemitas configura crime de racismo, imprescritível (art. 5º, XLII, da CF).
 
 FASE quiz Biopolítica, necropolítica e perspectiva racial
 ### Foucault e Mbembe
@@ -2489,7 +2489,7 @@ FASE quiz Racismo, injúria e liberdade religiosa
 ### Racismo × injúria
 - **Racismo** (Lei 7.716): discriminação **generalizada**, contra todo um grupo (ex.: impedir pessoas negras de usar o elevador social). Ação pública incondicionada; **inafiançável e imprescritível** (CF, art. 5º, XLII).
 - **Injúria racial**: ofende pessoa **determinada** com elementos de raça, cor, etnia ou procedência nacional. STF (**HC 154.248**, 2021): espécie de racismo, **imprescritível**; a **Lei 14.532/2023** positivou isso.
-- **Injúria qualificada** que **restou no CP** (art. 140, § 3º): elementos de **religião** ou condição de **idosa ou com deficiência**; ação pública **condicionada à representação**.
+- **Injúria qualificada** que **restou no CP** (art. 140, § 3º, do CP): elementos de **religião** ou condição de **idosa ou com deficiência**; ação pública **condicionada à representação**.
 - ENAM 2024.2: chamar a vizinha de "macumbeira endemoniada" = **injúria qualificada** (religião); impedir o uso da entrada e do elevador social = **racismo**.
 - **Caso Ellwanger** (HC 82.424): antissemitismo é racismo; liberdade de expressão não protege o discurso de ódio.
 - Apologia ao **nazismo** (suástica com exaltação ao regime) é crime (Lei 7.716, art. 20, § 1º), ainda que alegada ironia.
@@ -2507,7 +2507,7 @@ Q Chamar alguém de "macumbeira endemoniada" configura, após a Lei 14.532/2023:
 C: Religião, idoso e deficiência permaneceram no art. 140, § 3º, do CP (ENAM 2024.2).
 Q Para o STF (caso Jonas Abib), publicação religiosa que compara crenças para convencer fiéis, sem incitar a eliminação ou subjugação de outros, configura proselitismo protegido.
 = Certo
-C: RHC 134.682.
+C: RHC 134.682 (STF): o proselitismo religioso que compara crenças para convencer fiéis é protegido pela liberdade religiosa; só há crime de discriminação (art. 20 da Lei 7.716/1989) quando há incitação à eliminação ou à subjugação dos adeptos de outra crença.
 Q A publicação de suásticas exaltando o regime nazista só é crime se provada a incitação direta à violência.
 = Errado
 C: A apologia já configura o crime do art. 20, § 1º, da Lei 7.716.
@@ -2515,14 +2515,14 @@ C: A apologia já configura o crime do art. 20, § 1º, da Lei 7.716.
 FASE quiz Gênero, idade e deficiência
 ### Sexismo e gênero
 - **Sexismo**: resquício do **patriarcado**; avaliações negativas e atos discriminatórios contra mulheres, de forma **institucional** (diferença salarial) ou **interpessoal**.
-- Brasil foi pressionado por cortes internacionais (caso **Maria da Penha**, CIDH 2001; **Márcia Barbosa**, Corte IDH 2021). **Lei 13.104/2015** criou a qualificadora do feminicídio; a **Lei 14.994/2024** fez dele **crime autônomo** (art. 121-A).
+- Brasil foi pressionado por cortes internacionais (caso **Maria da Penha**, CIDH 2001; **Márcia Barbosa**, Corte IDH 2021). **Lei 13.104/2015** criou a qualificadora do feminicídio; a **Lei 14.994/2024** fez dele **crime autônomo** (art. 121-A do CP).
 
 ### Idade
-- **Estatuto da Pessoa Idosa** (Lei 10.741/2003): **60 anos** ou mais; **prioridade especial** aos maiores de **80 anos**. Crimes: discriminar pessoa idosa (art. 96), abandono em hospitais, apropriação de proventos, reter cartão bancário, coagir a outorgar procuração.
+- **Estatuto da Pessoa Idosa** (Lei 10.741/2003): **60 anos** ou mais; **prioridade especial** aos maiores de **80 anos**. Crimes: discriminar pessoa idosa (art. 96 da Lei 10.741/2003), abandono em hospitais, apropriação de proventos, reter cartão bancário, coagir a outorgar procuração.
 - **Política Nacional do Idoso**: Lei 8.842/1994 (anterior ao Estatuto).
 
 ### Pessoa com deficiência
-- **Convenção da ONU (CDPD)** e Protocolo (Nova York, 2007): aprovados pelo **rito do art. 5º, § 3º** (Decreto Legislativo 186/2008): **equivalentes a emenda constitucional**, parâmetro de controle.
+- **Convenção da ONU (CDPD)** e Protocolo (Nova York, 2007): aprovados pelo **rito do art. 5º, § 3º, da CF** (Decreto Legislativo 186/2008): **equivalentes a emenda constitucional**, parâmetro de controle.
 - **Tratado de Marraqueche** (2013, promulgado em 2018): acesso a obras por pessoas cegas ou com deficiência visual; também com **status de emenda**.
 - **LBI** (Lei 13.146/2015): modelo **social** da deficiência; capacidade civil plena; crime de discriminação.
 - **STF, Tema 1.097**: o servidor estadual ou municipal que tenha filho ou dependente com deficiência tem direito a **horário especial**, aplicando-se por analogia a Lei 8.112/1990 (art. 98, §§ 2º e 3º).
@@ -2559,7 +2559,7 @@ Q Segundo o STF, a pessoa trans pode alterar prenome e gênero no registro civil
 - só com laudo psicológico
 - só por decisão judicial
 * diretamente no cartório, pela autodeclaração, sem laudo nem cirurgia
-C: ADI 4.275 (2018).
+C: ADI 4.275 (STF, 2018): os transgêneros que assim o desejarem, independentemente de cirurgia de transgenitalização ou de tratamentos hormonais ou patologizantes, têm direito à substituição de prenome e sexo diretamente no registro civil.
 Q É constitucional a norma que considera inaptos para doar sangue homens que tiveram relações homoafetivas nos últimos 12 meses.
 = Errado
 C: ADI 5.543 a declarou inconstitucional (ENAM 2025.2: afirmativa falsa).
@@ -2598,12 +2598,12 @@ C: ADC 41: valem para todas as fases.
 
 FASE quiz Povos indígenas e comunidades tradicionais
 ### Indígenas
-- CF, **art. 231**: reconhece organização social, costumes, línguas, crenças e os **direitos originários** sobre as terras que tradicionalmente ocupam (**indigenato**); a **União** demarca. Terras: **posse permanente** e **usufruto exclusivo**; **inalienáveis, indisponíveis**, direitos **imprescritíveis**; remoção só excepcional, com o Congresso. Art. 232: indígenas e comunidades são **partes legítimas** em juízo, com intervenção do MP.
+- CF, **art. 231**: reconhece organização social, costumes, línguas, crenças e os **direitos originários** sobre as terras que tradicionalmente ocupam (**indigenato**); a **União** demarca. Terras: **posse permanente** e **usufruto exclusivo**; **inalienáveis, indisponíveis**, direitos **imprescritíveis**; remoção só excepcional, com o Congresso. Art. 232 da CF: indígenas e comunidades são **partes legítimas** em juízo, com intervenção do MP.
 - Do CC/1916 (relativamente incapazes, ao lado dos pródigos) à LBI: a capacidade dos **indígenas** é regulada por lei especial (Estatuto do Índio, Lei 6.001/1973, com terminologia superada).
 - **Convenção 169 da OIT**: **autoidentificação** e **consulta prévia, livre e informada**. **Declaração da ONU sobre os Direitos dos Povos Indígenas** (2007).
 - **Raposa Serra do Sol** (Pet 3.388, 2009): demarcação contínua.
 - **Tema 1.031** (RE 1.017.365, 2023): o STF **afastou o marco temporal**: o direito originário **independe** da ocupação em 5/10/1988 ou de **renitente esbulho**; a demarcação é **declaratória**.
-- **Lei 14.701/2023** reintroduziu o marco; na **ADC 87** e ADIs 7.582, 7.583 e 7.586 (dez. 2025), o STF declarou inconstitucional, entre outros pontos, a expressão "**na data da promulgação da Constituição**" do art. 4º. Embargos pendentes em 2026.
+- **Lei 14.701/2023** reintroduziu o marco; na **ADC 87** e ADIs 7.582, 7.583 e 7.586 (dez. 2025), o STF declarou inconstitucional, entre outros pontos, a expressão "**na data da promulgação da Constituição**" do art. 4º da Lei 14.701/2023. Embargos pendentes em 2026.
 - A competência da Justiça Federal sobre direitos indígenas (CF, art. 109, XI) não se limita a disputas de terra.
 
 ### Quilombolas
@@ -2617,10 +2617,10 @@ Q As terras tradicionalmente ocupadas pelos indígenas são:
 * bens da União, de posse permanente e usufruto exclusivo indígena, inalienáveis e indisponíveis
 - de propriedade dos Estados
 - passíveis de usucapião após 15 anos
-C: CF, art. 231, §§ 2º e 4º.
+C: Art. 231, §§ 2º e 4º, da CF: as terras tradicionalmente ocupadas pelos índios destinam-se a sua posse permanente, cabendo-lhes o usufruto exclusivo das riquezas do solo, dos rios e dos lagos nelas existentes; são inalienáveis e indisponíveis, e os direitos sobre elas, imprescritíveis. São bens da União (art. 20, XI, da CF).
 Q No julgamento da ADC 87 (2025), o STF manteve integralmente o marco temporal previsto na Lei 14.701/2023.
 = Errado
-C: Declarou inconstitucional, entre outros pontos, a expressão "na data da promulgação da Constituição Federal" do art. 4º.
+C: Declarou inconstitucional, entre outros pontos, a expressão "na data da promulgação da Constituição Federal" do art. 4º da Lei 14.701/2023.
 Q A Convenção 169 da OIT assegura aos povos indígenas e tribais o direito à consulta prévia, livre e informada.
 = Certo
 C: E o critério da autoidentificação.
@@ -2679,7 +2679,7 @@ Q (Mege, autoral) Mulher trans pede ao cartório a alteração do nome sem laudo
 - só com cirurgia, conforme o STJ
 - só com laudo de disforia, conforme a Lei 6.015/1973
 - só por decisão judicial
-C: ADI 4.275.
+C: ADI 4.275 (STF, 2018): os transgêneros que assim o desejarem, independentemente de cirurgia de transgenitalização ou de tratamentos hormonais ou patologizantes, têm direito à substituição de prenome e sexo diretamente no registro civil.
 
 FASE bossec Chefe · Antidiscriminação
 

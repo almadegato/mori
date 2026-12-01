@@ -8,7 +8,7 @@ DESTAQUE Administrativo da saúde e fundiário (novos no edital), improbidade, l
 
 FASE quiz Regime jurídico e processo administrativo
 ### Princípios e autotutela
-- **LIMPE** (art. 37) e os princípios implícitos: supremacia e indisponibilidade do interesse público, razoabilidade, proporcionalidade, segurança jurídica, motivação.
+- **LIMPE** (art. 37 da CF) e os princípios implícitos: supremacia e indisponibilidade do interesse público, razoabilidade, proporcionalidade, segurança jurídica, motivação.
 - **Autotutela**: a Administração anula atos ilegais e revoga os inconvenientes (Súmula 473 do STF).
 - **Decadência** para anular atos favoráveis ao destinatário: **5 anos**, salvo má-fé (art. 54 da Lei 9.784/1999).
 
@@ -24,19 +24,19 @@ Q O prazo para interpor recurso administrativo na Lei 9.784/1999 é de:
 * 10 dias
 - 15 dias
 - 30 dias
-C: Art. 59.
+C: Art. 59 da Lei 9.784/1999: salvo disposição legal específica, é de 10 dias o prazo para interposição de recurso administrativo, contado a partir da ciência ou divulgação oficial da decisão recorrida.
 Q Na revisão do processo administrativo sancionador pode resultar agravamento da sanção.
 = Errado
-C: Art. 65, parágrafo único.
+C: Art. 65, parágrafo único, da Lei 9.784/1999: da revisão do processo não poderá resultar agravamento da sanção.
 Q A falta de defesa técnica por advogado no processo administrativo disciplinar ofende a Constituição.
 = Errado
-C: Súmula Vinculante 5.
+C: Súmula Vinculante 5: a falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição.
 Q O recurso administrativo tramita, salvo disposição legal diversa, por no máximo:
 - duas instâncias
 * três instâncias administrativas
 - quatro instâncias
 - uma instância
-C: Art. 57 da Lei 9.784/1999.
+C: Art. 57 da Lei 9.784/1999: o recurso administrativo tramitará no máximo por três instâncias administrativas, salvo disposição legal diversa.
 
 FASE quiz Organização administrativa e terceiro setor
 ### Administração indireta
@@ -56,16 +56,16 @@ Q O consórcio público constituído como associação pública:
 - é pessoa jurídica de direito privado
 - não tem personalidade jurídica
 - integra só a administração do ente líder
-C: Art. 6º, § 1º, da Lei 11.107/2005.
+C: Art. 6º, § 1º, da Lei 11.107/2005: o consórcio público com personalidade jurídica de direito público integra a administração indireta de todos os entes da Federação consorciados.
 Q Segundo o STF, os conselhos de fiscalização profissional podem contratar pessoal pelo regime da CLT.
 = Certo
-C: ADC 36 e ADI 5.367.
+C: ADC 36 e ADI 5.367 (STF): é constitucional a contratação de pessoal pelos conselhos de fiscalização profissional sob o regime da CLT, pois eles não se submetem ao regime jurídico único.
 Q No MROSC, a parceria com transferência de recursos proposta pela própria organização da sociedade civil formaliza-se por:
 - termo de colaboração
 * termo de fomento
 - acordo de cooperação
 - contrato de gestão
-C: Art. 2º, VIII, da Lei 13.019/2014.
+C: Art. 2º, VIII, da Lei 13.019/2014: termo de fomento é o instrumento por meio do qual são formalizadas as parcerias propostas pelas organizações da sociedade civil que envolvam a transferência de recursos financeiros.
 Q O vínculo entre o Poder Público e a organização social formaliza-se por termo de parceria.
 = Errado
 C: É o contrato de gestão; termo de parceria é da OSCIP.
@@ -117,29 +117,29 @@ FASE quiz Licitações: Lei 14.133/2021
 - **Agente de contratação** conduz o certame; publicidade no **PNCP**.
 
 ### Contratação direta
-- **Dispensa** (art. 75): por valor (atualizado anualmente), emergência ou calamidade (contrato de até 1 ano, vedada a prorrogação), entre outras.
-- **Inexigibilidade** (art. 74): inviabilidade de competição: fornecedor exclusivo; artista consagrado; serviços técnicos especializados de natureza predominantemente intelectual com **notória especialização**; **credenciamento**; imóvel cujas características tornem necessária a escolha.
+- **Dispensa** (art. 75 da Lei 14.133/2021): por valor (atualizado anualmente), emergência ou calamidade (contrato de até 1 ano, vedada a prorrogação), entre outras.
+- **Inexigibilidade** (art. 74 da Lei 14.133/2021): inviabilidade de competição: fornecedor exclusivo; artista consagrado; serviços técnicos especializados de natureza predominantemente intelectual com **notória especialização**; **credenciamento**; imóvel cujas características tornem necessária a escolha.
 Q A Lei 14.133/2021 extinguiu as modalidades tomada de preços e convite e criou o diálogo competitivo.
 = Certo
-C: Art. 28.
+C: Art. 28 da Lei 14.133/2021: são modalidades de licitação o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo; é vedada a criação de outras modalidades ou a combinação delas (§ 2º).
 Q Na Lei 14.133/2021, a habilitação, em regra:
 - precede o julgamento das propostas
 * ocorre após o julgamento das propostas
 - é dispensada no pregão
 - é feita só pelo vencedor do sorteio
-C: Art. 17, com possibilidade de inversão motivada.
+C: Art. 17 da Lei 14.133/2021: a licitação observa as fases de preparação, divulgação do edital, apresentação de propostas e lances, julgamento, habilitação, recursal e homologação; a habilitação pode anteceder as propostas, mediante ato motivado e previsão no edital (§ 1º).
 Q O credenciamento é hipótese de inexigibilidade de licitação.
 = Certo
-C: Art. 74, IV.
+C: Art. 74, IV, da Lei 14.133/2021: é inexigível a licitação quando inviável a competição, em especial nos objetos que devam ou possam ser contratados por meio de credenciamento.
 Q Contrato por dispensa em situação emergencial pode ser prorrogado sucessivamente até o fim da emergência.
 = Errado
-C: Prazo máximo de 1 ano, vedada a prorrogação (art. 75, VIII).
+C: Prazo máximo de 1 ano, vedada a prorrogação. Art. 75, VIII, da Lei 14.133/2021: é dispensável a licitação em emergência ou calamidade pública, para obras e serviços que possam ser concluídos no prazo máximo de 1 ano, contado da ocorrência, vedadas a prorrogação e a recontratação da empresa já contratada.
 Q É critério de julgamento previsto na Lei 14.133/2021:
 - menor prazo
 * maior retorno econômico
 - melhor proposta social
 - maior capital social
-C: Art. 33, VI.
+C: Art. 33 da Lei 14.133/2021: o julgamento das propostas segue os critérios de menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance (no leilão) ou maior retorno econômico (inciso VI).
 
 FASE quiz Contratos administrativos e concessões
 ### Contratos
@@ -153,13 +153,13 @@ FASE quiz Contratos administrativos e concessões
 - **PPP** (Lei 11.079/2004): **patrocinada** e **administrativa**; valor mínimo de **R$ 10 milhões**; prazo de **5 a 35 anos**; contraprestação só após a disponibilização do serviço.
 Q A Administração pode impor acréscimo de até 50% no valor inicial de contrato de serviço comum.
 = Errado
-C: Até 25%; os 50% valem só para acréscimos em reforma de edifício ou equipamento (art. 125).
+C: Até 25%. Art. 125 da Lei 14.133/2021: nas alterações unilaterais, o contratado é obrigado a aceitar acréscimos ou supressões de até 25% do valor inicial atualizado do contrato; na reforma de edifício ou de equipamento, o limite para os acréscimos é de 50%.
 Q A declaração de inidoneidade impede o sancionado de licitar e contratar:
 - só com o ente sancionador, por até 3 anos
 * com a Administração de todos os entes federativos, por 3 a 6 anos
 - por prazo indeterminado
 - só com a União
-C: Art. 156, § 5º, da Lei 14.133/2021.
+C: Art. 156, § 5º, da Lei 14.133/2021: a declaração de inidoneidade impede o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 anos e máximo de 6 anos.
 Q Segundo o STF (Tema 1.118), a responsabilidade subsidiária da Administração por encargos trabalhistas de terceirizada pode ser reconhecida apenas com base na inversão do ônus da prova.
 = Errado
 C: Cabe ao autor comprovar o comportamento negligente ou o nexo causal.
@@ -168,13 +168,13 @@ Q A retomada do serviço pelo poder concedente, durante a concessão, por intere
 - caducidade
 - rescisão
 - anulação
-C: Art. 37 da Lei 8.987/1995.
+C: Art. 37 da Lei 8.987/1995: considera-se encampação a retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e após prévio pagamento da indenização.
 Q O prazo das parcerias público-privadas é de:
 - 1 a 10 anos
 * 5 a 35 anos
 - 10 a 50 anos
 - até 30 anos
-C: Art. 5º, I, da Lei 11.079/2004.
+C: Art. 5º, I, da Lei 11.079/2004: o prazo de vigência do contrato de PPP não pode ser inferior a 5 nem superior a 35 anos, incluindo eventual prorrogação.
 
 FASE mem Licitações e contratos em números
 P Acréscimo unilateral em contrato comum = Até 25%
@@ -201,13 +201,13 @@ FASE quiz Agentes públicos e processo disciplinar
 - **Greve**: aplica-se a Lei 7.783/1989 até lei específica; desconto dos dias parados, salvo compensação (Tema 531); vedada a policiais (Tema 541).
 Q O candidato aprovado dentro do número de vagas do edital tem direito subjetivo à nomeação.
 = Certo
-C: Tema 161 do STF.
+C: Tema 161 do STF: o candidato aprovado em concurso público dentro do número de vagas previsto no edital possui direito subjetivo à nomeação.
 Q O prazo de validade do concurso é de até 2 anos, prorrogável:
 - duas vezes
 * uma vez, por igual período
 - indefinidamente
 - por 1 ano
-C: Art. 37, III, da CF.
+C: Art. 37, III, da CF: o prazo de validade do concurso público será de até 2 anos, prorrogável uma vez, por igual período.
 Q Na acumulação lícita de cargos, o teto remuneratório incide sobre a soma das remunerações.
 = Errado
 C: Incide sobre cada vínculo isoladamente (Temas 377 e 384).
@@ -216,17 +216,17 @@ Q Instaurado o PAD, a prescrição é interrompida e volta a correr:
 * após 140 dias
 - após 60 dias
 - após 1 ano
-C: Súmula 635 do STJ.
+C: Súmula 635 do STJ: os prazos prescricionais do art. 142 da Lei 8.112/1990 iniciam-se na data em que a autoridade competente toma conhecimento do fato, interrompem-se com o primeiro ato de instauração válido (sindicância de caráter punitivo ou PAD) e voltam a fluir por inteiro após 140 dias desde a interrupção.
 Q A prescrição da ação disciplinar para infrações puníveis com demissão é de:
 - 2 anos
 * 5 anos
 - 180 dias
 - 10 anos
-C: Art. 142, I, da Lei 8.112/1990.
+C: Art. 142, I, da Lei 8.112/1990: a ação disciplinar prescreverá em 5 anos quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão.
 
 FASE quiz Improbidade após a Lei 14.230/2021
 ### Regras
-- Exige **dolo** em todas as modalidades (enriquecimento ilícito, lesão ao erário e violação de princípios); o rol do art. 11 é **taxativo**.
+- Exige **dolo** em todas as modalidades (enriquecimento ilícito, lesão ao erário e violação de princípios); o rol do art. 11 da Lei 8.429/1992 é **taxativo**.
 - **Tema 1.199 do STF**: a revogação da modalidade culposa **não retroage** sobre a coisa julgada nem na execução; aplica-se aos atos culposos sem condenação transitada, cabendo ao juiz analisar o dolo; o novo regime **prescricional** é irretroativo.
 - **Legitimidade**: MP e a **pessoa jurídica interessada** (ADIs 7.042 e 7.043).
 - **Prescrição**: **8 anos**; intercorrente de 4 anos.
@@ -235,13 +235,13 @@ FASE quiz Improbidade após a Lei 14.230/2021
 - **Competência**: Justiça Federal quando há interesse da União ou de suas entidades (ex.: verbas federais sujeitas a fiscalização federal).
 Q Após a Lei 14.230/2021, não há improbidade administrativa culposa.
 = Certo
-C: Art. 1º, §§ 1º a 3º, da Lei 8.429/1992.
+C: Art. 1º, §§ 1º a 3º, da Lei 8.429/1992 (redação da Lei 14.230/2021): são atos de improbidade as condutas dolosas tipificadas nos arts. 9º, 10 e 11 da mesma lei; dolo é a vontade livre e consciente de alcançar o resultado ilícito, não bastando a voluntariedade do agente.
 Q Segundo o STF, a revogação da modalidade culposa da improbidade:
 - retroage para desconstituir condenações transitadas em julgado
 * não alcança a coisa julgada, mas aplica-se aos processos em curso sem condenação definitiva
 - não se aplica a nenhum processo anterior
 - retroage apenas na fase de execução
-C: Tema 1.199 do STF.
+C: Tema 1.199 do STF: exige-se dolo para a tipificação dos atos de improbidade; a revogação da modalidade culposa não retroage sobre a coisa julgada nem sobre a execução das penas, mas aplica-se aos atos culposos praticados na vigência do texto anterior sem condenação transitada em julgado, cabendo ao juízo verificar eventual dolo; o novo regime prescricional é irretroativo.
 Q Após a Lei 14.230/2021 e o julgamento do STF, só o Ministério Público pode propor ação de improbidade.
 = Errado
 C: O STF restabeleceu a legitimidade da pessoa jurídica interessada (ADIs 7.042 e 7.043).
@@ -250,14 +250,14 @@ Q O prazo prescricional da ação de improbidade após a Lei 14.230/2021 é de:
 * 8 anos
 - 10 anos
 - imprescritível
-C: Art. 23 da Lei 8.429/1992.
+C: Art. 23 da Lei 8.429/1992 (redação da Lei 14.230/2021): a ação para a aplicação das sanções prescreve em 8 anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência.
 Q O novo regime prescricional da improbidade aplica-se retroativamente aos fatos anteriores à Lei 14.230/2021.
 = Errado
 C: Tema 1.199: é irretroativo.
 
 FASE quiz Responsabilidade do Estado e controle
 ### Responsabilidade
-- **Objetiva**, risco administrativo (art. 37, § 6º); **dupla garantia** (Tema 940): ação contra o ente, regresso contra o agente.
+- **Objetiva**, risco administrativo (art. 37, § 6º, da CF); **dupla garantia** (Tema 940): ação contra o ente, regresso contra o agente.
 - **Omissão**: responde quando havia **dever específico** de agir (ex.: morte de detento, Tema 592).
 - **Operações policiais** (Tema 1.237): o Estado prova as excludentes; perícia inconclusiva não o exime.
 
@@ -266,16 +266,16 @@ FASE quiz Responsabilidade do Estado e controle
 - **Lei 12.846/2013**: responsabilidade **objetiva** da pessoa jurídica por atos lesivos à Administração; multa de **0,1% a 20%** do faturamento bruto; **acordo de leniência** (na esfera federal, pela **CGU**); processo administrativo de responsabilização (PAR).
 Q A Lei Anticorrupção prevê responsabilidade objetiva da pessoa jurídica por atos lesivos à Administração.
 = Certo
-C: Art. 1º da Lei 12.846/2013.
+C: Art. 1º da Lei 12.846/2013: a lei dispõe sobre a responsabilização objetiva administrativa e civil de pessoas jurídicas pela prática de atos contra a administração pública, nacional ou estrangeira.
 Q Na esfera federal, o acordo de leniência da Lei Anticorrupção é celebrado pela:
 - AGU, exclusivamente
 * Controladoria-Geral da União
 - Polícia Federal
 - Câmara dos Deputados
-C: Art. 16, § 10, da Lei 12.846/2013.
+C: Art. 16, § 10, da Lei 12.846/2013: a Controladoria-Geral da União é o órgão competente para celebrar os acordos de leniência no âmbito do Poder Executivo federal e nos casos de atos lesivos contra a administração pública estrangeira.
 Q A multa da Lei Anticorrupção varia de 0,1% a 20% do faturamento bruto.
 = Certo
-C: Art. 6º, I.
+C: Art. 6º, I, da Lei 12.846/2013: multa de 0,1% a 20% do faturamento bruto do último exercício anterior ao da instauração do processo administrativo, excluídos os tributos, que nunca será inferior à vantagem auferida, quando possível sua estimação.
 Q O Judiciário pode substituir o juízo de conveniência e oportunidade da Administração por seu próprio juízo de mérito.
 = Errado
 C: Controla legalidade e proporcionalidade, não o mérito.
@@ -284,7 +284,7 @@ Q Detento morto dentro do presídio federal. A União:
 - só responde com prova de culpa do agente
 - não responde, por ser fato de terceiro
 - responde subsidiariamente
-C: Tema 592 do STF.
+C: Tema 592 do STF: em caso de inobservância do seu dever específico de proteção previsto no art. 5º, XLIX, da CF, o Estado é responsável pela morte de detento.
 
 FASE mem Agentes e improbidade: prazos
 P Validade do concurso = Até 2 anos, prorrogável uma vez
@@ -298,7 +298,7 @@ P Multa da Lei Anticorrupção = 0,1% a 20% do faturamento
 
 FASE quiz Administrativo da saúde ★
 ### SUS e judicialização
-- **SUS** (art. 198): descentralização, **atendimento integral** e participação da comunidade; a iniciativa privada participa de forma **complementar**, com preferência às entidades filantrópicas.
+- **SUS** (art. 198 da CF): descentralização, **atendimento integral** e participação da comunidade; a iniciativa privada participa de forma **complementar**, com preferência às entidades filantrópicas.
 - **Conitec** (Lei 12.401/2011): assessora o Ministério da Saúde na incorporação de tecnologias; a incorporação considera evidência científica e **custo-efetividade**.
 - **Tema 793**: solidariedade, com direcionamento pelo juiz.
 - **Tema 500**: medicamento sem registro na Anvisa só excepcionalmente, em ação contra a **União**.
@@ -306,19 +306,19 @@ FASE quiz Administrativo da saúde ★
 - **Tema 1.234 e SV 60**: acordos interfederativos; não incorporados com custo anual de **210 salários mínimos** ou mais vão à **Justiça Federal**, custeados pela União.
 Q A participação da iniciativa privada no SUS é complementar, com preferência para as entidades filantrópicas e sem fins lucrativos.
 = Certo
-C: Art. 199, § 1º, da CF.
+C: Art. 199, § 1º, da CF: as instituições privadas poderão participar de forma complementar do SUS, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos.
 Q A incorporação de novas tecnologias ao SUS é assessorada pela:
 - Anvisa
 * Conitec
 - ANS
 - Fiocruz
-C: Lei 12.401/2011.
+C: Lei 12.401/2011 (art. 19-Q da Lei 8.080/1990): a incorporação, a exclusão ou a alteração de medicamentos, produtos e procedimentos no SUS são atribuições do Ministério da Saúde, assessorado pela Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec).
 Q Ação por medicamento sem registro na Anvisa, nos casos excepcionais admitidos pelo STF, deve ser proposta contra:
 - o município
 - o estado
 * a União
 - qualquer ente, à escolha do autor
-C: Tema 500 do STF.
+C: Tema 500 do STF: o Estado não pode ser obrigado a fornecer medicamentos experimentais; a ausência de registro na Anvisa impede, em regra, o fornecimento por decisão judicial, salvo mora irrazoável da agência e presentes os requisitos da tese; as ações que pedem medicamento sem registro na Anvisa devem necessariamente ser propostas contra a União.
 Q Pelo Tema 6, cabe ao autor demonstrar, entre outros requisitos, a impossibilidade de substituição do medicamento por outro das listas do SUS.
 = Certo
 C: Requisitos cumulativos; SV 61.
@@ -327,40 +327,40 @@ Q Medicamento não incorporado com custo anual de 250 salários mínimos: a aç�
 - Justiça estadual, com custeio pelo município
 - Justiça do Trabalho
 - Justiça estadual, com reembolso integral pela União
-C: Tema 1.234 e SV 60.
+C: Tema 1.234 do STF e Súmula Vinculante 60: a judicialização de medicamentos deve observar os acordos interfederativos homologados pelo STF; nas ações sobre medicamentos não incorporados com custo anual igual ou superior a 210 salários mínimos, a competência é da Justiça Federal e o custeio cabe integralmente à União.
 
 FASE quiz Administrativo fundiário e bens da União ★
-### Bens da União (art. 20)
+### Bens da União (art. 20 da CF)
 - Terras devolutas indispensáveis à defesa das fronteiras e à preservação ambiental; **terrenos de marinha** e acrescidos; ilhas oceânicas e costeiras (exceto as sedes de municípios); terras tradicionalmente ocupadas pelos **indígenas**; recursos minerais; cavidades naturais; potenciais hidráulicos.
 - Terrenos de marinha: faixa de **33 metros** a partir da linha do preamar médio de **1831**.
 
 ### Regularização e reforma agrária
 - **Reurb** (Lei 13.465/2017): **Reurb-S** (interesse social, baixa renda) e **Reurb-E** (específico). **Legitimação fundiária**: forma **originária** de aquisição da propriedade. **Legitimação de posse**: convertida em propriedade após **5 anos**.
-- **Desapropriação para reforma agrária** (art. 184): competência da **União**, imóvel rural que não cumpre a função social, indenização em **TDA** resgatáveis em até **20 anos**; benfeitorias úteis e necessárias em **dinheiro**. Insuscetíveis: pequena e média propriedade (de quem não tenha outra) e propriedade **produtiva** (art. 185).
-- **Função social** da propriedade rural (art. 186): aproveitamento racional, uso adequado dos recursos e preservação ambiental, relações de trabalho e bem-estar.
+- **Desapropriação para reforma agrária** (art. 184 da CF): competência da **União**, imóvel rural que não cumpre a função social, indenização em **TDA** resgatáveis em até **20 anos**; benfeitorias úteis e necessárias em **dinheiro**. Insuscetíveis: pequena e média propriedade (de quem não tenha outra) e propriedade **produtiva** (art. 185 da CF).
+- **Função social** da propriedade rural (art. 186 da CF): aproveitamento racional, uso adequado dos recursos e preservação ambiental, relações de trabalho e bem-estar.
 - **Quilombolas** (art. 68 do ADCT): Decreto 4.887/2003, constitucional, com **autoatribuição** (ADI 3.239).
-- **Expropriação** (art. 243): culturas ilegais de psicotrópicos e trabalho escravo, sem indenização; afastável se o proprietário provar que não teve culpa, ainda que in vigilando (Tema 399).
+- **Expropriação** (art. 243 da CF): culturas ilegais de psicotrópicos e trabalho escravo, sem indenização; afastável se o proprietário provar que não teve culpa, ainda que in vigilando (Tema 399).
 Q Os terrenos de marinha são bens dos municípios costeiros.
 = Errado
-C: São bens da União (art. 20, VII), medidos a partir do preamar médio de 1831.
+C: São bens da União os terrenos de marinha e seus acrescidos (art. 20, VII, da CF), medidos a partir da linha do preamar médio de 1831.
 Q Na desapropriação para reforma agrária, as benfeitorias úteis e necessárias são indenizadas:
 - em títulos da dívida agrária
 * em dinheiro
 - em títulos da dívida pública
 - não são indenizadas
-C: Art. 184, § 1º, da CF.
+C: Art. 184, § 1º, da CF: as benfeitorias úteis e necessárias serão indenizadas em dinheiro; a terra nua, em títulos da dívida agrária.
 Q A propriedade produtiva pode ser desapropriada para reforma agrária.
 = Errado
-C: Art. 185, II.
+C: Art. 185, II, da CF: é insuscetível de desapropriação para fins de reforma agrária a propriedade produtiva.
 Q A legitimação fundiária é forma originária de aquisição do direito real de propriedade.
 = Certo
-C: Art. 23 da Lei 13.465/2017.
+C: Art. 23 da Lei 13.465/2017: a legitimação fundiária constitui forma originária de aquisição do direito real de propriedade conferido por ato do poder público, exclusivamente no âmbito da Reurb, a quem detiver em área pública ou possuir em área privada, como sua, unidade imobiliária com destinação urbana integrante de núcleo urbano informal consolidado existente em 22/12/2016.
 Q Na expropriação de imóvel com cultura ilegal de psicotrópicos, segundo o STF:
 - a responsabilidade do proprietário é objetiva e absoluta
 * o proprietário pode afastar a expropriação provando que não teve culpa, ainda que in vigilando ou in eligendo
 - há indenização em TDA
 - a expropriação depende de condenação criminal
-C: Tema 399 do STF.
+C: Tema 399 do STF: a expropriação prevista no art. 243 da CF pode ser afastada, desde que o proprietário comprove que não incorreu em culpa, ainda que in vigilando ou in eligendo.
 
 FASE quiz Apostas da comissão ★
 ### Casos no estilo da prova
@@ -382,28 +382,28 @@ Q Comunidade quilombola pede titulação. A União alega que o Decreto 4.887/200
 - só vale com laudo antropológico judicial
 - a titulação depende de lei estadual
 - só se aplica a ocupações anteriores a 1888
-C: ADI 3.239.
+C: ADI 3.239 (STF): é constitucional o Decreto 4.887/2003, que regulamenta a titulação das terras ocupadas por remanescentes das comunidades quilombolas (art. 68 do ADCT), e a autoatribuição é critério legítimo de identificação.
 Q Ex-empregado de terceirizada pede que a União pague suas verbas rescisórias, alegando só que a União não comprovou ter fiscalizado o contrato. À luz do STF:
 - procede, por inversão do ônus da prova
 * não procede só com base na inversão do ônus; o autor deve provar a conduta negligente do Poder Público
 - procede, pela responsabilidade objetiva
 - é improcedente em qualquer caso
 - a União responde solidariamente
-C: Tema 1.118 (2025).
+C: Tema 1.118 do STF: não há responsabilidade subsidiária da Administração por encargos trabalhistas da empresa terceirizada se amparada exclusivamente na inversão do ônus da prova; cabe ao autor comprovar o comportamento negligente ou o nexo de causalidade entre o dano e a conduta do Poder Público.
 Q Ação de improbidade por ato culposo de 2019, sem condenação transitada em julgado em 2022. Segundo o STF:
 * aplica-se a lei nova, e o juiz deve verificar se houve dolo
 - o processo prossegue pela lei antiga
 - a ação deve ser convertida em ação civil pública
 - a prescrição nova de 8 anos retroage
 - o réu é absolvido automaticamente
-C: Tema 1.199.
+C: Tema 1.199 do STF: exige-se dolo para a tipificação dos atos de improbidade; a revogação da modalidade culposa não retroage sobre a coisa julgada nem sobre a execução das penas, mas aplica-se aos atos culposos praticados na vigência do texto anterior sem condenação transitada em julgado, cabendo ao juízo verificar eventual dolo; o novo regime prescricional é irretroativo.
 Q Ocupante de terreno de marinha com escritura e registro em nome particular pede que a União se abstenha de cobrar taxa de ocupação. É correto:
 - o registro particular prevalece sobre a União
 * o registro não é oponível à União, que pode cobrar as receitas patrimoniais
 - a cobrança depende de usucapião
 - o terreno de marinha pertence ao município
 - a União perde o domínio após 10 anos
-C: Súmula 496 do STJ.
+C: Súmula 496 do STJ: os registros de propriedade particular de imóveis situados em terrenos de marinha não são oponíveis à União.
 
 FASE mem Saúde e fundiário em números
 P Terreno de marinha = 33 metros do preamar médio de 1831

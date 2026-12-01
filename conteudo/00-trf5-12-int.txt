@@ -4,7 +4,7 @@ TAG TRF5
 ## TRILHA TRF5 · Direito Internacional Público e Privado | Direito Internacional
 BLOCO III
 DATA 2026-12-20
-DESTAQUE Tratados, imunidades, migração e cooperação jurídica internacional: temas que chegam à Justiça Federal (art. 109, II, III e X)
+DESTAQUE Tratados, imunidades, migração e cooperação jurídica internacional: temas que chegam à Justiça Federal (art. 109, II, III e X, da CF)
 
 FASE quiz Fontes e tratados
 ### Fontes (art. 38 do Estatuto da CIJ)
@@ -12,13 +12,13 @@ FASE quiz Fontes e tratados
 - **Jus cogens** (art. 53 da Convenção de Viena de 1969): norma imperativa, aceita pela comunidade internacional, que não admite derrogação; tratado conflitante é **nulo**.
 
 ### Tratados no Brasil
-- Celebração pelo **Presidente** (art. 84, VIII); **referendo** do Congresso por decreto legislativo (art. 49, I), quando acarretem encargos ou compromissos gravosos; **ratificação**; **promulgação** por decreto presidencial, necessária para a vigência interna.
+- Celebração pelo **Presidente** (art. 84, VIII, da CF); **referendo** do Congresso por decreto legislativo (art. 49, I, da CF), quando acarretem encargos ou compromissos gravosos; **ratificação**; **promulgação** por decreto presidencial, necessária para a vigência interna.
 - **Denúncia**: o STF exige a anuência do Congresso, com efeitos prospectivos (ADC 39 e ADI 1.625, 2023).
 - **Hierarquia**: direitos humanos com rito de emenda = **emenda constitucional**; sem o rito = **supralegal**; demais = **lei ordinária**.
-- Causas fundadas em tratado da União com Estado estrangeiro ou organismo internacional: **Justiça Federal** (art. 109, III).
+- Causas fundadas em tratado da União com Estado estrangeiro ou organismo internacional: **Justiça Federal** (art. 109, III, da CF).
 Q Segundo a Convenção de Viena de 1969, é nulo o tratado que conflite com norma imperativa de direito internacional geral.
 = Certo
-C: Art. 53 (jus cogens).
+C: Art. 53 da Convenção de Viena sobre o Direito dos Tratados (1969): é nulo o tratado que, no momento de sua conclusão, conflite com uma norma imperativa de direito internacional geral (jus cogens), aceita e reconhecida pela comunidade internacional dos Estados como um todo, da qual nenhuma derrogação é permitida.
 Q No Brasil, a vigência interna de um tratado ratificado depende de:
 - publicação do decreto legislativo apenas
 * promulgação por decreto presidencial
@@ -28,18 +28,18 @@ C: Entendimento do STF.
 Q Para o STF, a denúncia de tratado pelo Presidente dispensa a participação do Congresso, por ser ato privativo do Executivo.
 = Errado
 C: ADC 39 (2023): exige anuência do Congresso, com efeitos prospectivos.
-Q Tratado de direitos humanos aprovado sem o rito do art. 5º, § 3º, tem status:
+Q Tratado de direitos humanos aprovado sem o rito do art. 5º, § 3º, da CF, tem status:
 - constitucional
 * supralegal
 - de lei ordinária
 - de lei complementar
-C: RE 466.343.
+C: RE 466.343 (STF): os tratados internacionais de direitos humanos aprovados sem o rito do art. 5º, § 3º, da CF têm status supralegal, acima das leis ordinárias e abaixo da Constituição.
 Q São meios auxiliares para a determinação das regras de direito, segundo o Estatuto da CIJ:
 - tratados e costumes
 * decisões judiciárias e doutrina
 - resoluções do Conselho de Segurança
 - princípios gerais de direito
-C: Art. 38, 1, d.
+C: Art. 38, 1, d, do Estatuto da Corte Internacional de Justiça: as decisões judiciárias e a doutrina dos juristas mais qualificados das diferentes nações são meios auxiliares para a determinação das regras de direito.
 
 FASE quiz Sujeitos, imunidades e responsabilidade internacional
 ### Imunidades
@@ -61,13 +61,13 @@ Q Reclamação trabalhista contra Estado estrangeiro por ex-empregado de consula
 C: Imunidade de jurisdição relativa.
 Q Segundo o STF, atos ilícitos praticados por Estado estrangeiro em violação a direitos humanos não gozam de imunidade de jurisdição.
 = Certo
-C: Tema 944 do STF.
+C: Tema 944 do STF: os atos ilícitos praticados por Estados estrangeiros em violação a direitos humanos não gozam de imunidade de jurisdição.
 Q Ação de pessoa domiciliada no Brasil contra Estado estrangeiro é julgada por juiz federal, com recurso:
 - ao TRF
 * ordinário ao STJ
 - extraordinário ao STF
 - à Corte Internacional de Justiça
-C: Arts. 109, II, e 105, II, c, da CF.
+C: Art. 109, II, da CF: compete aos juízes federais julgar as causas entre Estado estrangeiro ou organismo internacional e município ou pessoa domiciliada ou residente no país. Art. 105, II, c, da CF: cabe recurso ordinário ao STJ dessas causas.
 Q Organismo internacional com imunidade prevista em tratado internalizado pode ser demandado na Justiça brasileira por ato de gestão, sem renúncia.
 = Errado
 C: Tema 947 do STF: só com renúncia expressa.
@@ -102,26 +102,26 @@ Q A extradição passiva é julgada:
 - pelo STJ
 * pelo STF, cabendo ao Presidente a decisão final de entrega
 - pela Justiça Federal de 1º grau
-C: Art. 102, I, g, da CF.
+C: Art. 102, I, g, da CF: compete ao STF processar e julgar, originariamente, a extradição solicitada por Estado estrangeiro; deferida, a decisão final sobre a entrega cabe ao Presidente da República.
 Q O reconhecimento da condição de refugiado obsta o seguimento do pedido de extradição baseado nos mesmos fatos.
 = Certo
-C: Art. 33 da Lei 9.474/1997.
+C: Art. 33 da Lei 9.474/1997: o reconhecimento da condição de refugiado obstará o seguimento de qualquer pedido de extradição baseado nos fatos que fundamentaram a concessão de refúgio.
 Q A Lei de Migração admite a deportação coletiva quando houver ingresso irregular em grupo.
 = Errado
-C: Art. 61: vedadas a repatriação, a deportação e a expulsão coletivas.
+C: Art. 61 da Lei 13.445/2017 (Lei de Migração): não se procederá à repatriação, à deportação ou à expulsão coletivas.
 Q A naturalização ordinária exige, como regra, residência no Brasil por:
 - 1 ano
 - 2 anos
 * 4 anos
 - 15 anos
-C: Art. 65 da Lei 13.445/2017.
+C: Art. 65, II, da Lei 13.445/2017: a naturalização ordinária exige, entre outros requisitos, residência em território nacional pelo prazo mínimo de 4 anos.
 
 FASE quiz Cooperação jurídica internacional
 ### CPC, arts. 26 a 41 e 960 a 965
 - **Auxílio direto**: quando a medida **não** decorre de decisão estrangeira a ser submetida a juízo de delibação; tramita pela **autoridade central** (em regra, o Ministério da Justiça) e não passa pelo STJ.
 - **Carta rogatória**: **exequatur** pelo **STJ**; cumprimento pelo **juiz federal**.
 - **Homologação de decisão estrangeira** pelo STJ: autoridade competente, citação regular (ainda que haja revelia), eficácia no país de origem, não ofensa à coisa julgada brasileira e à **ordem pública**. A sentença estrangeira de **divórcio consensual** produz efeitos sem homologação. Execução pelo **juiz federal**.
-- **Competência exclusiva** do Brasil (art. 23): imóveis aqui situados; inventário e partilha de bens no Brasil; partilha de bens no Brasil em divórcio.
+- **Competência exclusiva** do Brasil (art. 23 do CPC): imóveis aqui situados; inventário e partilha de bens no Brasil; partilha de bens no Brasil em divórcio.
 - **Apostila da Haia** (Decreto 8.660/2016): dispensa a legalização consular de documentos públicos.
 - **Sequestro internacional de crianças** (Convenção da Haia de 1980): retorno imediato à residência habitual, salvo exceções (mais de 1 ano e integração; **grave risco**; oposição da criança madura). Ações da União na **Justiça Federal**.
 Q O auxílio direto depende de exequatur do STJ.
@@ -132,19 +132,19 @@ Q A sentença estrangeira de divórcio consensual:
 * produz efeitos no Brasil independentemente de homologação
 - só vale após averbação ordenada pelo STF
 - depende de exequatur
-C: Art. 961, § 5º, do CPC.
+C: Art. 961, § 5º, do CPC: a sentença estrangeira de divórcio consensual produz efeitos no Brasil independentemente de homologação pelo STJ.
 Q Compete à autoridade judiciária brasileira, com exclusão de qualquer outra, proceder à partilha de bens situados no Brasil em inventário.
 = Certo
-C: Art. 23, II, do CPC.
+C: Art. 23, II, do CPC: compete à autoridade judiciária brasileira, com exclusão de qualquer outra, em matéria de sucessão hereditária, proceder à confirmação de testamento particular e ao inventário e à partilha de bens situados no Brasil, ainda que o autor da herança seja de nacionalidade estrangeira ou tenha domicílio fora do território nacional.
 Q O cumprimento de carta rogatória após o exequatur compete:
 - ao STJ
 * ao juiz federal
 - ao juiz estadual do domicílio da parte
 - ao Ministério da Justiça
-C: Art. 109, X, da CF.
+C: Art. 109, X, da CF: aos juízes federais compete processar e julgar, entre outros, a execução de carta rogatória, após o exequatur, e de sentença estrangeira, após a homologação.
 Q Na Convenção da Haia sobre sequestro internacional de crianças, o retorno pode ser recusado se houver grave risco de a criança ficar sujeita a perigo físico ou psíquico.
 = Certo
-C: Art. 13, b.
+C: Art. 13, b, da Convenção da Haia de 1980: a autoridade não é obrigada a ordenar o retorno da criança se provado que existe grave risco de, no seu retorno, ela ficar sujeita a perigos de ordem física ou psíquica, ou, de qualquer outro modo, ficar numa situação intolerável.
 
 FASE mem Cooperação: quem faz o quê
 P Exequatur de carta rogatória = STJ
@@ -160,34 +160,34 @@ FASE boss Chefe da metade: Internacional
 
 FASE quiz Direito Internacional Privado: LINDB
 ### Elementos de conexão
-- **Estatuto pessoal** (art. 7º): **lei do domicílio** rege começo e fim da personalidade, nome, capacidade e direitos de família.
+- **Estatuto pessoal** (art. 7º da LINDB): **lei do domicílio** rege começo e fim da personalidade, nome, capacidade e direitos de família.
 - **Casamento**: formalidades pela lei do **local da celebração**; invalidade pela lei do **primeiro domicílio conjugal** se os domicílios forem diversos; **regime de bens** pela lei do domicílio dos nubentes ou, se diversos, do primeiro domicílio conjugal.
-- **Bens** (art. 8º): lei do país em que **situados**; móveis em trânsito, lei do domicílio do proprietário.
-- **Obrigações** (art. 9º): lei do país em que se **constituírem**; contrato entre ausentes, lugar de residência do **proponente**.
-- **Sucessão** (art. 10): lei do **domicílio do falecido**; bens de estrangeiro situados no Brasil seguem a lei brasileira em benefício do cônjuge ou filhos brasileiros, se mais favorável.
-- **Pessoas jurídicas** (art. 11): lei do Estado em que se **constituírem**.
-- Vedação ao **reenvio** (art. 16) e limite da **ordem pública** (art. 17).
+- **Bens** (art. 8º da LINDB): lei do país em que **situados**; móveis em trânsito, lei do domicílio do proprietário.
+- **Obrigações** (art. 9º da LINDB): lei do país em que se **constituírem**; contrato entre ausentes, lugar de residência do **proponente**.
+- **Sucessão** (art. 10 da LINDB): lei do **domicílio do falecido**; bens de estrangeiro situados no Brasil seguem a lei brasileira em benefício do cônjuge ou filhos brasileiros, se mais favorável.
+- **Pessoas jurídicas** (art. 11 da LINDB): lei do Estado em que se **constituírem**.
+- Vedação ao **reenvio** (art. 16 da LINDB) e limite da **ordem pública** (art. 17 da LINDB).
 Q Pela LINDB, a capacidade da pessoa rege-se pela lei:
 - da nacionalidade
 * do domicílio
 - do local do ato
 - do foro
-C: Art. 7º.
+C: Art. 7º da LINDB: a lei do país em que domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o nome, a capacidade e os direitos de família.
 Q O regime de bens, se os nubentes tiverem domicílios diversos, rege-se pela lei do primeiro domicílio conjugal.
 = Certo
-C: Art. 7º, § 4º.
+C: Art. 7º, § 4º, da LINDB: o regime de bens, legal ou convencional, obedece à lei do país em que tiverem os nubentes domicílio e, se este for diverso, à do primeiro domicílio conjugal.
 Q A LINDB admite o reenvio de primeiro grau.
 = Errado
-C: Art. 16: veda o retorno.
+C: Art. 16 da LINDB: quando se houver de aplicar a lei estrangeira, ter-se-á em vista a disposição desta, sem considerar-se qualquer remissão por ela feita a outra lei (vedação do reenvio).
 Q A obrigação resultante de contrato entre ausentes reputa-se constituída no lugar em que residir:
 * o proponente
 - o aceitante
 - o devedor
 - o credor
-C: Art. 9º, § 2º.
+C: Art. 9º, § 2º, da LINDB: a obrigação resultante do contrato reputa-se constituída no lugar em que residir o proponente.
 Q A sucessão por morte obedece à lei do país do domicílio do falecido, qualquer que seja a natureza e a situação dos bens.
 = Certo
-C: Art. 10, com a ressalva do § 1º em favor de cônjuge e filhos brasileiros.
+C: Art. 10 da LINDB: a sucessão por morte ou por ausência obedece à lei do país em que domiciliado o defunto ou o desaparecido, qualquer que seja a natureza e a situação dos bens; pelo § 1º, a sucessão de bens de estrangeiros situados no país é regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do de cujus.
 
 FASE quiz Mar, espaço e meio ambiente internacional
 ### Convenção de Montego Bay (1982)
@@ -218,7 +218,7 @@ Q A zona contígua permite ao Estado costeiro:
 * fiscalizar para evitar infrações aduaneiras, fiscais, de imigração e sanitárias
 - explorar com exclusividade o petróleo do subsolo
 - impedir a navegação estrangeira
-C: Art. 33.
+C: Art. 33 da Convenção das Nações Unidas sobre o Direito do Mar: na zona contígua, o Estado costeiro pode tomar as medidas de fiscalização necessárias para evitar e reprimir as infrações às leis e regulamentos aduaneiros, fiscais, de imigração ou sanitários no seu território ou no seu mar territorial.
 Q O espaço exterior pode ser objeto de apropriação nacional por ocupação.
 = Errado
 C: Tratado do Espaço de 1967.
@@ -226,7 +226,7 @@ C: Tratado do Espaço de 1967.
 FASE quiz ONU, CIJ e Tribunal Penal Internacional
 ### ONU
 - **Conselho de Segurança**: 15 membros, 5 permanentes com **veto**; decisões vinculantes no Capítulo VII.
-- **Uso da força**: proibido (art. 2.4), salvo **legítima defesa** (art. 51) ou autorização do Conselho de Segurança.
+- **Uso da força**: proibido (art. 2.4 da Carta da ONU), salvo **legítima defesa** (art. 51 da Carta da ONU) ou autorização do Conselho de Segurança.
 - **CIJ**: 15 juízes, mandato de 9 anos; na via **contenciosa**, só **Estados** são partes, e a jurisdição depende do **consentimento**; também emite **pareceres consultivos**.
 
 ### Tribunal Penal Internacional (Estatuto de Roma)
@@ -259,7 +259,7 @@ C: Art. 23 da Carta da ONU.
 FASE quiz Direito internacional humanitário e penal
 ### Jus ad bellum e jus in bello
 - **Jus ad bellum**: quando o uso da força é lícito (Carta da ONU). **Jus in bello** (direito humanitário): como conduzir as hostilidades, aplicável a todas as partes, qualquer que seja a causa do conflito.
-- **Convenções de Genebra** (1949) e **Protocolos Adicionais** (1977); o **art. 3º comum** aplica-se aos conflitos armados **não internacionais**.
+- **Convenções de Genebra** (1949) e **Protocolos Adicionais** (1977); o **art. 3º comum** às Convenções de Genebra aplica-se aos conflitos armados **não internacionais**.
 - Princípios: **distinção** (combatentes × civis), **proporcionalidade**, **precaução** e vedação de sofrimento desnecessário; **cláusula Martens**.
 - **CICV**: guardião das Convenções.
 
@@ -289,7 +289,7 @@ Q Os tribunais penais da ex-Iugoslávia e de Ruanda foram criados:
 C: Capítulo VII da Carta.
 Q No Estatuto de Roma, os crimes da competência do TPI prescrevem em 20 anos.
 = Errado
-C: São imprescritíveis (art. 29).
+C: São imprescritíveis. Art. 29 do Estatuto de Roma: os crimes da competência do Tribunal Penal Internacional não prescrevem.
 
 FASE quiz OMC, Mercosul e integração
 ### OMC
@@ -351,21 +351,21 @@ Q Mãe brasileira traz o filho ao Brasil sem autorização do pai, que vive no e
 - deve remeter o caso à Justiça estadual
 - deve aguardar decisão do país de origem
 - só pode decidir sobre alimentos
-C: Art. 13, b, da Convenção; competência federal (art. 109, III).
+C: Art. 13, b, da Convenção da Haia de 1980: a autoridade não é obrigada a ordenar o retorno da criança se provado que existe grave risco de, no seu retorno, ela ficar sujeita a perigos de ordem física ou psíquica, ou, de qualquer outro modo, ficar numa situação intolerável. A competência é da Justiça Federal (art. 109, III, da CF).
 Q Sentença arbitral proferida na França em disputa entre empresas brasileira e francesa. Para executá-la no Brasil:
 - basta registrá-la em cartório
 * deve ser homologada pelo STJ
 - deve ser homologada pelo STF
 - é executada diretamente na Justiça Federal
 - precisa de exequatur do Itamaraty
-C: Lei 9.307/1996 e art. 105, I, i, da CF.
+C: Lei 9.307/1996 (arts. 34 e 35) e art. 105, I, i, da CF: a sentença arbitral estrangeira, para ser reconhecida ou executada no Brasil, está sujeita unicamente à homologação do STJ.
 Q Estrangeiro condenado por roubo no Brasil, casado com brasileira há 5 anos, é alvo de expulsão. É correto:
 - a expulsão é obrigatória
 * não se procederá à expulsão, pois tem cônjuge residente no Brasil, nos termos da lei
 - a expulsão depende do STF
 - o casamento só impede a expulsão após 10 anos
 - a expulsão converte-se em deportação
-C: Art. 55, II, b, da Lei 13.445/2017.
+C: Art. 55, II, b, da Lei 13.445/2017: não se procederá à expulsão quando o expulsando tiver cônjuge ou companheiro residente no Brasil, sem discriminação alguma, reconhecido judicial ou legalmente.
 Q Os Princípios Orientadores da ONU sobre Empresas e Direitos Humanos (2011):
 - são tratado vinculante ratificado pelo Brasil
 * são instrumento de soft law, e há negociação de um tratado vinculante no Conselho de Direitos Humanos

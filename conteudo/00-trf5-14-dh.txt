@@ -14,7 +14,7 @@ FASE quiz Teoria geral e controle de convencionalidade
 - **Princípio pro persona**: aplica-se a norma mais favorável à pessoa, seja interna ou internacional.
 
 ### Hierarquia e controle
-- Tratados de direitos humanos: com rito do art. 5º, § 3º, **equivalentes a emendas**; sem o rito, **supralegais** (RE 466.343).
+- Tratados de direitos humanos: com rito do art. 5º, § 3º, da CF, **equivalentes a emendas**; sem o rito, **supralegais** (RE 466.343).
 - Com status de emenda: **CDPD** e seu Protocolo, **Tratado de Marraqueche** e **Convenção Interamericana contra o Racismo**.
 - **Controle de convencionalidade**: compatibilidade das normas internas com os tratados. A Corte IDH (Almonacid Arellano, 2006) exige que os juízes o façam, inclusive **de ofício**.
 Q O princípio pro persona determina a aplicação da norma mais favorável à pessoa, seja ela interna ou internacional.
@@ -59,7 +59,7 @@ Q O Conselho de Direitos Humanos da ONU é órgão do Conselho de Segurança, co
 C: É órgão subsidiário da Assembleia Geral, com 47 membros, criado em 2006.
 Q O PIDESC prevê a realização progressiva dos direitos econômicos, sociais e culturais, até o máximo dos recursos disponíveis.
 = Certo
-C: Art. 2.1 do PIDESC.
+C: Art. 2.1 do PIDESC: cada Estado-parte compromete-se a adotar medidas, por esforço próprio e pela assistência e cooperação internacionais, até o máximo de seus recursos disponíveis, para assegurar progressivamente, por todos os meios apropriados, o pleno exercício dos direitos reconhecidos no Pacto.
 Q O Subcomitê de Prevenção da Tortura foi criado:
 - pela Convenção contra a Tortura de 1984
 * pelo Protocolo Facultativo à Convenção contra a Tortura
@@ -87,11 +87,11 @@ FASE quiz Sistema interamericano: a Comissão
 ### Comissão Interamericana (CIDH)
 - Sede em **Washington**; **7 membros**.
 - **Petições**: qualquer pessoa, grupo ou ONG legalmente reconhecida pode peticionar (legitimidade ampla), mesmo sem ser a vítima.
-- **Admissibilidade** (art. 46): **esgotamento dos recursos internos**; prazo de **6 meses** da decisão definitiva; ausência de litispendência internacional. Exceções ao esgotamento: falta de devido processo, negativa de acesso aos recursos ou **demora injustificada**.
-- Emite **medidas cautelares** e relatórios (arts. 50 e 51) e pode submeter o caso à Corte.
+- **Admissibilidade** (art. 46 da CADH): **esgotamento dos recursos internos**; prazo de **6 meses** da decisão definitiva; ausência de litispendência internacional. Exceções ao esgotamento: falta de devido processo, negativa de acesso aos recursos ou **demora injustificada**.
+- Emite **medidas cautelares** e relatórios (arts. 50 e 51 da CADH) e pode submeter o caso à Corte.
 Q Só a própria vítima pode apresentar petição à Comissão Interamericana.
 = Errado
-C: Qualquer pessoa, grupo ou ONG legalmente reconhecida pode peticionar (art. 44).
+C: Art. 44 da Convenção Americana (CADH): qualquer pessoa ou grupo de pessoas, ou entidade não governamental legalmente reconhecida em um ou mais Estados-membros da OEA, pode apresentar à Comissão petições com denúncias ou queixas de violação da Convenção por um Estado-parte.
 Q A petição à CIDH deve ser apresentada no prazo de:
 - 3 meses da violação
 * 6 meses da notificação da decisão definitiva
@@ -100,7 +100,7 @@ Q A petição à CIDH deve ser apresentada no prazo de:
 C: Art. 46.1, b, da Convenção Americana.
 Q Dispensa-se o esgotamento dos recursos internos quando houver demora injustificada na decisão.
 = Certo
-C: Art. 46.2, c.
+C: Art. 46.2, c, da Convenção Americana (CADH): o esgotamento dos recursos internos não se aplica quando houver demora injustificada na decisão sobre os mencionados recursos.
 Q Pelo Protocolo de San Salvador, admitem petição individual ao sistema interamericano:
 - todos os direitos sociais
 * os direitos sindicais e o direito à educação
@@ -117,10 +117,10 @@ FASE quiz Corte Interamericana
 - **Contenciosa**: só **Estados-partes** e a **Comissão** submetem casos; o indivíduo não. O Brasil reconheceu a competência em **10/12/1998** (Decreto 4.463/2002), para fatos posteriores.
 - **Consultiva**: pode ser pedida por qualquer Estado-membro da OEA e por seus órgãos.
 - **Medidas provisórias** em casos de extrema gravidade e urgência.
-- Sentença **definitiva e inapelável**; pedido de interpretação em **90 dias**. A parte **indenizatória** executa-se no país pelo procedimento de execução contra o Estado (art. 68.2); a sentença internacional **não** depende de homologação pelo STJ.
+- Sentença **definitiva e inapelável**; pedido de interpretação em **90 dias**. A parte **indenizatória** executa-se no país pelo procedimento de execução contra o Estado (art. 68.2 da CADH); a sentença internacional **não** depende de homologação pelo STJ.
 Q O indivíduo pode submeter diretamente um caso à Corte Interamericana.
 = Errado
-C: Só os Estados-partes e a Comissão (art. 61).
+C: Art. 61.1 da Convenção Americana (CADH): somente os Estados-partes e a Comissão têm direito de submeter caso à decisão da Corte.
 Q A Corte Interamericana é composta por:
 - 11 juízes
 * 7 juízes, com mandato de 6 anos
@@ -135,7 +135,7 @@ Q O Brasil reconheceu a competência contenciosa da Corte Interamericana para fa
 * 10 de dezembro de 1998
 - 2002
 - 1988
-C: Decreto 4.463/2002.
+C: Decreto 4.463/2002: o Brasil reconhece como obrigatória, de pleno direito e por prazo indeterminado, a competência da Corte Interamericana em todos os casos relativos à interpretação ou aplicação da Convenção Americana, para fatos posteriores a 10 de dezembro de 1998.
 Q A parte da sentença da Corte que determina indenização compensatória pode ser executada no país pelo procedimento interno de execução de sentenças contra o Estado.
 = Certo
 C: Art. 68.2 da Convenção Americana.
@@ -154,23 +154,23 @@ FASE boss Chefe da metade: Direitos Humanos
 
 FASE quiz Mulheres e gênero ★
 ### Marcos
-- **CEDAW**: admite **medidas especiais temporárias** para acelerar a igualdade (art. 4º).
+- **CEDAW**: admite **medidas especiais temporárias** para acelerar a igualdade (art. 4º da CEDAW).
 - **Convenção de Belém do Pará**: violência contra a mulher na esfera **pública e privada**.
 - **Caso Maria da Penha** (CIDH, Relatório 54/2001): responsabilidade do Brasil por tolerância e omissão; origem da Lei 11.340/2006.
 - **Barbosa de Souza vs. Brasil** (Corte IDH, 2021): uso indevido da imunidade parlamentar e estereótipos de gênero no feminicídio.
 
 ### Lei Maria da Penha e jurisprudência
-- Formas de violência: **física, psicológica, sexual, patrimonial e moral** (art. 7º).
+- Formas de violência: **física, psicológica, sexual, patrimonial e moral** (art. 7º da Lei 11.340/2006).
 - **Medidas protetivas** (Lei 14.550/2023): concedidas independentemente da tipificação penal, de ação, inquérito ou boletim de ocorrência; vigoram enquanto houver risco.
 - Aplica-se a **mulheres trans** (STJ, REsp 1.977.124).
 - **Legítima defesa da honra** é inconstitucional (ADPF 779); é vedado desqualificar a vítima de crime sexual por sua vida pregressa (ADPF 1.107).
 - **Participação política**: cota de 30% de candidaturas por sexo e de 30% dos recursos do fundo partidário e do fundo eleitoral para candidatas (EC 117/2022).
 Q As medidas protetivas de urgência da Lei Maria da Penha podem ser concedidas independentemente de inquérito, ação penal ou boletim de ocorrência.
 = Certo
-C: Lei 14.550/2023.
+C: Lei 14.550/2023 (art. 19, §§ 4º e 5º, da Lei 11.340/2006): as medidas protetivas de urgência serão concedidas em juízo de cognição sumária a partir do depoimento da ofendida e independentemente da tipificação penal da violência, do ajuizamento de ação penal ou cível, da existência de inquérito policial ou do registro de boletim de ocorrência.
 Q Para o STJ, a Lei Maria da Penha aplica-se à mulher trans vítima de violência doméstica.
 = Certo
-C: REsp 1.977.124 (2022).
+C: REsp 1.977.124 (STJ, 2022): a Lei Maria da Penha aplica-se à violência doméstica ou familiar contra mulheres transexuais, pois o elemento definidor é o gênero feminino, e não o sexo biológico.
 Q O caso Maria da Penha foi decidido:
 - pela Corte Interamericana, com sentença condenatória
 * pela Comissão Interamericana, em relatório que responsabilizou o Brasil
@@ -179,7 +179,7 @@ Q O caso Maria da Penha foi decidido:
 C: Relatório 54/2001.
 Q A violência patrimonial está entre as formas de violência doméstica previstas na Lei Maria da Penha.
 = Certo
-C: Art. 7º, IV.
+C: Art. 7º, IV, da Lei 11.340/2006: violência patrimonial é qualquer conduta que configure retenção, subtração, destruição parcial ou total de objetos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos econômicos da mulher.
 Q Segundo o STF (ADPF 1.107), em crimes sexuais é permitido questionar a vida sexual pregressa da vítima para avaliar sua credibilidade.
 = Errado
 C: Prática inconstitucional, por violar a dignidade e reforçar estereótipos.
@@ -199,13 +199,13 @@ FASE quiz Raça, povos indígenas e comunidades tradicionais ★
 - **Quilombolas**: autoatribuição válida (ADI 3.239).
 Q A Convenção 169 da OIT assegura aos povos indígenas e tribais o direito à consulta prévia, livre e informada sobre medidas que os afetem.
 = Certo
-C: Art. 6º.
+C: Art. 6º da Convenção 169 da OIT: os governos deverão consultar os povos interessados, mediante procedimentos apropriados e por meio de suas instituições representativas, sempre que sejam previstas medidas legislativas ou administrativas suscetíveis de afetá-los diretamente.
 Q O critério fundamental para determinar a quem se aplica a Convenção 169 da OIT é:
 - o laudo antropológico oficial
 * a consciência da identidade indígena ou tribal (autoidentificação)
 - o registro na Funai
 - a residência em terra demarcada
-C: Art. 1.2.
+C: Art. 1.2 da Convenção 169 da OIT: a consciência de sua identidade indígena ou tribal deverá ser considerada critério fundamental para determinar os grupos aos quais se aplicam as disposições da Convenção.
 Q O Estatuto da Igualdade Racial define a população negra como as pessoas que se autodeclaram pretas, excluídas as pardas.
 = Errado
 C: População negra = pretos e pardos (art. 1º, IV, da Lei 12.288/2010).
@@ -254,13 +254,13 @@ C: Julgamento de 2023.
 
 FASE quiz Direitos humanos e sistema de justiça
 ### Tortura, custódia e prisões
-- **Tortura** (Lei 9.455/1997): **inafiançável** e insuscetível de graça ou anistia (art. 5º, XLIII), mas **não** imprescritível pela Constituição.
+- **Tortura** (Lei 9.455/1997): **inafiançável** e insuscetível de graça ou anistia (art. 5º, XLIII, da CF), mas **não** imprescritível pela Constituição.
 - **Audiência de custódia**: art. 7.5 da Convenção Americana; Resolução CNJ 213/2015.
 - **ADPF 347**: estado de coisas inconstitucional do sistema prisional.
 
 ### IDC e trabalho escravo
-- **IDC** (art. 109, V-A e § 5º): grave violação de direitos humanos, risco de descumprimento de obrigações internacionais e **incapacidade** das instâncias locais; suscitado pelo **PGR** no **STJ**. O IDC 1 (Dorothy Stang) foi negado; o IDC 2 (Manoel Mattos) foi o primeiro deferido.
-- **Trabalho escravo**: crime do art. 149 do CP, de competência federal; **cadastro de empregadores** ("lista suja") constitucional (ADPF 509); expropriação de imóveis (art. 243).
+- **IDC** (art. 109, V, da CF-A e § 5º): grave violação de direitos humanos, risco de descumprimento de obrigações internacionais e **incapacidade** das instâncias locais; suscitado pelo **PGR** no **STJ**. O IDC 1 (Dorothy Stang) foi negado; o IDC 2 (Manoel Mattos) foi o primeiro deferido.
+- **Trabalho escravo**: crime do art. 149 do CP, de competência federal; **cadastro de empregadores** ("lista suja") constitucional (ADPF 509); expropriação de imóveis (art. 243 da CF).
 - **Tráfico de pessoas**: art. 149-A do CP (Lei 13.344/2016), em linha com o Protocolo de Palermo.
 - **Tutela coletiva do cidadão**: o MPF atua por meio da **Procuradoria Federal dos Direitos do Cidadão** e das procuradorias regionais (LC 75/1993).
 Q O crime de tortura é imprescritível por força do texto constitucional.
@@ -271,13 +271,13 @@ Q O primeiro incidente de deslocamento de competência deferido pelo STJ foi o d
 * Manoel Mattos
 - Carandiru
 - Eldorado dos Carajás
-C: IDC 2 (2010).
+C: IDC 2 (STJ, 2010): no caso Manoel Mattos, o STJ deferiu pela primeira vez o incidente de deslocamento de competência (art. 109, V-A e § 5º, da CF), transferindo o processo para a Justiça Federal da Paraíba.
 Q Segundo o STF, o cadastro de empregadores flagrados com trabalho escravo é inconstitucional por violar a presunção de inocência.
 = Errado
 C: ADPF 509: o cadastro é constitucional.
 Q São requisitos do IDC, segundo o STJ, a grave violação de direitos humanos, o risco de responsabilização internacional e a incapacidade das instâncias locais.
 = Certo
-C: Construção do STJ a partir do art. 109, § 5º.
+C: Construção do STJ a partir do art. 109, § 5º, da CF.
 Q A audiência de custódia decorre, no plano internacional, do art. 7.5 da Convenção Americana.
 = Certo
 C: Direito de ser levado sem demora à presença de um juiz.
@@ -316,7 +316,7 @@ Q O Decreto 9.571/2018 estabeleceu diretrizes nacionais sobre empresas e direito
 * de adoção voluntária pelas empresas
 - aplicáveis só a estatais
 - que internalizaram tratado vinculante
-C: Art. 1º, § 2º.
+C: Art. 1º, § 2º, do Decreto 9.571/2018: as Diretrizes Nacionais sobre Empresas e Direitos Humanos serão implementadas voluntariamente pelas empresas.
 Q Os Pontos de Contato Nacionais estão ligados às Diretrizes da OCDE para empresas multinacionais.
 = Certo
 C: Mecanismo de reclamação não judicial.
@@ -340,16 +340,16 @@ FASE quiz Teses recentes e para conferir
 - **ADPF 973** (racismo estrutural), **ADIs 7.927 a 7.930** (cotas em Santa Catarina), **ADI 7.401** e **Tema 1.412** do STF. Leia as teses no portal do STF antes da prova.
 Q Segundo o STF, a busca pessoal fundada na raça ou na cor da pele do abordado é ilícita.
 = Certo
-C: HC 208.240 (2024).
+C: HC 208.240 (STF, 2024): a busca pessoal sem mandado deve estar fundada em elementos indiciários objetivos de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito; não é lícita a medida baseada em raça, sexo, orientação sexual, cor da pele ou aparência física.
 Q Sobre o feminicídio após a Lei 14.994/2024, é correto afirmar que:
 * é crime autônomo, com pena de 20 a 40 anos
 - deixou de ser hediondo
 - é qualificadora do homicídio, com pena de 12 a 30
 - só se aplica a crimes domésticos
-C: Art. 121-A do CP.
+C: Art. 121-A do CP (incluído pela Lei 14.994/2024): matar mulher por razões da condição do sexo feminino: reclusão, de 20 a 40 anos.
 Q O Protocolo para Julgamento com Perspectiva de Gênero é de observância obrigatória no Judiciário.
 = Certo
-C: Resolução CNJ 492/2023.
+C: Resolução CNJ 492/2023: torna obrigatórias, para todo o Poder Judiciário, as diretrizes do Protocolo para Julgamento com Perspectiva de Gênero.
 Q A Lei 15.142/2025 restringiu as cotas raciais aos cargos de nível superior.
 = Errado
 C: Reserva 30% das vagas para pretos, pardos, indígenas e quilombolas nos concursos federais.
@@ -358,13 +358,13 @@ Q Em crime sexual, o juiz permite perguntas sobre a vida sexual pregressa da ví
 * é inconstitucional, por reforçar estereótipos e violar a dignidade da vítima
 - é válida se a vítima concordar
 - só é vedada no júri
-C: ADPF 1.107.
+C: ADPF 1.107 (STF): é inconstitucional desqualificar a mulher vítima de violência sexual, na investigação ou no processo, com perguntas ou referências à sua vida sexual pregressa ou ao seu modo de vida, sob pena de nulidade do ato.
 
 FASE quiz Apostas da comissão ★
 ### Casos no estilo da prova
 - **Caroline Maciel** foi procuradora regional dos direitos do cidadão e preside comissões de **gênero, raça** e enfrentamento ao **assédio**: espere tutela coletiva, discriminação e casos da Corte IDH.
 - **Joana Carolina**: **acessibilidade** e pessoa com deficiência.
-- Ligações com o direito interno: controle de convencionalidade, IDC, competência federal (art. 109, V-A) e execução de sentenças internacionais.
+- Ligações com o direito interno: controle de convencionalidade, IDC, competência federal (art. 109, V, da CF-A) e execução de sentenças internacionais.
 Q Sentença da Corte Interamericana condena o Brasil a indenizar vítimas e a reformar procedimento policial. Sobre o cumprimento:
 - depende de homologação pelo STJ
 * a parte indenizatória pode ser executada pelo procedimento interno contra o Estado, e as demais medidas vinculam o Brasil
@@ -384,7 +384,7 @@ Q Grave violação de direitos humanos não é apurada pelas autoridades estadua
 - o mandado de injunção
 - a reclamação constitucional ao STF
 - a intervenção federal automática
-C: Art. 109, § 5º, da CF.
+C: Art. 109, § 5º, da CF: nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, para assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos, poderá suscitar, perante o STJ, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal.
 Q Mulher negra e pobre, trabalhadora informal, morre em explosão de fábrica clandestina sem fiscalização estatal. À luz do caso Fábrica de Fogos (Corte IDH, 2020), a análise deve considerar:
 - apenas a responsabilidade do dono da fábrica
 * a discriminação interseccional (raça, gênero e pobreza) e o dever estatal de fiscalizar

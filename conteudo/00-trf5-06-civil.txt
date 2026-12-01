@@ -10,19 +10,19 @@ FASE quiz LINDB e segurança jurídica
 ### Vigência e aplicação
 - **Vacatio legis**: 45 dias no país e **3 meses** no exterior, salvo disposição em contrário. Correção do texto antes da vigência reabre o prazo; depois, é lei nova.
 - **Repristinação** só expressa. A lei posterior revoga a anterior quando expressamente o declare, quando seja com ela incompatível ou quando regule inteiramente a matéria.
-- Lacunas (art. 4º): **analogia, costumes e princípios gerais** do direito.
+- Lacunas (art. 4º da LINDB): **analogia, costumes e princípios gerais** do direito.
 
 ### Arts. 20 a 30 (Lei 13.655/2018)
-- Decisão com base em valores jurídicos abstratos deve considerar as **consequências práticas** (art. 20).
-- Nova interpretação que imponha dever ou condicionamento novo deve prever **regime de transição** (art. 23).
-- **Compromisso** com interessados para eliminar irregularidade ou incerteza (art. 26).
-- O agente público responde pessoalmente por decisões ou opiniões técnicas só em caso de **dolo ou erro grosseiro** (art. 28).
+- Decisão com base em valores jurídicos abstratos deve considerar as **consequências práticas** (art. 20 da LINDB).
+- Nova interpretação que imponha dever ou condicionamento novo deve prever **regime de transição** (art. 23 da LINDB).
+- **Compromisso** com interessados para eliminar irregularidade ou incerteza (art. 26 da LINDB).
+- O agente público responde pessoalmente por decisões ou opiniões técnicas só em caso de **dolo ou erro grosseiro** (art. 28 da LINDB).
 Q Não havendo disposição em contrário, a lei começa a vigorar em todo o país 30 dias depois de publicada.
 = Errado
 C: O prazo é de 45 dias (art. 1º da LINDB).
 Q A repristinação ocorre automaticamente quando a lei revogadora perde a vigência.
 = Errado
-C: Só por disposição expressa (art. 2º, § 3º).
+C: Só por disposição expressa. Art. 2º, § 3º, da LINDB: salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência.
 Q Pelo art. 28 da LINDB, o agente público responde pessoalmente por suas decisões ou opiniões técnicas em caso de:
 - qualquer culpa
 * dolo ou erro grosseiro
@@ -45,7 +45,7 @@ FASE quiz Pessoa natural, capacidade e personalidade
 - Relativamente incapazes: maiores de 16 e menores de 18; ébrios habituais e viciados em tóxicos; os que, por causa transitória ou permanente, não puderem exprimir sua vontade; pródigos.
 - A **deficiência não afeta a plena capacidade civil** (art. 6º da LBI): casar, constituir união estável, exercer direitos sexuais e reprodutivos, guarda e adoção.
 - **Curatela**: extraordinária, proporcional e limitada aos atos **patrimoniais e negociais** (art. 85 da LBI).
-- **Tomada de decisão apoiada** (art. 1.783-A): a pessoa escolhe ao menos **2 apoiadores** de sua confiança.
+- **Tomada de decisão apoiada** (art. 1.783-A do CC): a pessoa escolhe ao menos **2 apoiadores** de sua confiança.
 
 ### Personalidade e nome
 - O **nascituro** tem direitos resguardados desde a concepção; o STJ reconhece, por exemplo, dano moral ao nascituro.
@@ -53,16 +53,16 @@ FASE quiz Pessoa natural, capacidade e personalidade
 - **Nome** (Lei 14.382/2022): alteração **imotivada** do prenome após os 18 anos, uma vez, diretamente no cartório.
 Q Após o Estatuto da Pessoa com Deficiência, são absolutamente incapazes apenas os menores de 16 anos.
 = Certo
-C: Art. 3º do CC.
+C: Art. 3º do CC (redação da Lei 13.146/2015): são absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 anos.
 Q A curatela da pessoa com deficiência:
 - alcança todos os atos da vida civil
 * afeta apenas os atos de natureza patrimonial e negocial
 - impede o casamento
 - é a regra para toda deficiência intelectual
-C: Art. 85 da Lei 13.146/2015.
+C: Art. 85 da Lei 13.146/2015: a curatela afetará tão somente os atos relacionados aos direitos de natureza patrimonial e negocial; não alcança o direito ao próprio corpo, à sexualidade, ao matrimônio, à privacidade, à educação, à saúde, ao trabalho e ao voto (§ 1º).
 Q Na tomada de decisão apoiada, o juiz nomeia os apoiadores, que passam a substituir a vontade da pessoa.
 = Errado
-C: A própria pessoa elege ao menos dois apoiadores de sua confiança; não há substituição da vontade (art. 1.783-A).
+C: A própria pessoa elege ao menos dois apoiadores de sua confiança; não há substituição da vontade (art. 1.783-A do CC).
 Q A pessoa com deficiência intelectual depende de autorização do curador para casar.
 = Errado
 C: Art. 6º da LBI: a deficiência não afeta a capacidade para casar.
@@ -71,7 +71,7 @@ Q Pela Lei 14.382/2022, a pessoa maior de 18 anos pode alterar o prenome:
 * uma vez, imotivadamente, diretamente no registro civil
 - quantas vezes quiser, no cartório
 - só em caso de erro gráfico
-C: Art. 56 da Lei 6.015/1973.
+C: Art. 56 da Lei 6.015/1973 (redação da Lei 14.382/2022): a pessoa registrada poderá, após atingir a maioridade civil, requerer pessoal e imotivadamente a alteração de seu prenome, independentemente de decisão judicial; a alteração imotivada pela via extrajudicial só pode ser feita 1 vez (§ 1º).
 
 FASE mem LINDB e pessoa: regras e prazos
 P Vacatio legis no Brasil = 45 dias
@@ -84,7 +84,7 @@ P Alteração imotivada do prenome = Uma vez, após os 18 anos
 
 FASE quiz Pessoa jurídica, bens e bem de família
 ### Desconsideração e bens
-- **Desconsideração** (art. 50, com a Lei 13.874/2019): abuso por **desvio de finalidade** (uso para lesar credores e praticar ilícitos) ou **confusão patrimonial**. Teoria **maior**. A mera existência de **grupo econômico** não autoriza. Cabe a **inversa** (§ 3º). Processa-se pelo **IDPJ** (CPC, art. 133).
+- **Desconsideração** (art. 50 do CC, com a Lei 13.874/2019): abuso por **desvio de finalidade** (uso para lesar credores e praticar ilícitos) ou **confusão patrimonial**. Teoria **maior**. A mera existência de **grupo econômico** não autoriza. Cabe a **inversa** (§ 3º). Processa-se pelo **IDPJ** (CPC, art. 133).
 - **Bens públicos**: de uso comum, de uso especial e dominicais. Inalienáveis enquanto afetados; **imprescritíveis** (não se adquirem por usucapião) e impenhoráveis.
 - **Ocupação** irregular de bem público é **mera detenção**, sem direito a retenção ou indenização por benfeitorias (Súmula 619 do STJ).
 
@@ -93,22 +93,22 @@ FASE quiz Pessoa jurídica, bens e bem de família
 - Exceção: **fiador** de locação; o STF validou a penhora do bem de família do fiador também na locação **comercial** (Tema 1.127).
 Q A mera existência de grupo econômico autoriza a desconsideração da personalidade jurídica.
 = Errado
-C: Art. 50, § 4º, do CC.
+C: Art. 50, § 4º, do CC: a mera existência de grupo econômico sem a presença dos requisitos do caput (abuso por desvio de finalidade ou confusão patrimonial) não autoriza a desconsideração da personalidade da pessoa jurídica.
 Q A ocupação irregular de bem público por particular configura:
 - posse de boa-fé, indenizável
 * mera detenção, sem direito a indenização por benfeitorias
 - posse ad usucapionem
 - composse com o Poder Público
-C: Súmula 619 do STJ.
+C: Súmula 619 do STJ: a ocupação indevida de bem público configura detenção, de natureza precária, insuscetível de retenção ou indenização por acessões e benfeitorias.
 Q Segundo o STF, é constitucional a penhora do bem de família do fiador de contrato de locação comercial.
 = Certo
-C: Tema 1.127 (2022).
+C: Tema 1.127 do STF: é constitucional a penhora de bem de família pertencente a fiador de contrato de locação, seja residencial, seja comercial.
 Q A desconsideração inversa da personalidade jurídica alcança bens da sociedade por obrigações do sócio.
 = Certo
-C: Art. 50, § 3º, do CC.
+C: Art. 50, § 3º, do CC: o disposto no caput e nos §§ 1º e 2º também se aplica à extensão das obrigações de sócios ou de administradores à pessoa jurídica (desconsideração inversa).
 Q Os bens públicos dominicais podem ser adquiridos por usucapião.
 = Errado
-C: Arts. 102 do CC e 183, § 3º, e 191 da CF; Súmula 340 do STF.
+C: Art. 102 do CC: os bens públicos não estão sujeitos a usucapião; no mesmo sentido, os arts. 183, § 3º, e 191, parágrafo único, da CF. Súmula 340 do STF: desde a vigência do Código Civil, os bens dominicais, como os demais bens públicos, não podem ser adquiridos por usucapião.
 
 FASE quiz Negócio jurídico, prescrição e Fazenda Pública
 ### Invalidade
@@ -116,7 +116,7 @@ FASE quiz Negócio jurídico, prescrição e Fazenda Pública
 - **Nulo**: simulação, objeto ilícito, forma não prescrita etc. Não convalesce nem prescreve.
 
 ### Prescrição
-- Regra geral: **10 anos** (art. 205). **3 anos**: reparação civil, enriquecimento sem causa, aluguéis (art. 206, § 3º). **5 anos**: dívidas líquidas em instrumento, honorários.
+- Regra geral: **10 anos** (art. 205 do CC). **3 anos**: reparação civil, enriquecimento sem causa, aluguéis (art. 206, § 3º, do CC). **5 anos**: dívidas líquidas em instrumento, honorários.
 - **Contra a Fazenda Pública**: **5 anos** (Decreto 20.910/1932), inclusive nas indenizatórias (Tema 553 do STJ).
 - **Imprescritíveis**: reparação de danos por perseguição política com violação de direitos fundamentais no regime militar (Súmula 647 do STJ); ressarcimento ao erário por ato **doloso** de improbidade (Tema 897 do STF).
 - **Prescritíveis**: ressarcimento por ilícito civil (Tema 666) e o fundado em decisão de Tribunal de Contas (Tema 899).
@@ -125,10 +125,10 @@ Q A ação de indenização contra a União prescreve em:
 * 5 anos, pelo Decreto 20.910/1932
 - 10 anos
 - 20 anos
-C: Tema 553 do STJ.
+C: Tema 553 do STJ: aplica-se o prazo prescricional quinquenal do Decreto 20.910/1932 às ações indenizatórias ajuizadas contra a Fazenda Pública, em detrimento do prazo trienal do art. 206, § 3º, V, do CC.
 Q É imprescritível a ação de ressarcimento ao erário fundada em ato doloso de improbidade administrativa.
 = Certo
-C: Tema 897 do STF.
+C: Tema 897 do STF: são imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa.
 Q A pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas é imprescritível.
 = Errado
 C: Tema 899 do STF: é prescritível.
@@ -137,10 +137,10 @@ Q O negócio jurídico celebrado com lesão é:
 * anulável, no prazo decadencial de 4 anos
 - inexistente
 - válido, sem consequência
-C: Arts. 157 e 178 do CC.
+C: Art. 157 do CC: ocorre a lesão quando uma pessoa, sob premente necessidade ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta. O negócio é anulável (art. 171, II, do CC), em prazo decadencial de 4 anos contado do dia em que se realizou (art. 178, II, do CC).
 Q São imprescritíveis as ações de indenização por perseguição política com violação de direitos fundamentais durante o regime militar.
 = Certo
-C: Súmula 647 do STJ.
+C: Súmula 647 do STJ: são imprescritíveis as ações indenizatórias por danos morais e materiais decorrentes de atos de perseguição política com violação de direitos fundamentais ocorridos durante o regime militar.
 
 FASE mem Prazos prescricionais
 P Prazo geral = 10 anos
@@ -157,28 +157,28 @@ FASE boss Chefe da metade: Civil
 FASE quiz Obrigações e contratos ★
 ### Boa-fé e função social
 - **Boa-fé objetiva**: deveres anexos (informação, cooperação, proteção); **supressio**, **surrectio**, **tu quoque**, **venire contra factum proprium**; **duty to mitigate the loss** (Enunciado 169 da Jornada).
-- **Função social do contrato** (art. 421), com a Lei 13.874/2019: **intervenção mínima** e **excepcionalidade** da revisão; contratos civis e empresariais presumem-se **paritários** (art. 421-A).
-- **Tutela externa do crédito**: o terceiro que induz o descumprimento responde (Enunciado 21). Art. 608: quem aliciar prestador de serviço contratado por escrito paga ao prejudicado o que o prestador receberia em **2 anos**.
+- **Função social do contrato** (art. 421 do CC), com a Lei 13.874/2019: **intervenção mínima** e **excepcionalidade** da revisão; contratos civis e empresariais presumem-se **paritários** (art. 421-A do CC).
+- **Tutela externa do crédito**: o terceiro que induz o descumprimento responde (Enunciado 21). Art. 608 do CC: quem aliciar prestador de serviço contratado por escrito paga ao prejudicado o que o prestador receberia em **2 anos**.
 - **Adimplemento substancial**: impede a resolução quando o inadimplemento é mínimo; o STJ não o aplica à alienação fiduciária do Decreto-Lei 911/1969.
 
 ### Revisão, juros e correção
-- **Onerosidade excessiva** (art. 478): fato extraordinário e imprevisível, com extrema vantagem para a outra parte.
-- **Lei 14.905/2024**: correção monetária pelo **IPCA** (art. 389) e juros legais pela **Selic deduzido o IPCA** (art. 406), quando não convencionados.
+- **Onerosidade excessiva** (art. 478 do CC): fato extraordinário e imprevisível, com extrema vantagem para a outra parte.
+- **Lei 14.905/2024**: correção monetária pelo **IPCA** (art. 389 do CC) e juros legais pela **Selic deduzido o IPCA** (art. 406 do CC), quando não convencionados.
 Q Pela Lei 14.905/2024, na falta de convenção, os juros legais correspondem à:
 - taxa de 1% ao mês
 - Selic integral, sem dedução
 * Selic deduzido o IPCA
 - TR mais 0,5% ao mês
-C: Art. 406 do CC.
+C: Art. 406 do CC (redação da Lei 14.905/2024): quando os juros não forem convencionados, ou o forem sem taxa estipulada, serão fixados pela taxa legal, que corresponde à Selic deduzido o índice de atualização monetária do art. 389, parágrafo único, do CC (IPCA).
 Q Os contratos civis e empresariais presumem-se paritários e simétricos até a presença de elementos concretos que afastem essa presunção.
 = Certo
-C: Art. 421-A do CC.
+C: Art. 421-A do CC: os contratos civis e empresariais presumem-se paritários e simétricos até a presença de elementos concretos que justifiquem o afastamento dessa presunção.
 Q Quem alicia prestador de serviço obrigado em contrato escrito deve pagar ao prejudicado o que caberia ao prestador durante:
 - 6 meses
 - 1 ano
 * 2 anos
 - 5 anos
-C: Art. 608 do CC.
+C: Art. 608 do CC: aquele que aliciar pessoas obrigadas em contrato escrito a prestar serviço a outrem pagará a este a importância que ao prestador de serviço, pelo ajuste desfeito, houvesse de caber durante 2 anos.
 Q Segundo o STJ, a teoria do adimplemento substancial impede a busca e apreensão em alienação fiduciária regida pelo Decreto-Lei 911/1969.
 = Errado
 C: O STJ afasta a teoria nesses contratos.
@@ -188,11 +188,11 @@ C: Enunciado 169 da Jornada de Direito Civil.
 
 FASE quiz Responsabilidade civil e responsabilidade do Estado
 ### Responsabilidade civil
-- **Objetiva** na atividade de risco (art. 927, parágrafo único) e pelos atos de terceiros do art. 932 (art. 933).
+- **Objetiva** na atividade de risco (art. 927, parágrafo único, do CC) e pelos atos de terceiros do art. 932 do CC (art. 933 do CC).
 - Dano moral e material são cumuláveis (Súmula 37 do STJ); estético também (Súmula 387).
 - **Perda de uma chance**: indeniza a probabilidade séria e real perdida.
 
-### Responsabilidade do Estado (art. 37, § 6º)
+### Responsabilidade do Estado (art. 37, § 6º, da CF)
 - **Objetiva**, risco administrativo; admite excludentes (culpa exclusiva da vítima, caso fortuito, fato de terceiro).
 - **Dupla garantia** (Tema 940): a ação é proposta contra o Estado ou a prestadora, não contra o agente; regresso por dolo ou culpa.
 - Prestadora de serviço público responde objetivamente perante **usuários e não usuários** (Tema 130).
@@ -204,22 +204,22 @@ Q A vítima de dano causado por servidor federal no exercício da função pode 
 C: Tema 940 do STF: a ação é contra o Estado (dupla garantia).
 Q A concessionária de transporte público responde objetivamente pelos danos causados a terceiro não usuário do serviço.
 = Certo
-C: Tema 130 do STF.
+C: Tema 130 do STF: a responsabilidade civil das pessoas jurídicas de direito privado prestadoras de serviço público é objetiva relativamente a terceiros usuários e não usuários do serviço, segundo o art. 37, § 6º, da CF.
 Q Em operação policial, morador é atingido por disparo e a perícia não conclui de onde partiu o tiro. Segundo o STF:
 - a responsabilidade do Estado fica afastada
 * a perícia inconclusiva, por si só, não afasta a responsabilidade do Estado, a quem cabe provar as excludentes
 - a vítima deve provar que o tiro foi policial
 - só há responsabilidade com culpa do agente
-C: Tema 1.237 do STF.
+C: Tema 1.237 do STF: o Estado é responsável, na esfera cível, por morte ou ferimento decorrente de operações de segurança pública, segundo a teoria do risco administrativo; cabe ao ente federativo provar eventuais excludentes, e a perícia inconclusiva sobre a origem do disparo não basta, por si só, para afastar a responsabilidade.
 Q São cumuláveis as indenizações por dano estético e dano moral.
 = Certo
-C: Súmula 387 do STJ.
+C: Súmula 387 do STJ: é lícita a cumulação das indenizações de dano estético e dano moral.
 Q Pelos danos causados por notários e registradores no exercício da função, responde:
 - apenas o titular do cartório, subjetivamente
 * o Estado, objetivamente, com dever de regresso nos casos de dolo ou culpa
 - o Estado, subsidiariamente
 - o CNJ
-C: Tema 777 do STF.
+C: Tema 777 do STF: o Estado responde, objetivamente, pelos atos dos tabeliães e registradores oficiais que, no exercício de suas funções, causem dano a terceiros, assegurado o direito de regresso contra o responsável, nos casos de dolo ou culpa, sob pena de improbidade administrativa.
 
 FASE quiz Posse, propriedade e bens da União
 ### Usucapião
@@ -236,13 +236,13 @@ Q A usucapião especial urbana exige posse de 5 anos sobre área de até:
 * 250 m²
 - 500 m²
 - 50 hectares
-C: Art. 183 da CF e art. 1.240 do CC.
+C: Art. 183 da CF e art. 1.240 do CC: aquele que possuir como sua área urbana de até 250 m², por 5 anos, ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
 Q Os registros de propriedade particular de imóveis situados em terrenos de marinha não são oponíveis à União.
 = Certo
-C: Súmula 496 do STJ.
+C: Súmula 496 do STJ: os registros de propriedade particular de imóveis situados em terrenos de marinha não são oponíveis à União.
 Q A execução extrajudicial na alienação fiduciária de imóveis é inconstitucional por violar o devido processo legal.
 = Errado
-C: Tema 982 do STF.
+C: Tema 982 do STF: é constitucional o procedimento da Lei 9.514/1997 para a execução extrajudicial da cláusula de alienação fiduciária em garantia, haja vista sua compatibilidade com as garantias processuais previstas na Constituição.
 Q A usucapião familiar exige posse direta por 5 anos de imóvel urbano de até 250 m².
 = Errado
 C: O prazo é de 2 anos (art. 1.240-A do CC).
@@ -251,28 +251,28 @@ Q O prazo da usucapião extraordinária, sem moradia ou obras produtivas, é de:
 - 10 anos
 * 15 anos
 - 20 anos
-C: Art. 1.238 do CC.
+C: Art. 1.238 do CC: aquele que, por 15 anos, sem interrupção nem oposição, possuir como seu um imóvel adquire-lhe a propriedade, independentemente de título e boa-fé; o prazo cai para 10 anos se o possuidor estabeleceu no imóvel a sua moradia habitual ou nele realizou obras ou serviços de caráter produtivo (parágrafo único).
 
 FASE quiz Família e sucessões
 ### Família
-- Companheiro e cônjuge têm o **mesmo regime sucessório**: o art. 1.790 é inconstitucional (Temas 498 e 809 do STF).
+- Companheiro e cônjuge têm o **mesmo regime sucessório**: o art. 1.790 do CC é inconstitucional (Temas 498 e 809 do STF).
 - **Separação obrigatória** para maiores de 70 anos pode ser afastada por escritura pública (Tema 1.236 do STF, 2024).
 - **Multiparentalidade** (Tema 622): a paternidade socioafetiva não impede o reconhecimento da biológica, com todos os efeitos.
 - Não se reconhecem uniões **simultâneas** para efeitos previdenciários (Temas 526 e 529).
 
 ### Sucessões
 - **Herdeiros necessários**: descendentes, ascendentes e cônjuge; **legítima** de 50%.
-- Ordem de vocação (art. 1.829): descendentes em concorrência com o cônjuge (conforme o regime), ascendentes com o cônjuge, cônjuge sobrevivente, colaterais até o 4º grau.
+- Ordem de vocação (art. 1.829 do CC): descendentes em concorrência com o cônjuge (conforme o regime), ascendentes com o cônjuge, cônjuge sobrevivente, colaterais até o 4º grau.
 - Bens de estrangeiro situados no Brasil: aplica-se a lei brasileira em favor do cônjuge ou filhos brasileiros, se mais favorável (art. 5º, XXXI, da CF).
 Q Segundo o STF, é inconstitucional a diferenciação dos regimes sucessórios de cônjuges e companheiros.
 = Certo
-C: Temas 498 e 809.
+C: Temas 498 e 809 do STF: é inconstitucional a distinção de regimes sucessórios entre cônjuges e companheiros prevista no art. 1.790 do CC, devendo ser aplicado, em ambos os casos, o regime do art. 1.829 do CC.
 Q O regime da separação obrigatória de bens para maiores de 70 anos:
 - é absoluto e não pode ser afastado
 * pode ser afastado por manifestação dos nubentes em escritura pública
 - foi declarado inconstitucional em todos os casos
 - só vale para a união estável
-C: Tema 1.236 do STF (2024).
+C: Tema 1.236 do STF: nos casamentos e uniões estáveis envolvendo pessoa maior de 70 anos, o regime de separação de bens do art. 1.641, II, do CC pode ser afastado por expressa manifestação de vontade das partes, mediante escritura pública.
 Q A paternidade socioafetiva declarada impede o reconhecimento posterior do vínculo biológico.
 = Errado
 C: Tema 622: admite-se a multiparentalidade.
@@ -281,7 +281,7 @@ Q São herdeiros necessários:
 - descendentes e colaterais
 - apenas os descendentes
 - descendentes, ascendentes, cônjuge e irmãos
-C: Art. 1.845 do CC.
+C: Art. 1.845 do CC: são herdeiros necessários os descendentes, os ascendentes e o cônjuge.
 Q A legítima dos herdeiros necessários corresponde a dois terços da herança.
 = Errado
 C: Corresponde à metade (art. 1.846 do CC).
@@ -290,18 +290,18 @@ FASE quiz Contratos em espécie na Justiça Federal
 ### Seguro, mútuo e garantias
 - **Seguro**: o atraso no pagamento do prêmio não suspende nem resolve o contrato sem **prévia notificação** do segurado (Súmula 616 do STJ). Pretensão do segurado contra o segurador: **1 ano**.
 - **Alienação fiduciária de móvel**: a mora se comprova pela notificação enviada ao endereço do contrato, sem prova do recebimento (Tema 1.132 do STJ).
-- **Fiança**: o fiador não responde por aditamento a que não anuiu (Súmula 214 do STJ); fiança sem prazo admite exoneração (art. 835).
-- **Locação de imóveis públicos** não segue a Lei 8.245/1991 (art. 1º, parágrafo único, a).
+- **Fiança**: o fiador não responde por aditamento a que não anuiu (Súmula 214 do STJ); fiança sem prazo admite exoneração (art. 835 do CC).
+- **Locação de imóveis públicos** não segue a Lei 8.245/1991 (art. 1º, parágrafo único, a), da Lei 8.245/1991.
 - Contratos do **SFH** e com a CEF tramitam na Justiça Federal; aplica-se o CDC (Súmula 297), sem afastar as regras próprias do sistema.
 Q A falta de pagamento do prêmio, por si só, suspende automaticamente a cobertura do seguro, sem necessidade de notificação.
 = Errado
-C: Súmula 616 do STJ.
+C: Súmula 616 do STJ: a indenização securitária é devida quando ausente a comunicação prévia do segurado acerca do atraso no pagamento do prêmio, por constituir requisito essencial para a suspensão ou resolução do contrato de seguro.
 Q Na alienação fiduciária, a mora do devedor se comprova pelo envio de notificação ao endereço indicado no contrato, dispensada a prova do recebimento.
 = Certo
-C: Tema 1.132 do STJ.
+C: Tema 1.132 do STJ: para a comprovação da mora nos contratos garantidos por alienação fiduciária, basta o envio de notificação extrajudicial ao endereço do devedor indicado no contrato, dispensada a prova do recebimento, seja pelo próprio destinatário, seja por terceiros.
 Q O fiador responde por obrigações resultantes de aditamento do contrato ao qual não anuiu.
 = Errado
-C: Súmula 214 do STJ.
+C: Súmula 214 do STJ: o fiador na locação não responde por obrigações resultantes de aditamento ao qual não anuiu.
 Q A locação de imóvel da União rege-se pela Lei 8.245/1991.
 = Errado
 C: Imóveis públicos têm regime próprio (Decreto-Lei 9.760/1946).
@@ -310,11 +310,11 @@ Q A pretensão do segurado contra o segurador prescreve em:
 - 3 anos
 - 5 anos
 - 10 anos
-C: Art. 206, § 1º, II, do CC.
+C: Art. 206, § 1º, II, do CC: prescreve em 1 ano a pretensão do segurado contra o segurador, ou a deste contra aquele.
 
 FASE quiz Juros e correção nas condenações da Fazenda
 ### Índices
-- **EC 113/2021** (art. 3º): desde dezembro de 2021, nas discussões e condenações que envolvam a Fazenda Pública, qualquer que seja a natureza, incide **uma única vez a Selic**, que abrange atualização monetária, remuneração do capital e compensação da mora.
+- **EC 113/2021** (art. 3º da EC 113/2021): desde dezembro de 2021, nas discussões e condenações que envolvam a Fazenda Pública, qualquer que seja a natureza, incide **uma única vez a Selic**, que abrange atualização monetária, remuneração do capital e compensação da mora.
 - Antes disso: **Tema 810 do STF**: correção pela **TR** é inconstitucional; juros da poupança válidos nas condenações não tributárias. **Tema 905 do STJ**: índices por natureza (previdenciárias, **INPC**; administrativas em geral, **IPCA-E**; tributárias, **Selic**).
 
 ### Termos iniciais
@@ -323,13 +323,13 @@ FASE quiz Juros e correção nas condenações da Fazenda
 - Entre particulares, sem convenção: correção pelo **IPCA** e juros pela **Selic menos o IPCA** (Lei 14.905/2024).
 Q Desde a EC 113/2021, nas condenações da Fazenda Pública incide uma única vez a Selic, que abrange correção monetária e juros de mora.
 = Certo
-C: Art. 3º da EC 113/2021.
+C: Art. 3º da EC 113/2021: nas discussões e nas condenações que envolvam a Fazenda Pública, independentemente de sua natureza e para fins de atualização monetária, de remuneração do capital e de compensação da mora, inclusive do precatório, haverá a incidência, uma única vez, até o efetivo pagamento, da taxa Selic, acumulada mensalmente.
 Q Segundo o STF (Tema 810), a correção monetária das condenações impostas à Fazenda Pública pela TR é:
 - constitucional
 * inconstitucional
 - constitucional só para débitos tributários
 - válida até a expedição do precatório
-C: RE 870.947.
+C: Tema 810 do STF (RE 870.947): o art. 1º-F da Lei 9.494/1997, na parte em que disciplina a atualização monetária das condenações da Fazenda Pública pela remuneração da caderneta de poupança (TR), é inconstitucional, por impor restrição desproporcional ao direito de propriedade.
 Q Na responsabilidade extracontratual, os juros moratórios fluem desde a citação.
 = Errado
 C: Fluem desde o evento danoso (Súmula 54 do STJ).
@@ -338,10 +338,10 @@ Q A correção monetária da indenização por dano moral incide desde:
 - a citação
 * a data do arbitramento
 - o trânsito em julgado
-C: Súmula 362 do STJ.
+C: Súmula 362 do STJ: a correção monetária do valor da indenização do dano moral incide desde a data do arbitramento.
 Q Para o período anterior à EC 113/2021, o STJ fixou o INPC como índice de correção das condenações previdenciárias.
 = Certo
-C: Tema 905 do STJ.
+C: Tema 905 do STJ: as condenações judiciais de natureza previdenciária sujeitam-se ao INPC para fins de correção monetária no período posterior à Lei 11.430/2006, que incluiu o art. 41-A na Lei 8.213/1991.
 
 FASE quiz Apostas da comissão ★
 ### Casos no estilo da prova
@@ -368,21 +368,21 @@ Q Particular quer propor ação de indenização contra a União por dano causad
 - 10 anos, pela regra geral
 - imprescritível
 - 2 anos
-C: Tema 553 do STJ.
+C: Tema 553 do STJ: aplica-se o prazo prescricional quinquenal do Decreto 20.910/1932 às ações indenizatórias ajuizadas contra a Fazenda Pública, em detrimento do prazo trienal do art. 206, § 3º, V, do CC.
 Q Agente da Polícia Federal causa acidente com viatura em serviço. A vítima ajuíza ação contra o agente e a União. O juiz deve:
 - manter ambos no polo passivo
 * reconhecer a ilegitimidade do agente, mantendo a União, que tem direito de regresso
 - excluir a União, pois houve culpa do agente
 - extinguir o processo
 - converter em ação de regresso
-C: Tema 940 do STF.
+C: Tema 940 do STF: a ação por danos causados por agente público deve ser ajuizada contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço público, sendo parte ilegítima o autor do ato, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa (art. 37, § 6º, da CF).
 Q Pessoa com deficiência intelectual leve quer apoio para decisões financeiras, sem perder a capacidade. O instituto adequado é:
 - curatela total
 - interdição
 * tomada de decisão apoiada
 - tutela
 - mandato em causa própria
-C: Art. 1.783-A do CC.
+C: Art. 1.783-A do CC: a tomada de decisão apoiada é o processo pelo qual a pessoa com deficiência elege pelo menos 2 pessoas idôneas, com as quais mantenha vínculos e que gozem de sua confiança, para lhe prestar apoio na tomada de decisão sobre atos da vida civil.
 
 FASE mem Direitos reais em números
 P Usucapião extraordinária = 15 anos (10 com moradia ou obras)

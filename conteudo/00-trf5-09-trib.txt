@@ -9,70 +9,70 @@ DESTAQUE Prioridades 2 e 9: execução fiscal (Rubens Canuto e Joana Carolina �
 
 FASE quiz Direito Financeiro: orçamento e LRF
 ### Leis orçamentárias
-- **PPA**, **LDO** e **LOA**, de iniciativa do **Executivo** (art. 165).
+- **PPA**, **LDO** e **LOA**, de iniciativa do **Executivo** (art. 165 da CF).
 - **Exclusividade** (§ 8º): a LOA não contém matéria estranha à receita e à despesa, salvo autorização para **créditos suplementares** e **operações de crédito**, inclusive por antecipação de receita.
-- **Não afetação** de impostos (art. 167, IV), com exceções: repartições constitucionais, saúde, educação, administração tributária e garantias.
-- **Regra de ouro** (art. 167, III): operações de crédito não podem exceder as despesas de capital, salvo autorização por maioria absoluta.
+- **Não afetação** de impostos (art. 167, IV, da CF), com exceções: repartições constitucionais, saúde, educação, administração tributária e garantias.
+- **Regra de ouro** (art. 167, III, da CF): operações de crédito não podem exceder as despesas de capital, salvo autorização por maioria absoluta.
 - **Créditos adicionais**: suplementares e especiais dependem de **autorização legislativa**; **extraordinários** atendem despesas imprevisíveis e urgentes (guerra, comoção interna, calamidade), por **medida provisória** na União.
 
 ### LRF e arcabouço fiscal
 - **Despesa com pessoal** (LC 101/2000): União **50%**, estados **60%**, municípios **60%** da receita corrente líquida; **limite prudencial** de 95%.
-- **Renúncia de receita** (art. 14): estimativa do impacto e medidas de compensação.
+- **Renúncia de receita** (art. 14 da LRF): estimativa do impacto e medidas de compensação.
 - **LC 200/2023** (regime fiscal sustentável): a despesa cresce até **70%** do crescimento real da receita (50% se a meta não for cumprida), entre 0,6% e 2,5% reais.
 Q A lei orçamentária anual pode conter autorização para abertura de créditos suplementares.
 = Certo
-C: Exceção ao princípio da exclusividade (art. 165, § 8º).
+C: Exceção ao princípio da exclusividade. Art. 165, § 8º, da CF: a LOA não conterá dispositivo estranho à previsão da receita e à fixação da despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito, ainda que por antecipação de receita.
 Q A despesa total com pessoal da União não pode exceder, em percentual da receita corrente líquida:
 * 50%
 - 60%
 - 54%
 - 49%
-C: Art. 19, I, da LRF.
+C: Art. 19, I, da LRF (LC 101/2000): a despesa total com pessoal, em cada período de apuração, não poderá exceder 50% da receita corrente líquida na União (60% nos estados e nos municípios).
 Q Os créditos extraordinários destinam-se a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública.
 = Certo
-C: Art. 167, § 3º, da CF.
+C: Art. 167, § 3º, da CF: a abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, observado o art. 62 da CF (medida provisória).
 Q A vinculação da receita de impostos a órgão, fundo ou despesa é:
 - livre, por lei ordinária
 * vedada, ressalvadas as exceções constitucionais
 - permitida apenas por lei complementar
 - obrigatória para saúde e segurança pública
-C: Art. 167, IV.
+C: Art. 167, IV, da CF: é vedada a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição constitucional do produto dos impostos, a destinação de recursos para a saúde, para o ensino e para a administração tributária e a prestação de garantias às operações de crédito por antecipação de receita, entre outras exceções da própria Constituição.
 Q A concessão de benefício tributário que gere renúncia de receita deve estar acompanhada de estimativa do impacto orçamentário-financeiro.
 = Certo
-C: Art. 14 da LRF.
+C: Art. 14 da LRF: a concessão ou ampliação de incentivo ou benefício tributário do qual decorra renúncia de receita deverá estar acompanhada de estimativa do impacto orçamentário-financeiro no exercício em que deva iniciar sua vigência e nos dois seguintes, atender à LDO e a pelo menos uma das condições do artigo (renúncia considerada na estimativa de receita ou medidas de compensação).
 
 FASE quiz Controle externo e repartição de receitas
 ### Tribunal de Contas
-- O TCU auxilia o Congresso; **julga** contas de administradores e **aprecia** a legalidade de atos de admissão e aposentadoria (art. 71).
+- O TCU auxilia o Congresso; **julga** contas de administradores e **aprecia** a legalidade de atos de admissão e aposentadoria (art. 71 da CF).
 - **SV 3**: há contraditório nos processos do TCU, exceto na apreciação da legalidade do ato **inicial** de aposentadoria, reforma ou pensão.
 - **Tema 445**: o TCU tem **5 anos** da chegada do processo para julgar a legalidade da aposentadoria; depois, o ato se considera registrado.
 - Ressarcimento fundado em decisão de Tribunal de Contas é **prescritível** (Tema 899).
 
 ### Repartição
 - **FPM**: 22,5% + 1% (dezembro) + 1% (julho) + 1% (setembro) do IR e do IPI. **FPE**: 21,5%. Programas regionais (Norte, Nordeste, Centro-Oeste): 3%.
-- **ITR**: 50% ao município; **100%** se ele optar por fiscalizar e cobrar (art. 153, § 4º, III).
+- **ITR**: 50% ao município; **100%** se ele optar por fiscalizar e cobrar (art. 153, § 4º, III, da CF).
 - **IPVA**: 50% ao município do licenciamento. **ICMS**: 25% aos municípios.
 Q Não há contraditório na apreciação, pelo TCU, da legalidade do ato inicial de concessão de aposentadoria.
 = Certo
-C: Súmula Vinculante 3.
+C: Súmula Vinculante 3: nos processos perante o TCU asseguram-se o contraditório e a ampla defesa quando da decisão puder resultar anulação ou revogação de ato administrativo que beneficie o interessado, excetuada a apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma e pensão.
 Q Segundo o STF, o TCU deve julgar a legalidade da aposentadoria em até:
 - 2 anos da publicação
 * 5 anos da chegada do processo ao tribunal
 - 10 anos
 - prazo indeterminado
-C: Tema 445 do STF.
+C: Tema 445 do STF: em atenção à segurança jurídica e à confiança legítima, os Tribunais de Contas estão sujeitos ao prazo de 5 anos para o julgamento da legalidade do ato de concessão inicial de aposentadoria, reforma ou pensão, a contar da chegada do processo à respectiva Corte de Contas.
 Q O município que opta por fiscalizar e cobrar o ITR fica com a totalidade do imposto arrecadado sobre imóveis nele situados.
 = Certo
-C: Art. 158, II, da CF.
+C: Art. 158, II, da CF: pertencem aos municípios 50% do produto da arrecadação do ITR relativamente aos imóveis neles situados, cabendo-lhes a totalidade na hipótese da opção do art. 153, § 4º, III, da CF (fiscalizar e cobrar o imposto).
 Q A pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas é:
 - imprescritível
 * prescritível
 - sujeita a prazo de 20 anos
 - decadencial de 2 anos
-C: Tema 899 do STF.
+C: Tema 899 do STF: é prescritível a pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas.
 Q O Fundo de Participação dos Estados recebe 22,5% do produto do IR e do IPI.
 = Errado
-C: O FPE recebe 21,5%; os 22,5% são a parcela básica do FPM (art. 159, I).
+C: O FPE recebe 21,5% e o FPM recebe a parcela básica de 22,5% do produto do IR e do IPI (art. 159, I, a e b, da CF).
 
 FASE mem Financeiro em números
 P Pessoal da União = 50% da receita corrente líquida
@@ -99,51 +99,51 @@ FASE quiz Competência e limitações ao poder de tributar
 - Aplica-se também às **multas**. A Lei 14.689/2023 limitou a multa qualificada federal a **100%**; o STF (Tema 863) fixou esse teto até lei complementar, admitindo 150% na reincidência.
 Q O IPI submete-se à anterioridade de exercício e à nonagesimal.
 = Errado
-C: Só à nonagesimal (art. 150, § 1º).
+C: Só à nonagesimal. Art. 150, § 1º, da CF: o IPI está entre as exceções à anterioridade de exercício (art. 150, III, b, da CF), mas não entre as exceções à noventena (art. 150, III, c, da CF).
 Q Majoração do imposto de renda publicada em 15 de dezembro produz efeitos a partir de:
 * 1º de janeiro do ano seguinte
 - 90 dias da publicação
 - imediatamente
 - 1º de janeiro do segundo ano seguinte
-C: IR está sujeito só à anterioridade de exercício.
+C: Art. 150, § 1º, da CF: o IR é exceção à anterioridade nonagesimal (art. 150, III, c, da CF), mas se sujeita à anterioridade de exercício (art. 150, III, b, da CF).
 Q Os impostos residuais da União podem ser instituídos por lei ordinária.
 = Errado
-C: Exigem lei complementar (art. 154, I).
+C: Art. 154, I, da CF: a União poderá instituir, mediante lei complementar, impostos não previstos no art. 153 da CF, desde que sejam não cumulativos e não tenham fato gerador ou base de cálculo próprios dos discriminados na Constituição.
 Q Não se submete a nenhuma das anterioridades:
 - IPI
 - IR
 * imposto de importação
 - contribuição previdenciária
-C: Art. 150, § 1º.
+C: Art. 150, § 1º, da CF: não se sujeitam à anterioridade de exercício os tributos dos arts. 148, I, 153, I, II, IV e V, e 154, II, da CF; não se sujeitam à noventena os dos arts. 148, I, 153, I, II, III e V, e 154, II, da CF. O imposto de importação (art. 153, I, da CF) está nas duas listas.
 Q A vedação ao confisco aplica-se também às multas tributárias.
 = Certo
-C: Jurisprudência do STF.
+C: O STF aplica a vedação ao confisco (art. 150, IV, da CF) também às multas tributárias (ADI 551; Tema 863).
 
 FASE quiz Imunidades
 ### Principais imunidades
-- **Recíproca** (art. 150, VI, a): entes federados, autarquias e fundações. Os **Correios** são imunes inclusive nas atividades exercidas em regime de concorrência (Tema 402).
+- **Recíproca** (art. 150, VI, a, da CF): entes federados, autarquias e fundações. Os **Correios** são imunes inclusive nas atividades exercidas em regime de concorrência (Tema 402).
 - **Templos**: alcança também o IPTU do imóvel **alugado** pela entidade religiosa (EC 116/2022).
 - **Partidos, sindicatos de trabalhadores, entidades de educação e de assistência social** sem fins lucrativos, atendidos os requisitos da lei complementar. Imóvel dessas entidades alugado a terceiros é imune se a renda for aplicada nas atividades essenciais (SV 52).
 - **Livros, jornais, periódicos** e o papel: inclui **livros eletrônicos** e leitores (SV 57).
-- **Entidades beneficentes** de assistência social: imunes às contribuições para a seguridade (art. 195, § 7º; LC 187/2021).
+- **Entidades beneficentes** de assistência social: imunes às contribuições para a seguridade (art. 195, § 7º, da CF; LC 187/2021).
 Q A Empresa Brasileira de Correios e Telégrafos goza de imunidade recíproca também nas atividades exercidas em regime de concorrência.
 = Certo
-C: Tema 402 do STF.
+C: Tema 402 do STF: os serviços prestados pela ECT, inclusive aqueles em que a empresa não age em regime de monopólio, estão abrangidos pela imunidade tributária recíproca (art. 150, VI, a, e §§ 2º e 3º, da CF).
 Q A imunidade dos livros alcança os livros eletrônicos e os suportes próprios para sua leitura.
 = Certo
-C: Súmula Vinculante 57.
+C: Súmula Vinculante 57: a imunidade tributária do art. 150, VI, d, da CF aplica-se à importação e à comercialização, no mercado interno, do livro eletrônico (e-book) e dos suportes exclusivamente utilizados para fixá-lo, como leitores de livros eletrônicos (e-readers), ainda que possuam funcionalidades acessórias.
 Q O imóvel de entidade de assistência social alugado a terceiros:
 - perde a imunidade em qualquer caso
 * permanece imune ao IPTU se o valor dos aluguéis for aplicado nas atividades essenciais
 - é imune apenas ao ITR
 - é imune só se locado a outra entidade imune
-C: Súmula Vinculante 52.
+C: Súmula Vinculante 52: ainda quando alugado a terceiros, permanece imune ao IPTU o imóvel pertencente a qualquer das entidades referidas pelo art. 150, VI, c, da CF, desde que o valor dos aluguéis seja aplicado nas atividades para as quais tais entidades foram constituídas.
 Q Mesmo após a EC 116/2022, incide IPTU sobre o imóvel alugado por templo de qualquer culto.
 = Errado
-C: A EC 116/2022 afastou o IPTU nesse caso (art. 156, § 1º-A).
+C: A EC 116/2022 afastou o IPTU nesse caso. Art. 156, § 1º-A, da CF: o IPTU não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade sejam apenas locatárias do imóvel.
 Q A imunidade recíproca alcança as sociedades de economia mista que exploram atividade econômica em regime concorrencial com intuito lucrativo.
 = Errado
-C: A imunidade não se estende a quem explora atividade econômica com fins lucrativos.
+C: Art. 150, § 3º, da CF: a imunidade recíproca não se aplica ao patrimônio, à renda e aos serviços relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário.
 
 FASE mem Exceções da legalidade e das anterioridades
 P Alíquotas alteradas pelo Executivo = II, IE, IPI e IOF
@@ -156,95 +156,95 @@ P Multa qualificada federal = Até 100% (150% na reincidência)
 
 FASE quiz Obrigação, crédito e responsabilidade (CTN)
 ### Responsabilidade
-- **Sucessão**: incorporação, fusão e transformação (art. 132); aquisição de fundo de comércio (art. 133), integral ou subsidiária conforme o alienante cesse ou não a atividade.
-- **Art. 134**: terceiros respondem nos atos em que intervierem, se impossível exigir do contribuinte.
-- **Art. 135**: responsabilidade **pessoal** por atos com excesso de poderes ou infração de lei, contrato social ou estatuto. O **mero inadimplemento** não gera responsabilidade do sócio-gerente (Súmula 430 do STJ); a **dissolução irregular** presume-se e autoriza o redirecionamento (Súmula 435).
-- **Denúncia espontânea** (art. 138): afasta a multa; não se aplica ao tributo declarado e pago com atraso (Súmula 360).
+- **Sucessão**: incorporação, fusão e transformação (art. 132 do CTN); aquisição de fundo de comércio (art. 133 do CTN), integral ou subsidiária conforme o alienante cesse ou não a atividade.
+- **Art. 134 do CTN**: terceiros respondem nos atos em que intervierem, se impossível exigir do contribuinte.
+- **Art. 135 do CTN**: responsabilidade **pessoal** por atos com excesso de poderes ou infração de lei, contrato social ou estatuto. O **mero inadimplemento** não gera responsabilidade do sócio-gerente (Súmula 430 do STJ); a **dissolução irregular** presume-se e autoriza o redirecionamento (Súmula 435).
+- **Denúncia espontânea** (art. 138 do CTN): afasta a multa; não se aplica ao tributo declarado e pago com atraso (Súmula 360).
 
 ### Crédito
 - A **declaração** do contribuinte constitui o crédito, dispensada outra providência (Súmula 436).
-- **Suspensão** (art. 151): moratória, depósito integral, reclamações e recursos, liminar ou tutela, parcelamento.
+- **Suspensão** (art. 151 do CTN): moratória, depósito integral, reclamações e recursos, liminar ou tutela, parcelamento.
 - **Exclusão**: isenção e anistia.
 Q O simples inadimplemento da obrigação tributária pela sociedade gera, por si só, a responsabilidade solidária do sócio-gerente.
 = Errado
-C: Súmula 430 do STJ.
+C: Súmula 430 do STJ: o inadimplemento da obrigação tributária pela sociedade não gera, por si só, a responsabilidade solidária do sócio-gerente.
 Q Presume-se dissolvida irregularmente a empresa que deixa de funcionar no domicílio fiscal sem comunicar aos órgãos competentes, legitimando o redirecionamento ao sócio-gerente.
 = Certo
-C: Súmula 435 do STJ.
+C: Súmula 435 do STJ: presume-se dissolvida irregularmente a empresa que deixar de funcionar no seu domicílio fiscal, sem comunicação aos órgãos competentes, legitimando o redirecionamento da execução fiscal para o sócio-gerente.
 Q Contribuinte declara o tributo e o paga com atraso, antes de qualquer procedimento fiscal. A denúncia espontânea:
 - afasta a multa moratória
 * não se aplica
 - afasta também os juros
 - depende de parcelamento
-C: Súmula 360 do STJ.
+C: Súmula 360 do STJ: o benefício da denúncia espontânea não se aplica aos tributos sujeitos a lançamento por homologação regularmente declarados, mas pagos a destempo.
 Q A entrega de declaração pelo contribuinte reconhecendo débito fiscal constitui o crédito tributário.
 = Certo
-C: Súmula 436 do STJ.
+C: Súmula 436 do STJ: a entrega de declaração pelo contribuinte reconhecendo débito fiscal constitui o crédito tributário, dispensada qualquer outra providência por parte do fisco.
 Q É causa de exclusão do crédito tributário:
 - o parcelamento
 - a compensação
 * a anistia
 - o depósito integral
-C: Art. 175 do CTN.
+C: Art. 175 do CTN: excluem o crédito tributário a isenção e a anistia. O parcelamento e o depósito integral suspendem a exigibilidade (art. 151 do CTN); a compensação extingue o crédito (art. 156 do CTN).
 
 FASE quiz Decadência, prescrição e repetição de indébito
 ### Prazos
-- **Decadência**: 5 anos. Com pagamento antecipado, conta do **fato gerador** (art. 150, § 4º). Sem declaração e sem pagamento, do **primeiro dia do exercício seguinte** (art. 173, I; Súmula 555 do STJ).
-- **Prescrição**: 5 anos da **constituição definitiva** (art. 174). Interrompe-se pelo **despacho que ordena a citação**, retroagindo à propositura.
+- **Decadência**: 5 anos. Com pagamento antecipado, conta do **fato gerador** (art. 150, § 4º, do CTN). Sem declaração e sem pagamento, do **primeiro dia do exercício seguinte** (art. 173, I, do CTN; Súmula 555 do STJ).
+- **Prescrição**: 5 anos da **constituição definitiva** (art. 174 do CTN). Interrompe-se pelo **despacho que ordena a citação**, retroagindo à propositura.
 - **Prescrição intercorrente** (art. 40 da LEF): constitucional (Tema 390 do STF); 1 ano de suspensão e 5 anos, contados automaticamente da ciência da Fazenda (Tema 566 do STJ). Só a **efetiva citação** ou a **efetiva constrição** interrompem.
 - **Repetição de indébito**: 5 anos do pagamento. O pedido administrativo de compensação ou restituição **não interrompe** a prescrição da ação (Súmula 625 do STJ).
 - Prescrição anterior à propositura pode ser decretada **de ofício** (Súmula 409).
 Q Na prescrição intercorrente da execução fiscal, o mero pedido de penhora interrompe o prazo.
 = Errado
-C: Tema 566 do STJ: só a efetiva constrição ou a efetiva citação.
+C: Temas 566 a 571 do STJ: a efetiva constrição patrimonial e a efetiva citação, ainda que por edital, interrompem a prescrição intercorrente; não basta o mero peticionamento em juízo requerendo a penhora ou a citação.
 Q Tributo sujeito a lançamento por homologação não declarado e não pago: a decadência conta:
 - do fato gerador
 * do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado
 - da notificação do contribuinte
 - da inscrição em dívida ativa
-C: Súmula 555 do STJ.
+C: Súmula 555 do STJ: quando não houver declaração do débito, o prazo decadencial quinquenal para o fisco constituir o crédito tributário conta-se exclusivamente na forma do art. 173, I, do CTN, nos casos em que a legislação atribui ao sujeito passivo o dever de antecipar o pagamento sem prévio exame da autoridade administrativa.
 Q O pedido administrativo de compensação interrompe o prazo prescricional da ação de repetição de indébito.
 = Errado
-C: Súmula 625 do STJ.
+C: Súmula 625 do STJ: o pedido administrativo de compensação ou de restituição não interrompe o prazo prescricional para a ação de repetição de indébito tributário de que trata o art. 168 do CTN nem o da execução de título judicial contra a Fazenda Pública.
 Q Segundo o STF, é constitucional o art. 40 da LEF, e após o ano de suspensão inicia-se automaticamente o prazo da prescrição intercorrente.
 = Certo
-C: Tema 390 do STF.
+C: Tema 390 do STF: é constitucional o art. 40 da LEF, tendo natureza processual o prazo de 1 ano de suspensão da execução fiscal; após esse prazo, inicia-se automaticamente o prazo prescricional de 5 anos.
 Q A prescrição ocorrida antes da propositura da execução fiscal pode ser decretada de ofício.
 = Certo
-C: Súmula 409 do STJ.
+C: Súmula 409 do STJ: em execução fiscal, a prescrição ocorrida antes da propositura da ação pode ser decretada de ofício (art. 219, § 5º, do CPC/1973; hoje art. 487, II, do CPC).
 
 FASE boss Chefe da metade: Tributário
 
 FASE quiz Execução fiscal I: CDA, garantia e defesas ★
 ### Lei 6.830/1980
-- **CDA**: requisitos do art. 2º, § 5º. Pode ser **emendada ou substituída até a sentença dos embargos**, mas não para modificar o sujeito passivo (Súmula 392 do STJ).
+- **CDA**: requisitos do art. 2º, § 5º, da LEF. Pode ser **emendada ou substituída até a sentença dos embargos**, mas não para modificar o sujeito passivo (Súmula 392 do STJ).
 - **Competência**: execuções da União na **Justiça Federal**. Proposta a ação, a mudança de domicílio do executado não desloca a competência (Súmula 58 do STJ).
-- **Citação** pelo correio, com aviso de recebimento (art. 8º).
-- **Garantia** (art. 9º): depósito, **fiança bancária**, **seguro-garantia**, nomeação de bens ou penhora. **Dinheiro** é o primeiro na ordem (art. 11). A Fazenda pode recusar a substituição da penhora por **precatório** (Súmula 406).
+- **Citação** pelo correio, com aviso de recebimento (art. 8º da LEF).
+- **Garantia** (art. 9º da LEF): depósito, **fiança bancária**, **seguro-garantia**, nomeação de bens ou penhora. **Dinheiro** é o primeiro na ordem (art. 11 da LEF). A Fazenda pode recusar a substituição da penhora por **precatório** (Súmula 406).
 - **Embargos**: 30 dias da garantia; efeito suspensivo pelo art. 919 do CPC (Tema 526 do STJ).
 - **Exceção de pré-executividade** (Súmula 393).
 - **Protesto da CDA** é constitucional e legal (ADI 5.135; Tema 777 do STJ).
 Q A Fazenda Pública pode substituir a CDA para modificar o sujeito passivo da execução.
 = Errado
-C: Súmula 392 do STJ.
+C: Súmula 392 do STJ: a Fazenda Pública pode substituir a certidão de dívida ativa até a prolação da sentença de embargos, quando se tratar de correção de erro material ou formal, vedada a modificação do sujeito passivo da execução.
 Q Na execução fiscal, o executado pode garantir o juízo por seguro-garantia.
 = Certo
-C: Art. 9º, II, da LEF.
+C: Art. 9º, II, da LEF: em garantia da execução, o executado poderá oferecer fiança bancária ou seguro-garantia.
 Q O prazo dos embargos à execução fiscal conta:
 - da citação
 * da garantia (depósito, juntada da fiança ou seguro, ou intimação da penhora)
 - da juntada do mandado de citação
 - da publicação do despacho inicial
-C: Art. 16 da LEF.
+C: Art. 16 da LEF: o executado oferecerá embargos no prazo de 30 dias, contados do depósito, da juntada da prova da fiança bancária ou do seguro-garantia, ou da intimação da penhora.
 Q A Fazenda Pública é obrigada a aceitar a substituição do bem penhorado por precatório.
 = Errado
-C: Pode recusar (Súmula 406 do STJ).
+C: Pode recusar. Súmula 406 do STJ: a Fazenda Pública pode recusar a substituição do bem penhorado por precatório.
 Q O protesto da certidão de dívida ativa é:
 * constitucional e legítimo, segundo o STF
 - inconstitucional, por ser sanção política
 - permitido só para débitos acima de R$ 20 mil
 - vedado aos conselhos profissionais
-C: ADI 5.135.
+C: ADI 5.135 (STF): o protesto das certidões de dívida ativa constitui mecanismo constitucional e legítimo, por não restringir de forma desproporcional quaisquer direitos fundamentais garantidos aos contribuintes e, assim, não constituir sanção política.
 
 FASE quiz Execução fiscal II: redirecionamento e baixo valor ★
 ### Redirecionamento
@@ -259,29 +259,29 @@ FASE quiz Execução fiscal II: redirecionamento e baixo valor ★
 - **Conselhos profissionais** não executam dívidas inferiores a 5 vezes a anuidade de referência (Lei 12.514/2011, art. 8º) e não podem **suspender** o exercício profissional por inadimplência (Tema 732 do STF).
 Q O redirecionamento por dissolução irregular pode alcançar o sócio-gerente da data da dissolução, ainda que ele não administrasse a empresa no fato gerador.
 = Certo
-C: Tema 981 do STJ.
+C: Tema 981 do STJ: o redirecionamento da execução fiscal fundado na dissolução irregular, ou na presunção de sua ocorrência, pode ser autorizado contra o sócio ou terceiro não sócio com poderes de administração na data em que configurada ou presumida a dissolução, ainda que não tenha exercido poderes de gerência quando ocorrido o fato gerador.
 Q Sócio que administrava a empresa no fato gerador e dela se retirou regularmente antes da dissolução irregular:
-- responde sempre, pelo art. 135
+- responde sempre, pelo art. 135 do CTN
 * não pode ser alcançado pelo redirecionamento, se não deu causa à dissolução
 - responde subsidiariamente
 - responde apenas por multas
-C: Tema 962 do STJ.
+C: Tema 962 do STJ: o redirecionamento fundado na dissolução irregular não pode ser autorizado contra o sócio ou terceiro não sócio que, embora exercesse poderes de gerência ao tempo do fato gerador, dela regularmente se retirou e não deu causa à posterior dissolução irregular.
 Q Pela Resolução CNJ 547/2024, devem ser extintas as execuções fiscais de valor inferior a R$ 10 mil sem movimentação útil há mais de 1 ano, sem citação ou sem bens penhoráveis.
 = Certo
-C: Aplicação do Tema 1.184 do STF.
+C: Aplicação do Tema 1.184 do STF: é legítima a extinção de execução fiscal de baixo valor por falta de interesse de agir, respeitada a competência de cada ente; o ajuizamento depende de prévia tentativa de conciliação ou solução administrativa e de protesto do título.
 Q Conselho de fiscalização profissional pode suspender o registro do profissional inadimplente com as anuidades.
 = Errado
-C: Tema 732 do STF: é sanção política inconstitucional.
+C: Tema 732 do STF: é inconstitucional a suspensão, por conselho de fiscalização profissional, do exercício laboral de seus inscritos por inadimplência de anuidades, pois a medida é sanção política em matéria tributária.
 Q Sobre a penhora de faturamento na execução fiscal, segundo o STJ:
 - equipara-se à penhora de dinheiro
 * deve fixar percentual que não inviabilize a atividade empresarial
 - exige esgotamento de todas as diligências
 - é vedada
-C: Tema 769 do STJ.
+C: Tema 769 do STJ: a penhora de faturamento não exige o esgotamento de diligências; pode ser deferida após a demonstração de inexistência de bens em posição superior na ordem legal, de que estes são de difícil alienação, ou por decisão fundamentada (art. 835, § 1º, do CPC); não se equipara à penhora de dinheiro, e o percentual deve ser fixado de modo a não inviabilizar a atividade empresarial.
 
 FASE mem Execução fiscal em números
 P Embargos à execução fiscal = 30 dias da garantia
-P Suspensão do art. 40 = 1 ano
+P Suspensão do art. 40 da LEF = 1 ano
 P Prescrição intercorrente = 5 anos após o ano de suspensão
 P Extinção pela Resolução CNJ 547 = Abaixo de R$ 10 mil, parada há mais de 1 ano
 P Redirecionamento por dissolução = Sócio com poderes na data da dissolução
@@ -301,25 +301,25 @@ FASE quiz Tributos federais em espécie
 - **ITR**: progressivo para desestimular propriedades improdutivas; não incide sobre **pequenas glebas** exploradas por quem não tem outro imóvel.
 Q Não incide imposto de renda sobre a indenização por danos morais.
 = Certo
-C: Súmula 498 do STJ.
+C: Súmula 498 do STJ: não incide imposto de renda sobre a indenização por danos morais.
 Q Segundo o STF, a incidência de IRPJ e CSLL sobre a Selic recebida na repetição de indébito é:
 - constitucional
 * inconstitucional
 - devida só pelas empresas do lucro real
 - devida após o trânsito em julgado
-C: Tema 962 do STF.
+C: Tema 962 do STF: é inconstitucional a incidência do IRPJ e da CSLL sobre os valores atinentes à taxa Selic recebidos em razão de repetição de indébito tributário.
 Q A isenção de imposto de renda por moléstia grave alcança os rendimentos do trabalhador em atividade.
 = Errado
-C: Tema 1.037 do STJ e ADI 6.025.
+C: Tema 1.037 do STJ: não se aplica a isenção do IR por moléstia grave (art. 6º, XIV, da Lei 7.713/1988) aos rendimentos do portador de moléstia grave que esteja no exercício de atividade laboral. O STF confirmou a validade dessa limitação na ADI 6.025.
 Q O ITR não incide sobre pequenas glebas rurais exploradas pelo proprietário que não possua outro imóvel.
 = Certo
-C: Art. 153, § 4º, II, da CF.
+C: Art. 153, § 4º, II, da CF: o ITR não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel.
 Q Para gozar da isenção de IR por moléstia grave, o aposentado:
 - deve comprovar a contemporaneidade dos sintomas
 * não precisa demonstrar a contemporaneidade dos sintomas nem a recidiva
 - deve ter laudo renovado anualmente
 - precisa ter mais de 65 anos
-C: Súmula 627 do STJ.
+C: Súmula 627 do STJ: o contribuinte faz jus à concessão ou à manutenção da isenção do imposto de renda, não se lhe exigindo a demonstração da contemporaneidade dos sintomas da doença nem da recidiva da enfermidade.
 
 FASE quiz Contribuições e grandes teses
 ### Teses que a FGV cobra
@@ -330,32 +330,32 @@ FASE quiz Contribuições e grandes teses
 - **Coisa julgada tributária** (Temas 881 e 885): decisão posterior do STF em controle concentrado ou repercussão geral **interrompe** os efeitos da decisão transitada nas relações de trato continuado, observadas as anterioridades.
 Q O ICMS não compõe a base de cálculo do PIS e da Cofins, devendo ser excluído o valor destacado na nota fiscal.
 = Certo
-C: Tema 69 do STF e embargos de declaração.
+C: Tema 69 do STF: o ICMS não compõe a base de cálculo para a incidência do PIS e da Cofins. Nos embargos de declaração, o STF definiu que se exclui o ICMS destacado na nota fiscal e modulou os efeitos a partir de 15/3/2017, ressalvadas as ações ajuizadas até essa data.
 Q Segundo o STF, a inclusão do ICMS na base de cálculo da CPRB é:
 * constitucional
 - inconstitucional, por coerência com o Tema 69
 - constitucional só para a indústria
 - válida apenas após 2017
-C: Tema 1.048 do STF.
+C: Tema 1.048 do STF: é constitucional a inclusão do ICMS na base de cálculo da Contribuição Previdenciária sobre a Receita Bruta (CPRB).
 Q É constitucional lei que autoriza os conselhos profissionais a fixar livremente suas anuidades por resolução.
 = Errado
-C: Tema 540 do STF: ofensa à legalidade tributária.
+C: Tema 540 do STF: é inconstitucional, por ofensa ao princípio da legalidade tributária, lei que delega aos conselhos de fiscalização profissional a competência de fixar ou majorar, sem parâmetro legal, o valor das anuidades, vedada a atualização desse valor pelos conselhos em percentual superior aos índices legalmente previstos.
 Q Empresa obteve sentença transitada declarando indevida a CSLL. Depois, o STF declarou a constitucionalidade da cobrança em controle concentrado. Segundo o STF:
 - a coisa julgada prevalece para sempre
 * os efeitos da coisa julgada cessam, observadas a irretroatividade e as anterioridades
 - a União deve propor ação rescisória
 - a empresa paga todos os anos anteriores
-C: Temas 881 e 885 do STF.
+C: Temas 881 e 885 do STF: as decisões do STF em ação direta ou em repercussão geral interrompem automaticamente os efeitos temporais das decisões transitadas em julgado nas relações tributárias de trato sucessivo, respeitadas a irretroatividade, a anterioridade anual e a noventena ou a anterioridade nonagesimal, conforme a natureza do tributo.
 Q As contribuições ao Sebrae, à Apex e à ABDI incidentes sobre a folha foram recepcionadas pela EC 33/2001.
 = Certo
-C: Tema 325 do STF.
+C: Tema 325 do STF: as contribuições devidas ao Sebrae, à Apex e à ABDI com fundamento na Lei 8.029/1990 foram recepcionadas pela EC 33/2001.
 
 FASE quiz Reforma tributária I: EC 132/2023 ★
 ### Novos tributos
 - **IBS** (estados, DF e municípios), administrado pelo **Comitê Gestor**; **CBS** (União), que substitui PIS e Cofins.
 - Características comuns: **base ampla** (bens materiais e imateriais, direitos e serviços), **não cumulatividade plena**, cobrança no **destino**, legislação única, alíquota uniforme salvo exceções, cálculo **por fora**, imunidade nas exportações com manutenção de créditos.
 - **Imposto Seletivo** (União): bens e serviços **prejudiciais à saúde ou ao meio ambiente**; incide **uma única vez**; não incide sobre **exportações** nem sobre **energia elétrica** e **telecomunicações**.
-- **Princípios** novos (art. 145, § 3º): simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente.
+- **Princípios** novos (art. 145, § 3º, da CF): simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente.
 
 ### Regimes diferenciados e outras mudanças
 - Redução de **60%** das alíquotas para saúde, educação, medicamentos, dispositivos médicos e de acessibilidade, alimentos, transporte coletivo, produtos agropecuários in natura, insumos agropecuários, produções culturais nacionais, entre outros.
@@ -364,28 +364,28 @@ FASE quiz Reforma tributária I: EC 132/2023 ★
 - **ITCMD** progressivo e devido, nos bens móveis, ao estado do domicílio do falecido ou do doador; **IPVA** sobre aeronaves e embarcações, com alíquotas diferenciadas por impacto ambiental.
 Q O Imposto Seletivo não incide sobre as exportações nem sobre operações com energia elétrica e telecomunicações.
 = Certo
-C: Art. 153, § 6º, da CF.
+C: Art. 153, § 6º, I, da CF: o Imposto Seletivo não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações.
 Q A CBS, de competência da União, substitui:
 - o IPI e o IOF
 * o PIS e a Cofins
 - o ICMS e o ISS
 - a CSLL
-C: EC 132/2023.
+C: A EC 132/2023 criou a CBS, de competência da União (art. 195, V, da CF), e o art. 126, II, do ADCT extingue o PIS e a Cofins a partir de 2027.
 Q O IBS será cobrado:
 - na origem, como o ICMS atual
 * no destino, com não cumulatividade plena
 - só nas operações com bens materiais
 - por dentro, integrando sua própria base
-C: Art. 156-A da CF.
+C: Art. 156-A, § 1º, VII e VIII, da CF: o IBS será cobrado pelo somatório das alíquotas do estado e do município de destino da operação e será não cumulativo, compensando-se o imposto devido com o cobrado em todas as operações anteriores.
 Q A EC 132/2023 previu redução de 60% das alíquotas do IBS e da CBS para serviços de saúde e de educação.
 = Certo
-C: Art. 9º da EC 132/2023.
+C: Art. 9º, § 1º, da EC 132/2023: a lei complementar definirá as operações beneficiadas com redução de 60% das alíquotas do IBS e da CBS, entre elas os serviços de educação e de saúde.
 Q Após a EC 132/2023, o ITCMD sobre bens móveis é devido ao estado:
 - onde se processar o inventário
 * do domicílio do falecido ou do doador
 - da situação dos bens
 - do domicílio do herdeiro
-C: Art. 155, § 1º, II.
+C: Art. 155, § 1º, II, da CF (redação da EC 132/2023): relativamente a bens móveis, títulos e créditos, o ITCMD compete ao estado onde era domiciliado o de cujus, ou tiver domicílio o doador, ou ao DF.
 
 FASE quiz Reforma tributária II: LC 214 e split payment ★
 ### Transição
@@ -404,7 +404,7 @@ Q A extinção do ICMS e do ISS ocorre em:
 - 2029
 * 2033
 - 2030
-C: Art. 129 do ADCT.
+C: Art. 129 do ADCT: ficam extintos, a partir de 2033, o ICMS (art. 155, II, da CF) e o ISS (art. 156, III, da CF).
 Q Em 2027, com a CBS plena, extinguem-se o ICMS e o ISS.
 = Errado
 C: Em 2027 extinguem-se o PIS e a Cofins; o ICMS e o ISS, só em 2033.
@@ -413,16 +413,16 @@ Q O split payment consiste em:
 * recolhimento do IBS e da CBS no momento da liquidação financeira, separado pelo prestador do serviço de pagamento
 - divisão da receita entre estados e municípios
 - compensação de créditos acumulados
-C: LC 214/2025.
+C: LC 214/2025: no pagamento cindido (split payment), o prestador do serviço de pagamento eletrônico segrega e recolhe o IBS e a CBS no momento da liquidação financeira da operação.
 Q Em 2026, a CBS e o IBS são cobrados em caráter de teste, com alíquotas de 0,9% e 0,1%.
 = Certo
-C: Art. 125 do ADCT.
+C: Art. 125 do ADCT: em 2026, o IBS será cobrado à alíquota estadual de 0,1% e a CBS à alíquota de 0,9%, e o valor recolhido será compensado com o devido de PIS e Cofins.
 Q A alíquota de referência do IBS e da CBS é fixada:
 - por lei complementar de cada ente
 * por resolução do Senado Federal
 - pelo Comitê Gestor, por decreto
 - pelo Presidente da República
-C: Art. 130 do ADCT.
+C: Art. 130 do ADCT: resolução do Senado Federal fixará, para todas as esferas federativas, as alíquotas de referência do IBS e da CBS.
 
 FASE quiz Tributação de altas rendas e devedor contumaz ★
 ### Lei 15.270/2025
@@ -451,10 +451,10 @@ Q A retenção na fonte sobre dividendos prevista na Lei 15.270/2025 é de:
 C: Também há retenção nas remessas ao exterior.
 Q É inadmissível a interdição de estabelecimento como meio coercitivo para cobrança de tributo.
 = Certo
-C: Súmula 70 do STF (sanção política).
+C: Súmula 70 do STF: é inadmissível a interdição de estabelecimento como meio coercitivo para cobrança de tributo.
 Q A apreensão de mercadorias como meio coercitivo para pagamento de tributos é admitida pelo STF.
 = Errado
-C: Súmula 323 do STF.
+C: Súmula 323 do STF: é inadmissível a apreensão de mercadorias como meio coercitivo para pagamento de tributos.
 
 FASE mem Reforma tributária e altas rendas em números
 P Teste do IBS e da CBS = 2026, com 0,1% e 0,9%
@@ -481,7 +481,7 @@ Q Executado e PGFN celebram negócio jurídico processual para fixar plano de am
 - o negócio só vale após homologação pelo STJ
 - o negócio extingue o crédito
 - só cabe em créditos não tributários
-C: Art. 190 do CPC e Portaria PGFN 742/2018.
+C: Art. 190 do CPC: partes capazes podem convencionar sobre o procedimento em processo que admita autocomposição, sob controle de validade do juiz; a Portaria PGFN 742/2018 disciplina esses negócios com a Fazenda Nacional (calendarização, plano de amortização, garantias).
 Q Município ajuíza execução fiscal de R$ 900 sem ter tentado conciliação nem protesto. À luz do Tema 1.184 do STF:
 - o juiz deve prosseguir, pois o crédito é indisponível
 * o juiz pode extinguir por falta de interesse de agir, respeitada a competência de cada ente
@@ -495,13 +495,13 @@ Q Na transação por adesão no contencioso de relevante e disseminada contrové
 - depende de decisão judicial
 - só vale para pessoas físicas
 - dispensa renúncia às ações
-C: Arts. 16 e 17 da Lei 13.988/2020.
+C: Arts. 16 e 17 da Lei 13.988/2020: a transação no contencioso tributário de relevante e disseminada controvérsia jurídica é feita por adesão a proposta publicada em edital, que define as exigências e condições a que o contribuinte adere.
 Q Empresa com decisão transitada que a isentava de contribuição passa a ser cobrada após o STF julgar a cobrança constitucional em repercussão geral. O juiz deve reconhecer que:
 - a cobrança é indevida, pela coisa julgada
 * a cobrança é devida a partir da decisão do STF, observadas as anterioridades, sem retroagir
 - a cobrança alcança os 5 anos anteriores
 - é necessária ação rescisória
 - a cobrança depende de lei nova
-C: Temas 881 e 885 do STF.
+C: Temas 881 e 885 do STF: as decisões do STF em ação direta ou em repercussão geral interrompem automaticamente os efeitos temporais das decisões transitadas em julgado nas relações tributárias de trato sucessivo, respeitadas a irretroatividade, a anterioridade anual e a noventena ou a anterioridade nonagesimal, conforme a natureza do tributo.
 
 FASE boss Chefe final: Tributário

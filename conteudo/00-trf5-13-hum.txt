@@ -103,7 +103,7 @@ Q O crime de assédio sexual do art. 216-A do CP exige:
 * que o agente se prevaleça de superioridade hierárquica ou ascendência inerente ao cargo
 - conjunção carnal
 - representação do MP
-C: Art. 216-A do CP.
+C: Art. 216-A do CP: constranger alguém com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se o agente da sua condição de superior hierárquico ou ascendência inerentes ao exercício de emprego, cargo ou função: detenção, de 1 a 2 anos.
 Q A Resolução CNJ 351/2020 instituiu a política de prevenção e enfrentamento do assédio moral, do assédio sexual e da discriminação no Poder Judiciário.
 = Certo
 C: Com comissões em cada tribunal.
@@ -137,7 +137,7 @@ FASE quiz Ética e Estatuto da Magistratura
 - **PAD** (Resolução CNJ 135/2011): o CNJ tem competência disciplinar **originária e concorrente** (ADI 4.638).
 Q O juiz pode exercer, além da magistratura, um cargo de magistério.
 = Certo
-C: Art. 95, parágrafo único, I, da CF.
+C: Art. 95, parágrafo único, I, da CF: aos juízes é vedado exercer, ainda que em disponibilidade, outro cargo ou função, salvo uma de magistério.
 Q A pena de censura, na LOMAN, aplica-se:
 - a desembargadores e juízes
 * somente a juízes de primeiro grau
@@ -149,7 +149,7 @@ Q É vedado ao magistrado manifestar, por qualquer meio de comunicação, opini�
 C: Art. 36, III, da LOMAN.
 Q O magistrado aposentado pode advogar imediatamente no tribunal do qual se afastou.
 = Errado
-C: Quarentena de 3 anos (art. 95, parágrafo único, V).
+C: Quarentena de 3 anos. Art. 95, parágrafo único, V, da CF: aos juízes é vedado exercer a advocacia no juízo ou tribunal do qual se afastaram, antes de decorridos 3 anos do afastamento do cargo por aposentadoria ou exoneração.
 Q Pela Resolução CNJ 305/2019, nas redes sociais o magistrado:
 - pode apoiar candidatos, desde que fora do expediente
 * deve evitar manifestações político-partidárias e opiniões que comprometam sua imparcialidade
@@ -210,7 +210,7 @@ FASE boss Chefe da metade: Humanística
 FASE quiz Direito Digital e Marco Civil ★
 ### Marco Civil da Internet (Lei 12.965/2014)
 - **Neutralidade de rede**; guarda de **registros de conexão** por **1 ano** (provedor de conexão) e de **acesso a aplicações** por **6 meses** (provedor de aplicações), fornecidos mediante ordem judicial.
-- **Tema 987 do STF (2025)**: o art. 19 é **parcialmente inconstitucional**. Regra geral: o provedor responde, após **notificação extrajudicial**, por conteúdos ilícitos de terceiros (regime do art. 21). Nos **crimes contra a honra**, segue exigida ordem judicial, sem prejuízo de remoção por notificação. **Dever de cuidado** quanto a conteúdos graves (atos antidemocráticos, terrorismo, induzimento ao suicídio, discriminação, violência contra a mulher, abuso infantil, tráfico de pessoas), por **falha sistêmica**. **Presunção de responsabilidade** em anúncios e impulsionamentos pagos e em redes artificiais (robôs). E-mail, reuniões fechadas e mensageria privada mantêm o art. 19. Efeitos prospectivos.
+- **Tema 987 do STF (2025)**: o art. 19 da Lei 12.965/2014 é **parcialmente inconstitucional**. Regra geral: o provedor responde, após **notificação extrajudicial**, por conteúdos ilícitos de terceiros (regime do art. 21 da Lei 12.965/2014). Nos **crimes contra a honra**, segue exigida ordem judicial, sem prejuízo de remoção por notificação. **Dever de cuidado** quanto a conteúdos graves (atos antidemocráticos, terrorismo, induzimento ao suicídio, discriminação, violência contra a mulher, abuso infantil, tráfico de pessoas), por **falha sistêmica**. **Presunção de responsabilidade** em anúncios e impulsionamentos pagos e em redes artificiais (robôs). E-mail, reuniões fechadas e mensageria privada mantêm o art. 19. da Lei 12.965/2014 Efeitos prospectivos.
 
 ### Proteção de dados
 - **EC 115/2022**: proteção de dados pessoais como **direito fundamental**; competência privativa da União para legislar.
@@ -220,7 +220,7 @@ Q O provedor de aplicações deve guardar os registros de acesso a aplicações 
 * 6 meses
 - 3 meses
 - 5 anos
-C: Art. 15 do Marco Civil.
+C: Art. 15 da Lei 12.965/2014 (Marco Civil da Internet): o provedor de aplicações constituído como pessoa jurídica que exerça a atividade de forma organizada, profissional e com fins econômicos deve manter os registros de acesso a aplicações, sob sigilo, em ambiente controlado e de segurança, pelo prazo de 6 meses.
 Q Após o Tema 987 do STF, a regra geral para conteúdos ilícitos de terceiros é a responsabilização do provedor após notificação extrajudicial, mantida a exigência de ordem judicial nos crimes contra a honra.
 = Certo
 C: Julgamento de 2025.
@@ -232,7 +232,7 @@ Q Segundo o STF (Tema 987), há presunção de responsabilidade do provedor quan
 C: Afastável se o provedor provar que agiu com diligência.
 Q A proteção de dados pessoais é direito fundamental apenas implícito, sem previsão expressa na Constituição.
 = Errado
-C: É expresso desde a EC 115/2022 (art. 5º, LXXIX).
+C: É expresso desde a EC 115/2022. Art. 5º, LXXIX, da CF: é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais.
 Q É base legal para o tratamento de dados pessoais na LGPD:
 - o interesse comercial de terceiros, sem limites
 * a proteção do crédito
@@ -302,7 +302,7 @@ Q A Lei 15.142/2025 reserva aos candidatos pretos, pardos, indígenas e quilombo
 C: Substituiu a Lei 12.990/2014.
 Q A Convenção Interamericana contra o Racismo foi incorporada com status de emenda constitucional.
 = Certo
-C: Aprovada pelo rito do art. 5º, § 3º.
+C: Foi aprovada pelo rito do art. 5º, § 3º, da CF (Decreto 10.932/2022) e por isso equivale a emenda constitucional.
 Q A Resolução CNJ 525/2023 trata da paridade de gênero no acesso aos tribunais pela promoção por merecimento.
 = Certo
 C: Listas exclusivas de mulheres alternadas com listas mistas.
@@ -320,7 +320,7 @@ FASE quiz Antidiscriminação: pessoa com deficiência ★
 - **Acessibilidade no Judiciário**: Resolução CNJ 401/2021. A comissão inclui quem preside ações de acessibilidade no TRF5 (Joana Carolina).
 Q A recusa de adaptação razoável constitui discriminação em razão da deficiência.
 = Certo
-C: Art. 2º da CDPD e art. 4º, § 1º, da LBI.
+C: Art. 2º da CDPD: a recusa de adaptação razoável é forma de discriminação por motivo de deficiência. Art. 4º, § 1º, da LBI: considera-se discriminação em razão da deficiência toda forma de distinção, restrição ou exclusão, por ação ou omissão, incluindo a recusa de adaptações razoáveis e de fornecimento de tecnologias assistivas.
 Q Segundo o STF (ADI 5.357), as escolas particulares:
 - podem cobrar valor adicional pela matrícula de estudante com deficiência
 * devem matricular estudantes com deficiência sem cobrança adicional
@@ -335,10 +335,10 @@ Q O modelo adotado pela CDPD para definir deficiência é o:
 * social, resultante da interação entre impedimentos e barreiras
 - assistencialista
 - caritativo
-C: Preâmbulo e art. 1º.
+C: Preâmbulo e art. 1º da CDPD (Decreto 6.949/2009): a deficiência resulta da interação entre pessoas com impedimentos de longo prazo e as barreiras que impedem sua plena e efetiva participação na sociedade em igualdade de oportunidades (modelo social).
 Q A pessoa com transtorno do espectro autista é considerada pessoa com deficiência para todos os efeitos legais.
 = Certo
-C: Art. 1º, § 2º, da Lei 12.764/2012.
+C: Art. 1º, § 2º, da Lei 12.764/2012: a pessoa com transtorno do espectro autista é considerada pessoa com deficiência, para todos os efeitos legais.
 
 FASE mem Normas da antidiscriminação
 P Protocolo de gênero obrigatório = Resolução CNJ 492/2023
@@ -368,7 +368,7 @@ Q O juiz só decide por equidade:
 * nos casos previstos em lei
 - na falta de analogia
 - quando as partes silenciarem
-C: Art. 140, parágrafo único, do CPC.
+C: Art. 140, parágrafo único, do CPC: o juiz só decidirá por equidade nos casos previstos em lei.
 Q A antinomia em que os próprios critérios de solução entram em conflito é chamada de:
 - aparente
 * de segundo grau
@@ -419,7 +419,7 @@ Q Em ação de violência contra mulher, o juiz desconsidera a palavra da vítim
 - a palavra da vítima nunca basta
 - o protocolo só vale para a Justiça estadual
 - a demora gera presunção de consentimento
-C: Resolução CNJ 492/2023.
+C: Resolução CNJ 492/2023: torna obrigatórias, para todo o Poder Judiciário, as diretrizes do Protocolo para Julgamento com Perspectiva de Gênero, que orienta a considerar as dinâmicas da violência de gênero e a afastar estereótipos na valoração da prova.
 Q Ao condenar, o juiz parte do valor do pedido inicial e ajusta pouco, mesmo diante de provas que indicavam valor muito menor. Esse comportamento ilustra:
 - o viés de disponibilidade
 * a heurística da ancoragem
@@ -433,7 +433,7 @@ P Registros de acesso a aplicações = Guarda por 6 meses
 P Bases legais da LGPD = 10
 P Crimes contra a honra na internet = Remoção por ordem judicial (Tema 987)
 P Anúncio pago com conteúdo ilícito = Presunção de responsabilidade do provedor
-P Mensagens privadas e e-mail = Continuam sob o art. 19
+P Mensagens privadas e e-mail = Continuam sob o art. 19 da Lei 12.965/2014
 P IA no Judiciário = Resolução CNJ 615/2025
 
 FASE boss Chefe final: Humanística

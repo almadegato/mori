@@ -12,7 +12,7 @@ FASE quiz Sistema acusatório e juiz das garantias
 - **Art. 3º-A** do CPP: estrutura acusatória; vedadas a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação.
 - **Juiz das garantias** (ADIs 6.298, 6.299, 6.300 e 6.305, 2023): constitucional e **obrigatório**, com prazo de implantação de 12 meses, prorrogável por mais 12. Sua competência cessa com o **oferecimento** da denúncia.
 - Não se aplica aos processos de competência originária dos tribunais, ao **júri**, aos casos de **violência doméstica** e às infrações de menor potencial ofensivo.
-- **Arquivamento** (art. 28, com interpretação do STF): o MP arquiva e comunica à vítima, ao investigado e à polícia; o juiz pode submeter a decisão à instância de revisão do MP se verificar ilegalidade ou teratologia.
+- **Arquivamento** (art. 28 do CPP, com interpretação do STF): o MP arquiva e comunica à vítima, ao investigado e à polícia; o juiz pode submeter a decisão à instância de revisão do MP se verificar ilegalidade ou teratologia.
 - **Audiência de custódia** em 24 horas para **todas** as modalidades de prisão.
 Q Pelo art. 3º-A do CPP, é vedada a iniciativa do juiz na fase de investigação.
 = Certo
@@ -22,7 +22,7 @@ Q Segundo o STF, a competência do juiz das garantias cessa com:
 * o oferecimento da denúncia
 - o recebimento da denúncia
 - a citação do réu
-C: Interpretação conforme do art. 3º-C.
+C: Interpretação conforme do art. 3º-C do CPP (STF, ADIs 6.298, 6.299, 6.300 e 6.305): a competência do juiz das garantias cessa com o oferecimento da denúncia, e não com o seu recebimento.
 Q O juiz das garantias atua nos processos de competência do tribunal do júri.
 = Errado
 C: O STF excluiu o júri, a competência originária, a violência doméstica e os juizados.
@@ -37,7 +37,7 @@ Q A audiência de custódia deve ser realizada também nos casos de prisão prev
 C: Entendimento do STF no julgamento do pacote anticrime.
 
 FASE quiz Inquérito, ANPP e ação penal
-### Acordo de não persecução penal (art. 28-A)
+### Acordo de não persecução penal (art. 28-A do CPP)
 - Infração **sem violência ou grave ameaça**, com pena **mínima inferior a 4 anos**, e **confissão formal e circunstanciada**.
 - Não cabe se couber **transação penal**, se o investigado for **reincidente** ou houver conduta criminal habitual, se já beneficiado nos 5 anos anteriores, nem nos crimes de **violência doméstica** ou praticados contra a mulher por razões da condição do sexo feminino.
 - Homologado pelo juiz, cumprido extingue a punibilidade; não gera reincidência.
@@ -46,17 +46,17 @@ FASE quiz Inquérito, ANPP e ação penal
 ### Ação penal
 - **Representação**: 6 meses de decadência a partir do conhecimento da autoria.
 - Crime contra a honra de servidor em razão das funções: legitimidade **concorrente** do ofendido (queixa) e do MP (condicionada à representação) (Súmula 714 do STF).
-- **Rejeição da denúncia** (art. 395): inépcia, falta de pressuposto ou condição, falta de justa causa.
+- **Rejeição da denúncia** (art. 395 do CPP): inépcia, falta de pressuposto ou condição, falta de justa causa.
 - Prazos de conclusão do inquérito na Justiça Federal: **15 dias** (preso), prorrogáveis por mais 15 (Lei 5.010/1966); **30 dias** (solto).
 Q O ANPP exige pena mínima inferior a 4 anos e infração sem violência ou grave ameaça.
 = Certo
-C: Art. 28-A do CPP.
+C: Art. 28-A do CPP: não sendo caso de arquivamento e tendo o investigado confessado formal e circunstancialmente a prática de infração penal sem violência ou grave ameaça e com pena mínima inferior a 4 anos, o MP poderá propor acordo de não persecução penal, desde que necessário e suficiente para a reprovação e a prevenção do crime.
 Q Não cabe ANPP:
 - em crime contra a ordem tributária
 * em crime praticado com violência doméstica contra a mulher
 - em crime de descaminho
 - quando o investigado for primário
-C: Art. 28-A, § 2º, IV.
+C: Art. 28-A, § 2º, IV, do CPP: não se aplica o ANPP nos crimes praticados no âmbito de violência doméstica ou familiar, ou contra a mulher por razões da condição de sexo feminino, em favor do agressor.
 Q Segundo o STF (HC 185.913), cabe ANPP em processos que já estavam em andamento quando a Lei 13.964/2019 entrou em vigor, desde que pedido antes do trânsito em julgado.
 = Certo
 C: Mesmo sem confissão anterior.
@@ -65,13 +65,13 @@ Q Ofensa à honra de servidor público em razão de suas funções pode ser proc
 - só por denúncia, independentemente de representação
 * por queixa do ofendido ou por denúncia do MP condicionada à representação
 - só pelo MP, de ofício
-C: Súmula 714 do STF.
+C: Súmula 714 do STF: é concorrente a legitimidade do ofendido, mediante queixa, e do Ministério Público, condicionada à representação do ofendido, para a ação penal por crime contra a honra de servidor público em razão do exercício de suas funções.
 Q Na Justiça Federal, o inquérito com indiciado preso deve ser concluído em:
 - 10 dias
 * 15 dias, prorrogáveis por mais 15
 - 30 dias
 - 90 dias
-C: Art. 66 da Lei 5.010/1966.
+C: Art. 66 da Lei 5.010/1966: o prazo para conclusão do inquérito policial será de 15 dias, quando o indiciado estiver preso, podendo ser prorrogado por mais 15 dias, a pedido fundamentado da autoridade policial e deferido pelo juiz.
 
 FASE mem Prazos do processo penal
 P Inquérito federal com réu preso = 15 dias, prorrogáveis por 15
@@ -84,7 +84,7 @@ P Audiência de custódia = Em até 24 horas
 P Revisão da preventiva = A cada 90 dias
 
 FASE quiz Competência criminal federal
-### Art. 109 e súmulas
+### Art. 109 e da CF súmulas
 - **IV**: crimes em detrimento de bens, serviços ou interesse da União, suas autarquias e empresas públicas, **excluídas as contravenções** (Súmula 38 do STJ).
 - Conexão entre crime federal e estadual: **Justiça Federal** (Súmula 122 do STJ).
 - Crime contra servidor federal **em razão da função**: Justiça Federal (Súmula 147 do STJ).
@@ -98,10 +98,10 @@ Q Contravenção penal praticada em detrimento de bem da União é julgada pela:
 * Justiça estadual
 - Justiça Federal, por conexão
 - Turma Recursal federal
-C: Súmula 38 do STJ e art. 109, IV, da CF.
+C: Súmula 38 do STJ: compete à Justiça estadual comum o processo por contravenção penal, ainda que praticada em detrimento de bens, serviços ou interesse da União ou de suas entidades. O art. 109, IV, da CF exclui as contravenções da competência federal.
 Q Havendo conexão entre crime federal e crime estadual, o processo unificado tramita na Justiça Federal.
 = Certo
-C: Súmula 122 do STJ.
+C: Súmula 122 do STJ: compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de competência federal e estadual, não se aplicando a regra do art. 78, II, a, do CPP.
 Q Prefeito desvia verba federal transferida e incorporada ao patrimônio do município. A competência é:
 - da Justiça Federal
 * da Justiça estadual
@@ -110,13 +110,13 @@ Q Prefeito desvia verba federal transferida e incorporada ao patrimônio do muni
 C: Súmula 209 do STJ (se sujeita a prestação de contas a órgão federal, Súmula 208).
 Q Falso testemunho prestado em reclamação trabalhista é julgado pela Justiça Federal.
 = Certo
-C: Súmula 165 do STJ.
+C: Súmula 165 do STJ: compete à Justiça Federal processar e julgar crime de falso testemunho cometido no processo trabalhista.
 Q O incidente de deslocamento de competência é suscitado:
 - pelo juiz estadual perante o TRF
 * pelo Procurador-Geral da República perante o STJ
 - pela vítima perante o STF
 - pelo Ministro da Justiça perante o STJ
-C: Art. 109, § 5º, da CF.
+C: Art. 109, § 5º, da CF: nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, para assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos, poderá suscitar, perante o STJ, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal.
 
 FASE quiz Prova penal: reconhecimento, busca e cadeia de custódia ★
 ### Reconhecimento de pessoas
@@ -124,11 +124,11 @@ FASE quiz Prova penal: reconhecimento, busca e cadeia de custódia ★
 - Resolução CNJ 484/2022: diretrizes para o reconhecimento, com alinhamento de pessoas semelhantes e registro do grau de confiança da vítima.
 
 ### Busca pessoal e domiciliar
-- **Busca pessoal** sem mandado (art. 244): exige **fundada suspeita** baseada em elementos objetivos; não basta nervosismo ou "atitude suspeita". O STF (HC 208.240, 2024) declarou ilícita a busca motivada por **raça, sexo, orientação sexual, cor da pele ou aparência física**.
+- **Busca pessoal** sem mandado (art. 244 do CPP): exige **fundada suspeita** baseada em elementos objetivos; não basta nervosismo ou "atitude suspeita". O STF (HC 208.240, 2024) declarou ilícita a busca motivada por **raça, sexo, orientação sexual, cor da pele ou aparência física**.
 - **Ingresso em domicílio** sem mandado: fundadas razões, justificadas a posteriori (Tema 280 do STF). O consentimento do morador deve ser comprovado pelo Estado.
 
 ### Cadeia de custódia e prova digital
-- **Arts. 158-A a 158-F**: registro da história cronológica do vestígio. A quebra não gera nulidade automática; o juiz avalia a confiabilidade da prova.
+- **Arts. 158-A a 158-F do CPP**: registro da história cronológica do vestígio. A quebra não gera nulidade automática; o juiz avalia a confiabilidade da prova.
 - Acesso a dados do celular apreendido (mensagens) **sem autorização judicial** é prova ilícita.
 Q O reconhecimento de pessoas feito sem observar o art. 226 do CPP não pode, isoladamente, fundamentar a condenação.
 = Certo
@@ -144,7 +144,7 @@ Q A quebra da cadeia de custódia gera nulidade absoluta e automática da prova.
 C: A jurisprudência exige avaliação da confiabilidade no caso.
 Q O ingresso forçado em domicílio sem mandado é lícito quando amparado em fundadas razões, justificadas posteriormente, de que ocorre flagrante delito.
 = Certo
-C: Tema 280 do STF.
+C: Tema 280 do STF: a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente e de nulidade dos atos praticados.
 Q Policial acessa as mensagens do celular apreendido no flagrante sem autorização judicial. A prova é:
 - lícita, por ser flagrante
 * ilícita
@@ -153,7 +153,7 @@ Q Policial acessa as mensagens do celular apreendido no flagrante sem autorizaç
 C: Jurisprudência consolidada do STJ.
 
 FASE mem Provas e nulidades
-P Reconhecimento fora do art. 226 = Não basta, sozinho, para condenar
+P Reconhecimento fora do art. 226 do CPP = Não basta, sozinho, para condenar
 P Busca pessoal sem mandado = Exige fundada suspeita objetiva
 P Busca motivada por raça ou aparência = Prova ilícita
 P Ingresso em domicílio sem mandado = Fundadas razões justificadas a posteriori
@@ -166,14 +166,14 @@ FASE boss Chefe da metade: Processo Penal
 
 FASE quiz Prisões e medidas cautelares
 ### Preventiva e temporária
-- **Preventiva** (arts. 312 e 313): prova da existência do crime, indício suficiente de autoria e **perigo** gerado pelo estado de liberdade; cabe em crime doloso com pena máxima **superior a 4 anos**, reincidência em doloso, violência doméstica ou dúvida sobre a identidade.
-- **Vedada de ofício** (art. 311): nem na conversão do flagrante.
-- **Revisão a cada 90 dias** (art. 316); o atraso não gera revogação automática (STF, SL 1.395).
-- **Domiciliar** (art. 318): gestante; mãe de filho de até 12 anos (HC coletivo 143.641), salvo crime com violência ou grave ameaça ou contra os próprios filhos.
+- **Preventiva** (arts. 312 e 313 do CPP): prova da existência do crime, indício suficiente de autoria e **perigo** gerado pelo estado de liberdade; cabe em crime doloso com pena máxima **superior a 4 anos**, reincidência em doloso, violência doméstica ou dúvida sobre a identidade.
+- **Vedada de ofício** (art. 311 do CPP): nem na conversão do flagrante.
+- **Revisão a cada 90 dias** (art. 316 do CPP); o atraso não gera revogação automática (STF, SL 1.395).
+- **Domiciliar** (art. 318 do CPP): gestante; mãe de filho de até 12 anos (HC coletivo 143.641), salvo crime com violência ou grave ameaça ou contra os próprios filhos.
 - **Temporária** (Lei 7.960/1989): 5 dias + 5; nos hediondos, 30 + 30; só no inquérito.
 
 ### Cautelares diversas e fiança
-- Art. 319: comparecimento, proibição de acesso, de contato, de ausentar-se, recolhimento noturno, suspensão de função, internação, fiança e monitoração eletrônica.
+- Art. 319 do CPP: comparecimento, proibição de acesso, de contato, de ausentar-se, recolhimento noturno, suspensão de função, internação, fiança e monitoração eletrônica.
 - A **autoridade policial** concede fiança se a pena máxima não passar de **4 anos**.
 Q O juiz pode converter a prisão em flagrante em preventiva de ofício, sem requerimento do MP ou representação da polícia.
 = Errado
@@ -183,7 +183,7 @@ Q A preventiva cabe, em regra, nos crimes dolosos com pena máxima:
 * superior a 4 anos
 - superior a 8 anos
 - qualquer, desde que haja risco
-C: Art. 313, I, do CPP.
+C: Art. 313, I, do CPP: será admitida a decretação da prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos.
 Q O decurso do prazo de 90 dias sem revisão da preventiva gera a revogação automática da prisão.
 = Errado
 C: STF, SL 1.395: impõe-se a reavaliação, não a soltura automática.
@@ -192,7 +192,7 @@ Q A autoridade policial pode conceder fiança nas infrações com pena máxima d
 * 4 anos
 - 6 anos
 - 8 anos
-C: Art. 322 do CPP.
+C: Art. 322 do CPP: a autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 anos.
 Q A prisão temporária pode ser decretada no curso da ação penal.
 = Errado
 C: Só cabe durante a investigação (Lei 7.960/1989).
@@ -201,7 +201,7 @@ FASE quiz Procedimentos, júri e juizados
 ### Procedimentos
 - **Ordinário**: pena máxima igual ou superior a 4 anos. **Sumário**: inferior a 4. **Sumaríssimo**: menor potencial ofensivo (pena máxima até **2 anos**).
 - **Interrogatório ao final** da instrução também nos procedimentos especiais, inclusive na Lei de Drogas (STF, HC 127.900).
-- **Juizados** (Lei 9.099): transação penal; **suspensão condicional do processo** (art. 89) com pena **mínima de até 1 ano**; no concurso de crimes, considera-se a soma ou o aumento (Súmula 243 do STJ e 723 do STF). Não se aplica à Justiça Militar.
+- **Juizados** (Lei 9.099): transação penal; **suspensão condicional do processo** (art. 89 da Lei 9.099/1995) com pena **mínima de até 1 ano**; no concurso de crimes, considera-se a soma ou o aumento (Súmula 243 do STJ e 723 do STF). Não se aplica à Justiça Militar.
 
 ### Júri federal
 - Crimes dolosos contra a vida de competência federal (ex.: contra servidor federal em razão das funções) vão ao **Tribunal do Júri Federal**.
@@ -214,7 +214,7 @@ Q A suspensão condicional do processo cabe nos crimes com pena:
 * mínima de até 1 ano
 - mínima de até 2 anos
 - máxima de até 4 anos
-C: Art. 89 da Lei 9.099/1995.
+C: Art. 89 da Lei 9.099/1995: nos crimes em que a pena mínima cominada for igual ou inferior a 1 ano, o MP, ao oferecer a denúncia, poderá propor a suspensão do processo por 2 a 4 anos, desde que o acusado não esteja sendo processado nem tenha sido condenado por outro crime, presentes os demais requisitos da suspensão condicional da pena.
 Q Segundo o STF, a execução imediata da pena imposta pelo júri só cabe se a condenação for igual ou superior a 15 anos.
 = Errado
 C: Tema 1.068: cabe qualquer que seja o total da pena.
@@ -230,9 +230,9 @@ C: STF, HC 127.900 (aplicação do art. 400 do CPP).
 
 FASE quiz Nulidades, recursos e ações autônomas
 ### Nulidades e recursos
-- **Pas de nullité sans grief** (art. 563). Falta de defesa: nulidade **absoluta**; deficiência: só com prejuízo (Súmula 523 do STF).
+- **Pas de nullité sans grief** (art. 563 do CPP). Falta de defesa: nulidade **absoluta**; deficiência: só com prejuízo (Súmula 523 do STF).
 - O tribunal não pode acolher, contra o réu, nulidade não arguida no recurso da acusação (Súmula 160 do STF). Vedada a **reformatio in pejus** indireta.
-- **Apelação**: 5 dias (razões em 8). **RESE**: 5 dias, hipóteses do art. 581. **Embargos de declaração**: 2 dias.
+- **Apelação**: 5 dias (razões em 8). **RESE**: 5 dias, hipóteses do art. 581. do CPP **Embargos de declaração**: 2 dias.
 - **Embargos infringentes**: só da defesa, contra decisão não unânime de 2º grau desfavorável ao réu.
 - **Revisão criminal**: a qualquer tempo, só a favor do réu.
 - Não cabe **mandado de segurança** do MP para dar efeito suspensivo a recurso (Súmula 604 do STJ).
@@ -243,19 +243,19 @@ FASE quiz Nulidades, recursos e ações autônomas
 - O delatado tem direito de apresentar alegações finais **depois** do colaborador (STF, HC 166.373).
 Q A deficiência da defesa no processo penal só anula o processo se houver prova de prejuízo para o réu.
 = Certo
-C: Súmula 523 do STF.
+C: Súmula 523 do STF: no processo penal, a falta da defesa constitui nulidade absoluta, mas a sua deficiência só o anulará se houver prova de prejuízo para o réu.
 Q O prazo para opor embargos de declaração no processo penal é de:
 * 2 dias
 - 5 dias
 - 10 dias
 - 15 dias
-C: Art. 382 e art. 619 do CPP.
+C: Arts. 382 e 619 do CPP: os embargos de declaração são opostos no prazo de 2 dias, contados da publicação da sentença ou do acórdão, quando houver ambiguidade, obscuridade, contradição ou omissão.
 Q Os embargos infringentes no processo penal podem ser opostos pela acusação.
 = Errado
 C: Recurso exclusivo da defesa.
 Q Cabe mandado de segurança do MP para atribuir efeito suspensivo a recurso criminal.
 = Errado
-C: Súmula 604 do STJ.
+C: Súmula 604 do STJ: o mandado de segurança não se presta para atribuir efeito suspensivo a recurso criminal interposto pelo Ministério Público.
 Q O réu delatado deve apresentar alegações finais simultaneamente ao réu colaborador.
 = Errado
 C: Tem direito de falar depois do colaborador (STF, HC 166.373).
@@ -284,25 +284,25 @@ Q Prefeito acusado de desviar verba federal sujeita a prestação de contas pera
 * pelo TRF
 - por juiz federal de 1º grau
 - pelo STJ
-C: Súmula 702 do STF e Súmula 208 do STJ.
+C: Súmula 702 do STF: a competência do Tribunal de Justiça para julgar prefeitos restringe-se aos crimes de competência da Justiça comum estadual; nos demais casos, a competência originária caberá ao respectivo tribunal de segundo grau. Súmula 208 do STJ: compete à Justiça Federal processar e julgar prefeito municipal por desvio de verba sujeita a prestação de contas perante órgão federal.
 Q Juiz do Trabalho acusado de crime comum é julgado pelo TST.
 = Errado
-C: É julgado pelo TRF da respectiva região (art. 108, I, a).
+C: É julgado pelo TRF da respectiva região. Art. 108, I, a, da CF: compete aos TRFs processar e julgar, originariamente, os juízes federais da área de sua jurisdição, incluídos os da Justiça Militar e da Justiça do Trabalho, nos crimes comuns e de responsabilidade, e os membros do MPU, ressalvada a competência da Justiça Eleitoral.
 Q Na ação penal originária, o acusado é notificado para responder antes do recebimento da denúncia, no prazo de:
 - 5 dias
 - 10 dias
 * 15 dias
 - 30 dias
-C: Art. 4º da Lei 8.038/1990.
+C: Art. 4º da Lei 8.038/1990: apresentada a denúncia ou a queixa ao tribunal, far-se-á a notificação do acusado para oferecer resposta no prazo de 15 dias.
 Q O habeas corpus contra ato de juiz federal é julgado:
 * pelo TRF
 - pelo STJ
 - pela Turma Recursal
 - pelo STF
-C: Art. 108, I, d.
+C: Art. 108, I, d, da CF: compete aos TRFs processar e julgar, originariamente, os habeas corpus quando a autoridade coatora for juiz federal.
 Q Procurador da República que atua no 1º grau, acusado de crime comum, é julgado pelo TRF.
 = Certo
-C: Art. 108, I, a: membros do MPU.
+C: Art. 108, I, a, da CF: compete aos TRFs processar e julgar, originariamente, os juízes federais da área de sua jurisdição, incluídos os da Justiça Militar e da Justiça do Trabalho, nos crimes comuns e de responsabilidade, e os membros do MPU, ressalvada a competência da Justiça Eleitoral.
 
 FASE quiz Execução penal e Sistema Penitenciário Federal ★
 ### Progressão (art. 112 da LEP)
@@ -323,7 +323,7 @@ Q Condenado primário por crime hediondo sem resultado morte progride após cump
 - 25% da pena
 * 40% da pena
 - 60% da pena
-C: Art. 112, V, da LEP.
+C: Art. 112, V, da LEP: a pena será transferida para regime menos rigoroso quando o preso tiver cumprido ao menos 40% da pena, se condenado pela prática de crime hediondo ou equiparado, se for primário.
 Q A falta grave interrompe o prazo para a obtenção do livramento condicional.
 = Errado
 C: Súmula 441 do STJ; interrompe só para a progressão.
@@ -332,16 +332,16 @@ Q Após a Lei 13.964/2019, a permanência em estabelecimento penal federal de se
 - 2 anos
 * 3 anos, renovável
 - 5 anos
-C: Art. 10, § 1º, da Lei 11.671/2008.
+C: Art. 10, § 1º, da Lei 11.671/2008 (redação da Lei 13.964/2019): o período de permanência em estabelecimento penal federal de segurança máxima será de até 3 anos, renovável por iguais períodos, quando solicitado motivadamente pelo juízo de origem.
 Q A decisão de transferir preso para presídio federal sem ouvir previamente a defesa não ofende o contraditório.
 = Certo
-C: Súmula 639 do STJ.
+C: Súmula 639 do STJ: não fere o contraditório e o devido processo decisão que, sem ouvida prévia da defesa, determine transferência ou permanência de custodiado em estabelecimento penitenciário federal.
 Q Condenado pela Justiça Federal cumpre pena em presídio estadual. A execução compete:
 - ao juiz federal da condenação
 * ao juízo das execuções do Estado
 - ao TRF
 - ao juiz corregedor do presídio federal
-C: Súmula 192 do STJ.
+C: Súmula 192 do STJ: compete ao Juízo das Execuções Penais do Estado a execução das penas impostas a sentenciados pela Justiça Federal, Militar ou Eleitoral, quando recolhidos a estabelecimentos sujeitos à administração estadual.
 
 FASE quiz Apostas da comissão ★
 ### Gênero, raça e 2º grau
@@ -356,21 +356,21 @@ Q Em audiência de crime sexual, o defensor passa a questionar a vida pregressa 
 - suspender a audiência e oficiar à OAB
 - permitir, desde que a vítima consinta
 - anular a audiência
-C: Art. 400-A do CPP (Lei 14.245/2021).
+C: Art. 400-A do CPP (incluído pela Lei 14.245/2021): nas audiências, em especial nas que apurem crimes contra a dignidade sexual, todas as partes devem zelar pela integridade física e psicológica da vítima, cabendo ao juiz garantir essa regra; são vedadas a manifestação sobre circunstâncias ou elementos alheios aos fatos e a utilização de linguagem, informações ou material que ofendam a dignidade da vítima ou de testemunhas.
 Q O Protocolo para Julgamento com Perspectiva de Gênero:
 - é recomendação facultativa
 * é de observância obrigatória pelo Poder Judiciário
 - aplica-se só à Justiça Estadual
 - aplica-se só aos crimes sexuais
 - depende de lei para valer
-C: Resolução CNJ 492/2023.
+C: Resolução CNJ 492/2023: torna obrigatórias, para todo o Poder Judiciário, as diretrizes do Protocolo para Julgamento com Perspectiva de Gênero.
 Q Criança de 6 anos é vítima de abuso sexual. Pela Lei 13.431/2017, seu depoimento:
 * segue o rito cautelar de antecipação de prova, em regra uma única vez
 - deve ser repetido em juízo após a denúncia
 - é dispensado, valendo o laudo
 - é colhido pela autoridade policial e pelo juiz em separado
 - só ocorre após os 12 anos
-C: Art. 11 da Lei 13.431/2017.
+C: Art. 11 da Lei 13.431/2017: o depoimento especial será, sempre que possível, realizado uma única vez, em sede de produção antecipada de prova judicial, garantida a ampla defesa; segue obrigatoriamente o rito cautelar de antecipação de prova quando a criança tiver menos de 7 anos ou em caso de violência sexual (§ 1º).
 Q Impetra-se HC no TRF contra decisão do relator que indeferiu liminar em HC no próprio tribunal. Em regra:
 - o HC é cabível e deve ser conhecido
 * não se conhece, salvo flagrante ilegalidade
@@ -380,7 +380,7 @@ Q Impetra-se HC no TRF contra decisão do relator que indeferiu liminar em HC no
 C: Súmula 691 do STF, aplicada por simetria.
 Q A busca pessoal fundada apenas na cor da pele do abordado gera prova ilícita.
 = Certo
-C: STF, HC 208.240.
+C: HC 208.240 (STF, 2024): a busca pessoal sem mandado deve estar fundada em elementos indiciários objetivos de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito; não é lícita a medida baseada em raça, sexo, orientação sexual, cor da pele ou aparência física.
 
 FASE mem Execução penal: percentuais
 P Primário, crime sem violência = 16%

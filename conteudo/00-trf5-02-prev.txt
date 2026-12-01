@@ -8,11 +8,11 @@ PRIO 5
 DESTAQUE Prioridade 5: matéria típica da 5ª Região (JEF e segurado especial rural); Joana Carolina ★
 
 FASE quiz Seguridade social: princípios e custeio
-### Princípios da seguridade (art. 194)
+### Princípios da seguridade (art. 194 da CF)
 - Seguridade = **saúde** (universal, sem contribuição) + **assistência** (a quem dela necessitar, sem contribuição) + **previdência** (contributiva e de filiação obrigatória).
 - Objetivos: **universalidade** da cobertura e do atendimento; **uniformidade e equivalência** entre populações urbanas e rurais; **seletividade e distributividade**; **irredutibilidade** do valor dos benefícios; **equidade** no custeio; **diversidade da base** de financiamento; gestão **quadripartite** (trabalhadores, empregadores, aposentados e Governo).
 
-### Custeio (art. 195)
+### Custeio (art. 195 da CF)
 - Fontes: empregador (folha, receita ou faturamento, lucro), trabalhador, concursos de prognósticos e importador.
 - **Contrapartida** (§ 5º): nenhum benefício será criado, majorado ou estendido sem a fonte de custeio total.
 - **Anterioridade nonagesimal** (§ 6º): contribuições sociais só podem ser exigidas 90 dias após a lei; não se aplica a anterioridade de exercício.
@@ -20,30 +20,30 @@ FASE quiz Seguridade social: princípios e custeio
 - **Segurado especial** contribui sobre o resultado da **comercialização da produção** (§ 8º).
 Q A saúde, como a previdência, depende de contribuição do beneficiário.
 = Errado
-C: A saúde é universal e independe de contribuição (art. 196); só a previdência é contributiva.
+C: A saúde é universal e independe de contribuição (art. 196 da CF); só a previdência é contributiva.
 Q A regra que proíbe criar ou majorar benefício sem a correspondente fonte de custeio total é chamada de:
 - seletividade
 * contrapartida (precedência da fonte de custeio)
 - irredutibilidade
 - equidade no custeio
-C: Art. 195, § 5º.
+C: Art. 195, § 5º, da CF: nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.
 Q As contribuições para a seguridade social se submetem à anterioridade de exercício e à nonagesimal.
 = Errado
-C: Só à nonagesimal (art. 195, § 6º).
+C: Só à nonagesimal (art. 195, § 6º, da CF).
 Q A gestão da seguridade social é:
 - tripartite, entre União, estados e municípios
 * quadripartite, com trabalhadores, empregadores, aposentados e Governo
 - exclusiva do INSS
 - paritária entre empregados e empregadores
-C: Art. 194, parágrafo único, VII.
+C: Art. 194, parágrafo único, VII, da CF: caráter democrático e descentralizado da administração, mediante gestão quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados.
 Q O segurado especial contribui mediante aplicação de alíquota sobre o resultado da comercialização da produção.
 = Certo
-C: Art. 195, § 8º.
+C: Art. 195, § 8º, da CF: o produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam atividade em regime de economia familiar, sem empregados permanentes, contribuirão mediante a aplicação de alíquota sobre o resultado da comercialização da produção.
 
 FASE quiz Segurados, filiação e qualidade de segurado
 ### Segurados
 - **Obrigatórios**: empregado, empregado doméstico, contribuinte individual, trabalhador avulso e **segurado especial**.
-- **Facultativo**: maior de 16 anos sem atividade que o filie obrigatoriamente. É vedado ao participante de regime próprio (art. 201, § 5º).
+- **Facultativo**: maior de 16 anos sem atividade que o filie obrigatoriamente. É vedado ao participante de regime próprio (art. 201, § 5º, da CF).
 - **Segurado especial**: produtor rural, pescador artesanal e assemelhado, em regime de **economia familiar**, em área de até **4 módulos fiscais**; cônjuge e filhos maiores de 16 anos que trabalhem com o grupo.
 - Filiação do obrigatório decorre do **exercício da atividade**; a do facultativo, da inscrição e do primeiro pagamento.
 
@@ -60,16 +60,16 @@ Q O período de graça do segurado facultativo é de:
 * 6 meses
 - 12 meses
 - 24 meses
-C: Art. 15, VI, da Lei 8.213/1991.
+C: Art. 15, VI, da Lei 8.213/1991: mantém a qualidade de segurado, independentemente de contribuições, até 6 meses após a cessação das contribuições, o segurado facultativo.
 Q Para o segurado obrigatório, o período de graça de 12 meses é acrescido de 12 meses se ele tiver pago mais de 120 contribuições mensais sem perda da qualidade.
 = Certo
-C: Art. 15, § 1º.
+C: Art. 15, § 1º, da Lei 8.213/1991: o prazo de 12 meses do inciso II será prorrogado para até 24 meses se o segurado já tiver pago mais de 120 contribuições mensais sem interrupção que acarrete a perda da qualidade de segurado.
 Q Integra o grupo de segurados especiais:
 - o produtor rural que explora área de 10 módulos fiscais com empregados permanentes
 * o pescador artesanal que trabalha em regime de economia familiar
 - o empresário rural pessoa jurídica
 - o trabalhador rural com carteira assinada
-C: Art. 11, VII, da Lei 8.213/1991.
+C: Art. 11, VII, da Lei 8.213/1991: é segurado especial a pessoa física residente no imóvel rural ou em aglomerado próximo que, individualmente ou em regime de economia familiar, ainda que com auxílio eventual de terceiros, seja produtor rural em área de até 4 módulos fiscais, seringueiro ou extrativista vegetal, ou pescador artesanal que faça da pesca profissão habitual ou principal meio de vida.
 Q A falta de registro do desemprego no órgão do Ministério do Trabalho pode ser suprida por outros meios de prova para estender o período de graça.
 = Certo
 C: Entendimento consolidado do STJ.
@@ -97,7 +97,7 @@ FASE quiz Benefícios por incapacidade
 - Pode ser **inferior ao salário mínimo**, porque não substitui a renda do segurado.
 Q A doença preexistente à filiação dá direito ao benefício por incapacidade quando a incapacidade decorre de progressão ou agravamento.
 = Certo
-C: Art. 59, § 1º, e art. 42, § 2º, da Lei 8.213.
+C: Arts. 42, § 2º, e 59, § 1º, da Lei 8.213/1991: não é devido o benefício ao segurado que se filiar ao RGPS já portador da doença ou lesão invocada, salvo quando a incapacidade sobrevier por motivo de progressão ou agravamento dessa doença ou lesão.
 Q Para o segurado empregado, o auxílio por incapacidade temporária é devido a partir:
 - do primeiro dia de afastamento
 * do 16º dia de afastamento
@@ -112,7 +112,7 @@ Q O auxílio-acidente:
 * tem natureza indenizatória e dispensa carência
 - é vitalício e acumulável com aposentadoria
 - exige 12 contribuições
-C: Art. 86 da Lei 8.213/1991.
+C: Art. 86 da Lei 8.213/1991: o auxílio-acidente será concedido, como indenização, ao segurado quando, após a consolidação das lesões decorrentes de acidente de qualquer natureza, resultarem sequelas que reduzam a capacidade para o trabalho que habitualmente exercia. Independe de carência (art. 26, I, da Lei 8.213/1991).
 Q Sem data de cessação fixada, o auxílio por incapacidade temporária cessa após 60 dias, salvo pedido de prorrogação.
 = Errado
 C: O prazo é de 120 dias (art. 60, § 9º, da Lei 8.213/1991).
@@ -136,10 +136,10 @@ Q Pelas regras permanentes da EC 103/2019, a renda da aposentadoria programada d
 * 15 anos de contribuição
 - 25 anos de contribuição
 - 30 anos de contribuição
-C: Art. 26, § 5º, da EC 103/2019.
+C: Art. 26, §§ 2º e 5º, da EC 103/2019: o benefício corresponde a 60% da média, com acréscimo de 2 pontos percentuais por ano de contribuição que exceder 20 anos; para a mulher filiada ao RGPS, o acréscimo conta de cada ano que exceder 15 anos de contribuição.
 Q Após a EC 103/2019, é vedada a conversão de tempo especial em comum para o trabalho exercido após a sua vigência.
 = Certo
-C: Art. 25, § 2º, da EC 103/2019.
+C: Art. 25, § 2º, da EC 103/2019: fica assegurada a conversão de tempo especial em comum ao segurado do RGPS que comprovar tempo de atividade sujeita a condições especiais cumprido até a entrada em vigor da emenda, vedada a conversão para o tempo cumprido após essa data.
 Q O aposentado especial pode continuar trabalhando na mesma atividade nociva sem consequência para o benefício.
 = Errado
 C: Tema 709 do STF: o benefício é cessado.
@@ -148,7 +148,7 @@ Q Na transição do pedágio de 100%, a renda corresponde a:
 * 100% da média dos salários de contribuição
 - média com fator previdenciário obrigatório
 - um salário mínimo
-C: Art. 20 da EC 103/2019.
+C: Art. 20, § 2º, II, da EC 103/2019: na regra de transição do pedágio de 100%, o valor da aposentadoria corresponde a 100% da média aritmética dos salários de contribuição.
 Q Nas ADIs 2.110 e 2.111 (2024), o STF declarou obrigatória a regra de transição do art. 3º da Lei 9.876/1999, o que inviabilizou a revisão da vida toda.
 = Certo
 C: A regra deixou de ser opcional para o segurado.
@@ -190,10 +190,10 @@ Q O auxílio-reclusão é devido aos dependentes do segurado de baixa renda reco
 * regime fechado
 - regime semiaberto ou fechado
 - prisão domiciliar
-C: Lei 13.846/2019.
+C: Art. 80 da Lei 8.213/1991 (redação da Lei 13.846/2019): o auxílio-reclusão é devido, nas condições da pensão por morte, aos dependentes do segurado de baixa renda recolhido à prisão em regime fechado, cumprida a carência de 24 contribuições.
 Q Segundo o STF, a existência de casamento impede o reconhecimento de união estável simultânea no mesmo período, inclusive para fins previdenciários.
 = Certo
-C: Tema 529.
+C: Tema 529 do STF: a preexistência de casamento ou de união estável de um dos conviventes, ressalvada a exceção do art. 1.723, § 1º, do CC, impede o reconhecimento de novo vínculo referente ao mesmo período, inclusive para fins previdenciários, em virtude do dever de fidelidade e da monogamia.
 
 FASE boss Chefe da metade: Previdenciário
 
@@ -209,10 +209,10 @@ FASE quiz Segurado especial e prova do trabalho rural
 ### Aposentadoria rural e híbrida
 - **Por idade rural**: 60 anos (homem) e 55 (mulher), com 15 anos de atividade rural, ainda que descontínua.
 - O segurado especial deve estar no campo ao completar a idade ou ao requerer, ressalvado o direito adquirido (Tema 642 do STJ).
-- **Híbrida** (art. 48, § 3º): idade urbana, somando períodos rurais e urbanos. O tempo rural **remoto**, mesmo sem contribuição, conta, qualquer que seja a atividade na data do requerimento (Tema 1.007 do STJ).
+- **Híbrida** (art. 48, § 3º, da Lei 8.213/1991): idade urbana, somando períodos rurais e urbanos. O tempo rural **remoto**, mesmo sem contribuição, conta, qualquer que seja a atividade na data do requerimento (Tema 1.007 do STJ).
 Q A prova exclusivamente testemunhal basta para comprovar a atividade rural.
 = Errado
-C: Súmula 149 do STJ.
+C: Súmula 149 do STJ: a prova exclusivamente testemunhal não basta à comprovação da atividade rurícola, para efeito da obtenção de benefício previdenciário.
 Q Certidão de casamento que qualifica o marido como lavrador:
 * pode servir como início de prova material para a esposa
 - só serve para o marido
@@ -227,10 +227,10 @@ Q Na aposentadoria híbrida, o tempo rural remoto, ainda que sem contribuições
 - só conta se o segurado estiver no campo no requerimento
 * pode ser computado, qualquer que seja a atividade exercida na data do requerimento
 - conta apenas para a carência
-C: Tema 1.007 do STJ.
+C: Tema 1.007 do STJ: o tempo de serviço rural, ainda que remoto e descontínuo, anterior à Lei 8.213/1991, pode ser computado para a carência da aposentadoria híbrida por idade (art. 48, § 3º, da Lei 8.213/1991), ainda que sem recolhimento de contribuições, seja qual for o tipo de trabalho exercido na data do implemento da idade ou do requerimento.
 Q É possível reconhecer tempo rural anterior ao documento mais antigo apresentado, desde que amparado por prova testemunhal convincente.
 = Certo
-C: Súmula 577 do STJ.
+C: Súmula 577 do STJ: é possível reconhecer o tempo de serviço rural anterior ao documento mais antigo apresentado, desde que amparado em convincente prova testemunhal colhida sob o contraditório.
 
 FASE quiz Assistência social: BPC
 ### Benefício de Prestação Continuada (Lei 8.742/1993)
@@ -245,7 +245,7 @@ Q A idade mínima para o BPC da pessoa idosa é de:
 * 65 anos
 - 62 anos
 - 70 anos
-C: Art. 20 da Lei 8.742/1993.
+C: Art. 20 da Lei 8.742/1993 (LOAS): o BPC é a garantia de um salário mínimo mensal à pessoa com deficiência e ao idoso com 65 anos ou mais que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida por sua família.
 Q O critério de 1/4 do salário mínimo de renda per capita é absoluto e impede a prova da miserabilidade por outros meios.
 = Errado
 C: O STF reconheceu a defasagem do critério; admite-se outra prova.
@@ -257,15 +257,15 @@ Q Sobre o BPC, é correto afirmar:
 - é pago com 13º
 * exige impedimento de longo prazo, de no mínimo 2 anos, para a pessoa com deficiência
 - é benefício previdenciário contributivo
-C: Art. 20, § 10.
+C: Art. 20, § 10, da Lei 8.742/1993: considera-se impedimento de longo prazo, para os fins do BPC, aquele que produza efeitos pelo prazo mínimo de 2 anos.
 Q O auxílio-inclusão é devido à pessoa com deficiência moderada ou grave que recebe BPC e passa a exercer atividade remunerada.
 = Certo
-C: Lei 14.176/2021.
+C: Lei 14.176/2021 (art. 26-A da Lei 8.742/1993): tem direito ao auxílio-inclusão a pessoa com deficiência moderada ou grave que receba o BPC e passe a exercer atividade com remuneração limitada a 2 salários mínimos, entre outros requisitos.
 
 FASE quiz Processo previdenciário e JEF
 ### Acesso à Justiça e prazos
 - **Prévio requerimento administrativo** (Tema 350 do STF): necessário para concessão; dispensado quando o entendimento do INSS for notoriamente contrário; revisão e restabelecimento em regra dispensam.
-- **Decadência de 10 anos** para revisar o ato de **concessão** (art. 103); alcança benefícios anteriores a 1997, contados de 1º/8/1997 (Tema 313). Não há decadência para o **indeferimento** (ADI 6.096).
+- **Decadência de 10 anos** para revisar o ato de **concessão** (art. 103 da Lei 8.213/1991); alcança benefícios anteriores a 1997, contados de 1º/8/1997 (Tema 313). Não há decadência para o **indeferimento** (ADI 6.096).
 - **Prescrição quinquenal** das parcelas (Súmula 85 do STJ).
 - **Acidente do trabalho** contra o INSS: **Justiça estadual** (Súmula 15 do STJ e 501 do STF).
 - **Competência delegada**: comarca a mais de **70 km** de vara federal; recurso ao **TRF**.
@@ -275,7 +275,7 @@ FASE quiz Processo previdenciário e JEF
 - Pagamento por **erro administrativo** (Tema 979 do STJ): devolução, salvo boa-fé objetiva comprovada.
 Q O ajuizamento de ação de concessão de benefício exige, em regra, prévio requerimento administrativo.
 = Certo
-C: Tema 350 do STF.
+C: Tema 350 do STF: a concessão de benefício previdenciário depende de requerimento ao INSS; não há lesão a direito antes da apreciação e do indeferimento, ou do excesso de prazo para a análise. Dispensa-se o requerimento quando o entendimento da Administração for notória e reiteradamente contrário à pretensão, e não se exige o exaurimento da via administrativa.
 Q O prazo decadencial de 10 anos do art. 103 da Lei 8.213 alcança:
 * a revisão do ato de concessão do benefício
 - o pedido de benefício indeferido
@@ -293,7 +293,7 @@ Q Revogada a tutela que concedeu benefício, os valores recebidos:
 C: Tema 692 do STJ (revisto em 2022).
 Q Prescrevem as parcelas vencidas há mais de cinco anos do ajuizamento, sem prescrição do fundo de direito.
 = Certo
-C: Súmula 85 do STJ.
+C: Súmula 85 do STJ: nas relações jurídicas de trato sucessivo em que a Fazenda Pública figure como devedora, quando não tiver sido negado o próprio direito reclamado, a prescrição atinge apenas as prestações vencidas antes do quinquênio anterior à propositura da ação.
 
 FASE mem Prazos do processo previdenciário
 P Revisão do ato de concessão = Decadência de 10 anos
@@ -323,19 +323,19 @@ Q Segundo o STF, incide contribuição previdenciária patronal sobre:
 * o terço constitucional de férias
 - o aviso prévio indenizado
 - o auxílio-doença dos 15 primeiros dias
-C: Tema 985 do STF.
+C: Tema 985 do STF: é legítima a incidência de contribuição social sobre o valor satisfeito a título de terço constitucional de férias.
 Q Não incide contribuição previdenciária patronal sobre o salário-maternidade.
 = Certo
-C: Tema 72 do STF.
+C: Tema 72 do STF: é inconstitucional a incidência de contribuição previdenciária a cargo do empregador sobre o salário-maternidade.
 Q A alíquota do facultativo de baixa renda sem renda própria, dedicado ao trabalho doméstico na própria residência, é de:
 - 11%
 - 20%
 * 5%
 - 7,5%
-C: Art. 21, § 2º, II, b, da Lei 8.212.
+C: Art. 21, § 2º, II, b, da Lei 8.212/1991: a alíquota é de 5% para o segurado facultativo sem renda própria que se dedique exclusivamente ao trabalho doméstico no âmbito de sua residência, desde que pertencente a família de baixa renda.
 Q Após a EC 103/2019, as alíquotas do segurado empregado são progressivas, de 7,5% a 14%.
 = Certo
-C: Art. 28 da EC 103/2019.
+C: Art. 28 da EC 103/2019: até que lei altere as alíquotas, a contribuição do segurado empregado, inclusive o doméstico, e do trabalhador avulso é de 7,5% a 14%, progressivamente, por faixa de salário de contribuição.
 
 FASE quiz Teses que a FGV cobra
 ### Teses consolidadas
@@ -356,7 +356,7 @@ Q Segurado que exercia atividade especial recebe auxílio por incapacidade tempo
 - conta só como tempo comum
 * conta como tempo especial
 - conta como especial apenas se acidentário
-C: Tema 998 do STJ.
+C: Tema 998 do STJ: o segurado que exerce atividades em condições especiais, quando em gozo de auxílio-doença, seja acidentário ou previdenciário, faz jus ao cômputo desse período como tempo de serviço especial.
 Q A segurada empregada precisa cumprir 10 contribuições de carência para o salário-maternidade.
 = Errado
 C: A empregada não cumpre carência (art. 26, VI, da Lei 8.213/1991).
@@ -368,7 +368,7 @@ Q Sobre a aposentadoria híbrida, é correto:
 * usa a idade da aposentadoria urbana e soma períodos rurais e urbanos
 - usa a idade da aposentadoria rural reduzida
 - não admite tempo rural anterior a 1991
-C: Art. 48, § 3º, da Lei 8.213/1991.
+C: Art. 48, § 3º, da Lei 8.213/1991: o trabalhador rural que não cumpre a carência só com atividade rural, mas a cumpre somando períodos de contribuição em outras categorias, faz jus à aposentadoria ao atingir a idade da aposentadoria urbana (aposentadoria híbrida).
 
 FASE quiz Apostas da comissão ★
 ### Pessoa com deficiência e gênero no RGPS
@@ -382,20 +382,20 @@ Q Segurado com deficiência grave pode se aposentar por tempo de contribuição,
 * 25 anos, se homem, e 20, se mulher
 - 30 anos, se homem
 - 15 anos, qualquer que seja o sexo
-C: Art. 3º, I, da LC 142/2013.
+C: Art. 3º, I, da LC 142/2013: é assegurada a aposentadoria ao segurado com deficiência grave aos 25 anos de tempo de contribuição, se homem, e 20 anos, se mulher.
 Q Na LC 142/2013, a aposentadoria por idade da pessoa com deficiência é devida a:
 - 65 anos para homens e 62 para mulheres
 * 60 anos para homens e 55 para mulheres, com 15 anos de contribuição na condição de deficiência
 - 55 anos para ambos os sexos
 - qualquer idade, com 25 anos de contribuição
-C: Art. 3º, IV.
+C: Art. 3º, IV, da LC 142/2013: aposentadoria por idade aos 60 anos, se homem, e 55 anos, se mulher, independentemente do grau de deficiência, desde que cumpridos 15 anos de contribuição e comprovada a deficiência durante igual período.
 Q Mãe e bebê ficam internados por 40 dias após o parto. Segundo o STF, a licença e o salário-maternidade:
 - começam no parto, sem prorrogação
 * têm termo inicial na alta hospitalar
 - são reduzidos em 40 dias
 - só são devidos após 120 dias de carência
 - dependem de lei estadual
-C: ADI 6.327.
+C: ADI 6.327 (STF): o termo inicial da licença-maternidade e do salário-maternidade é a alta hospitalar da mãe ou do recém-nascido, o que ocorrer por último, quando a internação exceder 2 semanas.
 Q Segurado especial com deficiência moderada pede BPC e aposentadoria rural. O juiz verifica que a renda familiar per capita supera 1/4 do salário mínimo. Para o BPC:
 - o pedido deve ser indeferido de plano
 * a miserabilidade pode ser demonstrada por outros meios de prova
@@ -405,7 +405,7 @@ Q Segurado especial com deficiência moderada pede BPC e aposentadoria rural. O 
 C: Critério de renda relativizado pelo STF; o BPC não se acumula com outro benefício.
 Q A avaliação da deficiência para fins previdenciários e assistenciais segue o modelo biopsicossocial.
 = Certo
-C: LBI, art. 2º, § 1º.
+C: Art. 2º, § 1º, da Lei 13.146/2015 (LBI): a avaliação da deficiência, quando necessária, será biopsicossocial, realizada por equipe multiprofissional e interdisciplinar.
 
 FASE mem Pessoa com deficiência no RGPS
 P Deficiência grave, homem = 25 anos de contribuição

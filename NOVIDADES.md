@@ -1,3 +1,24 @@
+## Mori 11.1 — Feed misturado, painel com fases do dia e conteúdo do TRF5 revisado
+
+**Feed**
+- Mais aleatório: os cards liberados por uma trilha vêm misturados com os de outras matérias, e o feed nunca mostra 3 cards seguidos da mesma matéria (só quando já não resta outra).
+- Prioridade para os cards: as questões aparecem bem menos (cerca de 1 a cada 5 cards), primeiro as que você errou na primeira vez em que respondeu numa trilha (marcadas com "Você errou na trilha"), depois as do caderno de erros e as revisões vencidas.
+- O cartão do TRF5 aparece logo no começo do feed, e não depois de todos os cards liberados.
+
+**Correções**
+- O título do card não fica mais por baixo da linha de metadados quando ela quebra em várias linhas.
+- Sair de uma fase, apagar conteúdo e os demais avisos agora usam um diálogo do próprio app ("Sair da fase" ou "Continuar jogando"), sem a mensagem "A página em file:// diz".
+
+**Painéis**
+- Painel TRF5, Painel do edital e caminho de cada trilha mostram quantas fases você fez hoje e se o número é maior ou menor que o de ontem.
+- Painel TRF5: a marca de cada bloco é a sua meta de 60% (24, 18 e 18 acertos), e não mais o mínimo de 30% do edital.
+
+**Conteúdo das 15 trilhas do TRF5**
+- Todo "art. X" agora diz de qual lei é (CF, CPC, CC, CTN, LEF, Lei 11.101/2005 etc.).
+- Os comentários que só citavam súmula, tema ou artigo trazem a redação da súmula, da tese ou do dispositivo.
+- Corrigido o quórum para nomear administrador não sócio na limitada (art. 1.061 do CC, Lei 14.451/2022): 2/3 dos sócios com capital não integralizado e mais da metade do capital após a integralização.
+- A IA, ao gerar trilhas e cards, também passa a citar a lei de cada artigo e a redação do fundamento nos comentários.
+
 ## Mori 11.0 — Memento: modo claro e noturno
 
 **Visual novo, sóbrio e editorial ("página de livro")**, com a caveira como assinatura discreta:
