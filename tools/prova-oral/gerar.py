@@ -7,7 +7,10 @@ Uso:
 
 rows.json: lista de linhas da planilha (questao, ordem, materia, pergunta, resposta,
 lei_1, dispositivo_1, texto_1, lei_2, dispositivo_2, texto_2, revisado).
-Vozes: Kokoro (pm_alex = examinador, pf_dora = candidata). Áudio fica em cache por frase.
+Vozes: ElevenLabs (eleven_v4) — Fernanda = examinadora, Roberta = candidata.
+O áudio de cada fala (pergunta ou resposta inteira) fica em CLIPS/<chave>.wav, onde
+chave = sha1(voice_id + '|' + fala_el(texto))[:16]; veja LEIA-ME.md para gerar os clipes.
+Sem o clipe, cai no Kokoro (pm_alex / pf_dora) como reserva.
 """
 import hashlib, json, os, re, subprocess, sys
 import numpy as np
@@ -19,7 +22,9 @@ KOK = os.environ.get('KOKORO_DIR', '/home/claude/kok')
 W, H, FPS = 540, 960, 20
 SR = 24000
 VOZ = {'ex': 'pm_alex', 'ca': 'pf_dora'}
-NOME = {'ex': 'Examinador', 'ca': 'Candidata'}
+NOME = {'ex': 'Examinadora', 'ca': 'Candidata'}
+EL = {'ex': '7iqXtOF3wl3pomwXFY7G', 'ca': 'RGymW84CSmfVugnA5tvA'}
+CLIPS = os.environ.get('CLIPS', os.path.join(HERE, 'clipes'))
 COR = {'ex': (143, 166, 255), 'ca': (240, 163, 94)}
 FONT = '/usr/share/fonts/opentype/inter/Inter-%s.otf'
 def F(w, s): return ImageFont.truetype(FONT % w, s)
@@ -57,6 +62,50 @@ def fala(t):
     for a, b in SIGLAS: t = re.sub(a, b, t)
     t = t.replace('“', '').replace('”', '').replace('"', '')
     return t
+
+SIGLAS_EL = [(a, b) for a, b in SIGLAS if a.strip('\\b') not in {'ADPF','ADI','ADO','ADC','IRDR','IAC','ECA','CNJ'}]
+def fala_el(t):
+    global SIGLAS
+    old = SIGLAS; SIGLAS = SIGLAS_EL
+    try: return fala(t)
+    finally: SIGLAS = old
+def chave_el(texto, quem):
+    return hashlib.sha1((EL[quem] + '|' + fala_el(' '.join(frases(texto)))).encode()).hexdigest()[:16]
+
+def gaps(y, hop=0.01):
+    h = int(SR * hop); n = len(y) // h
+    if n == 0: return []
+    e = np.sqrt((y[:n * h].reshape(n, h) ** 2).mean(1) + 1e-12); db = 20 * np.log10(e / e.max())
+    s = db < -42; out = []; i = 0
+    while i < n:
+        if s[i]:
+            j = i
+            while j < n and s[j]: j += 1
+            if i > 0 and j < n: out.append((i * hop, j * hop))
+            i = j
+        else: i += 1
+    return out
+
+def turno(texto, quem, cache):
+    """Áudio da fala inteira e o instante (s) em que começa cada frase."""
+    fs = frases(texto)
+    p = os.path.join(CLIPS, chave_el(texto, quem) + '.wav')
+    if not os.path.exists(p):
+        ys = [voz(f, quem, cache) for f in fs]; ini = []; t = 0; partes = []
+        for k, y in enumerate(ys):
+            ini.append(t); partes.append(y); t += len(y) / SR
+            if k < len(ys) - 1: partes.append(np.zeros(int(SR * 0.3), 'float32')); t += 0.3
+        return np.concatenate(partes), ini
+    y, sr = sf.read(p, dtype='float32')
+    if y.ndim > 1: y = y.mean(1)
+    if sr != SR: raise SystemExit('clipe deve estar em 24 kHz: ' + p)
+    dur = len(y) / SR; tot = sum(len(f) for f in fs); g = [x for x in gaps(y) if x[1] - x[0] >= 0.15]
+    ini = [0.0]; acc = 0
+    for f in fs[:-1]:
+        acc += len(f); alvo = dur * acc / tot
+        perto = [x for x in g if abs(x[1] - alvo) < 1.5 and x[1] > ini[-1] + 0.3]
+        ini.append(min(perto, key=lambda x: abs(x[1] - alvo))[1] - 0.05 if perto else alvo)
+    return y, ini
 
 # ---------- voz ----------
 _k = None
@@ -146,8 +195,9 @@ def montar(questao, linhas, saida, cache):
     mat = linhas[0]['materia']
     segs = []
     for r in linhas:
-        for t in frases(r['pergunta']): segs.append({'quem': 'ex', 't': t})
-        rf = [{'quem': 'ca', 't': t} for t in frases(r['resposta'])]
+        pq = {'texto': r['pergunta']}; rp = {'texto': r['resposta']}
+        for t in frases(r['pergunta']): segs.append({'quem': 'ex', 't': t, '_r': pq})
+        rf = [{'quem': 'ca', 't': t, '_r': rp} for t in frases(r['resposta'])]
         arts = [{'lei': r[f'lei_{n}'], 'ref': r[f'dispositivo_{n}'], 'txt': r[f'texto_{n}']} for n in (1, 2) if r[f'lei_{n}'] and r[f'texto_{n}']]
         # cada artigo aparece na frase que o cita (ou na ordem, se nenhuma cita) e fica na tela até o fim da resposta
         pos = []
@@ -165,13 +215,18 @@ def montar(questao, linhas, saida, cache):
         for j in sorted(range(len(arts)), key=lambda k: pos[k]):
             for f in rf[pos[j]:]: f['art'] = arts[j]
         segs += rf
-    # áudio e tempos
+    # áudio e tempos: um clipe por fala (pergunta ou resposta), frases marcadas dentro dele
+    falas_t = []
+    for s in segs:
+        if falas_t and falas_t[-1]['quem'] == s['quem'] and falas_t[-1]['r'] is s.get('_r'): falas_t[-1]['segs'].append(s)
+        else: falas_t.append({'quem': s['quem'], 'r': s.get('_r'), 'texto': s['_r']['texto'], 'segs': [s]})
     partes, t = [np.zeros(int(SR * 0.6), 'float32')], 0.6
-    for i, s in enumerate(segs):
-        y = voz(s['t'], s['quem'], cache)
-        s['ini'] = t; t += len(y) / SR; s['fim'] = t; partes.append(y)
-        nxt = segs[i + 1]['quem'] if i + 1 < len(segs) else None
-        gap = 1.6 if nxt is None else (0.75 if nxt != s['quem'] else 0.3)
+    for i, ft in enumerate(falas_t):
+        y, ini = turno(ft['texto'], ft['quem'], cache)
+        for s, a in zip(ft['segs'], ini): s['ini'] = t + a
+        for k, s in enumerate(ft['segs']): s['fim'] = ft['segs'][k + 1]['ini'] - 0.05 if k + 1 < len(ft['segs']) else t + len(y) / SR
+        partes.append(y); t += len(y) / SR
+        gap = 1.6 if i + 1 == len(falas_t) else 0.75
         partes.append(np.zeros(int(SR * gap), 'float32')); t += gap
     audio = np.concatenate(partes); dur = len(audio) / SR
     wav = os.path.join(cache, f'q{questao}.wav'); sf.write(wav, audio, SR)

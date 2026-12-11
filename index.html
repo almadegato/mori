@@ -1734,7 +1734,7 @@ function oralSeed(){const M=window.ORAL_MANIFEST;if(!M||!Array.isArray(M.itens)|
 /* Transcrição abaixo do vídeo: pergunta, resposta e artigos citados. */
 function oralTr(im,c){let m={};try{m=JSON.parse(c.content)||{}}catch(e){}if(!m.oral||!Array.isArray(m.falas)||!im)return;
   const tr=document.createElement('details');tr.className='otr';
-  tr.innerHTML='<summary>Ler a resposta e os artigos</summary>'+m.falas.map(f=>'<p><b>'+(f.quem==='ex'?'Examinador':'Candidata')+':</b> '+
+  tr.innerHTML='<summary>Ler a resposta e os artigos</summary>'+m.falas.map(f=>'<p><b>'+(f.quem==='ex'?'Examinadora':'Candidata')+':</b> '+
     (f.frases||[]).map(x=>esc(x.t)).join(' ')+'</p>'+(f.arts||[]).map(a=>'<div class="oartx"><b>'+esc(a.lei)+(a.ref?' · '+esc(a.ref):'')+'</b>'+esc(a.txt)+'</div>').join('')).join('');
   im.after(tr)}
 /* ---------- Trilhas: fases de perguntas e jogo da memória ---------- */
