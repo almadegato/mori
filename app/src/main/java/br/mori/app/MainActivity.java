@@ -6,7 +6,7 @@ public class MainActivity extends Activity{
   private WebView w; private ValueCallback<Uri[]> cb; private static final int PICK=1;
   @Override protected void onCreate(Bundle b){super.onCreate(b);
     w=new WebView(this);w.setBackgroundColor(Color.parseColor("#141414"));setContentView(w);
-    WebSettings s=w.getSettings();s.setJavaScriptEnabled(true);s.setDomStorageEnabled(true);s.setDatabaseEnabled(true);
+    WebSettings s=w.getSettings();s.setJavaScriptEnabled(true);s.setDomStorageEnabled(true);s.setDatabaseEnabled(true);s.setMediaPlaybackRequiresUserGesture(false);
     w.addJavascriptInterface(new Bridge(),"Android");
     w.setWebChromeClient(new WebChromeClient(){
       @Override public boolean onShowFileChooser(WebView v,ValueCallback<Uri[]> c,FileChooserParams p){
