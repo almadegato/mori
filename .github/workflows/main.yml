@@ -1,5 +1,7 @@
 name: Gerar APK
 on: [push, workflow_dispatch]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -12,3 +14,12 @@ jobs:
       - run: gradle assembleRelease
       - uses: actions/upload-artifact@v4
         with: { name: Mori-apk, path: app/build/outputs/apk/release/*.apk }
+      - name: Anexar APK à Release (tags v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          cp app/build/outputs/apk/release/*.apk "Mori-$TAG.apk"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Mori ${TAG#v}" --notes ""
+          gh release upload "$TAG" "Mori-$TAG.apk" --clobber
