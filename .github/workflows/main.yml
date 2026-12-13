@@ -1,9 +1,14 @@
 name: Gerar APK
 on:
   push:
-  workflow_dispatch:
   release:
     types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag de uma Release já criada, para anexar o APK (ex.: 11.3). Deixe vazio só para gerar o APK.'
+        required: false
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -18,12 +23,12 @@ jobs:
       - run: gradle assembleRelease
       - uses: actions/upload-artifact@v4
         with: { name: Mori-apk, path: app/build/outputs/apk/release/*.apk }
-      - name: Anexar APK à Release (tags v*)
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: Anexar APK à Release
+        if: github.event_name == 'release' || inputs.tag != ''
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
         run: |
-          cp app/build/outputs/apk/release/*.apk "Mori-$TAG.apk"
-          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Mori ${TAG#v}" --notes ""
-          gh release upload "$TAG" "Mori-$TAG.apk" --clobber
+          NOME="Mori-v${TAG#v}.apk"
+          cp app/build/outputs/apk/release/*.apk "$NOME"
+          gh release upload "$TAG" "$NOME" --clobber --repo "$GITHUB_REPOSITORY"
