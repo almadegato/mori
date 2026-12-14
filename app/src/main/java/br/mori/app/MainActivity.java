@@ -1,11 +1,13 @@
 package br.mori.app;
-import android.app.Activity;import android.app.AlarmManager;import android.app.PendingIntent;import android.content.ContentValues;import android.content.Context;import android.content.Intent;
+import android.app.Activity;import android.app.AlarmManager;import android.app.PendingIntent;import android.content.ContentValues;import android.content.Context;import android.content.Intent;import android.content.res.Configuration;
 import android.graphics.Color;import android.net.Uri;import android.os.Build;import android.os.Bundle;import android.os.Environment;import android.provider.MediaStore;
 import android.webkit.*;import java.io.*;import java.nio.charset.StandardCharsets;
 public class MainActivity extends Activity{
   private WebView w; private ValueCallback<Uri[]> cb; private static final int PICK=1;
   @Override protected void onCreate(Bundle b){super.onCreate(b);
-    w=new WebView(this);w.setBackgroundColor(Color.parseColor("#141414"));setContentView(w);
+    /* fundo inicial conforme o modo do sistema (o tema escolhido no app chega depois por setBars) */
+    boolean night=(getResources().getConfiguration().uiMode&Configuration.UI_MODE_NIGHT_MASK)==Configuration.UI_MODE_NIGHT_YES;
+    w=new WebView(this);w.setBackgroundColor(Color.parseColor(night?"#1A1917":"#F3F0E8"));setContentView(w);
     WebSettings s=w.getSettings();s.setJavaScriptEnabled(true);s.setDomStorageEnabled(true);s.setDatabaseEnabled(true);s.setMediaPlaybackRequiresUserGesture(false);
     w.addJavascriptInterface(new Bridge(),"Android");
     w.setWebChromeClient(new WebChromeClient(){
@@ -43,6 +45,13 @@ public class MainActivity extends Activity{
         PendingIntent pi=reminderPI(title,text);am.cancel(pi);am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP,Long.parseLong(at),pi);}catch(Exception e){}}
     @JavascriptInterface public void cancelReminder(){
       try{AlarmManager am=(AlarmManager)getSystemService(Context.ALARM_SERVICE);if(am!=null)am.cancel(reminderPI(null,null));}catch(Exception e){}}
+    /* Barras do sistema na cor do tema do app; light=true usa icones escuros (tema claro). */
+    @JavascriptInterface public void setBars(String color,boolean light){
+      runOnUiThread(()->{try{int c=Color.parseColor(color);android.view.Window win=getWindow();win.setStatusBarColor(c);win.setNavigationBarColor(c);w.setBackgroundColor(c);
+        android.view.View v=win.getDecorView();int f=v.getSystemUiVisibility();
+        if(light)f|=android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;else f&=~android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
+        if(Build.VERSION.SDK_INT>=26){if(light)f|=android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;else f&=~android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;}
+        v.setSystemUiVisibility(f);}catch(Exception e){}});}
     @JavascriptInterface public void askNotif(){
       if(Build.VERSION.SDK_INT>=33)runOnUiThread(()->requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"},7));}
   }
