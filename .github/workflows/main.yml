@@ -18,7 +18,17 @@ jobs:
       - run: gradle assembleRelease
       - uses: actions/upload-artifact@v4
         with: { name: Mori-apk, path: app/build/outputs/apk/release/*.apk }
-      # ao publicar um release, o APK é anexado a ele como Mori-<tag>.apk
+      # ao enviar uma tag vX.Y, cria o release com o APK (Mori-vX.Y.apk);
+      # as notas são .github/release/notes.md seguidas das notas do release anterior
+      - if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          cp app/build/outputs/apk/release/*.apk "Mori-$TAG.apk"
+          { cat .github/release/notes.md; gh release view --repo "$GITHUB_REPOSITORY" --json body --jq .body 2>/dev/null || true; } > notes.md
+          gh release create "$TAG" "Mori-$TAG.apk" --repo "$GITHUB_REPOSITORY" --title "Mori $TAG" --notes-file notes.md
+      # ao publicar um release pelo site, o APK é anexado a ele
       - if: github.event_name == 'release'
         env:
           GH_TOKEN: ${{ github.token }}
