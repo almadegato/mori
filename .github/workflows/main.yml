@@ -1,5 +1,11 @@
 name: Gerar APK
-on: [push, workflow_dispatch]
+on:
+  push:
+  workflow_dispatch:
+  release:
+    types: [published]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -12,3 +18,11 @@ jobs:
       - run: gradle assembleRelease
       - uses: actions/upload-artifact@v4
         with: { name: Mori-apk, path: app/build/outputs/apk/release/*.apk }
+      # ao publicar um release, o APK é anexado a ele como Mori-<tag>.apk
+      - if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          cp app/build/outputs/apk/release/*.apk "Mori-$TAG.apk"
+          gh release upload "$TAG" "Mori-$TAG.apk" --clobber --repo "$GITHUB_REPOSITORY"
