@@ -1,11 +1,11 @@
-Mori 11.4 — Revisões do TRF5 e da DPE-SP/TJMG e feed com mais vídeos
-Trilhas de revisão (no topo de Trilhas, com contagem regressiva e todas as fases abertas):
+Mori 11.5 — Três trilhas para a 2ª fase do TJMG
+Trilhas novas (no topo de Trilhas, com contagem regressiva e todas as fases abertas):
 
-TRF5 · Revisão final (prova em 20/12): 40 fases em 9 seções — competência da 5ª Região, bens da União no Nordeste e os Blocos I, II e III — com 259 questões, 11 jogos da memória, 7 fases "Seus erros" (questões novas, feitas a partir das regras do caderno de erros, cada uma citando a questão de origem), 18 cards de lição e um chefe final de pegadinhas. O primeiro card traz o plano até domingo.
-DPE-SP e TJMG · Revisão para janeiro (DPE-SP em 10/01, discursiva do TJMG em 17 e 18/01): 74 fases em 18 seções — calendário e bancas, direitos fundamentais, políticas públicas e processo estrutural, saúde, processo coletivo, processo civil, consumidor, civil, família, infância, penal, administrativo, tributário, empresarial, direitos humanos, Defensoria, filosofia e reta final — com 366 questões, 20 jogos da memória, 17 cards de lição, pegadinhas de cada prova e chefes da DPE-SP, do TJMG e final. O primeiro card traz o calendário de estudo até as provas.
-Feed
+TJMG 2ª fase · Discursiva (17/01): 50 fases com 288 questões e 5 jogos da memória — como o espelho pontua, teoria do direito e filosofia, ética da magistratura, eficácia das normas constitucionais, direitos fundamentais, controle de constitucionalidade, administrativo, classificação dos tributos, imunidades, boa-fé e inadimplemento, processo coletivo, barragens, protocolos de gênero e racial, infância, consumidor e IA.
+TJMG 2ª fase · Sentença penal (18/01): 54 fases com 308 questões e 5 jogos da memória — preliminares, provas, teses de defesa, concurso de crimes, dosimetria passo a passo, crimes que a banca pode escolher e capítulos finais.
+TJMG 2ª fase · Sentença cível (17/01): 57 fases com 337 questões e 6 jogos da memória — preliminar, prejudicial e mérito, prescrição, juros e correção, sucumbência, consumidor, contratos, posse, família, sucessões, Fazenda Pública, dano ambiental e erros que tiram ponto.
+Casos longos
 
-Mais vídeos: os vídeos têm cota diária própria (15 novos por dia, fora do limite de cards novos). O primeiro aparece logo no começo do feed e depois um a cada 2 ou 3 cards.
-Vídeo em tela cheia: no feed, o card de vídeo ocupa a tela de ponta a ponta, quase toda a altura; a avaliação fica fixa embaixo e a transcrição logo abaixo do vídeo.
-O foco nos concursos atuais passa a incluir as duas revisões novas.
-
+25 fases trazem um caso no estilo da prova: o enunciado aparece numa tela própria, com rolagem, e as perguntas vêm nas telas seguintes. "Reler o caso" fica à mão em cada pergunta. No feed funciona igual.
+Alternativas com tamanhos parecidos: a certa é a mais longa em cerca de um quarto das questões, o que se esperaria ao acaso.
+O TJMG 2ª fase passa a ser o primeiro grupo da lista de trilhas; as trilhas do TRF5 descem.
